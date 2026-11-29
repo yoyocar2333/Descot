@@ -1,5 +1,9 @@
 # Research continuity
 
+## Explicit readout continuation: common BV PPM contract (2026-11-29)
+
+For the user's explicit readout-research continuation, read `docs/COMMON_PPM_CONTRACT_2026-11-29_ZH.md` and its update before extending the method-support gate. Two complete commuting BV PPM orders now survive as distinct native physical circuits under one original-output IR, fixed placement/orientation and all-data full lifetime. Preserve16 main builds/32 route-result calls, both candidates and native reference ppm01; resource controls tie. This is partial common-domain integration, not equal-CPU online comparison or decoded-error improvement. Logical protected idle is in PPM layers; physical holding is measured separately in native measurement moments, not QEC rounds. Next: physical idle-moment attribution, original-method/resource support and online budget before any cost revision/calibration. Rawv1 stays stopped, held-out sealed, sampling=false and mu=0. Presentation and original-routing evidence remain unchanged.
+
 ## TA presentation feedback and runnable walkthrough (2026-11-28)
 
 The latest user clarified that the TA screenshot is feedback on the NEW deck. Explain the specific limitation inferred from original §4.3 before the improvement, describe one extra routing trial simply, analyze its benefits/costs, and show exactly which original GitHub functions are reused versus extended. The 22-slide v5 and `presentations/2026-11-30/README_V5_ZH.md` supersede v4 presenter material. Preserve measured gains, all comparison rows and references. `run_ta_walkthrough.py` reproduces six fixed complete development routes with frozen-hash checks; it is a live demonstration, not fresh performance evidence. Do not reopen DEM or unrelated experiment work for this feedback. Existing scientific snapshot35142ef and prior frozen decisions stay unchanged.

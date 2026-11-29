@@ -1,0 +1,40 @@
+{
+  "actual_main_native_compiles": 16,
+  "extra_exploratory_compiles": 0,
+  "failed_main_compiles": 0,
+  "source_generator_comparisons": 96,
+  "physical_fault_probes": 32,
+  "timing_seconds_total": {
+    "frontend_seconds": 0.05764987199984262,
+    "physical_compile_inclusive_seconds": 2.320735675000037,
+    "native_route_result_seconds": 0.8586627949996455,
+    "compile_other_seconds": 1.4620728800003917,
+    "graphlike_detector_pass_seconds": 0.024155966999956036,
+    "exact_validation_seconds": 0.4526422359999742,
+    "noise_dem_decoder_construction_seconds": 2.280707127000028,
+    "distance_seconds": 0.5260821389998682,
+    "online_scheduler_seconds": null,
+    "scorer_seconds": null,
+    "calibration_seconds": null,
+    "monte_carlo_seconds": null,
+    "decode_sampling_seconds": null
+  },
+  "full_native_route_result_calls": 32,
+  "note": "Per-call workload accounting, not a fixed-CPU performance result. compile_inclusive overlaps route_result; other fields disjoint. Main batch completed before full pytest began.",
+  "raw_v1": "stopped unchanged",
+  "new_shots": 0,
+  "counts": null,
+  "confidence_interval": null,
+  "held_out_labels": "sealed",
+  "mu": 0,
+  "remaining": [
+    "original O3LS/SPARO executable controls; Hamada whole method beyond declared adapters",
+    "common physical idle-moment attribution beyond logical PPM-layer ledger",
+    "hardware-derived cap and uncapped comparison",
+    "online candidate/search budget and independent scorer timing",
+    "mechanism-supported readout-cost revision, development calibration and full evaluation freeze"
+  ],
+  "additional_native_scheduled_frontend_queries": 1,
+  "additional_native_scheduled_frontend_seconds": null,
+  "query_note": "One final prepare(...,scheduled=True) call locates native reference, no physical compile; not independently timed. Main16 prepare calls are in per-record frontend_seconds."
+}

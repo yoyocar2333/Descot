@@ -1,0 +1,87 @@
+{
+  "id": "complete_bv_common_ppm_full_lifetime_v1",
+  "family": "bernstein_vazirani development",
+  "source": "benchmarks/public_2026-11-27/mqt/bv_n3_11.qasm",
+  "source_revision": "8f919416457d76b256930443078334021634236f",
+  "source_policy": "All9 original /13 lowered operations retained in full trace and tableau. Original2 outputs only; flag remains a live data patch.",
+  "domain": "Pinned CircLS native reduced commuting joint-Z PPM IR; both complete permutations, not repeated nine gate-plan collapse.",
+  "candidates": [
+    {
+      "id": "ppm01",
+      "permutation": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "ppm10",
+      "permutation": [
+        1,
+        0
+      ]
+    }
+  ],
+  "masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "compile_ceiling": 16,
+  "common_placement": {
+    "q0": [
+      1,
+      1
+    ],
+    "q1": [
+      3,
+      1
+    ],
+    "q2": [
+      1,
+      3
+    ]
+  },
+  "birth_orientation": {
+    "q0": "X_horizontal",
+    "q1": "X_horizontal",
+    "q2": "X_horizontal"
+  },
+  "lifetime": {
+    "q0": [
+      0,
+      1
+    ],
+    "q1": [
+      0,
+      1
+    ],
+    "q2": [
+      0,
+      1
+    ]
+  },
+  "liveness": "All three data patches initialized at start and retained through common final PPM. No early-free routing advantage.",
+  "parallel": "Enabled in native builder. These two PPMs share q0, so disjoint-patch window rule requires separate windows; no artificial cap=1.",
+  "resource_limit": "No new hardware cap. Fixed declared placement and all full physical footprints/holding intervals recorded. Common coordinate union is a catalogue, not a measured chip capacity.",
+  "baseline": "Native schedule_ops choice on exactly this reduced Pauli stream; compile under the same placement/orientation/lifetime contract. Prior native optimized first-use reference remains archived separately.",
+  "budget": "Both complete orders generated and qualified; resource selectors each inspect both rows. This is a complete two-order pool, not equal online CPU or full O3LS/SPARO reconstruction.",
+  "distance": 3,
+  "noise": "CircLS inject_uniform_noise p=0.001; do not mix with TQEC noise",
+  "decoder": "ordinary uncorrelated PyMatching MWPM, both original outputs any-error target",
+  "units": "PPM layer, native measurement-containing moment, and Stim TICK separate. CX step/H layer/block-z/QEC-round conversion=null.",
+  "shots": 0,
+  "seeds": [],
+  "counts": null,
+  "confidence_interval": null,
+  "sampler_calls": 0,
+  "raw_v1": "stopped unchanged",
+  "calibration": false,
+  "held_out_sampling_allowed": false,
+  "mu": 0,
+  "stop": "Any incomplete source/output, reconstruction, resource, determinism, distance or fault mismatch stops without filtering a candidate."
+}

@@ -1,0 +1,17 @@
+{
+  "python": "3.12.14",
+  "full_suite": {
+    "passed": 277,
+    "seconds": 417.1,
+    "exit_code": 0
+  },
+  "targeted": {
+    "passed": 7,
+    "exit_code": 0
+  },
+  "main_pip_check": "PASS",
+  "overlay_pip_check": "PASS",
+  "independent_replay": "PASS:16 records,32 faults,4 shared-device DEMs;0 recompiles/0shots",
+  "new_research_shots": 0,
+  "test_scope": "Existing p=0 tests are validation calls, not research samples or main-batch compilation accounting."
+}

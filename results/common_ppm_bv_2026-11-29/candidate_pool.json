@@ -1,0 +1,222 @@
+[
+  {
+    "candidate_id": "ppm01",
+    "is_native_reference": true,
+    "source_sha256": "837045f834e064c3a0d73c8ac4a85e11e441c84ec3100608c28a2f7279e0c83d",
+    "ppm_plan_sha256": "4c2e98a20361c639f3a9d955999dde0b6117be9d6bf789ed1b9418aa12568e47",
+    "ideal_sha256": "fc994f406dcd72f7a80d67cca44b6a258400bab0d3c00ad1586eb4dcb2fdbb47",
+    "noisy_sha256": "585b038d752a421e53a6aedddc1aca8d636f731ffd4e3de50a19b209db91b9d1",
+    "dem_sha256": "2420294745ec3f29e88512578ae2f587e23f15f57dd0913eaa6aef802714c5ff",
+    "common_ideal_sha256": "1e10bfb54e742625cc3a4662947be298e921b854ac4d1c124048c8ecf86e5fd8",
+    "common_noisy_sha256": "637686f0a91aeb5b84f0905abd57b40ba5bd4118aeb101383cb95e9705a62737",
+    "placement": {
+      "q0": [
+        1,
+        1
+      ],
+      "q1": [
+        3,
+        1
+      ],
+      "q2": [
+        1,
+        3
+      ]
+    },
+    "lifetimes": {
+      "q0": [
+        0,
+        1
+      ],
+      "q1": [
+        0,
+        1
+      ],
+      "q2": [
+        0,
+        1
+      ]
+    },
+    "protected_idle": {
+      "unit": "PPM-layer index, inclusive lifetime; half-open idle segments",
+      "patches": [
+        {
+          "patch": "q0",
+          "lifetime": [
+            0,
+            1
+          ],
+          "active_ppm_layers": [
+            0,
+            1
+          ],
+          "protected_idle_ppm_layers": [],
+          "protected_idle_segments": []
+        },
+        {
+          "patch": "q1",
+          "lifetime": [
+            0,
+            1
+          ],
+          "active_ppm_layers": [
+            0
+          ],
+          "protected_idle_ppm_layers": [
+            1
+          ],
+          "protected_idle_segments": [
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "patch": "q2",
+          "lifetime": [
+            0,
+            1
+          ],
+          "active_ppm_layers": [
+            1
+          ],
+          "protected_idle_ppm_layers": [
+            0
+          ],
+          "protected_idle_segments": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "total_lifetime_patch_layers": 6,
+      "protected_idle_patch_layers": 2,
+      "conversion_to_qec_rounds": null,
+      "conversion_to_stim_tick": null
+    },
+    "units": {
+      "cx_routing_steps": null,
+      "h_layers": null,
+      "template_block_z": null,
+      "qec_rounds": null,
+      "ppm_layers": 2,
+      "native_measurement_moments": 10,
+      "stim_tick": 65
+    },
+    "physical_site_count": 159,
+    "total_physical_holding_moments": 815
+  },
+  {
+    "candidate_id": "ppm10",
+    "is_native_reference": false,
+    "source_sha256": "837045f834e064c3a0d73c8ac4a85e11e441c84ec3100608c28a2f7279e0c83d",
+    "ppm_plan_sha256": "fe25c040a5e0a2bf83b217a034e154f5cc17e6f72f260a62e2888cbc0018ba95",
+    "ideal_sha256": "0676a5c7f7c0cc1f314492193904f484363d0701d39954ba17e659782d83a5bb",
+    "noisy_sha256": "3ceca2724b5db6301af7c135b9970ac7255a408ff3446d3d1f0675a8e6556a49",
+    "dem_sha256": "dd8e817c3e0992e85a706cfe4b420c636aca94edf4720471a7d02b6b5e69343d",
+    "common_ideal_sha256": "f630919c605bae1c942d34fccb1bbf2d2f2366b260bde38fd06bfcee83b43d96",
+    "common_noisy_sha256": "ca41e50cb72f2ea44f171349fd148b4610716ed300f163ae71877dcf28e20bee",
+    "placement": {
+      "q0": [
+        1,
+        1
+      ],
+      "q1": [
+        3,
+        1
+      ],
+      "q2": [
+        1,
+        3
+      ]
+    },
+    "lifetimes": {
+      "q0": [
+        0,
+        1
+      ],
+      "q2": [
+        0,
+        1
+      ],
+      "q1": [
+        0,
+        1
+      ]
+    },
+    "protected_idle": {
+      "unit": "PPM-layer index, inclusive lifetime; half-open idle segments",
+      "patches": [
+        {
+          "patch": "q0",
+          "lifetime": [
+            0,
+            1
+          ],
+          "active_ppm_layers": [
+            0,
+            1
+          ],
+          "protected_idle_ppm_layers": [],
+          "protected_idle_segments": []
+        },
+        {
+          "patch": "q1",
+          "lifetime": [
+            0,
+            1
+          ],
+          "active_ppm_layers": [
+            1
+          ],
+          "protected_idle_ppm_layers": [
+            0
+          ],
+          "protected_idle_segments": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "patch": "q2",
+          "lifetime": [
+            0,
+            1
+          ],
+          "active_ppm_layers": [
+            0
+          ],
+          "protected_idle_ppm_layers": [
+            1
+          ],
+          "protected_idle_segments": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "total_lifetime_patch_layers": 6,
+      "protected_idle_patch_layers": 2,
+      "conversion_to_qec_rounds": null,
+      "conversion_to_stim_tick": null
+    },
+    "units": {
+      "cx_routing_steps": null,
+      "h_layers": null,
+      "template_block_z": null,
+      "qec_rounds": null,
+      "ppm_layers": 2,
+      "native_measurement_moments": 10,
+      "stim_tick": 65
+    },
+    "physical_site_count": 159,
+    "total_physical_holding_moments": 815
+  }
+]

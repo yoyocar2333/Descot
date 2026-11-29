@@ -116,5 +116,12 @@
     "result_prefix": "results/circls_partial_bv_2026-11-28_preflight_units",
     "files": 46,
     "scope": "All32 preflight records with the original unit-label error, full journal/freeze and frozen source. Preserved workload accounting, not corrected main results."
+  },
+  "common_ppm_bv_2026-11-29.zip": {
+    "sha256": "c5cbce64ed21cb6dd249f6b405488351addb2e6f67479f04a2943a1b17b92dba",
+    "bytes": 243919,
+    "result_prefix": "results/common_ppm_bv_2026-11-29",
+    "files": 58,
+    "scope": "Complete public BV common PPM/lifetime/placement:16 native builds,2 distinct complete noisy circuits, all8 signed inputs and32 physical fault probes; full source/ideal/noisy/DEM/occupancy/freeze/raw records.0shots."
   }
 }

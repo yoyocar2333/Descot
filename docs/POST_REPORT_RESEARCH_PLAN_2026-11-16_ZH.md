@@ -2,7 +2,9 @@
 
 > **2026-11-28 最新優先序：**老師／助教要求回到改善原DASCOT論文結果，並於11/30做全新簡報。現在依 [原目標新計畫](ORIGINAL_OBJECTIVE_PLAN_2026-11-28_ZH.md) 執行，以下讀出／DEM計畫作歷史與次要研究保留，原有物理／取樣門檻不視為已通過。
 
-初訂：2026-11-16；最近增量：2026-11-27，Asia/Taipei。正式報告已完成；本計畫是後續研究，不修改已交付簡報。11/5、11/9 是歷史時程，不能當作下一輪截止日。使用者要求「天數壓縮，內容不壓縮」的完整性要求持續有效。
+初訂：2026-11-16；最近增量：2026-11-29，Asia/Taipei。正式報告已完成；本計畫是後續研究，不修改已交付簡報。11/5、11/9 是歷史時程，不能當作下一輪截止日。使用者要求「天數壓縮，內容不壓縮」的完整性要求持續有效。
+
+11/29依使用者本次明確讀出研究續行要求完成[共同BV PPM／lifetime／placement契約](updates/2026-11-29-common-ppm-bv.md)：全部兩個commuting順序各八種signed inputs，共16次原native physical compilations，32項physical fault probes、96項source generator比對及完整rank2輸出／distance3通過。兩不同完整noisy circuits同159sites／65TICK／815qubit·measurement-moments，兩個2-row資源controls平手，無cap native reference ppm01保留；不是9-plan native collapse重複盤點。PPM換序／lifetime hooks均為已知／作者方法，僅補上共同IR實體支援；物理idle-moment歸因、其他原法共同支援／硬體上限／online同預算仍未完成。未修改簡報或原路由成果。Rawv1停止、held-out sealed、sampling=false、μ=0，0newshots，counts／CI=null。
 
 
 11/27最新附件審查：[77份Grover DEM歧義掃描核對](updates/2026-11-27-dem-ambiguity-review.md)獨立重算全77個原封存DEM，ID與主要數值皆吻合原精度；36／16分群正確，177594個指定A+C結構案例在原完整MWPM下均失敗。但ac_vs_b_prob實為Σp_i p_j的pair incidence，不是完整decoded-error probability；同三角還漏A+B、B+C等失敗子族。兩個相同protected-idle分布同時跨越兩群；全部52份的對數分群恰好對應既有CX recurrence gap9／12，因此未證明新增讀出資訊或因果。採納為development結構診斷，不採納已校準v2、projection解碼最差或立即四樣本pilot的結論。原77池／ZIP不變，0newshots／0新physicalcompile；raw v1仍停止、未修訂模型，held-out sealed／μ=0，必要原法共同IR與同CPU門檻不跳過。
