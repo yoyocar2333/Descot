@@ -1,0 +1,3694 @@
+{
+  "boundary": {
+    "external_heavy_dependencies_installed": false,
+    "frozen_baseline_files_modified": false,
+    "frozen_presentation_data_modified": false,
+    "physical_compile_performed": false,
+    "research_shots": 0
+  },
+  "circuits": [
+    {
+      "change": {
+        "cx_routing_steps": 0,
+        "protected_idle_volume_block_z": 0
+      },
+      "cx_count": 3,
+      "dynamic_route_calls": 0,
+      "fixed_collision_fronts": 0,
+      "fixed_collision_pair_count": 0,
+      "fixed_two_step": {
+        "cx_routing_steps": 3,
+        "protected_idle_volume_block_z": 27,
+        "scheduler_only_median_ms": 0.44834997970610857
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              1
+            ]
+          ],
+          "chosen_ids": [
+            1
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "fixed_footprints_pairwise_disjoint",
+          "fixed_R2_tie_observed": false,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            1
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        },
+        {
+          "candidate_orders": [
+            [
+              2
+            ]
+          ],
+          "chosen_ids": [
+            2
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "fixed_footprints_pairwise_disjoint",
+          "fixed_R2_tie_observed": false,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            2
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        },
+        {
+          "candidate_orders": [
+            [
+              3
+            ]
+          ],
+          "chosen_ids": [
+            3
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": true,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "remaining_dependency_depth_lower_bound",
+          "fixed_R2_tie_observed": false,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            3
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        }
+      ],
+      "gate_count": 8,
+      "gated_triad": {
+        "cx_routing_steps": 3,
+        "hamada_kernel_median_ms": 0.0,
+        "protected_idle_volume_block_z": 27,
+        "python_and_ipc_overhead_median_ms": 0.31525001395493746,
+        "scheduler_only_median_ms": 0.31525001395493746
+      },
+      "l_turn_used_count": 0,
+      "logical_qubits": 4,
+      "name": "cat_state_n4",
+      "phase_gate_counts": {
+        "s": 0,
+        "sdg": 0,
+        "t": 0,
+        "tdg": 0
+      },
+      "source": "benchmarks\\public_2026-11-02\\qasmbench\\cat_state_n4.qasm",
+      "source_sha256": "caa882935bb73087db2edbee2aa77133965bdda3aec9687166f9e96b9a2ef8ff",
+      "t_count_t_plus_tdg": 0
+    },
+    {
+      "change": {
+        "cx_routing_steps": 0,
+        "protected_idle_volume_block_z": 0
+      },
+      "cx_count": 4,
+      "dynamic_route_calls": 0,
+      "fixed_collision_fronts": 0,
+      "fixed_collision_pair_count": 0,
+      "fixed_two_step": {
+        "cx_routing_steps": 2,
+        "protected_idle_volume_block_z": 24,
+        "scheduler_only_median_ms": 1.4290998224169016
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              8,
+              9
+            ]
+          ],
+          "chosen_ids": [
+            8,
+            9
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "fixed_footprints_pairwise_disjoint",
+          "fixed_R2_tie_observed": true,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            8,
+            9
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        },
+        {
+          "candidate_orders": [
+            [
+              20,
+              21
+            ]
+          ],
+          "chosen_ids": [
+            20,
+            21
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": true,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "remaining_dependency_depth_lower_bound",
+          "fixed_R2_tie_observed": true,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            20,
+            21
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        }
+      ],
+      "gate_count": 32,
+      "gated_triad": {
+        "cx_routing_steps": 2,
+        "hamada_kernel_median_ms": 0.0,
+        "protected_idle_volume_block_z": 24,
+        "python_and_ipc_overhead_median_ms": 0.6450500804930925,
+        "scheduler_only_median_ms": 0.6450500804930925
+      },
+      "l_turn_used_count": 0,
+      "logical_qubits": 4,
+      "name": "hs4_n4",
+      "phase_gate_counts": {
+        "s": 0,
+        "sdg": 0,
+        "t": 0,
+        "tdg": 0
+      },
+      "source": "benchmarks\\public_2026-11-02\\qasmbench\\hs4_n4.qasm",
+      "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+      "t_count_t_plus_tdg": 0
+    },
+    {
+      "change": {
+        "cx_routing_steps": 0,
+        "protected_idle_volume_block_z": 0
+      },
+      "cx_count": 3,
+      "dynamic_route_calls": 0,
+      "fixed_collision_fronts": 0,
+      "fixed_collision_pair_count": 0,
+      "fixed_two_step": {
+        "cx_routing_steps": 1,
+        "protected_idle_volume_block_z": 9,
+        "scheduler_only_median_ms": 0.7382500916719437
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "chosen_ids": [
+            1,
+            3,
+            5
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": true,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "remaining_dependency_depth_lower_bound",
+          "fixed_R2_tie_observed": true,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            1,
+            3,
+            5
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        }
+      ],
+      "gate_count": 13,
+      "gated_triad": {
+        "cx_routing_steps": 1,
+        "hamada_kernel_median_ms": 0.0,
+        "protected_idle_volume_block_z": 9,
+        "python_and_ipc_overhead_median_ms": 0.22894993890076876,
+        "scheduler_only_median_ms": 0.22894993890076876
+      },
+      "l_turn_used_count": 0,
+      "logical_qubits": 6,
+      "name": "bell_n6",
+      "phase_gate_counts": {
+        "s": 0,
+        "sdg": 0,
+        "t": 0,
+        "tdg": 0
+      },
+      "source": "benchmarks\\public_2026-11-04\\mqt\\bell_n6.qasm",
+      "source_sha256": "c7c2dced1dfb179111e6dba367fb1f6a4f78634850afe615f2edfd1934e486c9",
+      "t_count_t_plus_tdg": 0
+    },
+    {
+      "change": {
+        "cx_routing_steps": 0,
+        "protected_idle_volume_block_z": 0
+      },
+      "cx_count": 2,
+      "dynamic_route_calls": 0,
+      "fixed_collision_fronts": 0,
+      "fixed_collision_pair_count": 0,
+      "fixed_two_step": {
+        "cx_routing_steps": 1,
+        "protected_idle_volume_block_z": 6,
+        "scheduler_only_median_ms": 0.29630004428327084
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              1,
+              3
+            ]
+          ],
+          "chosen_ids": [
+            1,
+            3
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": true,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "remaining_dependency_depth_lower_bound",
+          "fixed_R2_tie_observed": true,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            1,
+            3
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        }
+      ],
+      "gate_count": 9,
+      "gated_triad": {
+        "cx_routing_steps": 1,
+        "hamada_kernel_median_ms": 0.0,
+        "protected_idle_volume_block_z": 6,
+        "python_and_ipc_overhead_median_ms": 0.17404998652637005,
+        "scheduler_only_median_ms": 0.17404998652637005
+      },
+      "l_turn_used_count": 0,
+      "logical_qubits": 4,
+      "name": "bell_n4",
+      "phase_gate_counts": {
+        "s": 0,
+        "sdg": 0,
+        "t": 0,
+        "tdg": 0
+      },
+      "source": "benchmarks\\public_2026-11-05\\bell_n4.qasm",
+      "source_sha256": "b421437dbd7b8ebebdd6e4de780a277ebf9da3b28fa6dfb57a90cb1432fa638d",
+      "t_count_t_plus_tdg": 0
+    },
+    {
+      "change": {
+        "cx_routing_steps": 0,
+        "protected_idle_volume_block_z": 0
+      },
+      "cx_count": 2,
+      "dynamic_route_calls": 0,
+      "fixed_collision_fronts": 0,
+      "fixed_collision_pair_count": 0,
+      "fixed_two_step": {
+        "cx_routing_steps": 2,
+        "protected_idle_volume_block_z": 12,
+        "scheduler_only_median_ms": 0.8515999652445316
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              3
+            ]
+          ],
+          "chosen_ids": [
+            3
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "fixed_footprints_pairwise_disjoint",
+          "fixed_R2_tie_observed": false,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            3
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        },
+        {
+          "candidate_orders": [
+            [
+              10
+            ]
+          ],
+          "chosen_ids": [
+            10
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": true,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "remaining_dependency_depth_lower_bound",
+          "fixed_R2_tie_observed": false,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            10
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        }
+      ],
+      "gate_count": 18,
+      "gated_triad": {
+        "cx_routing_steps": 2,
+        "hamada_kernel_median_ms": 0.0,
+        "protected_idle_volume_block_z": 12,
+        "python_and_ipc_overhead_median_ms": 0.39980001747608185,
+        "scheduler_only_median_ms": 0.39980001747608185
+      },
+      "l_turn_used_count": 0,
+      "logical_qubits": 2,
+      "name": "grover_n2",
+      "phase_gate_counts": {
+        "s": 0,
+        "sdg": 0,
+        "t": 0,
+        "tdg": 0
+      },
+      "source": "benchmarks\\public_2026-11-17\\qasmbench\\grover_n2.qasm",
+      "source_sha256": "afd134759fa0eefb9f84a88d3e9f156cd54e83b10177d02c33bb6f519c08b813",
+      "t_count_t_plus_tdg": 0
+    },
+    {
+      "change": {
+        "cx_routing_steps": 0,
+        "protected_idle_volume_block_z": 0
+      },
+      "cx_count": 5,
+      "dynamic_route_calls": 0,
+      "fixed_collision_fronts": 0,
+      "fixed_collision_pair_count": 0,
+      "fixed_two_step": {
+        "cx_routing_steps": 4,
+        "protected_idle_volume_block_z": 18,
+        "scheduler_only_median_ms": 1.2025500182062387
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              1
+            ]
+          ],
+          "chosen_ids": [
+            1
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "fixed_footprints_pairwise_disjoint",
+          "fixed_R2_tie_observed": false,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            1
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        },
+        {
+          "candidate_orders": [
+            [
+              2,
+              6
+            ]
+          ],
+          "chosen_ids": [
+            2,
+            6
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "fixed_footprints_pairwise_disjoint",
+          "fixed_R2_tie_observed": true,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            2,
+            6
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        },
+        {
+          "candidate_orders": [
+            [
+              3
+            ]
+          ],
+          "chosen_ids": [
+            3
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "fixed_footprints_pairwise_disjoint",
+          "fixed_R2_tie_observed": false,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            3
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        },
+        {
+          "candidate_orders": [
+            [
+              7
+            ]
+          ],
+          "chosen_ids": [
+            7
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": true,
+          "dynamic_candidate_records": [],
+          "dynamic_kernel_seconds": 0.0,
+          "dynamic_route_calls": 0,
+          "fast_path_reason": "remaining_dependency_depth_lower_bound",
+          "fixed_R2_tie_observed": false,
+          "fixed_collision_pairs": [],
+          "gated_triggered": false,
+          "integration_status": "fast_path_fixed_footprints_disjoint",
+          "l_turn_used_count": 0,
+          "ready_ids": [
+            7
+          ],
+          "route_records": [],
+          "selected_R2_dynamic": null,
+          "trigger_reasons": []
+        }
+      ],
+      "gate_count": 15,
+      "gated_triad": {
+        "cx_routing_steps": 4,
+        "hamada_kernel_median_ms": 0.0,
+        "protected_idle_volume_block_z": 18,
+        "python_and_ipc_overhead_median_ms": 0.44374994467943907,
+        "scheduler_only_median_ms": 0.44374994467943907
+      },
+      "l_turn_used_count": 0,
+      "logical_qubits": 4,
+      "name": "linear_seed01",
+      "phase_gate_counts": {
+        "s": 0,
+        "sdg": 0,
+        "t": 0,
+        "tdg": 0
+      },
+      "source": "benchmarks\\public_2026-11-18\\qiskit\\linear_seed01.qasm",
+      "source_sha256": "103e6466038fb4220ea85f72e3f58489592162d023868899b9f5fd4a2580bdbf",
+      "t_count_t_plus_tdg": 0
+    },
+    {
+      "change": {
+        "cx_routing_steps": -1,
+        "protected_idle_volume_block_z": -15
+      },
+      "cx_count": 2,
+      "dynamic_route_calls": 4,
+      "fixed_collision_fronts": 1,
+      "fixed_collision_pair_count": 1,
+      "fixed_two_step": {
+        "cx_routing_steps": 2,
+        "protected_idle_volume_block_z": 18,
+        "scheduler_only_median_ms": 0.3927500220015645
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "chosen_ids": [
+            5,
+            6
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [
+            {
+              "R1_dynamic": 2,
+              "R2_dynamic": 2,
+              "R_next_dynamic": 0,
+              "chosen_ids": [
+                5,
+                6
+              ],
+              "dynamic_kernel_seconds": 0.00015900000000000002,
+              "dynamic_route_calls": 2,
+              "order_ids": [
+                5,
+                6
+              ],
+              "rollout_order_ids": [],
+              "rollout_route_records": [],
+              "route_records": [
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2
+                      ],
+                      [
+                        0,
+                        3
+                      ],
+                      [
+                        0,
+                        4
+                      ],
+                      [
+                        0,
+                        5
+                      ],
+                      [
+                        0,
+                        6
+                      ],
+                      [
+                        1,
+                        6
+                      ],
+                      [
+                        2,
+                        6
+                      ],
+                      [
+                        3,
+                        6
+                      ],
+                      [
+                        4,
+                        6
+                      ],
+                      [
+                        5,
+                        6
+                      ],
+                      [
+                        6,
+                        6
+                      ]
+                    ],
+                    "xy_turns": 1
+                  },
+                  "hamada_find_path_seconds": 4.98e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 7.3e-05,
+                  "operation_id": 5
+                },
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        3,
+                        3
+                      ],
+                      [
+                        3,
+                        4
+                      ],
+                      [
+                        3,
+                        5
+                      ],
+                      [
+                        4,
+                        5
+                      ],
+                      [
+                        5,
+                        5
+                      ],
+                      [
+                        6,
+                        5
+                      ],
+                      [
+                        7,
+                        5
+                      ],
+                      [
+                        8,
+                        5
+                      ],
+                      [
+                        8,
+                        6
+                      ],
+                      [
+                        8,
+                        7
+                      ],
+                      [
+                        8,
+                        8
+                      ],
+                      [
+                        8,
+                        9
+                      ],
+                      [
+                        9,
+                        9
+                      ]
+                    ],
+                    "xy_turns": 3
+                  },
+                  "hamada_find_path_seconds": 3.58e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 4e-07,
+                  "operation_id": 6
+                }
+              ]
+            },
+            {
+              "R1_dynamic": 2,
+              "R2_dynamic": 2,
+              "R_next_dynamic": 0,
+              "chosen_ids": [
+                6,
+                5
+              ],
+              "dynamic_kernel_seconds": 8.49e-05,
+              "dynamic_route_calls": 2,
+              "order_ids": [
+                6,
+                5
+              ],
+              "rollout_order_ids": [],
+              "rollout_route_records": [],
+              "route_records": [
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        3,
+                        3
+                      ],
+                      [
+                        3,
+                        4
+                      ],
+                      [
+                        3,
+                        5
+                      ],
+                      [
+                        3,
+                        6
+                      ],
+                      [
+                        3,
+                        7
+                      ],
+                      [
+                        3,
+                        8
+                      ],
+                      [
+                        3,
+                        9
+                      ],
+                      [
+                        4,
+                        9
+                      ],
+                      [
+                        5,
+                        9
+                      ],
+                      [
+                        6,
+                        9
+                      ],
+                      [
+                        7,
+                        9
+                      ],
+                      [
+                        8,
+                        9
+                      ],
+                      [
+                        9,
+                        9
+                      ]
+                    ],
+                    "xy_turns": 1
+                  },
+                  "hamada_find_path_seconds": 3.68e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 6
+                },
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2
+                      ],
+                      [
+                        1,
+                        2
+                      ],
+                      [
+                        2,
+                        2
+                      ],
+                      [
+                        3,
+                        2
+                      ],
+                      [
+                        4,
+                        2
+                      ],
+                      [
+                        5,
+                        2
+                      ],
+                      [
+                        5,
+                        3
+                      ],
+                      [
+                        5,
+                        4
+                      ],
+                      [
+                        5,
+                        5
+                      ],
+                      [
+                        5,
+                        6
+                      ],
+                      [
+                        6,
+                        6
+                      ]
+                    ],
+                    "xy_turns": 3
+                  },
+                  "hamada_find_path_seconds": 4.77e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 5
+                }
+              ]
+            }
+          ],
+          "dynamic_kernel_seconds": 0.00024390000000000002,
+          "dynamic_route_calls": 4,
+          "fast_path_reason": null,
+          "fixed_R2_tie_observed": true,
+          "fixed_collision_pairs": [
+            [
+              5,
+              6
+            ]
+          ],
+          "gated_triggered": true,
+          "integration_status": "explicit_abstract_geometry_adapter",
+          "l_turn_used_count": 2,
+          "ready_ids": [
+            5,
+            6
+          ],
+          "route_records": [
+            {
+              "accepted": true,
+              "geometry": {
+                "abstract_boundary_parity_ok": true,
+                "accepted": true,
+                "rejection_reasons": [],
+                "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                "xy_cells": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    0,
+                    5
+                  ],
+                  [
+                    0,
+                    6
+                  ],
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    3,
+                    6
+                  ],
+                  [
+                    4,
+                    6
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    6,
+                    6
+                  ]
+                ],
+                "xy_turns": 1
+              },
+              "hamada_find_path_seconds": 4.98e-05,
+              "hamada_kinks": 1,
+              "hamada_setup_seconds": 7.3e-05,
+              "operation_id": 5
+            },
+            {
+              "accepted": true,
+              "geometry": {
+                "abstract_boundary_parity_ok": true,
+                "accepted": true,
+                "rejection_reasons": [],
+                "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                "xy_cells": [
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    5
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    6,
+                    5
+                  ],
+                  [
+                    7,
+                    5
+                  ],
+                  [
+                    8,
+                    5
+                  ],
+                  [
+                    8,
+                    6
+                  ],
+                  [
+                    8,
+                    7
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    8,
+                    9
+                  ],
+                  [
+                    9,
+                    9
+                  ]
+                ],
+                "xy_turns": 3
+              },
+              "hamada_find_path_seconds": 3.58e-05,
+              "hamada_kinks": 1,
+              "hamada_setup_seconds": 4e-07,
+              "operation_id": 6
+            }
+          ],
+          "selected_R2_dynamic": 2,
+          "trigger_reasons": [
+            "fixed_footprint_collision",
+            "fixed_R2_tie"
+          ]
+        }
+      ],
+      "gate_count": 7,
+      "gated_triad": {
+        "cx_routing_steps": 1,
+        "hamada_kernel_median_ms": 0.1663,
+        "protected_idle_volume_block_z": 3,
+        "python_and_ipc_overhead_median_ms": 2.3109500786378985,
+        "scheduler_only_median_ms": 2.4931500665843487
+      },
+      "l_turn_used_count": 2,
+      "logical_qubits": 5,
+      "name": "synthetic_collision_seed_41001",
+      "phase_gate_counts": {
+        "s": 1,
+        "sdg": 1,
+        "t": 2,
+        "tdg": 1
+      },
+      "source": "results\\poc_triad_2026-11-28\\generated_inputs\\synthetic_collision_seed_41001.qasm",
+      "source_sha256": "70c88704add8dc3344201aa4e40f763184de92b9be3cf4959dd6ac60e0fae829",
+      "t_count_t_plus_tdg": 3
+    },
+    {
+      "change": {
+        "cx_routing_steps": -1,
+        "protected_idle_volume_block_z": -15
+      },
+      "cx_count": 2,
+      "dynamic_route_calls": 4,
+      "fixed_collision_fronts": 1,
+      "fixed_collision_pair_count": 1,
+      "fixed_two_step": {
+        "cx_routing_steps": 2,
+        "protected_idle_volume_block_z": 18,
+        "scheduler_only_median_ms": 0.4911499563604593
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "chosen_ids": [
+            5,
+            6
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [
+            {
+              "R1_dynamic": 2,
+              "R2_dynamic": 2,
+              "R_next_dynamic": 0,
+              "chosen_ids": [
+                5,
+                6
+              ],
+              "dynamic_kernel_seconds": 0.0003889,
+              "dynamic_route_calls": 2,
+              "order_ids": [
+                5,
+                6
+              ],
+              "rollout_order_ids": [],
+              "rollout_route_records": [],
+              "route_records": [
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2
+                      ],
+                      [
+                        0,
+                        3
+                      ],
+                      [
+                        0,
+                        4
+                      ],
+                      [
+                        0,
+                        5
+                      ],
+                      [
+                        0,
+                        6
+                      ],
+                      [
+                        1,
+                        6
+                      ],
+                      [
+                        2,
+                        6
+                      ],
+                      [
+                        3,
+                        6
+                      ],
+                      [
+                        4,
+                        6
+                      ],
+                      [
+                        5,
+                        6
+                      ],
+                      [
+                        6,
+                        6
+                      ]
+                    ],
+                    "xy_turns": 1
+                  },
+                  "hamada_find_path_seconds": 4.65e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 5
+                },
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        3,
+                        3
+                      ],
+                      [
+                        3,
+                        4
+                      ],
+                      [
+                        3,
+                        5
+                      ],
+                      [
+                        4,
+                        5
+                      ],
+                      [
+                        5,
+                        5
+                      ],
+                      [
+                        6,
+                        5
+                      ],
+                      [
+                        7,
+                        5
+                      ],
+                      [
+                        8,
+                        5
+                      ],
+                      [
+                        9,
+                        5
+                      ],
+                      [
+                        10,
+                        5
+                      ],
+                      [
+                        11,
+                        5
+                      ],
+                      [
+                        11,
+                        6
+                      ],
+                      [
+                        11,
+                        7
+                      ],
+                      [
+                        11,
+                        8
+                      ],
+                      [
+                        11,
+                        9
+                      ],
+                      [
+                        11,
+                        10
+                      ],
+                      [
+                        11,
+                        11
+                      ],
+                      [
+                        11,
+                        12
+                      ],
+                      [
+                        12,
+                        12
+                      ]
+                    ],
+                    "xy_turns": 3
+                  },
+                  "hamada_find_path_seconds": 0.0003418,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 4e-07,
+                  "operation_id": 6
+                }
+              ]
+            },
+            {
+              "R1_dynamic": 2,
+              "R2_dynamic": 2,
+              "R_next_dynamic": 0,
+              "chosen_ids": [
+                6,
+                5
+              ],
+              "dynamic_kernel_seconds": 0.0001346,
+              "dynamic_route_calls": 2,
+              "order_ids": [
+                6,
+                5
+              ],
+              "rollout_order_ids": [],
+              "rollout_route_records": [],
+              "route_records": [
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        3,
+                        3
+                      ],
+                      [
+                        3,
+                        4
+                      ],
+                      [
+                        3,
+                        5
+                      ],
+                      [
+                        3,
+                        6
+                      ],
+                      [
+                        3,
+                        7
+                      ],
+                      [
+                        3,
+                        8
+                      ],
+                      [
+                        3,
+                        9
+                      ],
+                      [
+                        3,
+                        10
+                      ],
+                      [
+                        3,
+                        11
+                      ],
+                      [
+                        3,
+                        12
+                      ],
+                      [
+                        4,
+                        12
+                      ],
+                      [
+                        5,
+                        12
+                      ],
+                      [
+                        6,
+                        12
+                      ],
+                      [
+                        7,
+                        12
+                      ],
+                      [
+                        8,
+                        12
+                      ],
+                      [
+                        9,
+                        12
+                      ],
+                      [
+                        10,
+                        12
+                      ],
+                      [
+                        11,
+                        12
+                      ],
+                      [
+                        12,
+                        12
+                      ]
+                    ],
+                    "xy_turns": 1
+                  },
+                  "hamada_find_path_seconds": 8.29e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 6
+                },
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2
+                      ],
+                      [
+                        1,
+                        2
+                      ],
+                      [
+                        2,
+                        2
+                      ],
+                      [
+                        3,
+                        2
+                      ],
+                      [
+                        4,
+                        2
+                      ],
+                      [
+                        5,
+                        2
+                      ],
+                      [
+                        5,
+                        3
+                      ],
+                      [
+                        5,
+                        4
+                      ],
+                      [
+                        5,
+                        5
+                      ],
+                      [
+                        5,
+                        6
+                      ],
+                      [
+                        6,
+                        6
+                      ]
+                    ],
+                    "xy_turns": 3
+                  },
+                  "hamada_find_path_seconds": 5.12e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 3e-07,
+                  "operation_id": 5
+                }
+              ]
+            }
+          ],
+          "dynamic_kernel_seconds": 0.0005235,
+          "dynamic_route_calls": 4,
+          "fast_path_reason": null,
+          "fixed_R2_tie_observed": true,
+          "fixed_collision_pairs": [
+            [
+              5,
+              6
+            ]
+          ],
+          "gated_triggered": true,
+          "integration_status": "explicit_abstract_geometry_adapter",
+          "l_turn_used_count": 2,
+          "ready_ids": [
+            5,
+            6
+          ],
+          "route_records": [
+            {
+              "accepted": true,
+              "geometry": {
+                "abstract_boundary_parity_ok": true,
+                "accepted": true,
+                "rejection_reasons": [],
+                "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                "xy_cells": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    0,
+                    5
+                  ],
+                  [
+                    0,
+                    6
+                  ],
+                  [
+                    1,
+                    6
+                  ],
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    3,
+                    6
+                  ],
+                  [
+                    4,
+                    6
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    6,
+                    6
+                  ]
+                ],
+                "xy_turns": 1
+              },
+              "hamada_find_path_seconds": 4.65e-05,
+              "hamada_kinks": 1,
+              "hamada_setup_seconds": 2e-07,
+              "operation_id": 5
+            },
+            {
+              "accepted": true,
+              "geometry": {
+                "abstract_boundary_parity_ok": true,
+                "accepted": true,
+                "rejection_reasons": [],
+                "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                "xy_cells": [
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    5
+                  ],
+                  [
+                    4,
+                    5
+                  ],
+                  [
+                    5,
+                    5
+                  ],
+                  [
+                    6,
+                    5
+                  ],
+                  [
+                    7,
+                    5
+                  ],
+                  [
+                    8,
+                    5
+                  ],
+                  [
+                    9,
+                    5
+                  ],
+                  [
+                    10,
+                    5
+                  ],
+                  [
+                    11,
+                    5
+                  ],
+                  [
+                    11,
+                    6
+                  ],
+                  [
+                    11,
+                    7
+                  ],
+                  [
+                    11,
+                    8
+                  ],
+                  [
+                    11,
+                    9
+                  ],
+                  [
+                    11,
+                    10
+                  ],
+                  [
+                    11,
+                    11
+                  ],
+                  [
+                    11,
+                    12
+                  ],
+                  [
+                    12,
+                    12
+                  ]
+                ],
+                "xy_turns": 3
+              },
+              "hamada_find_path_seconds": 0.0003418,
+              "hamada_kinks": 1,
+              "hamada_setup_seconds": 4e-07,
+              "operation_id": 6
+            }
+          ],
+          "selected_R2_dynamic": 2,
+          "trigger_reasons": [
+            "fixed_footprint_collision",
+            "fixed_R2_tie"
+          ]
+        }
+      ],
+      "gate_count": 7,
+      "gated_triad": {
+        "cx_routing_steps": 1,
+        "hamada_kernel_median_ms": 0.26415,
+        "protected_idle_volume_block_z": 3,
+        "python_and_ipc_overhead_median_ms": 2.101199943991005,
+        "scheduler_only_median_ms": 2.4750999873504043
+      },
+      "l_turn_used_count": 2,
+      "logical_qubits": 5,
+      "name": "synthetic_collision_seed_41002",
+      "phase_gate_counts": {
+        "s": 1,
+        "sdg": 1,
+        "t": 2,
+        "tdg": 1
+      },
+      "source": "results\\poc_triad_2026-11-28\\generated_inputs\\synthetic_collision_seed_41002.qasm",
+      "source_sha256": "9f6df6fc37951f0a58a1a53e54e183a0e75ece743fd10c60c4e57d75ad6e920d",
+      "t_count_t_plus_tdg": 3
+    },
+    {
+      "change": {
+        "cx_routing_steps": -1,
+        "protected_idle_volume_block_z": -15
+      },
+      "cx_count": 2,
+      "dynamic_route_calls": 4,
+      "fixed_collision_fronts": 1,
+      "fixed_collision_pair_count": 1,
+      "fixed_two_step": {
+        "cx_routing_steps": 2,
+        "protected_idle_volume_block_z": 18,
+        "scheduler_only_median_ms": 0.5220001330599189
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "chosen_ids": [
+            5,
+            6
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [
+            {
+              "R1_dynamic": 2,
+              "R2_dynamic": 2,
+              "R_next_dynamic": 0,
+              "chosen_ids": [
+                5,
+                6
+              ],
+              "dynamic_kernel_seconds": 0.0001767,
+              "dynamic_route_calls": 2,
+              "order_ids": [
+                5,
+                6
+              ],
+              "rollout_order_ids": [],
+              "rollout_route_records": [],
+              "route_records": [
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2
+                      ],
+                      [
+                        0,
+                        3
+                      ],
+                      [
+                        0,
+                        4
+                      ],
+                      [
+                        0,
+                        5
+                      ],
+                      [
+                        0,
+                        6
+                      ],
+                      [
+                        0,
+                        7
+                      ],
+                      [
+                        0,
+                        8
+                      ],
+                      [
+                        0,
+                        9
+                      ],
+                      [
+                        1,
+                        9
+                      ],
+                      [
+                        2,
+                        9
+                      ],
+                      [
+                        3,
+                        9
+                      ],
+                      [
+                        4,
+                        9
+                      ],
+                      [
+                        5,
+                        9
+                      ],
+                      [
+                        6,
+                        9
+                      ],
+                      [
+                        7,
+                        9
+                      ],
+                      [
+                        8,
+                        9
+                      ],
+                      [
+                        9,
+                        9
+                      ]
+                    ],
+                    "xy_turns": 1
+                  },
+                  "hamada_find_path_seconds": 8.25e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 5
+                },
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        3,
+                        3
+                      ],
+                      [
+                        3,
+                        4
+                      ],
+                      [
+                        3,
+                        5
+                      ],
+                      [
+                        3,
+                        6
+                      ],
+                      [
+                        3,
+                        7
+                      ],
+                      [
+                        3,
+                        8
+                      ],
+                      [
+                        4,
+                        8
+                      ],
+                      [
+                        5,
+                        8
+                      ],
+                      [
+                        6,
+                        8
+                      ],
+                      [
+                        7,
+                        8
+                      ],
+                      [
+                        8,
+                        8
+                      ],
+                      [
+                        9,
+                        8
+                      ],
+                      [
+                        10,
+                        8
+                      ],
+                      [
+                        11,
+                        8
+                      ],
+                      [
+                        11,
+                        9
+                      ],
+                      [
+                        11,
+                        10
+                      ],
+                      [
+                        11,
+                        11
+                      ],
+                      [
+                        11,
+                        12
+                      ],
+                      [
+                        12,
+                        12
+                      ]
+                    ],
+                    "xy_turns": 3
+                  },
+                  "hamada_find_path_seconds": 9.35e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 5e-07,
+                  "operation_id": 6
+                }
+              ]
+            },
+            {
+              "R1_dynamic": 2,
+              "R2_dynamic": 2,
+              "R_next_dynamic": 0,
+              "chosen_ids": [
+                6,
+                5
+              ],
+              "dynamic_kernel_seconds": 0.0001928,
+              "dynamic_route_calls": 2,
+              "order_ids": [
+                6,
+                5
+              ],
+              "rollout_order_ids": [],
+              "rollout_route_records": [],
+              "route_records": [
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        3,
+                        3
+                      ],
+                      [
+                        3,
+                        4
+                      ],
+                      [
+                        3,
+                        5
+                      ],
+                      [
+                        3,
+                        6
+                      ],
+                      [
+                        3,
+                        7
+                      ],
+                      [
+                        3,
+                        8
+                      ],
+                      [
+                        3,
+                        9
+                      ],
+                      [
+                        3,
+                        10
+                      ],
+                      [
+                        3,
+                        11
+                      ],
+                      [
+                        3,
+                        12
+                      ],
+                      [
+                        4,
+                        12
+                      ],
+                      [
+                        5,
+                        12
+                      ],
+                      [
+                        6,
+                        12
+                      ],
+                      [
+                        7,
+                        12
+                      ],
+                      [
+                        8,
+                        12
+                      ],
+                      [
+                        9,
+                        12
+                      ],
+                      [
+                        10,
+                        12
+                      ],
+                      [
+                        11,
+                        12
+                      ],
+                      [
+                        12,
+                        12
+                      ]
+                    ],
+                    "xy_turns": 1
+                  },
+                  "hamada_find_path_seconds": 7.78e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 1e-07,
+                  "operation_id": 6
+                },
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2
+                      ],
+                      [
+                        1,
+                        2
+                      ],
+                      [
+                        2,
+                        2
+                      ],
+                      [
+                        3,
+                        2
+                      ],
+                      [
+                        4,
+                        2
+                      ],
+                      [
+                        5,
+                        2
+                      ],
+                      [
+                        6,
+                        2
+                      ],
+                      [
+                        7,
+                        2
+                      ],
+                      [
+                        8,
+                        2
+                      ],
+                      [
+                        8,
+                        3
+                      ],
+                      [
+                        8,
+                        4
+                      ],
+                      [
+                        8,
+                        5
+                      ],
+                      [
+                        8,
+                        6
+                      ],
+                      [
+                        8,
+                        7
+                      ],
+                      [
+                        8,
+                        8
+                      ],
+                      [
+                        8,
+                        9
+                      ],
+                      [
+                        9,
+                        9
+                      ]
+                    ],
+                    "xy_turns": 3
+                  },
+                  "hamada_find_path_seconds": 0.0001147,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 5
+                }
+              ]
+            }
+          ],
+          "dynamic_kernel_seconds": 0.00036950000000000004,
+          "dynamic_route_calls": 4,
+          "fast_path_reason": null,
+          "fixed_R2_tie_observed": true,
+          "fixed_collision_pairs": [
+            [
+              5,
+              6
+            ]
+          ],
+          "gated_triggered": true,
+          "integration_status": "explicit_abstract_geometry_adapter",
+          "l_turn_used_count": 2,
+          "ready_ids": [
+            5,
+            6
+          ],
+          "route_records": [
+            {
+              "accepted": true,
+              "geometry": {
+                "abstract_boundary_parity_ok": true,
+                "accepted": true,
+                "rejection_reasons": [],
+                "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                "xy_cells": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    0,
+                    5
+                  ],
+                  [
+                    0,
+                    6
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    8
+                  ],
+                  [
+                    0,
+                    9
+                  ],
+                  [
+                    1,
+                    9
+                  ],
+                  [
+                    2,
+                    9
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    5,
+                    9
+                  ],
+                  [
+                    6,
+                    9
+                  ],
+                  [
+                    7,
+                    9
+                  ],
+                  [
+                    8,
+                    9
+                  ],
+                  [
+                    9,
+                    9
+                  ]
+                ],
+                "xy_turns": 1
+              },
+              "hamada_find_path_seconds": 8.25e-05,
+              "hamada_kinks": 1,
+              "hamada_setup_seconds": 2e-07,
+              "operation_id": 5
+            },
+            {
+              "accepted": true,
+              "geometry": {
+                "abstract_boundary_parity_ok": true,
+                "accepted": true,
+                "rejection_reasons": [],
+                "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                "xy_cells": [
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    5
+                  ],
+                  [
+                    3,
+                    6
+                  ],
+                  [
+                    3,
+                    7
+                  ],
+                  [
+                    3,
+                    8
+                  ],
+                  [
+                    4,
+                    8
+                  ],
+                  [
+                    5,
+                    8
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    7,
+                    8
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    9,
+                    8
+                  ],
+                  [
+                    10,
+                    8
+                  ],
+                  [
+                    11,
+                    8
+                  ],
+                  [
+                    11,
+                    9
+                  ],
+                  [
+                    11,
+                    10
+                  ],
+                  [
+                    11,
+                    11
+                  ],
+                  [
+                    11,
+                    12
+                  ],
+                  [
+                    12,
+                    12
+                  ]
+                ],
+                "xy_turns": 3
+              },
+              "hamada_find_path_seconds": 9.35e-05,
+              "hamada_kinks": 1,
+              "hamada_setup_seconds": 5e-07,
+              "operation_id": 6
+            }
+          ],
+          "selected_R2_dynamic": 2,
+          "trigger_reasons": [
+            "fixed_footprint_collision",
+            "fixed_R2_tie"
+          ]
+        }
+      ],
+      "gate_count": 7,
+      "gated_triad": {
+        "cx_routing_steps": 1,
+        "hamada_kernel_median_ms": 0.36040000000000005,
+        "protected_idle_volume_block_z": 3,
+        "python_and_ipc_overhead_median_ms": 2.1966000357970596,
+        "scheduler_only_median_ms": 2.5600999360904098
+      },
+      "l_turn_used_count": 2,
+      "logical_qubits": 5,
+      "name": "synthetic_collision_seed_41003",
+      "phase_gate_counts": {
+        "s": 1,
+        "sdg": 1,
+        "t": 2,
+        "tdg": 1
+      },
+      "source": "results\\poc_triad_2026-11-28\\generated_inputs\\synthetic_collision_seed_41003.qasm",
+      "source_sha256": "49a22d94c59110583735ed6099642ad0164536b4218cfb7849004937b311e17c",
+      "t_count_t_plus_tdg": 3
+    },
+    {
+      "change": {
+        "cx_routing_steps": -1,
+        "protected_idle_volume_block_z": -15
+      },
+      "cx_count": 2,
+      "dynamic_route_calls": 4,
+      "fixed_collision_fronts": 1,
+      "fixed_collision_pair_count": 1,
+      "fixed_two_step": {
+        "cx_routing_steps": 2,
+        "protected_idle_volume_block_z": 18,
+        "scheduler_only_median_ms": 0.5524998996406794
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "chosen_ids": [
+            5,
+            6
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [
+            {
+              "R1_dynamic": 2,
+              "R2_dynamic": 2,
+              "R_next_dynamic": 0,
+              "chosen_ids": [
+                5,
+                6
+              ],
+              "dynamic_kernel_seconds": 0.0001429,
+              "dynamic_route_calls": 2,
+              "order_ids": [
+                5,
+                6
+              ],
+              "rollout_order_ids": [],
+              "rollout_route_records": [],
+              "route_records": [
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2
+                      ],
+                      [
+                        0,
+                        3
+                      ],
+                      [
+                        0,
+                        4
+                      ],
+                      [
+                        0,
+                        5
+                      ],
+                      [
+                        0,
+                        6
+                      ],
+                      [
+                        0,
+                        7
+                      ],
+                      [
+                        0,
+                        8
+                      ],
+                      [
+                        0,
+                        9
+                      ],
+                      [
+                        1,
+                        9
+                      ],
+                      [
+                        2,
+                        9
+                      ],
+                      [
+                        3,
+                        9
+                      ],
+                      [
+                        4,
+                        9
+                      ],
+                      [
+                        5,
+                        9
+                      ],
+                      [
+                        6,
+                        9
+                      ],
+                      [
+                        7,
+                        9
+                      ],
+                      [
+                        8,
+                        9
+                      ],
+                      [
+                        9,
+                        9
+                      ]
+                    ],
+                    "xy_turns": 1
+                  },
+                  "hamada_find_path_seconds": 0.0001058,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 5
+                },
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        6,
+                        6
+                      ],
+                      [
+                        6,
+                        7
+                      ],
+                      [
+                        6,
+                        8
+                      ],
+                      [
+                        7,
+                        8
+                      ],
+                      [
+                        8,
+                        8
+                      ],
+                      [
+                        9,
+                        8
+                      ],
+                      [
+                        10,
+                        8
+                      ],
+                      [
+                        11,
+                        8
+                      ],
+                      [
+                        11,
+                        9
+                      ],
+                      [
+                        11,
+                        10
+                      ],
+                      [
+                        11,
+                        11
+                      ],
+                      [
+                        11,
+                        12
+                      ],
+                      [
+                        12,
+                        12
+                      ]
+                    ],
+                    "xy_turns": 3
+                  },
+                  "hamada_find_path_seconds": 3.65e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 4e-07,
+                  "operation_id": 6
+                }
+              ]
+            },
+            {
+              "R1_dynamic": 2,
+              "R2_dynamic": 2,
+              "R_next_dynamic": 0,
+              "chosen_ids": [
+                6,
+                5
+              ],
+              "dynamic_kernel_seconds": 0.00015649999999999998,
+              "dynamic_route_calls": 2,
+              "order_ids": [
+                6,
+                5
+              ],
+              "rollout_order_ids": [],
+              "rollout_route_records": [],
+              "route_records": [
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        6,
+                        6
+                      ],
+                      [
+                        6,
+                        7
+                      ],
+                      [
+                        6,
+                        8
+                      ],
+                      [
+                        6,
+                        9
+                      ],
+                      [
+                        6,
+                        10
+                      ],
+                      [
+                        6,
+                        11
+                      ],
+                      [
+                        6,
+                        12
+                      ],
+                      [
+                        7,
+                        12
+                      ],
+                      [
+                        8,
+                        12
+                      ],
+                      [
+                        9,
+                        12
+                      ],
+                      [
+                        10,
+                        12
+                      ],
+                      [
+                        11,
+                        12
+                      ],
+                      [
+                        12,
+                        12
+                      ]
+                    ],
+                    "xy_turns": 1
+                  },
+                  "hamada_find_path_seconds": 3.69e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 6
+                },
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        1
+                      ],
+                      [
+                        0,
+                        2
+                      ],
+                      [
+                        0,
+                        3
+                      ],
+                      [
+                        0,
+                        4
+                      ],
+                      [
+                        0,
+                        5
+                      ],
+                      [
+                        1,
+                        5
+                      ],
+                      [
+                        2,
+                        5
+                      ],
+                      [
+                        3,
+                        5
+                      ],
+                      [
+                        4,
+                        5
+                      ],
+                      [
+                        5,
+                        5
+                      ],
+                      [
+                        6,
+                        5
+                      ],
+                      [
+                        7,
+                        5
+                      ],
+                      [
+                        8,
+                        5
+                      ],
+                      [
+                        8,
+                        6
+                      ],
+                      [
+                        8,
+                        7
+                      ],
+                      [
+                        8,
+                        8
+                      ],
+                      [
+                        8,
+                        9
+                      ],
+                      [
+                        9,
+                        9
+                      ]
+                    ],
+                    "xy_turns": 3
+                  },
+                  "hamada_find_path_seconds": 0.0001191,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 3e-07,
+                  "operation_id": 5
+                }
+              ]
+            }
+          ],
+          "dynamic_kernel_seconds": 0.0002994,
+          "dynamic_route_calls": 4,
+          "fast_path_reason": null,
+          "fixed_R2_tie_observed": true,
+          "fixed_collision_pairs": [
+            [
+              5,
+              6
+            ]
+          ],
+          "gated_triggered": true,
+          "integration_status": "explicit_abstract_geometry_adapter",
+          "l_turn_used_count": 2,
+          "ready_ids": [
+            5,
+            6
+          ],
+          "route_records": [
+            {
+              "accepted": true,
+              "geometry": {
+                "abstract_boundary_parity_ok": true,
+                "accepted": true,
+                "rejection_reasons": [],
+                "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                "xy_cells": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ],
+                  [
+                    0,
+                    5
+                  ],
+                  [
+                    0,
+                    6
+                  ],
+                  [
+                    0,
+                    7
+                  ],
+                  [
+                    0,
+                    8
+                  ],
+                  [
+                    0,
+                    9
+                  ],
+                  [
+                    1,
+                    9
+                  ],
+                  [
+                    2,
+                    9
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    5,
+                    9
+                  ],
+                  [
+                    6,
+                    9
+                  ],
+                  [
+                    7,
+                    9
+                  ],
+                  [
+                    8,
+                    9
+                  ],
+                  [
+                    9,
+                    9
+                  ]
+                ],
+                "xy_turns": 1
+              },
+              "hamada_find_path_seconds": 0.0001058,
+              "hamada_kinks": 1,
+              "hamada_setup_seconds": 2e-07,
+              "operation_id": 5
+            },
+            {
+              "accepted": true,
+              "geometry": {
+                "abstract_boundary_parity_ok": true,
+                "accepted": true,
+                "rejection_reasons": [],
+                "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                "xy_cells": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    7,
+                    8
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    9,
+                    8
+                  ],
+                  [
+                    10,
+                    8
+                  ],
+                  [
+                    11,
+                    8
+                  ],
+                  [
+                    11,
+                    9
+                  ],
+                  [
+                    11,
+                    10
+                  ],
+                  [
+                    11,
+                    11
+                  ],
+                  [
+                    11,
+                    12
+                  ],
+                  [
+                    12,
+                    12
+                  ]
+                ],
+                "xy_turns": 3
+              },
+              "hamada_find_path_seconds": 3.65e-05,
+              "hamada_kinks": 1,
+              "hamada_setup_seconds": 4e-07,
+              "operation_id": 6
+            }
+          ],
+          "selected_R2_dynamic": 2,
+          "trigger_reasons": [
+            "fixed_footprint_collision",
+            "fixed_R2_tie"
+          ]
+        }
+      ],
+      "gate_count": 7,
+      "gated_triad": {
+        "cx_routing_steps": 1,
+        "hamada_kernel_median_ms": 0.26715,
+        "protected_idle_volume_block_z": 3,
+        "python_and_ipc_overhead_median_ms": 2.14750001141429,
+        "scheduler_only_median_ms": 2.4247500114142895
+      },
+      "l_turn_used_count": 2,
+      "logical_qubits": 5,
+      "name": "synthetic_collision_seed_41004",
+      "phase_gate_counts": {
+        "s": 1,
+        "sdg": 1,
+        "t": 2,
+        "tdg": 1
+      },
+      "source": "results\\poc_triad_2026-11-28\\generated_inputs\\synthetic_collision_seed_41004.qasm",
+      "source_sha256": "7690587f0145ddc7377be95280d4f56b827827255eb4831d709a03f26975404c",
+      "t_count_t_plus_tdg": 3
+    },
+    {
+      "change": {
+        "cx_routing_steps": -1,
+        "protected_idle_volume_block_z": -15
+      },
+      "cx_count": 2,
+      "dynamic_route_calls": 4,
+      "fixed_collision_fronts": 1,
+      "fixed_collision_pair_count": 1,
+      "fixed_two_step": {
+        "cx_routing_steps": 2,
+        "protected_idle_volume_block_z": 18,
+        "scheduler_only_median_ms": 0.4750499501824379
+      },
+      "front_decisions": [
+        {
+          "candidate_orders": [
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "chosen_ids": [
+            5,
+            6
+          ],
+          "collision_wait_count": 0,
+          "dependency_depth_lower_bound_fast_path": false,
+          "dynamic_candidate_records": [
+            {
+              "R1_dynamic": 2,
+              "R2_dynamic": 2,
+              "R_next_dynamic": 0,
+              "chosen_ids": [
+                5,
+                6
+              ],
+              "dynamic_kernel_seconds": 7.999999999999999e-05,
+              "dynamic_route_calls": 2,
+              "order_ids": [
+                5,
+                6
+              ],
+              "rollout_order_ids": [],
+              "rollout_route_records": [],
+              "route_records": [
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        3,
+                        3
+                      ],
+                      [
+                        3,
+                        4
+                      ],
+                      [
+                        3,
+                        5
+                      ],
+                      [
+                        3,
+                        6
+                      ],
+                      [
+                        3,
+                        7
+                      ],
+                      [
+                        3,
+                        8
+                      ],
+                      [
+                        3,
+                        9
+                      ],
+                      [
+                        4,
+                        9
+                      ],
+                      [
+                        5,
+                        9
+                      ],
+                      [
+                        6,
+                        9
+                      ],
+                      [
+                        7,
+                        9
+                      ],
+                      [
+                        8,
+                        9
+                      ],
+                      [
+                        9,
+                        9
+                      ]
+                    ],
+                    "xy_turns": 1
+                  },
+                  "hamada_find_path_seconds": 4.2e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 5
+                },
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        6,
+                        6
+                      ],
+                      [
+                        6,
+                        7
+                      ],
+                      [
+                        6,
+                        8
+                      ],
+                      [
+                        7,
+                        8
+                      ],
+                      [
+                        8,
+                        8
+                      ],
+                      [
+                        9,
+                        8
+                      ],
+                      [
+                        10,
+                        8
+                      ],
+                      [
+                        11,
+                        8
+                      ],
+                      [
+                        11,
+                        9
+                      ],
+                      [
+                        11,
+                        10
+                      ],
+                      [
+                        11,
+                        11
+                      ],
+                      [
+                        11,
+                        12
+                      ],
+                      [
+                        12,
+                        12
+                      ]
+                    ],
+                    "xy_turns": 3
+                  },
+                  "hamada_find_path_seconds": 3.76e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 6
+                }
+              ]
+            },
+            {
+              "R1_dynamic": 2,
+              "R2_dynamic": 2,
+              "R_next_dynamic": 0,
+              "chosen_ids": [
+                6,
+                5
+              ],
+              "dynamic_kernel_seconds": 9.24e-05,
+              "dynamic_route_calls": 2,
+              "order_ids": [
+                6,
+                5
+              ],
+              "rollout_order_ids": [],
+              "rollout_route_records": [],
+              "route_records": [
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        6,
+                        6
+                      ],
+                      [
+                        6,
+                        7
+                      ],
+                      [
+                        6,
+                        8
+                      ],
+                      [
+                        6,
+                        9
+                      ],
+                      [
+                        6,
+                        10
+                      ],
+                      [
+                        6,
+                        11
+                      ],
+                      [
+                        6,
+                        12
+                      ],
+                      [
+                        7,
+                        12
+                      ],
+                      [
+                        8,
+                        12
+                      ],
+                      [
+                        9,
+                        12
+                      ],
+                      [
+                        10,
+                        12
+                      ],
+                      [
+                        11,
+                        12
+                      ],
+                      [
+                        12,
+                        12
+                      ]
+                    ],
+                    "xy_turns": 1
+                  },
+                  "hamada_find_path_seconds": 3.59e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 2e-07,
+                  "operation_id": 6
+                },
+                {
+                  "accepted": true,
+                  "geometry": {
+                    "abstract_boundary_parity_ok": true,
+                    "accepted": true,
+                    "rejection_reasons": [],
+                    "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                    "xy_cells": [
+                      [
+                        3,
+                        3
+                      ],
+                      [
+                        3,
+                        4
+                      ],
+                      [
+                        3,
+                        5
+                      ],
+                      [
+                        4,
+                        5
+                      ],
+                      [
+                        5,
+                        5
+                      ],
+                      [
+                        6,
+                        5
+                      ],
+                      [
+                        7,
+                        5
+                      ],
+                      [
+                        8,
+                        5
+                      ],
+                      [
+                        8,
+                        6
+                      ],
+                      [
+                        8,
+                        7
+                      ],
+                      [
+                        8,
+                        8
+                      ],
+                      [
+                        8,
+                        9
+                      ],
+                      [
+                        9,
+                        9
+                      ]
+                    ],
+                    "xy_turns": 3
+                  },
+                  "hamada_find_path_seconds": 5.6e-05,
+                  "hamada_kinks": 1,
+                  "hamada_setup_seconds": 3e-07,
+                  "operation_id": 5
+                }
+              ]
+            }
+          ],
+          "dynamic_kernel_seconds": 0.0001724,
+          "dynamic_route_calls": 4,
+          "fast_path_reason": null,
+          "fixed_R2_tie_observed": true,
+          "fixed_collision_pairs": [
+            [
+              5,
+              6
+            ]
+          ],
+          "gated_triggered": true,
+          "integration_status": "explicit_abstract_geometry_adapter",
+          "l_turn_used_count": 2,
+          "ready_ids": [
+            5,
+            6
+          ],
+          "route_records": [
+            {
+              "accepted": true,
+              "geometry": {
+                "abstract_boundary_parity_ok": true,
+                "accepted": true,
+                "rejection_reasons": [],
+                "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                "xy_cells": [
+                  [
+                    3,
+                    3
+                  ],
+                  [
+                    3,
+                    4
+                  ],
+                  [
+                    3,
+                    5
+                  ],
+                  [
+                    3,
+                    6
+                  ],
+                  [
+                    3,
+                    7
+                  ],
+                  [
+                    3,
+                    8
+                  ],
+                  [
+                    3,
+                    9
+                  ],
+                  [
+                    4,
+                    9
+                  ],
+                  [
+                    5,
+                    9
+                  ],
+                  [
+                    6,
+                    9
+                  ],
+                  [
+                    7,
+                    9
+                  ],
+                  [
+                    8,
+                    9
+                  ],
+                  [
+                    9,
+                    9
+                  ]
+                ],
+                "xy_turns": 1
+              },
+              "hamada_find_path_seconds": 4.2e-05,
+              "hamada_kinks": 1,
+              "hamada_setup_seconds": 2e-07,
+              "operation_id": 5
+            },
+            {
+              "accepted": true,
+              "geometry": {
+                "abstract_boundary_parity_ok": true,
+                "accepted": true,
+                "rejection_reasons": [],
+                "rule_scope": "Explicit 2D abstract geometric/turn adapter; checkerboard bipartite parity and simple orthogonal-polyline check, not native CircLS routing or a physical boundary-orientation equivalence.",
+                "xy_cells": [
+                  [
+                    6,
+                    6
+                  ],
+                  [
+                    6,
+                    7
+                  ],
+                  [
+                    6,
+                    8
+                  ],
+                  [
+                    7,
+                    8
+                  ],
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    9,
+                    8
+                  ],
+                  [
+                    10,
+                    8
+                  ],
+                  [
+                    11,
+                    8
+                  ],
+                  [
+                    11,
+                    9
+                  ],
+                  [
+                    11,
+                    10
+                  ],
+                  [
+                    11,
+                    11
+                  ],
+                  [
+                    11,
+                    12
+                  ],
+                  [
+                    12,
+                    12
+                  ]
+                ],
+                "xy_turns": 3
+              },
+              "hamada_find_path_seconds": 3.76e-05,
+              "hamada_kinks": 1,
+              "hamada_setup_seconds": 2e-07,
+              "operation_id": 6
+            }
+          ],
+          "selected_R2_dynamic": 2,
+          "trigger_reasons": [
+            "fixed_footprint_collision",
+            "fixed_R2_tie"
+          ]
+        }
+      ],
+      "gate_count": 7,
+      "gated_triad": {
+        "cx_routing_steps": 1,
+        "hamada_kernel_median_ms": 0.15265,
+        "protected_idle_volume_block_z": 3,
+        "python_and_ipc_overhead_median_ms": 1.914300014799833,
+        "scheduler_only_median_ms": 2.0812000147998333
+      },
+      "l_turn_used_count": 2,
+      "logical_qubits": 5,
+      "name": "synthetic_collision_seed_41005",
+      "phase_gate_counts": {
+        "s": 1,
+        "sdg": 1,
+        "t": 2,
+        "tdg": 1
+      },
+      "source": "results\\poc_triad_2026-11-28\\generated_inputs\\synthetic_collision_seed_41005.qasm",
+      "source_sha256": "0316e4636fc6ef920ee162242d38cfdaa4a7678e6ba1412f74667542512945a2",
+      "t_count_t_plus_tdg": 3
+    }
+  ],
+  "oracle_build": {
+    "compiler": "existing_binary",
+    "stderr": "",
+    "stdout": ""
+  },
+  "poc_only_not_frozen_presentation_data": true,
+  "protocol": {
+    "dynamic_top_k": 8,
+    "fixed_lookahead_budget": 48,
+    "geometry_adapter": {
+      "checkerboard_parity": "projected path edge-count parity equals endpoint checkerboard parity",
+      "connectivity": "four-connected",
+      "coordinate_scale_calibrated": false,
+      "l_turn_used_count_definition": "selected routes with at least one XY direction change",
+      "live_patch_collision": "reject except own endpoints",
+      "native_circls_equivalence_claimed": false,
+      "projection": "XYZ to XY; collapse consecutive duplicate XY",
+      "route_collision": "vertex-disjoint within a time slice",
+      "simple_orthogonal_polyline_required": true,
+      "xy_to_circls_coarse_cell": "identity scale is an explicit uncalibrated adapter assumption; not a verified CircLS coordinate mapping"
+    },
+    "oracle_algorithm": "Hamada MeetInTheMiddle",
+    "phase_gates": {
+      "supported": [
+        "t",
+        "tdg",
+        "s",
+        "sdg"
+      ],
+      "time_policy": "zero routing-time, retained in source DAG"
+    },
+    "runs_per_circuit": 10,
+    "seed": 1,
+    "spacing": 3,
+    "timing_scope": "Python scheduler wall time with a prestarted oracle process; C++ internal setup+find_path timer reported separately; oracle process startup and compilation excluded."
+  },
+  "scan": {
+    "collision_test_circuits": 5,
+    "eligible_files": 11,
+    "existing_collision_circuits": 0,
+    "generated_collision_circuits": 5,
+    "qasm_files_scanned": 17,
+    "records": [
+      {
+        "eligible_for_adapter": false,
+        "path": "benchmarks\\public_2026-11-02\\qasmbench\\bell_n4.qasm",
+        "reason": "ValueError: Unsupported gate in fallback parser: rx",
+        "sha256": "1f3a1115385d87f6a444189776e521d6bba1d300f96454e85cb58bb3e297bf81"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 0,
+        "path": "benchmarks\\public_2026-11-02\\qasmbench\\cat_state_n4.qasm",
+        "reason": null,
+        "sha256": "caa882935bb73087db2edbee2aa77133965bdda3aec9687166f9e96b9a2ef8ff"
+      },
+      {
+        "eligible_for_adapter": false,
+        "path": "benchmarks\\public_2026-11-02\\qasmbench\\error_correctiond3_n5.qasm",
+        "reason": "ValueError: Unsupported gate in fallback parser: id",
+        "sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 0,
+        "path": "benchmarks\\public_2026-11-02\\qasmbench\\hs4_n4.qasm",
+        "reason": null,
+        "sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63"
+      },
+      {
+        "eligible_for_adapter": false,
+        "path": "benchmarks\\public_2026-11-02\\qasmbench\\qec_en_n5.qasm",
+        "reason": "ValueError: The fixed-footprint adapter requires forward CNOTs",
+        "sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58"
+      },
+      {
+        "eligible_for_adapter": false,
+        "path": "benchmarks\\public_2026-11-02\\qasmbench\\qec_sm_n5.qasm",
+        "reason": "ValueError: Custom gate definitions require qiskit fallback-unsupported",
+        "sha256": "dcf8d069188a5cf96a04aaaed23ff6f78e3663523c429609676e066a90332598"
+      },
+      {
+        "eligible_for_adapter": false,
+        "path": "benchmarks\\public_2026-11-02\\qasmbench\\simon_n6.qasm",
+        "reason": "ValueError: Unsupported gate in fallback parser: ccx",
+        "sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 0,
+        "path": "benchmarks\\public_2026-11-04\\mqt\\bell_n6.qasm",
+        "reason": null,
+        "sha256": "c7c2dced1dfb179111e6dba367fb1f6a4f78634850afe615f2edfd1934e486c9"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 0,
+        "path": "benchmarks\\public_2026-11-05\\bell_n4.qasm",
+        "reason": null,
+        "sha256": "b421437dbd7b8ebebdd6e4de780a277ebf9da3b28fa6dfb57a90cb1432fa638d"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 0,
+        "path": "benchmarks\\public_2026-11-17\\qasmbench\\grover_n2.qasm",
+        "reason": null,
+        "sha256": "afd134759fa0eefb9f84a88d3e9f156cd54e83b10177d02c33bb6f519c08b813"
+      },
+      {
+        "eligible_for_adapter": false,
+        "path": "benchmarks\\public_2026-11-18\\qiskit\\linear_seed00.qasm",
+        "reason": "ValueError: The fixed-footprint adapter requires forward CNOTs",
+        "sha256": "c0197fe6e014d0c2c3c88dd2df056d6eba1e6b23e2c636505eb720cac8b87a66"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 0,
+        "path": "benchmarks\\public_2026-11-18\\qiskit\\linear_seed01.qasm",
+        "reason": null,
+        "sha256": "103e6466038fb4220ea85f72e3f58489592162d023868899b9f5fd4a2580bdbf"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 1,
+        "generated": true,
+        "path": "results\\poc_triad_2026-11-28\\generated_inputs\\synthetic_collision_seed_41001.qasm",
+        "reason": null,
+        "sha256": "70c88704add8dc3344201aa4e40f763184de92b9be3cf4959dd6ac60e0fae829"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 1,
+        "generated": true,
+        "path": "results\\poc_triad_2026-11-28\\generated_inputs\\synthetic_collision_seed_41002.qasm",
+        "reason": null,
+        "sha256": "9f6df6fc37951f0a58a1a53e54e183a0e75ece743fd10c60c4e57d75ad6e920d"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 1,
+        "generated": true,
+        "path": "results\\poc_triad_2026-11-28\\generated_inputs\\synthetic_collision_seed_41003.qasm",
+        "reason": null,
+        "sha256": "49a22d94c59110583735ed6099642ad0164536b4218cfb7849004937b311e17c"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 1,
+        "generated": true,
+        "path": "results\\poc_triad_2026-11-28\\generated_inputs\\synthetic_collision_seed_41004.qasm",
+        "reason": null,
+        "sha256": "7690587f0145ddc7377be95280d4f56b827827255eb4831d709a03f26975404c"
+      },
+      {
+        "eligible_for_adapter": true,
+        "fixed_collision_fronts": 1,
+        "generated": true,
+        "path": "results\\poc_triad_2026-11-28\\generated_inputs\\synthetic_collision_seed_41005.qasm",
+        "reason": null,
+        "sha256": "0316e4636fc6ef920ee162242d38cfdaa4a7678e6ba1412f74667542512945a2"
+      }
+    ]
+  },
+  "source_manifest": {
+    "poc_triad_path_oracle.cpp": "a850c155b5fe67e5203e0abcccd65b1d194602ffadc73a7006842373edfd747d",
+    "poc_triad_router.py": "1e67f17433b02dd2157364f8e4dacaaf856958b1bfb890e66000e5911044682e",
+    "run_poc_triad_benchmark.py": "2bc2f47bf61d9d0ab74a26023af575a76423773b60ebb90de7466d4a5d02639d"
+  },
+  "study_label": "\u7368\u7acb\u5e7e\u4f55 Adapter POC \u88dc\u5145\u5be6\u9a57"
+}
