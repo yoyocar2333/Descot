@@ -1,0 +1,387 @@
+{
+  "instance": "held_random24_s41_square_sparse",
+  "seed": 3,
+  "decision": 2,
+  "scope": "Read-only arithmetic/geometry replay of frozen development data",
+  "source": {
+    "wisq_commit": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+    "sarouting_sha256": "0217c7b3c19b4f7f36e4832bf2291797fe21c7d905d7085d3ad4de9528d1a762",
+    "function": "build_crit_dict_fast",
+    "function_first_line": 185,
+    "input_sha256": "aa7720f8f346a4b3070c7db98832eab757ba381376b5174232a354f5310ae880",
+    "archive_sha256": "2c72a595eac4bd5ffb429750c01ae818937161c2d9f09dd1423bd15da9969444"
+  },
+  "same_state_and_16_candidate_orders": true,
+  "records": [
+    {
+      "method": "one_pool16",
+      "current_terms": [
+        {
+          "gate_id": 3,
+          "operation": "cx",
+          "qubits": [
+            1,
+            21
+          ],
+          "criticality": 10
+        },
+        {
+          "gate_id": 8,
+          "operation": "cx",
+          "qubits": [
+            8,
+            9
+          ],
+          "criticality": 10
+        },
+        {
+          "gate_id": 12,
+          "operation": "cx",
+          "qubits": [
+            23,
+            22
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 13,
+          "operation": "cx",
+          "qubits": [
+            4,
+            19
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 14,
+          "operation": "cx",
+          "qubits": [
+            5,
+            7
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 15,
+          "operation": "cx",
+          "qubits": [
+            16,
+            20
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 19,
+          "operation": "cx",
+          "qubits": [
+            17,
+            15
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 23,
+          "operation": "cx",
+          "qubits": [
+            18,
+            3
+          ],
+          "criticality": 9
+        }
+      ],
+      "next_greedy_terms": [
+        {
+          "gate_id": 16,
+          "operation": "cx",
+          "qubits": [
+            14,
+            12
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 17,
+          "operation": "cx",
+          "qubits": [
+            21,
+            0
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 18,
+          "operation": "cx",
+          "qubits": [
+            10,
+            8
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 20,
+          "operation": "cx",
+          "qubits": [
+            11,
+            2
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 22,
+          "operation": "cx",
+          "qubits": [
+            13,
+            1
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 28,
+          "operation": "cx",
+          "qubits": [
+            17,
+            7
+          ],
+          "criticality": 8
+        },
+        {
+          "gate_id": 35,
+          "operation": "cx",
+          "qubits": [
+            18,
+            19
+          ],
+          "criticality": 8
+        }
+      ],
+      "current_reward": 74,
+      "next_reward": 61,
+      "two_step_reward": 135,
+      "final_abstract_routing_time_steps": 16,
+      "current_route_corners": [
+        {
+          "gate_id": 3,
+          "full_contact_path_bends": 5
+        },
+        {
+          "gate_id": 8,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 12,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 13,
+          "full_contact_path_bends": 5
+        },
+        {
+          "gate_id": 14,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 15,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 19,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 23,
+          "full_contact_path_bends": 3
+        }
+      ],
+      "current_total_corners": 28,
+      "corner_scope": "Static geometry diagnostic with both data endpoints included. No patch rotation, duration, LER or penalty inferred."
+    },
+    {
+      "method": "two_pool16",
+      "current_terms": [
+        {
+          "gate_id": 23,
+          "operation": "cx",
+          "qubits": [
+            18,
+            3
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 20,
+          "operation": "cx",
+          "qubits": [
+            11,
+            2
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 3,
+          "operation": "cx",
+          "qubits": [
+            1,
+            21
+          ],
+          "criticality": 10
+        },
+        {
+          "gate_id": 8,
+          "operation": "cx",
+          "qubits": [
+            8,
+            9
+          ],
+          "criticality": 10
+        },
+        {
+          "gate_id": 13,
+          "operation": "cx",
+          "qubits": [
+            4,
+            19
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 12,
+          "operation": "cx",
+          "qubits": [
+            23,
+            22
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 14,
+          "operation": "cx",
+          "qubits": [
+            5,
+            7
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 15,
+          "operation": "cx",
+          "qubits": [
+            16,
+            20
+          ],
+          "criticality": 9
+        }
+      ],
+      "next_greedy_terms": [
+        {
+          "gate_id": 16,
+          "operation": "cx",
+          "qubits": [
+            14,
+            12
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 17,
+          "operation": "cx",
+          "qubits": [
+            21,
+            0
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 18,
+          "operation": "cx",
+          "qubits": [
+            10,
+            8
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 19,
+          "operation": "cx",
+          "qubits": [
+            17,
+            15
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 21,
+          "operation": "cx",
+          "qubits": [
+            6,
+            9
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 22,
+          "operation": "cx",
+          "qubits": [
+            13,
+            1
+          ],
+          "criticality": 9
+        },
+        {
+          "gate_id": 24,
+          "operation": "cx",
+          "qubits": [
+            22,
+            2
+          ],
+          "criticality": 8
+        }
+      ],
+      "current_reward": 74,
+      "next_reward": 62,
+      "two_step_reward": 136,
+      "final_abstract_routing_time_steps": 15,
+      "current_route_corners": [
+        {
+          "gate_id": 23,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 20,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 3,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 8,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 13,
+          "full_contact_path_bends": 5
+        },
+        {
+          "gate_id": 12,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 14,
+          "full_contact_path_bends": 3
+        },
+        {
+          "gate_id": 15,
+          "full_contact_path_bends": 3
+        }
+      ],
+      "current_total_corners": 26,
+      "corner_scope": "Static geometry diagnostic with both data endpoints included. No patch rotation, duration, LER or penalty inferred."
+    }
+  ],
+  "new_routing_executions": 0,
+  "new_physical_compilations": 0,
+  "new_shots": 0,
+  "physical_time_steps": null,
+  "qec_rounds": null,
+  "stim_tick": null
+}

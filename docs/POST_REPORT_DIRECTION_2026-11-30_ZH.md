@@ -1,0 +1,94 @@
+# 11/30報告後方向：原生DASCOT與可驗證的容錯時間成本
+
+日期：2026-11-30（Asia/Taipei）。本次報告已結束。以下依使用者最新轉述的教授、助教回饋調整後續研究；舊簡報、同學修改、完整來源與全部凍結結果保留，不自動重做簡報。
+
+## 新的主問題
+
+**以原生DASCOT為基底，在固定layout／可用資源與編譯預算下，納入有實作依據的X／Z邊界狀態及patch操作時間，能否降低完整電路的容錯執行makespan？**
+
+先把原方法、改動與時間模型對齊，再測效果。既有Two48合成深度改善、公開電路順序搜尋收益保留為原SCMR抽象下的實測成果；新增的容錯時間收益與方法新意都是待驗證假說。讀出／DEM線作次要封存研究，原校準／held-out門檻保留，不再由例行工作自動接續該線。
+
+## 回饋與採納
+
+| 回饋來源 | 本次理解 | 採納後的具體工作 |
+|---|---|---|
+| 教授手寫：新意在哪、R1數字解釋、原碼改動與排程如何產生 | 目前展示沒有把實際電路、數值、搜尋與程式差異連起來 | 以原source／DAG／候選ID／路徑解釋一個決策；逐項列出作者沿用內容與本組改動，不以方法名稱或評估budget冒充新意 |
+| 使用者補充教授標註第4頁電路「非tolerant QC」 | 普通邏輯gate圖只能交代輸入，不能代表已完成容錯實作 | 顯示同一完整來源從邏輯電路到編碼／lattice-surgery事件與時間軸的對應；必要的magic-state注入、量測／校正及依賴須保留 |
+| 助教：要看到time step與X／Z邊界方向，並展示patch操作圖 | 需要具體時間模型，不能只把step改名 | 分別保存SCMR slots及有協議依據的patch操作起訖；指出哪些旋轉／移動可以並行、哪些是前置依賴 |
+| 助教：建議從DASCOT原碼改 | 主方法應可直接對照原作者driver、搜尋與路徑，不另建搜尋後混稱原作者改良 | 在隔離的pinned wisq working copy產生可review的小patch與diff；先證明原始模式重現，再接時間擴充 |
+| 同學：可加L-turn懲罰（非強制） | 可記錄為幾何特徵，目前沒有「每個彎固定增加容錯時間」的證據 | 暫不加入預設reward；先驗證與實際rotation／movement／時間的關係，再決定是否值得消融 |
+
+照片部分筆跡不清，本表整理可辨認的主題及使用者明確轉述，不將不確定筆跡當成教授的逐字指示。不同新版頁序可能不同；「第4頁」保留使用者的指稱，不重排舊deck來對齊。
+
+## 邏輯輸入圖與容錯執行是不同交付
+
+普通H／CX／T電路可以作為DASCOT的完整輸入。它本身不展示surface-code編碼、ancilla佔用、syndrome保護或magic-state／校正流程，因此不能單靠該圖聲稱已完成容錯電路。
+
+原作者隨附3_17_13來源包含17CX、8T、6TDG、4H、1X，共36操作；當前原目標評估保留全部source trace，其中31個CX/T/TDG進入SCMR路由。這是完整邏輯來源的抽象路由評估，尚不是這36操作的完整容錯physical lowering。其他BV／Grover的物理資格化不能替代此含T來源的支援證明。
+
+後續至少要能列出以下對應，才交付同一來源的容錯執行示範：
+
+1. 原始gate／測量／classical dependencies與source IDs。
+2. 各logical qubits的編碼patch、初始basis、X／Z邊界及方向狀態。
+3. 每個gate對應的合法lattice-surgery／注入／量測／校正協議，含中間ancilla與magic-state供應假設。
+4. 各事件的start/end、完整footprint及存活期，原始classical outputs或完整unitary目標的驗證。
+5. 若宣稱完整physical實作，再提供相應ideal作用、fault response與distance等驗證。若進一步比較錯誤率，仍須完整noise／decoder／observable與事前取樣凍結。
+
+不能刪掉T、把T換成S、只畫理想gate或把特定parity當全輸出來完成此對應。可先用完整公開Clifford來源通過第一個支援門檻，但含T的原定來源仍列支援分母及後續要求。
+
+## time step不能只改標籤
+
+本次重新讀取的原始來源：
+
+- [DASCOT，arXiv2311.18042v3](https://arxiv.org/pdf/2311.18042v3)，§2.1、§3、§4.3。其time step是安排同時可執行、路徑vertex-disjoint之gate的SCMR slot。原論文已有time-step用語；現有`len(timesteps)`正是在這個抽象下計數。
+- [O3LS，arXiv2604.15099v1](https://arxiv.org/pdf/2604.15099v1)，§II-B、Fig.3。使用者附上的patch圖對應此Fig.3：初始化標0、擴張／移動範例標1、所示patch rotation流程累積至3、邊界相容的multi-patch measurement標1。這是該協議／模型的時間帳，不是所有backend通用常數。
+- [Litinski，arXiv1808.02892v3](https://arxiv.org/pdf/1808.02892v3)，開頭rules與p.3、Fig.10／AppendixA。tile-model的一個時間單位約對應d個code cycles，屬隨distance增長的leading-order帳，原文明示不是精確等號；標0也不表示物理延遲必然為零。
+
+這次核對用來釐清附圖與時間單位，沒有完成新方法的新穎性證明或重現O3LS效能。Hamada、SPARO、Synchronization、Demand-Driven Routing Space、CircLS／Patchwork及observable／decoder-aware方法的既有版本／重疊／未確認項，仍見[原文差異門檻](RELATED_WORK_2026-11-16_GATE_ZH.md)及歷史計畫；時間／方向感知與lookahead本身均不能當成首創。
+
+| 欄位 | 定義與政策 |
+|---|---|
+| `scmr_routing_time_steps` | 完整原生schedule的抽象slots，與既有結果一致 |
+| `ls_makespan_tau` | 經驗證patch事件圖的完成時間；τ的操作協議、零成本政策及資源假設要先固定 |
+| `h_layers`／`template_blocks_z` | 既有lowering/template模型的個別計數，不能直接當SCMR slots、τ或QEC rounds |
+| `rotation_events`／`movement_events` | 實際發生的patch狀態變化及中間footprint，不從路徑形狀猜測 |
+| `qec_rounds` | 僅在相應code-distance／協議轉換驗證後填值，否則null |
+| `stim_ticks` | 實際compiled circuit的TICK；不能直接由SCMR slot數或τ推算 |
+| `compile_wall_seconds` | Classical搜尋／編譯時間，與量子執行makespan分開；routing／scorer／lowering另計 |
+
+完成時間要由事件依賴及資源衝突算出，不把所有操作duration無條件相加。旋轉和測量若有先後依賴，才序列累積；互不衝突的patch操作應保留並行，不靠串行限制製造收益。
+
+## X／Z邊界與L-turn的精確界線
+
+Pinned wisq為`97c12a5e22cf16e37288c60a0a5735c58c6fe8ca`。`sarouting.py::route_gate`已從control的vertical neighbor找至target的horizontal neighbor，並移除被佔用頂點後做Dijkstra；這已包含固定方向的端口約束。不能把該既有約束重新命名為我們新增的boundary-aware routing。
+
+原DASCOT §2.1明示CNOT連線至少有一個bend。這是**ancilla路徑的幾何轉彎**。Patch rotation則改變data patch邊界朝向並需要相應變形／空間／時間；兩者不是一一對應。Litinski的任意形狀ancilla測量規則，也不能推出「每多一個彎就多一個τ」。
+
+因此本次採納的是**先保留L-turn診斷欄位**。若之後要成為成本，必須固定清楚是ancilla內部彎，或包含data端點的完整路徑彎；排除重複計入端口／旋轉／長度成本；並在相同layout與完整協議上測試其額外解釋能力。若實際duration不隨bend數改變，就不把它放進物理時間項。純幾何heuristic若另作消融，也須明確標示及計入搜尋成本。
+
+## 已完成的釐清：74、61、62從哪來
+
+`explain_report_scores.py`直接抽取pinned作者的純函式`build_crit_dict_fast`，重播既有固定16候選案例；不改scheduler、不重新routing／physical compile／取樣。每個criticality是包含本gate的最長下游相依鏈長，與時間、機率及bend數分開。
+
+| 量 | 固定One候選 | 固定Two候選 |
+|---|---|---|
+| 當前選擇 | g3,g8,g12,g13,g14,g15,g19,g23 | g23,g20,g3,g8,g13,g12,g14,g15 |
+| R1 | 10+10+6×9=74 | 10+10+6×9=74 |
+| 下一front一次criticality-first試排 | 5×9+2×8=61 | 6×9+8=62 |
+| R2 | 74+61=135 | 74+62=136 |
+| 已封存完整SCMR time steps | 16 | 15 |
+| 當前完整contact-path幾何bend數 | 28 | 26 |
+
+兩候選在同一狀態、同16個orders中比較。它們都已是合法排程；lookahead改的是偏好，不是讓原先非法的衝突變合法。上表28／26僅為本次重算的幾何診斷，沒有驗證相應rotation數或容錯時間，不能據此採納L-turn懲罰。這也不是直接Author＋Two結果；後者既有弱訊號仍保持原研究判定。
+
+## 接下來只走一條主線
+
+1. **原生基準及可見diff。** 以固定wisq建立隔離working copy與小patch，保留driver／列舉／SA／mapping／路徑原語。新增trace先不改決策，原始unit-time profile必須重現既有Author schedule hashes；完整列出`route_gate`、`best_realizable_set_found`、`sim_anneal_route`與架構狀態的改動。不能把另一套bounded candidate generator的收益混歸原碼改動。
+2. **容錯操作模型及同來源示例。** 選有完整backend／協議支援的公開來源，固定initial orientation、可用空間、操作duration及中間footprint。輸出實際事件時間軸；無支援的gate明確列管，不靠加常數或L-turn權重補數字。
+3. **接回原生搜尋。** 在同一state／legality／時間模型中比較原reward與一個有明確動機的time-aware增量。方向／位置會演化時必須進入state，而非事後只對舊paths加分。動態rotation還可能改變後續可行路徑，需重新檢查時空合法性。
+4. **完整比較。** 保留無cap原方法、更好的合法並行候選、原定完整public workloads與全部勝平負。先凍結共同來源／mapping／seeds、CPU或可計數工作預算、停止規則及消融；同候選pool的score消融另列，evaluation units不當CPU毫秒。
+5. **採納或停止。** 以完整FT makespan、資源及classical成本判定；若該支援域方向／時間皆無差異，先報無訊號及模型邊界，不調權重救結果。L-turn或Adaptive Lookahead只有在前述機制與成本帳清楚後才評估，不因已出現在提案就視為完成方法。
+
+錯誤率研究不是此階段的主軸；歷史完整composition、noise／decoder、校準／held-out與完整any-error門檻繼續保留。通用scheduler μ=0，不因建立時間模型自動啟用風險項。
+
+本次交付為方向修訂、原文／原碼釐清及固定資料的算術／幾何重播：**0 new shots、0新routing executions、0 physical compilations**。沒有宣稱本次已完成time-aware scheduler、容錯lowering或新的效能實驗。

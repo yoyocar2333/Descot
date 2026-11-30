@@ -1,8 +1,8 @@
 # 報告後實驗計畫：由具體問題決定方法
 
-> **2026-11-28 最新優先序：**老師／助教要求回到改善原DASCOT論文結果，並於11/30做全新簡報。現在依 [原目標新計畫](ORIGINAL_OBJECTIVE_PLAN_2026-11-28_ZH.md) 執行，以下讀出／DEM計畫作歷史與次要研究保留，原有物理／取樣門檻不視為已通過。
+> **2026-11-30最新優先序：**本次報告已結束。依教授／助教的新回饋，現在以[報告後新方向](POST_REPORT_DIRECTION_2026-11-30_ZH.md)為主：直接在原生DASCOT上建立可驗證的容錯操作時間／X-Z邊界狀態與公平搜尋對照。普通輸入電路不是已完成的容錯實作；L-turn懲罰先列未驗證建議。保留既有路由成果及全部舊簡報，不自動製作新簡報。以下讀出／DEM計畫為歷史次要線，其物理／校準／取樣門檻仍保留，例行工作不預設接續該線。
 
-初訂：2026-11-16；最近增量：2026-11-29，Asia/Taipei。正式報告已完成；本計畫是後續研究，不修改已交付簡報。11/5、11/9 是歷史時程，不能當作下一輪截止日。使用者要求「天數壓縮，內容不壓縮」的完整性要求持續有效。
+初訂：2026-11-16；最近方向修訂：2026-11-30，Asia/Taipei。正式報告已完成；本計畫是後續研究，不修改已交付簡報。11/5、11/9 是歷史時程，不能當作下一輪截止日。使用者要求「天數壓縮，內容不壓縮」的完整性要求持續有效。
 
 11/29依使用者本次明確讀出研究續行要求完成[共同BV PPM／lifetime／placement契約](updates/2026-11-29-common-ppm-bv.md)：全部兩個commuting順序各八種signed inputs，共16次原native physical compilations，32項physical fault probes、96項source generator比對及完整rank2輸出／distance3通過。兩不同完整noisy circuits同159sites／65TICK／815qubit·measurement-moments，兩個2-row資源controls平手，無cap native reference ppm01保留；不是9-plan native collapse重複盤點。PPM換序／lifetime hooks均為已知／作者方法，僅補上共同IR實體支援；物理idle-moment歸因、其他原法共同支援／硬體上限／online同預算仍未完成。未修改簡報或原路由成果。Rawv1停止、held-out sealed、sampling=false、μ=0，0newshots，counts／CI=null。
 
@@ -38,7 +38,7 @@
 
 11/26 最新增量：[完整下一深度層的物理覆蓋](updates/2026-11-26-complete-depth-frontier.md) 已補齊全部 52 個 10-layer Grover plans，研究批次實際 52 main＋208 generator physical compilations；全部原輸出／signed inputs／generators／final faults／distance3 及 104 次完整 DEM remap equality 通過。新增 52 個互異 noisy hashes，fixed plans 現為前兩個深度層完整 **64/175**，另 111 個保留未資格化；共同 378-site portfolio 由 25→77，所有新候選實際座標皆在原 310 catalogue 內。新層為 30 block-z／706 TICK／data+ancilla lifetime=60+12／protected idle=18（8 種分段）；四項同 77-row budget baselines 選擇不變。幾何成本受 fixed g174 支配不等於 decoded-error 支配，全部候選保留；260 次實際編譯中有 104 次相同 ideal 的 Z-generator 重編譯，未事後扣除成本。**這是完整公開 workload 的 physical coverage 增量，不是新 readout scorer 或 online 原法同 CPU 比較完成。** 完整測試／重播／快照見當日紀錄；0 new research shots、counts／CI=null、raw v1 停止、held-out sealed／sampling permission=false、μ=0。下一增量優先回到必要原法共同支援域與 online 預算，釐清 Pauli frontend absorption 的可比邊界，再依機制決定 revision／development pilot／校準及完整凍結；剩餘 111 plans 列為 coverage 待辦，不預判解碼表現。
 
-## 一個核心問題
+## 歷史11/16核心問題（主線已由11/30方向取代）
 
 **固定可用空間與編譯預算時，考慮等待對最終讀出的影響，能否比只看深度或總資源的排程，選出完整電路解碼錯誤率較低的合法方案？**
 

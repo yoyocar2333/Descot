@@ -1,5 +1,7 @@
 # Improving DASCOT Routing
 
+**2026-11-30報告後方向：** [原生DASCOT、容錯電路與可驗證時間成本](docs/POST_REPORT_DIRECTION_2026-11-30_ZH.md)。報告已結束，舊簡報保留；依最新教授／助教回饋，先對齊logical input、SCMR time steps與lattice-surgery makespan，再於原生程式作可review的小改動。L-turn先作未驗證診斷，不直接加預設懲罰。
+
 **2026-11-28 research increment:** [完整公開BV的原作者joint-PPM控制](docs/updates/2026-11-28-circls-partial-bv.md). 32 frozen main native compilations preserve both original outputs and the unmeasured flag. Complete literal readout, signed inputs and distance3 pass; 0 new shots. Presentation files and prior results are unchanged.
 
 **2026-11-28 presentation v4:** [成果優先講稿／問答](presentations/2026-11-30/README_V4_ZH.md) · [最新引用對照](presentations/2026-11-30/REFERENCES_V4_ZH.md) · [敘事更新記錄](docs/updates/2026-11-28-presentation-positive-framing.md). The presentation leads with measured routing gains and uses ablations to explain their source. Scientific records are unchanged; 0 new shots.
@@ -8,9 +10,9 @@
 
 **2026-11-28 direct native control:** [Author + Two-step result and decision](docs/updates/2026-11-28-author-native-two.md) · [最新方法計畫](docs/AUTHOR_NATIVE_TWO_PLAN_2026-11-28_ZH.md). 504 additional routing executions; 84/84 author schedule hashes reproduced. Native lookahead remains a development control, with no fixed-CPU win established. 0 new shots.
 
-Current priority: improve the original DASCOT routing result for the **2026-11-30** presentation. [最新繁中計畫](docs/ORIGINAL_OBJECTIVE_PLAN_2026-11-28_ZH.md) · [公開比較與完整新證據](docs/updates/2026-11-28-original-objective.md) · [新版講稿與問答](presentations/2026-11-30/README_ZH.md).
+Current priority: follow the [2026-11-30 post-report native/time-model direction](docs/POST_REPORT_DIRECTION_2026-11-30_ZH.md). The delivered routing result and presentation remain preserved: [11/28原目標計畫](docs/ORIGINAL_OBJECTIVE_PLAN_2026-11-28_ZH.md) · [公開比較與完整證據](docs/updates/2026-11-28-original-objective.md) · [講稿與問答](presentations/2026-11-30/README_ZH.md).
 
-Python3.12.14; 264 tests pass. The preceding routing increment: 1,260 successful routing executions, **0 new shots**, 0 physical compilations. Public order-search gain is separated from lookahead gains and overhead. Branch: `research/2026-11-16-problem-driven`.
+Historical 11/28 routing increment: Python3.12.14, 264 tests passed, 1,260 successful routing executions, **0 new shots**, 0 physical compilations. Public order-search gain is separated from lookahead gains and overhead. Later test/results counts are in dated updates. Branch: `research/2026-11-16-problem-driven`.
 
 The sections below preserve the historical research and physical/decoder results for the **2026-11-09** report. The repository is named `Descot`; the underlying compilation method is **DASCOT**.
 
