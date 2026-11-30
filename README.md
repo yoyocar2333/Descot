@@ -2,6 +2,8 @@
 
 **2026-11-30報告後方向：** [原生DASCOT、容錯電路與可驗證時間成本](docs/POST_REPORT_DIRECTION_2026-11-30_ZH.md)。報告已結束，舊簡報保留；依最新教授／助教回饋，先對齊logical input、SCMR time steps與lattice-surgery makespan，再於原生程式作可review的小改動。L-turn先作未驗證診斷，不直接加預設懲罰。
 
+**2026-11-30原生trace實作：** [15行作者原碼patch與完整契約](docs/NATIVE_TRACE_CONTRACT_2026-11-30_ZH.md) · [實測更新](docs/updates/2026-11-30-native-trace.md)。原碼／patch關閉／patch開啟共252次完整路由，各84/84對上舊Author hashes，搜尋counts與最終RNG亦相同；保留2724個觀測slots。原SCMR時間／佔用已可追溯，同來源FT事件時間模型為下一門檻。0 new shots。
+
 **2026-11-28 research increment:** [完整公開BV的原作者joint-PPM控制](docs/updates/2026-11-28-circls-partial-bv.md). 32 frozen main native compilations preserve both original outputs and the unmeasured flag. Complete literal readout, signed inputs and distance3 pass; 0 new shots. Presentation files and prior results are unchanged.
 
 **2026-11-28 presentation v4:** [成果優先講稿／問答](presentations/2026-11-30/README_V4_ZH.md) · [最新引用對照](presentations/2026-11-30/REFERENCES_V4_ZH.md) · [敘事更新記錄](docs/updates/2026-11-28-presentation-positive-framing.md). The presentation leads with measured routing gains and uses ablations to explain their source. Scientific records are unchanged; 0 new shots.

@@ -4,6 +4,8 @@
 
 初訂：2026-11-16；最近方向修訂：2026-11-30，Asia/Taipei。正式報告已完成；本計畫是後續研究，不修改已交付簡報。11/5、11/9 是歷史時程，不能當作下一輪截止日。使用者要求「天數壓縮，內容不壓縮」的完整性要求持續有效。
 
+11/30後續完成[原生observer實作](updates/2026-11-30-native-trace.md)：隔離的固定wisq原碼只加15行，三模式各84/84重現舊Author完整排程／搜尋counts／最終RNG，共252研究routing executions；2724觀測slots與7372source操作對應封存。這通過原碼trace等價門檻，不是FT時間或新scheduler收益。下一步接同一完整公開來源的FT方向／中間footprint／事件時間模型，未驗證轉換維持null；0 new shots、0研究physical compilations、μ=0。原讀出／DEM線維持次要封存，不重複這批等價性盤點。
+
 11/29依使用者本次明確讀出研究續行要求完成[共同BV PPM／lifetime／placement契約](updates/2026-11-29-common-ppm-bv.md)：全部兩個commuting順序各八種signed inputs，共16次原native physical compilations，32項physical fault probes、96項source generator比對及完整rank2輸出／distance3通過。兩不同完整noisy circuits同159sites／65TICK／815qubit·measurement-moments，兩個2-row資源controls平手，無cap native reference ppm01保留；不是9-plan native collapse重複盤點。PPM換序／lifetime hooks均為已知／作者方法，僅補上共同IR實體支援；物理idle-moment歸因、其他原法共同支援／硬體上限／online同預算仍未完成。未修改簡報或原路由成果。Rawv1停止、held-out sealed、sampling=false、μ=0，0newshots，counts／CI=null。
 
 

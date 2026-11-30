@@ -1,0 +1,278 @@
+{
+  "id": "native_observer_equivalence_v1",
+  "prepared_utc": "2026-11-30T11:11:35.705638+00:00",
+  "environment": {
+    "python": "3.12.14",
+    "dependencies": {
+      "asttokens": "3.0.2",
+      "comm": "0.2.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "dill": "0.4.1",
+      "executing": "2.3.0",
+      "fonttools": "4.68.0",
+      "iniconfig": "2.3.1",
+      "ipython": "9.18.0",
+      "ipython-pygments-lexers": "1.1.1",
+      "ipywidgets": "8.1.9",
+      "jedi": "0.20.1",
+      "jupyterlab-widgets": "3.0.17",
+      "kiwisolver": "1.5.1",
+      "lark": "1.3.1",
+      "markdown-it-py": "4.2.0",
+      "matplotlib": "3.11.2",
+      "matplotlib-inline": "0.2.2",
+      "mdurl": "0.1.2",
+      "networkx": "3.7",
+      "numpy": "2.5.4",
+      "packaging": "26.3",
+      "parso": "0.8.7",
+      "pexpect": "4.9.0",
+      "pillow": "13.0.0",
+      "platformdirs": "4.14.0",
+      "pluggy": "1.7.0",
+      "prompt-toolkit": "3.0.53",
+      "psutil": "7.2.2",
+      "ptyprocess": "0.7.0",
+      "pure-eval": "0.2.4",
+      "pycollada": "0.9.3",
+      "pygments": "2.21.0",
+      "pymatching": "2.4.0",
+      "pyparsing": "3.3.3",
+      "pyperclip": "1.11.0",
+      "pytest": "9.2.0",
+      "python-dateutil": "3.0.0",
+      "python-sat": "1.9.dev15",
+      "pyzx": "0.10.7",
+      "qiskit": "2.5.2",
+      "rich": "15.0.0",
+      "rustworkx": "0.18.1",
+      "scipy": "1.18.1",
+      "semver": "3.1.0",
+      "sinter": "1.16.0",
+      "six": "1.17.0",
+      "stack-data": "0.6.3",
+      "stevedore": "5.9.1",
+      "stim": "1.16.0",
+      "svg-py": "1.10.0",
+      "tqdm": "4.70.1",
+      "tqecd": "0.2.1",
+      "traitlets": "5.16.1",
+      "typing-extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "wcwidth": "0.9.4",
+      "widgetsnbextension": "4.0.16",
+      "tqec_commit": "50fa2210597632a79bd266b56a5fb8d9b00747bb"
+    }
+  },
+  "base_commit": "06cefdeb181f003e3692ddc6a783775a255c27cb",
+  "worktree": "/workspace/scratch/d6aede0507f0/external/wisq-native-trace-2026-11-30",
+  "upstream_sha256": "0217c7b3c19b4f7f36e4832bf2291797fe21c7d905d7085d3ad4de9528d1a762",
+  "architecture_sha256": "b9644f9743802b3004d949d408eabc88513381d0177f394a77094f4dd7a9262b",
+  "patched_router_sha256": "49991050442abb609c95a847721e90192fb47cf0256887d7b3bf130f6eff2afd",
+  "code_sha256": {
+    "native_trace.py": "076f866aa3c8762ead0ac84768968d526c31543a24ce3abbb89519adde2cc54a",
+    "run_native_trace.py": "3f59c144cd424a3687874629c4c20d7567be02928eb8589497e55d99e4736a66",
+    "patches/wisq-native-trace-v1.patch": "4d3b1b87781a92ca57a11ea3d843fecaccba637627651b40aae9ba00e306cb82",
+    "tests/test_native_trace.py": "4329eeb48791c594424d3d3a882e286c78846e247a7f2e089c397f9dbe10ce72",
+    "saturation.py": "6ab5c2e9d520d2d1fb8d9d0cd2b1ea3250cba8c2cad743fec54b147adab10341",
+    "validation.py": "ffdfb4a56aa55d014c8a4afb8cd79d9e0308557787b25928dce00fe64e8cddd3",
+    "run_original_objective.py": "947c38ee1a4293ba389c0282bc470cfdd86af9e2e6837c62da862529fb46b317",
+    "core.py": "774c55c9cd3884e992fb72fe880be33c72117fbd178129fee913f23ab1c6920f",
+    "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9"
+  },
+  "reference_archive_sha256": "b5ee98f5c61f4e627d76aa9482a589bc76489368d3a2fc2e60f3c91b0a20357f",
+  "cases": [
+    {
+      "id": "3_17_13_compact",
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "input_sha256": "73ad07f4c672ea5cb54690ac18df943dd374f83b5862b6f5fd9e57c8e5122066"
+    },
+    {
+      "id": "3_17_13_square_sparse",
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "input_sha256": "9dbdf334c329b100c15f7e11778298eacdb41a2076b93fb8e0cf7a752b6ac258"
+    },
+    {
+      "id": "error_correctiond3_n5_compact",
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "input_sha256": "4b5bb49820868ce5dcaf8a4a20f6200a31ac5d71fb98b6fd95dff93ebeb70196"
+    },
+    {
+      "id": "error_correctiond3_n5_square_sparse",
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "input_sha256": "40ea677cd5ac8132ebb15d93ef182f6c0a93ddb254eb6e792b359c872359a7bd"
+    },
+    {
+      "id": "qec_en_n5_compact",
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "input_sha256": "f63134243224b603e394964d6d4b9e724cf9260c16d4e55a7d2cadd89a4a23ed"
+    },
+    {
+      "id": "qec_en_n5_square_sparse",
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "input_sha256": "6d8f978e37072a5cbba5410408b12c67f27fe38232567f675c9344c4c409db50"
+    },
+    {
+      "id": "held_random24_s41_compact",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "input_sha256": "ec8fc8c594ec0a7220702db81731c024c0aade908914a18a86719aa7ef5b8337"
+    },
+    {
+      "id": "held_random24_s41_square_sparse",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "input_sha256": "aa7720f8f346a4b3070c7db98832eab757ba381376b5174232a354f5310ae880"
+    },
+    {
+      "id": "held_random24_s53_compact",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "input_sha256": "2e7b19a3750d6adb208e1f3a3205eeb727bb775f743d65e45e1ff9ddec19c7c7"
+    },
+    {
+      "id": "held_random24_s53_square_sparse",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "input_sha256": "bdb7cbcde37dbff3e31b49ea2c5510b17c6ac52ff0643259bed613bc149c81cb"
+    },
+    {
+      "id": "held_random36_s67_compact",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "input_sha256": "fc064e96765fb6144277a05f551cb408a0d574e6d214fde267ed14fcfa2dcd31"
+    },
+    {
+      "id": "held_random36_s67_square_sparse",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "input_sha256": "024aa4ed67aa91c04ca88660677dea203ca8169edb8d56f6c6a684595830d059"
+    },
+    {
+      "id": "held_ring24_compact",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "input_sha256": "678e65a6064856fd31d5aa1df23c15c6135195c5a0a692e4f897e9d1c91ceef2"
+    },
+    {
+      "id": "held_ring24_square_sparse",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "input_sha256": "386c98d3097f6070fb4043ff0cc720b2dd1a6478ba700617f50063156b88fe47"
+    }
+  ],
+  "variants": [
+    "untouched",
+    "patched_off",
+    "patched_on"
+  ],
+  "planned_executions": 252,
+  "parameters": {
+    "temperature": 10,
+    "cooling_rate": 0.1,
+    "termination_temp": 0.1,
+    "order_fraction": 1,
+    "timeout_seconds": 300,
+    "initial_order": "random",
+    "reward": "criticality",
+    "take_first_ms": false
+  },
+  "rng": "Existing frozen original-control state-seeded protocol from saturation.routing_hooks(original). Same hook in all3 variants. Observer consumes no RNG.",
+  "comparison": "All84 previously seen author case/seeds. Reproduce frozen full schedule hashes, search counts and final Python/NumPy RNG states. Not a new method or performance result.",
+  "timing": "Serial runs; import/patch preparation excluded. Native route includes existing counter hooks and observer construction. Score calls timed inclusively; search_other=route-score. Ledger/source validation timed separately. No comparative CPU conclusion from single repeats.",
+  "units": "Only original SCMR unit slots. FT makespan, orientation transitions, QEC, H-layer, block-z and Stim conversions remain null.",
+  "mu": 0,
+  "new_shots": 0,
+  "physical_compilations": 0
+}

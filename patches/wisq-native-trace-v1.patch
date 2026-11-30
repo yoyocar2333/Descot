@@ -1,0 +1,38 @@
+--- a/src/wisq/sarouting.py
++++ b/src/wisq/sarouting.py
+@@ -394,6 +394,7 @@
+     initial_order="random",
+     reward_name="criticality",
+     take_first_ms=True,
++    trace=None,
+ ):
+     signal.signal(signal.SIGALRM, timeout_handler)
+     signal.alarm(timeout)
+@@ -407,6 +408,8 @@
+     interrupted = False
+     try:
+         while len(gates_id_table) != 0:
++            if trace is not None:
++                trace_before = tuple(gates_id_table)
+             executable, remaining = executable_subset(gates_id_table)
+             step, tried = best_realizable_set_found(
+                 gates_id_table,
+@@ -429,6 +432,18 @@
+                 id: gates_id_table[id] for id in executable if id not in routed_ids
+             }
+             gates_id_table = {**not_executed, **remaining}
++            if trace is not None:
++                trace.append({
++                    "slot_index": len(timesteps) - 1,
++                    "remaining_before": trace_before,
++                    "ready_ids": tuple(executable),
++                    "selected": tuple(
++                        (gid, tuple(qubits), tuple(path))
++                        for gid, qubits, path in step
++                    ),
++                    "remaining_after": tuple(gates_id_table),
++                    "orders_tried": tried,
++                })
+     except TimeoutException:
+         interrupted = True
+     finally:
