@@ -1,0 +1,29 @@
+{
+  "dem": null,
+  "id": "local_pauli_support_all_tick_sites_v1",
+  "measurement_faults": "One reported-bit flip per M/MX target, no post-measurement state fault",
+  "noise_circuit": null,
+  "one_qubit_after": [
+    "R",
+    "RX",
+    "H",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "one_qubit_faults": [
+    "X",
+    "Y",
+    "Z"
+  ],
+  "probabilities": null,
+  "qec_rounds_per_tick": null,
+  "scope": "Independent gate/preparation/report faults and between-moment Pauli faults. No leakage, crosstalk, correlated multi-location faults or magic states.",
+  "tick_faults": "X/Y/Z after every TICK at every declared physical site; active and idle sites included",
+  "two_qubit_after": [
+    "CX",
+    "CZ"
+  ],
+  "two_qubit_faults": "All15 nonidentity tensor-Pauli products, one gate location per fault",
+  "weight": "Number of elementary local faults, not Pauli weight, probability or decoder failures"
+}

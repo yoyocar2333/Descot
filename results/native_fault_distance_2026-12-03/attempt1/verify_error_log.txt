@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/d6aede0507f0/Descot/run_native_fault_distance.py", line 154, in <module>
+    {"prepare": prepare, "run": run, "verify": verify}[args.action](args.output)
+  File "/workspace/scratch/d6aede0507f0/Descot/run_native_fault_distance.py", line 144, in verify
+    assert result == json.loads((raw / (label + ".json")).read_text())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,21 @@
+
+==================================== ERRORS ====================================
+____________ ERROR collecting tests/test_circls_partial_control.py _____________
+import file mismatch:
+imported module 'test_circls_partial_control' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/circls_partial_bv_2026-11-28_preflight_units/frozen_source/test_circls_partial_control.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/tests/test_circls_partial_control.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+______________ ERROR collecting tests/test_common_ppm_contract.py ______________
+import file mismatch:
+imported module 'test_common_ppm_contract' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/common_ppm_bv_2026-11-29/source/tests/test_common_ppm_contract.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/tests/test_common_ppm_contract.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+=========================== short test summary info ============================
+ERROR tests/test_circls_partial_control.py
+ERROR tests/test_common_ppm_contract.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
+2 errors in 1.26s

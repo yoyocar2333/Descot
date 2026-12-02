@@ -1,5 +1,7 @@
 # Improving DASCOT Routing
 
+**2026-12-03實際路徑距離資格：** [完整證書與方法範圍](docs/NATIVE_FAULT_DISTANCE_2026-12-03_ZH.md) · [raw／重播](results/native_fault_distance_2026-12-03/README_ZH.md)。五份固定完整hs4 ideal／basis circuits，每份1,370,956個局部故障通道均排除weight1／2未偵測輸出翻轉，全部4 observables有weight3 witness：所定fault set／basis下距離3。310測試及5份獨立重播通過；沒有noise／DEM／sampler或新route／physical compile，原636TICK不變、0 new shots、μ=0。Identity rotation／movement與通用時間換算仍待實作。
+
 **2026-12-02同學plan1202審查：** [採納建議、原碼問題與文獻核對](docs/PEER_PLAN1202_REVIEW_2026-12-02_ZH.md) · [200次模型重播／raw／9項input guard驗證](results/plan1202_peer_review_2026-12-02/README_ZH.md)。固定peer6e311db，全部表列ticks重現；322→177屬其抽象模型。保留動態移動原型與可視化，先修完整來源、surface-code協議及真實gating，再評估正式整合；不覆蓋現有原生DASCOT主線。0 new shots。
 
 **2026-12-02原生方向與實際路徑：** [原碼diff、結果與圖](docs/NATIVE_PORT_STATE_2026-12-02_ZH.md) · [raw／重播入口](results/native_port_state_2026-12-02/README_ZH.md)。原生front讀取完整來源H方向，全部選中XY頂點原樣進backend；2份default records對上既有paths／counters／RNG。5份完整ideal／相位／probe驗證通過；中斷後原117runtime／167raw／ZIP hashes完整找回，不重跑研究批次，恢復環境後的tests另存log。原3routes／5ideal compiles、0 new shots；main仍636TICK，未宣稱排程收益，nominald3與未量測fault distance分開。

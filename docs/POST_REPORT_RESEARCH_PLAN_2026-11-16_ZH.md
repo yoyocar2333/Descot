@@ -4,6 +4,8 @@
 
 初訂：2026-11-16；最近方向修訂：2026-11-30，Asia/Taipei。正式報告已完成；本計畫是後續研究，不修改已交付簡報。11/5、11/9 是歷史時程，不能當作下一輪截止日。使用者要求「天數壓縮，內容不壓縮」的完整性要求持續有效。
 
+12/03完成[實際原生路徑的結構距離資格](updates/2026-12-03-native-fault-distance.md)：同一完整hs4五份固定ideal／basis circuits，各保留完整4-observable basis及3672detectors；每份1,370,956個局部Pauli／measurement-report／TICK-site通道排除所有weight1／2未偵測邏輯，全部4 observables有weight3 witness，所定fault set距離3。310測試與5份獨立replay通過；原physical files及null metadata不改，原636TICK不變。0新route／compile／noise／DEM／sampler／shots，μ=0；不把資格分析當成本或decoded-error改善。下一步補可支持操作時間／identity rotation／movement及真正競爭完整公開來源，再凍結公平預算政策；secondary線維持封存。
+
 12/02後續完成[原生方向／實際XY增量](updates/2026-12-02-native-port-state.md)：原生小patch接完整source state到端點選擇，2default records對上paths／counters／RNG；完整hs4所有實際native XY原樣進backend，5ideal／相位／probe檢查通過。提交前中斷的117runtime／167raw／ZIP已原hash恢復，無新研究route／compile；環境及tests／replay另恢復。原3routes／5ideal physical compiles、0newshots、μ=0。Main仍636TICK；nominald3不冒充已量測fault distance。原canonical候選、無cap／更好並行候選、含T／feedback完整physical支援分母及原方法／held-out保留。下一步補protocol／distance資格與可支持操作時間，再做真正競爭來源及公平time-aware政策；不以持平結果調權重，不續開secondary DEM／noisy線。
 
 12/02完成[完整來源FT時間軸增量](updates/2026-12-02-native-ft-timeline.md)：重新建立Python3.12.14／固定依賴，1新原生route／1ideal physical compile，完整32操作與4輸出保留；原生2群組對應7H layers／27block-z／636TICK，實際20logical-H牆型交換及全存活／中間footprint可追溯。282舊回歸＋10本輪測試及獨立raw replay通過。前次失聯2routes／2compiles只保留為歷史觀察，未恢復或重造其raw。這是native-group與受限canonical backend path銜接，未完成generic native orientation/path整合、identity rotation／movement、同CPU/time-aware收益或含T完整backend。下一步依11/30主線推進這些門檻；0newshots、μ=0，歷史secondary calibration／held-out／any-error要求保留、不自動開DEM實驗。
