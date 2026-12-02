@@ -1,0 +1,40 @@
+{
+  "native": {
+    "routing_wall_seconds": 0.000691652000114118,
+    "scorer_inclusive_seconds": 2.412999947409844e-06,
+    "front_state_seconds": 9.519300010651932e-05,
+    "search_other_seconds": 0.0005940460000601888
+  },
+  "lowering_seconds": 0.00025494000010439777,
+  "physical_cases": {
+    "original_z": {
+      "graph_lowering_seconds": 0.028976037000120414,
+      "physical_compilation_seconds": 18.640023792999727,
+      "ideal_qualification_seconds": 40.351536743
+    },
+    "conjugate_x0": {
+      "graph_lowering_seconds": 0.03446857300014017,
+      "physical_compilation_seconds": 17.37011130100018,
+      "ideal_qualification_seconds": 41.86578582199991
+    },
+    "conjugate_x1": {
+      "graph_lowering_seconds": 0.11408118500003184,
+      "physical_compilation_seconds": 17.195705241999804,
+      "ideal_qualification_seconds": 42.29336873700004
+    },
+    "conjugate_x2": {
+      "graph_lowering_seconds": 0.033702580999943166,
+      "physical_compilation_seconds": 16.928756094000164,
+      "ideal_qualification_seconds": 41.600618020000184
+    },
+    "conjugate_x3": {
+      "graph_lowering_seconds": 0.02918830499993419,
+      "physical_compilation_seconds": 17.170717145999788,
+      "ideal_qualification_seconds": 42.1858105729998
+    }
+  },
+  "calibration_seconds": 0,
+  "monte_carlo_seconds": 0,
+  "decode_seconds": 0,
+  "scope": "Serial route/lowering/physical compilation, qualification separately timed. No equal-CPU method comparison."
+}
