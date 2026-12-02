@@ -1,0 +1,3416 @@
+{
+  "circuits": [
+    {
+      "tier": "A",
+      "name": "spec_36gates_q3",
+      "num_qubits": 3,
+      "cx_ratio": 0.548,
+      "summary": {
+        "total_gates": 36,
+        "zero_tick_gates": 5,
+        "routable_gates": 31,
+        "cx_gates": 17,
+        "t_gates": 14,
+        "h_gates": 4,
+        "pauli_gates": 1
+      },
+      "modes": {
+        "sequential": {
+          "circuit_name": "spec_36gates_q3",
+          "mode": "sequential",
+          "width": 5,
+          "height": 3,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "total_ticks": 67,
+          "routing_time_ms": 3.1953,
+          "rotation_count": 12,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 24,
+          "squared_idle_penalty": 681
+        },
+        "fixed_parallel": {
+          "circuit_name": "spec_36gates_q3",
+          "mode": "fixed_parallel",
+          "width": 5,
+          "height": 3,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "total_ticks": 57,
+          "routing_time_ms": 2.9631,
+          "rotation_count": 12,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 24,
+          "squared_idle_penalty": 385
+        },
+        "pure_2step": {
+          "circuit_name": "spec_36gates_q3",
+          "mode": "pure_2step",
+          "width": 5,
+          "height": 3,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "total_ticks": 57,
+          "routing_time_ms": 5.0727,
+          "rotation_count": 12,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 29,
+          "total_turns": 24,
+          "squared_idle_penalty": 385
+        },
+        "2step_plus_freemove": {
+          "circuit_name": "spec_36gates_q3",
+          "mode": "2step_plus_freemove",
+          "width": 5,
+          "height": 3,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "total_ticks": 21,
+          "routing_time_ms": 10.6567,
+          "rotation_count": 0,
+          "free_move_count": 6,
+          "pure_move_count": 0,
+          "lookahead_triggers": 21,
+          "total_turns": 17,
+          "squared_idle_penalty": 81
+        }
+      }
+    },
+    {
+      "tier": "B",
+      "name": "bell_n4",
+      "num_qubits": 4,
+      "cx_ratio": 1.0,
+      "summary": {
+        "total_gates": 10,
+        "zero_tick_gates": 3,
+        "routable_gates": 7,
+        "cx_gates": 7,
+        "t_gates": 0,
+        "h_gates": 3,
+        "pauli_gates": 0
+      },
+      "modes": {
+        "sequential": {
+          "circuit_name": "bell_n4",
+          "mode": "sequential",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 25,
+          "routing_time_ms": 0.6258,
+          "rotation_count": 6,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 2,
+          "squared_idle_penalty": 50
+        },
+        "fixed_parallel": {
+          "circuit_name": "bell_n4",
+          "mode": "fixed_parallel",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 16,
+          "routing_time_ms": 0.5021,
+          "rotation_count": 6,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 2,
+          "squared_idle_penalty": 27
+        },
+        "pure_2step": {
+          "circuit_name": "bell_n4",
+          "mode": "pure_2step",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 16,
+          "routing_time_ms": 0.7054,
+          "rotation_count": 6,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 7,
+          "total_turns": 2,
+          "squared_idle_penalty": 27
+        },
+        "2step_plus_freemove": {
+          "circuit_name": "bell_n4",
+          "mode": "2step_plus_freemove",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 7,
+          "routing_time_ms": 3.9352,
+          "rotation_count": 1,
+          "free_move_count": 2,
+          "pure_move_count": 0,
+          "lookahead_triggers": 4,
+          "total_turns": 2,
+          "squared_idle_penalty": 2
+        }
+      }
+    },
+    {
+      "tier": "B",
+      "name": "cat_state_n4",
+      "num_qubits": 4,
+      "cx_ratio": 1.0,
+      "summary": {
+        "total_gates": 4,
+        "zero_tick_gates": 1,
+        "routable_gates": 3,
+        "cx_gates": 3,
+        "t_gates": 0,
+        "h_gates": 1,
+        "pauli_gates": 0
+      },
+      "modes": {
+        "sequential": {
+          "circuit_name": "cat_state_n4",
+          "mode": "sequential",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 15,
+          "routing_time_ms": 0.3467,
+          "rotation_count": 4,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 0,
+          "squared_idle_penalty": 10
+        },
+        "fixed_parallel": {
+          "circuit_name": "cat_state_n4",
+          "mode": "fixed_parallel",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 12,
+          "routing_time_ms": 0.2503,
+          "rotation_count": 4,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 0,
+          "squared_idle_penalty": 10
+        },
+        "pure_2step": {
+          "circuit_name": "cat_state_n4",
+          "mode": "pure_2step",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 12,
+          "routing_time_ms": 0.3267,
+          "rotation_count": 4,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 3,
+          "total_turns": 0,
+          "squared_idle_penalty": 10
+        },
+        "2step_plus_freemove": {
+          "circuit_name": "cat_state_n4",
+          "mode": "2step_plus_freemove",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 9,
+          "routing_time_ms": 0.8389,
+          "rotation_count": 2,
+          "free_move_count": 2,
+          "pure_move_count": 0,
+          "lookahead_triggers": 3,
+          "total_turns": 0,
+          "squared_idle_penalty": 10
+        }
+      }
+    },
+    {
+      "tier": "B",
+      "name": "hs4_n4",
+      "num_qubits": 4,
+      "cx_ratio": 1.0,
+      "summary": {
+        "total_gates": 28,
+        "zero_tick_gates": 24,
+        "routable_gates": 4,
+        "cx_gates": 4,
+        "t_gates": 0,
+        "h_gates": 20,
+        "pauli_gates": 4
+      },
+      "modes": {
+        "sequential": {
+          "circuit_name": "hs4_n4",
+          "mode": "sequential",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 16,
+          "routing_time_ms": 0.345,
+          "rotation_count": 4,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 0,
+          "squared_idle_penalty": 16
+        },
+        "fixed_parallel": {
+          "circuit_name": "hs4_n4",
+          "mode": "fixed_parallel",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 8,
+          "routing_time_ms": 0.2066,
+          "rotation_count": 4,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 0,
+          "squared_idle_penalty": 0
+        },
+        "pure_2step": {
+          "circuit_name": "hs4_n4",
+          "mode": "pure_2step",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 8,
+          "routing_time_ms": 0.3649,
+          "rotation_count": 4,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 2,
+          "total_turns": 0,
+          "squared_idle_penalty": 0
+        },
+        "2step_plus_freemove": {
+          "circuit_name": "hs4_n4",
+          "mode": "2step_plus_freemove",
+          "width": 6,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "total_ticks": 8,
+          "routing_time_ms": 1.4218,
+          "rotation_count": 3,
+          "free_move_count": 2,
+          "pure_move_count": 0,
+          "lookahead_triggers": 3,
+          "total_turns": 0,
+          "squared_idle_penalty": 3
+        }
+      }
+    },
+    {
+      "tier": "B",
+      "name": "qec_en_n5",
+      "num_qubits": 5,
+      "cx_ratio": 0.909,
+      "summary": {
+        "total_gates": 25,
+        "zero_tick_gates": 14,
+        "routable_gates": 11,
+        "cx_gates": 10,
+        "t_gates": 1,
+        "h_gates": 14,
+        "pauli_gates": 0
+      },
+      "modes": {
+        "sequential": {
+          "circuit_name": "qec_en_n5",
+          "mode": "sequential",
+          "width": 7,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "total_ticks": 38,
+          "routing_time_ms": 1.2817,
+          "rotation_count": 9,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 9,
+          "squared_idle_penalty": 290
+        },
+        "fixed_parallel": {
+          "circuit_name": "qec_en_n5",
+          "mode": "fixed_parallel",
+          "width": 7,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "total_ticks": 32,
+          "routing_time_ms": 1.109,
+          "rotation_count": 9,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 9,
+          "squared_idle_penalty": 290
+        },
+        "pure_2step": {
+          "circuit_name": "qec_en_n5",
+          "mode": "pure_2step",
+          "width": 7,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "total_ticks": 32,
+          "routing_time_ms": 1.6127,
+          "rotation_count": 9,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 11,
+          "total_turns": 9,
+          "squared_idle_penalty": 290
+        },
+        "2step_plus_freemove": {
+          "circuit_name": "qec_en_n5",
+          "mode": "2step_plus_freemove",
+          "width": 7,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "total_ticks": 23,
+          "routing_time_ms": 5.9205,
+          "rotation_count": 6,
+          "free_move_count": 3,
+          "pure_move_count": 0,
+          "lookahead_triggers": 11,
+          "total_turns": 9,
+          "squared_idle_penalty": 290
+        }
+      }
+    },
+    {
+      "tier": "C",
+      "name": "parallel_t_n8",
+      "num_qubits": 8,
+      "cx_ratio": 0.5,
+      "summary": {
+        "total_gates": 75,
+        "zero_tick_gates": 11,
+        "routable_gates": 64,
+        "cx_gates": 32,
+        "t_gates": 32,
+        "h_gates": 11,
+        "pauli_gates": 0
+      },
+      "modes": {
+        "sequential": {
+          "circuit_name": "parallel_t_n8",
+          "mode": "sequential",
+          "width": 10,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "total_ticks": 181,
+          "routing_time_ms": 12.5993,
+          "rotation_count": 39,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 96,
+          "squared_idle_penalty": 21632
+        },
+        "fixed_parallel": {
+          "circuit_name": "parallel_t_n8",
+          "mode": "fixed_parallel",
+          "width": 10,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "total_ticks": 47,
+          "routing_time_ms": 6.1301,
+          "rotation_count": 39,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 97,
+          "squared_idle_penalty": 1499
+        },
+        "pure_2step": {
+          "circuit_name": "parallel_t_n8",
+          "mode": "pure_2step",
+          "width": 10,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "total_ticks": 47,
+          "routing_time_ms": 16.5263,
+          "rotation_count": 39,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 31,
+          "total_turns": 96,
+          "squared_idle_penalty": 1367
+        },
+        "2step_plus_freemove": {
+          "circuit_name": "parallel_t_n8",
+          "mode": "2step_plus_freemove",
+          "width": 10,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "total_ticks": 23,
+          "routing_time_ms": 64.721,
+          "rotation_count": 8,
+          "free_move_count": 12,
+          "pure_move_count": 0,
+          "lookahead_triggers": 21,
+          "total_turns": 75,
+          "squared_idle_penalty": 415
+        }
+      }
+    },
+    {
+      "tier": "C",
+      "name": "t_factory_bottleneck_n8",
+      "num_qubits": 8,
+      "cx_ratio": 0.5,
+      "summary": {
+        "total_gates": 90,
+        "zero_tick_gates": 10,
+        "routable_gates": 80,
+        "cx_gates": 40,
+        "t_gates": 40,
+        "h_gates": 10,
+        "pauli_gates": 0
+      },
+      "modes": {
+        "sequential": {
+          "circuit_name": "t_factory_bottleneck_n8",
+          "mode": "sequential",
+          "width": 10,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "total_ticks": 191,
+          "routing_time_ms": 14.758,
+          "rotation_count": 37,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 110,
+          "squared_idle_penalty": 33800
+        },
+        "fixed_parallel": {
+          "circuit_name": "t_factory_bottleneck_n8",
+          "mode": "fixed_parallel",
+          "width": 10,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "total_ticks": 54,
+          "routing_time_ms": 8.2658,
+          "rotation_count": 37,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 110,
+          "squared_idle_penalty": 3555
+        },
+        "pure_2step": {
+          "circuit_name": "t_factory_bottleneck_n8",
+          "mode": "pure_2step",
+          "width": 10,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "total_ticks": 53,
+          "routing_time_ms": 22.2457,
+          "rotation_count": 37,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 38,
+          "total_turns": 111,
+          "squared_idle_penalty": 2167
+        },
+        "2step_plus_freemove": {
+          "circuit_name": "t_factory_bottleneck_n8",
+          "mode": "2step_plus_freemove",
+          "width": 10,
+          "height": 4,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "total_ticks": 23,
+          "routing_time_ms": 92.5085,
+          "rotation_count": 4,
+          "free_move_count": 12,
+          "pure_move_count": 0,
+          "lookahead_triggers": 21,
+          "total_turns": 81,
+          "squared_idle_penalty": 234
+        }
+      }
+    },
+    {
+      "tier": "C",
+      "name": "dense_cx_n12",
+      "num_qubits": 12,
+      "cx_ratio": 0.6,
+      "summary": {
+        "total_gates": 84,
+        "zero_tick_gates": 24,
+        "routable_gates": 60,
+        "cx_gates": 36,
+        "t_gates": 24,
+        "h_gates": 24,
+        "pauli_gates": 0
+      },
+      "modes": {
+        "sequential": {
+          "circuit_name": "dense_cx_n12",
+          "mode": "sequential",
+          "width": 8,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "total_ticks": 147,
+          "routing_time_ms": 12.9525,
+          "rotation_count": 29,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 80,
+          "squared_idle_penalty": 32448
+        },
+        "fixed_parallel": {
+          "circuit_name": "dense_cx_n12",
+          "mode": "fixed_parallel",
+          "width": 8,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "total_ticks": 36,
+          "routing_time_ms": 6.7924,
+          "rotation_count": 29,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 82,
+          "squared_idle_penalty": 4272
+        },
+        "pure_2step": {
+          "circuit_name": "dense_cx_n12",
+          "mode": "pure_2step",
+          "width": 8,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "total_ticks": 38,
+          "routing_time_ms": 20.7315,
+          "rotation_count": 29,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 33,
+          "total_turns": 80,
+          "squared_idle_penalty": 4516
+        },
+        "2step_plus_freemove": {
+          "circuit_name": "dense_cx_n12",
+          "mode": "2step_plus_freemove",
+          "width": 8,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "total_ticks": 19,
+          "routing_time_ms": 89.7763,
+          "rotation_count": 4,
+          "free_move_count": 12,
+          "pure_move_count": 0,
+          "lookahead_triggers": 19,
+          "total_turns": 73,
+          "squared_idle_penalty": 1224
+        }
+      }
+    },
+    {
+      "tier": "C",
+      "name": "mixed_dense_n16",
+      "num_qubits": 16,
+      "cx_ratio": 0.5,
+      "summary": {
+        "total_gates": 100,
+        "zero_tick_gates": 20,
+        "routable_gates": 80,
+        "cx_gates": 40,
+        "t_gates": 40,
+        "h_gates": 20,
+        "pauli_gates": 0
+      },
+      "modes": {
+        "sequential": {
+          "circuit_name": "mixed_dense_n16",
+          "mode": "sequential",
+          "width": 10,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "total_ticks": 221,
+          "routing_time_ms": 43.4466,
+          "rotation_count": 47,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 108,
+          "squared_idle_penalty": 84104
+        },
+        "fixed_parallel": {
+          "circuit_name": "mixed_dense_n16",
+          "mode": "fixed_parallel",
+          "width": 10,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "total_ticks": 34,
+          "routing_time_ms": 15.0674,
+          "rotation_count": 47,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 108,
+          "squared_idle_penalty": 5079
+        },
+        "pure_2step": {
+          "circuit_name": "mixed_dense_n16",
+          "mode": "pure_2step",
+          "width": 10,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "total_ticks": 38,
+          "routing_time_ms": 53.973,
+          "rotation_count": 47,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 33,
+          "total_turns": 108,
+          "squared_idle_penalty": 5670
+        },
+        "2step_plus_freemove": {
+          "circuit_name": "mixed_dense_n16",
+          "mode": "2step_plus_freemove",
+          "width": 10,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "total_ticks": 25,
+          "routing_time_ms": 233.4366,
+          "rotation_count": 13,
+          "free_move_count": 15,
+          "pure_move_count": 0,
+          "lookahead_triggers": 23,
+          "total_turns": 106,
+          "squared_idle_penalty": 3189
+        }
+      }
+    },
+    {
+      "tier": "C",
+      "name": "dense_cx_n24",
+      "num_qubits": 24,
+      "cx_ratio": 0.375,
+      "summary": {
+        "total_gates": 84,
+        "zero_tick_gates": 4,
+        "routable_gates": 80,
+        "cx_gates": 30,
+        "t_gates": 50,
+        "h_gates": 4,
+        "pauli_gates": 0
+      },
+      "modes": {
+        "sequential": {
+          "circuit_name": "dense_cx_n24",
+          "mode": "sequential",
+          "width": 14,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "total_ticks": 197,
+          "routing_time_ms": 53.8242,
+          "rotation_count": 39,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 90,
+          "squared_idle_penalty": 136510
+        },
+        "fixed_parallel": {
+          "circuit_name": "dense_cx_n24",
+          "mode": "fixed_parallel",
+          "width": 14,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "total_ticks": 21,
+          "routing_time_ms": 16.1383,
+          "rotation_count": 39,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 0,
+          "total_turns": 96,
+          "squared_idle_penalty": 3663
+        },
+        "pure_2step": {
+          "circuit_name": "dense_cx_n24",
+          "mode": "pure_2step",
+          "width": 14,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "total_ticks": 21,
+          "routing_time_ms": 57.2451,
+          "rotation_count": 39,
+          "free_move_count": 0,
+          "pure_move_count": 0,
+          "lookahead_triggers": 21,
+          "total_turns": 92,
+          "squared_idle_penalty": 3663
+        },
+        "2step_plus_freemove": {
+          "circuit_name": "dense_cx_n24",
+          "mode": "2step_plus_freemove",
+          "width": 14,
+          "height": 6,
+          "magic_factories": [
+            [
+              0,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "total_ticks": 19,
+          "routing_time_ms": 190.0859,
+          "rotation_count": 22,
+          "free_move_count": 13,
+          "pure_move_count": 0,
+          "lookahead_triggers": 19,
+          "total_turns": 107,
+          "squared_idle_penalty": 3512
+        }
+      }
+    }
+  ],
+  "witness_snapshots": [
+    {
+      "circuit": "spec_36gates_q3",
+      "tick": 0,
+      "positions_before": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ]
+      },
+      "positions_after": {
+        "0": [
+          0,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ]
+      },
+      "free_moves": [
+        [
+          0,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "events": [
+        {
+          "note": "CX g1 (2 turns) + FreeMove q0->(0, 1)",
+          "path": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "next_tick_events": [
+        {
+          "note": "CX g2 (0 turns) + FreeMove q2->(3, 2)",
+          "path": [
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "T g6 (0 turns)",
+          "path": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "circuit": "bell_n4",
+      "tick": 3,
+      "positions_before": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ]
+      },
+      "positions_after": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          4,
+          0
+        ],
+        "3": [
+          4,
+          1
+        ]
+      },
+      "free_moves": [
+        [
+          2,
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      ],
+      "events": [
+        {
+          "note": "CX g3 (2 turns) + FreeMove q2->(4, 0)",
+          "path": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "next_tick_events": [
+        {
+          "note": "CX g4 (0 turns) + FreeMove q3->(4, 2)",
+          "path": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ]
+        },
+        {
+          "note": "CX g7 (0 turns)",
+          "path": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "circuit": "cat_state_n4",
+      "tick": 3,
+      "positions_before": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ]
+      },
+      "positions_after": {
+        "0": [
+          0,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ]
+      },
+      "free_moves": [
+        [
+          0,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "events": [
+        {
+          "note": "CX g1 (0 turns) + FreeMove q0->(0, 1)",
+          "path": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ],
+      "next_tick_events": [
+        {
+          "note": "3-tick Patch Rotation q2: Z->X for g2",
+          "path": [
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "circuit": "hs4_n4",
+      "tick": 3,
+      "positions_before": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ]
+      },
+      "positions_after": {
+        "0": [
+          0,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ]
+      },
+      "free_moves": [
+        [
+          0,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "events": [
+        {
+          "note": "CX g8 (0 turns) + FreeMove q0->(0, 1)",
+          "path": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "CX g9 (0 turns)",
+          "path": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        }
+      ],
+      "next_tick_events": [
+        {
+          "note": "3-tick Patch Rotation q2: X->Z for g21",
+          "path": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "CX g20 (0 turns) + FreeMove q1->(1, 0)",
+          "path": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "circuit": "qec_en_n5",
+      "tick": 17,
+      "positions_before": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ]
+      },
+      "positions_after": {
+        "0": [
+          0,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ]
+      },
+      "free_moves": [
+        [
+          0,
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "events": [
+        {
+          "note": "CX g15 (2 turns) + FreeMove q0->(0, 1)",
+          "path": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ],
+      "next_tick_events": [
+        {
+          "note": "CX g16 (0 turns) + FreeMove q1->(1, 1)",
+          "path": [
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "circuit": "parallel_t_n8",
+      "tick": 4,
+      "positions_before": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ],
+        "5": [
+          6,
+          1
+        ],
+        "6": [
+          7,
+          1
+        ],
+        "7": [
+          8,
+          1
+        ]
+      },
+      "positions_after": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ],
+        "5": [
+          6,
+          1
+        ],
+        "6": [
+          7,
+          1
+        ],
+        "7": [
+          9,
+          1
+        ]
+      },
+      "free_moves": [
+        [
+          7,
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      ],
+      "events": [
+        {
+          "note": "3-tick Patch Rotation q6: X->Z for g13",
+          "path": [
+            [
+              7,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "CX g14 (2 turns) + FreeMove q7->(9, 1)",
+          "path": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "CX g11 (2 turns)",
+          "path": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              1
+            ]
+          ]
+        }
+      ],
+      "next_tick_events": [
+        {
+          "note": "CX g12 (2 turns) + FreeMove q1->(2, 2)",
+          "path": [
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "circuit": "t_factory_bottleneck_n8",
+      "tick": 2,
+      "positions_before": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ],
+        "5": [
+          6,
+          1
+        ],
+        "6": [
+          7,
+          1
+        ],
+        "7": [
+          8,
+          1
+        ]
+      },
+      "positions_after": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ],
+        "5": [
+          6,
+          1
+        ],
+        "6": [
+          7,
+          1
+        ],
+        "7": [
+          9,
+          1
+        ]
+      },
+      "free_moves": [
+        [
+          7,
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      ],
+      "events": [
+        {
+          "note": "3-tick Patch Rotation q6: Z->X for g9",
+          "path": [
+            [
+              7,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q5: Z->X for g10",
+          "path": [
+            [
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q4: Z->X for g11",
+          "path": [
+            [
+              5,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "CX g8 (2 turns) + FreeMove q7->(9, 1)",
+          "path": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        }
+      ],
+      "next_tick_events": []
+    },
+    {
+      "circuit": "dense_cx_n12",
+      "tick": 0,
+      "positions_before": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ],
+        "5": [
+          6,
+          1
+        ],
+        "6": [
+          1,
+          4
+        ],
+        "7": [
+          2,
+          4
+        ],
+        "8": [
+          3,
+          4
+        ],
+        "9": [
+          4,
+          4
+        ],
+        "10": [
+          5,
+          4
+        ],
+        "11": [
+          6,
+          4
+        ]
+      },
+      "positions_after": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          3,
+          2
+        ],
+        "4": [
+          5,
+          1
+        ],
+        "5": [
+          6,
+          1
+        ],
+        "6": [
+          1,
+          4
+        ],
+        "7": [
+          2,
+          4
+        ],
+        "8": [
+          3,
+          4
+        ],
+        "9": [
+          4,
+          4
+        ],
+        "10": [
+          5,
+          4
+        ],
+        "11": [
+          6,
+          4
+        ]
+      },
+      "free_moves": [
+        [
+          3,
+          [
+            4,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      ],
+      "events": [
+        {
+          "note": "3-tick Patch Rotation q9: Z->X for g0",
+          "path": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q2: Z->X for g2",
+          "path": [
+            [
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q4: Z->X for g5",
+          "path": [
+            [
+              5,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "CX g4 (2 turns) + FreeMove q3->(3, 2)",
+          "path": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "note": "CX g1 (0 turns)",
+          "path": [
+            [
+              5,
+              4
+            ],
+            [
+              6,
+              4
+            ]
+          ]
+        }
+      ],
+      "next_tick_events": [
+        {
+          "note": "CX g3 (2 turns) + FreeMove q8->(3, 5)",
+          "path": [
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "T g13 (1 turns)",
+          "path": [
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "circuit": "mixed_dense_n16",
+      "tick": 0,
+      "positions_before": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ],
+        "5": [
+          6,
+          1
+        ],
+        "6": [
+          7,
+          1
+        ],
+        "7": [
+          8,
+          1
+        ],
+        "8": [
+          1,
+          4
+        ],
+        "9": [
+          2,
+          4
+        ],
+        "10": [
+          3,
+          4
+        ],
+        "11": [
+          4,
+          4
+        ],
+        "12": [
+          5,
+          4
+        ],
+        "13": [
+          6,
+          4
+        ],
+        "14": [
+          7,
+          4
+        ],
+        "15": [
+          8,
+          4
+        ]
+      },
+      "positions_after": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ],
+        "5": [
+          6,
+          1
+        ],
+        "6": [
+          7,
+          1
+        ],
+        "7": [
+          8,
+          1
+        ],
+        "8": [
+          1,
+          4
+        ],
+        "9": [
+          2,
+          4
+        ],
+        "10": [
+          3,
+          4
+        ],
+        "11": [
+          4,
+          4
+        ],
+        "12": [
+          5,
+          4
+        ],
+        "13": [
+          6,
+          4
+        ],
+        "14": [
+          7,
+          4
+        ],
+        "15": [
+          7,
+          3
+        ]
+      },
+      "free_moves": [
+        [
+          15,
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      ],
+      "events": [
+        {
+          "note": "3-tick Patch Rotation q9: Z->X for g0",
+          "path": [
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q3: Z->X for g1",
+          "path": [
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q11: Z->X for g2",
+          "path": [
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q5: Z->X for g3",
+          "path": [
+            [
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q1: Z->X for g4",
+          "path": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q10: Z->X for g5",
+          "path": [
+            [
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q4: Z->X for g7",
+          "path": [
+            [
+              5,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "CX g6 (2 turns) + FreeMove q15->(7, 3)",
+          "path": [
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "next_tick_events": []
+    },
+    {
+      "circuit": "dense_cx_n24",
+      "tick": 3,
+      "positions_before": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ],
+        "5": [
+          6,
+          1
+        ],
+        "6": [
+          7,
+          1
+        ],
+        "7": [
+          8,
+          1
+        ],
+        "8": [
+          9,
+          1
+        ],
+        "9": [
+          10,
+          1
+        ],
+        "10": [
+          11,
+          1
+        ],
+        "11": [
+          12,
+          1
+        ],
+        "12": [
+          1,
+          4
+        ],
+        "13": [
+          2,
+          4
+        ],
+        "14": [
+          3,
+          4
+        ],
+        "15": [
+          4,
+          4
+        ],
+        "16": [
+          5,
+          4
+        ],
+        "17": [
+          6,
+          4
+        ],
+        "18": [
+          7,
+          4
+        ],
+        "19": [
+          8,
+          4
+        ],
+        "20": [
+          9,
+          4
+        ],
+        "21": [
+          10,
+          4
+        ],
+        "22": [
+          11,
+          4
+        ],
+        "23": [
+          12,
+          4
+        ]
+      },
+      "positions_after": {
+        "0": [
+          1,
+          1
+        ],
+        "1": [
+          2,
+          1
+        ],
+        "2": [
+          3,
+          1
+        ],
+        "3": [
+          4,
+          1
+        ],
+        "4": [
+          5,
+          1
+        ],
+        "5": [
+          6,
+          1
+        ],
+        "6": [
+          7,
+          1
+        ],
+        "7": [
+          8,
+          1
+        ],
+        "8": [
+          9,
+          1
+        ],
+        "9": [
+          10,
+          1
+        ],
+        "10": [
+          11,
+          1
+        ],
+        "11": [
+          12,
+          1
+        ],
+        "12": [
+          1,
+          4
+        ],
+        "13": [
+          2,
+          4
+        ],
+        "14": [
+          3,
+          4
+        ],
+        "15": [
+          4,
+          4
+        ],
+        "16": [
+          5,
+          4
+        ],
+        "17": [
+          6,
+          4
+        ],
+        "18": [
+          7,
+          4
+        ],
+        "19": [
+          7,
+          3
+        ],
+        "20": [
+          9,
+          4
+        ],
+        "21": [
+          10,
+          4
+        ],
+        "22": [
+          11,
+          4
+        ],
+        "23": [
+          12,
+          4
+        ]
+      },
+      "free_moves": [
+        [
+          19,
+          [
+            8,
+            4
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      ],
+      "events": [
+        {
+          "note": "3-tick Patch Rotation q9: Z->X for g24",
+          "path": [
+            [
+              10,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "CX g0 (2 turns) + FreeMove q19->(7, 3)",
+          "path": [
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              11,
+              4
+            ]
+          ]
+        },
+        {
+          "note": "CX g2 (0 turns)",
+          "path": [
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "CX g3 (2 turns)",
+          "path": [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "T g44 (1 turns)",
+          "path": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ]
+        },
+        {
+          "note": "T g63 (1 turns)",
+          "path": [
+            [
+              10,
+              4
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              7,
+              5
+            ]
+          ]
+        }
+      ],
+      "next_tick_events": [
+        {
+          "note": "3-tick Patch Rotation q13: Z->X for g22",
+          "path": [
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q1: X->Z for g26",
+          "path": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q10: X->Z for g31",
+          "path": [
+            [
+              11,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "3-tick Patch Rotation q22: X->Z for g32",
+          "path": [
+            [
+              11,
+              4
+            ]
+          ]
+        },
+        {
+          "note": "CX g4 (1 turns) + FreeMove q7->(8, 0)",
+          "path": [
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        },
+        {
+          "note": "CX g19 (2 turns)",
+          "path": [
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "CX g20 (0 turns)",
+          "path": [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "note": "TDG g29 (1 turns)",
+          "path": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "note": "TDG g70 (1 turns)",
+          "path": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
