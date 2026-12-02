@@ -4,6 +4,8 @@
 
 初訂：2026-11-16；最近方向修訂：2026-11-30，Asia/Taipei。正式報告已完成；本計畫是後續研究，不修改已交付簡報。11/5、11/9 是歷史時程，不能當作下一輪截止日。使用者要求「天數壓縮，內容不壓縮」的完整性要求持續有效。
 
+12/02後續完成[原生方向／實際XY增量](updates/2026-12-02-native-port-state.md)：原生小patch接完整source state到端點選擇，2default records對上paths／counters／RNG；完整hs4所有實際native XY原樣進backend，5ideal／相位／probe檢查通過。提交前中斷的117runtime／167raw／ZIP已原hash恢復，無新研究route／compile；環境及tests／replay另恢復。原3routes／5ideal physical compiles、0newshots、μ=0。Main仍636TICK；nominald3不冒充已量測fault distance。原canonical候選、無cap／更好並行候選、含T／feedback完整physical支援分母及原方法／held-out保留。下一步補protocol／distance資格與可支持操作時間，再做真正競爭來源及公平time-aware政策；不以持平結果調權重，不續開secondary DEM／noisy線。
+
 12/02完成[完整來源FT時間軸增量](updates/2026-12-02-native-ft-timeline.md)：重新建立Python3.12.14／固定依賴，1新原生route／1ideal physical compile，完整32操作與4輸出保留；原生2群組對應7H layers／27block-z／636TICK，實際20logical-H牆型交換及全存活／中間footprint可追溯。282舊回歸＋10本輪測試及獨立raw replay通過。前次失聯2routes／2compiles只保留為歷史觀察，未恢復或重造其raw。這是native-group與受限canonical backend path銜接，未完成generic native orientation/path整合、identity rotation／movement、同CPU/time-aware收益或含T完整backend。下一步依11/30主線推進這些門檻；0newshots、μ=0，歷史secondary calibration／held-out／any-error要求保留、不自動開DEM實驗。
 
 11/30後續完成[原生observer實作](updates/2026-11-30-native-trace.md)：隔離的固定wisq原碼只加15行，三模式各84/84重現舊Author完整排程／搜尋counts／最終RNG，共252研究routing executions；2724觀測slots與7372source操作對應封存。這通過原碼trace等價門檻，不是FT時間或新scheduler收益。下一步接同一完整公開來源的FT方向／中間footprint／事件時間模型，未驗證轉換維持null；0 new shots、0研究physical compilations、μ=0。原讀出／DEM線維持次要封存，不重複這批等價性盤點。

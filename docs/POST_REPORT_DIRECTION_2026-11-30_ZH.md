@@ -4,6 +4,8 @@
 
 ## 新的主問題
 
+**12/02後續增量：**[原生方向state與實際XY接線](NATIVE_PORT_STATE_2026-12-02_ZH.md)以15additions／2deletions的小patch接入原driver端點選擇，保留搜尋／criticality／Dijkstra；2個default完整records對上舊paths／counters／RNG。完整hs4原生XY不再換canonical，5份ideal／相位／probe驗證通過，main仍636TICK，沒有makespan改善訊號；nominald3、未量測fault distance及未支持identity rotation／movement明列。提交前中斷後已找回相同117runtime／167raw／ZIP，無新route／compile，恢復軟體驗證另列。下一步補protocol／distance資格與可支持操作時間，再進競爭公開來源與公平time-aware比較，不加任意turn權重或新DEM成本。0newshots、μ=0。
+
 **12/02增量：**[完整公開hs4的原生群組／FT時間軸](NATIVE_FT_TIMELINE_2026-12-02_ZH.md)已重新實作、執行並保存完整raw：32操作／4輸出、2原生slots、7H layers、27block-z、636TICK；20logical-H牆型交換、完整data lifetime及實際中間graph／slice可重播。1新route／1physical compile，282既有回歸＋10新測試通過，0newshots。12/01未提交raw已因環境清理遺失，其2route／2compile歷史帳保留，不冒充本輪原始資料。這輪保留native群組但分開記錄canonical backend path，下一門檻是原生orientation／position state與實際path綁定；identity patch rotation／movement、τ／QEC換算與time-aware收益仍待驗證。μ=0，secondary DEM／讀出線不續開。
 
 **以原生DASCOT為基底，在固定layout／可用資源與編譯預算下，納入有實作依據的X／Z邊界狀態及patch操作時間，能否降低完整電路的容錯執行makespan？**

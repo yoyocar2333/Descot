@@ -1,0 +1,70 @@
+{
+  "schema": "native-port-publication-v1",
+  "source_raw_commit": "1e60df8b42f7e73a434135a3ed603e10a267bd3f",
+  "scope": "Original frozen research source/raw recovered unchanged. Final publication/logs below; self SHA supplied by containing Git tree.",
+  "research_protocol_sha256": "c1c880cf6d56ad8fd4cfb9b644f2638e80aa8bfaa44cb2e68aef99a08f18dc15",
+  "freeze_sha256": "cbb897367a17906a0a69adf9997fb876d6b9a79ff8a856ff8a8ff103caf5b0ec",
+  "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+  "plan_sha256": "4f05002ac2b7c01cd4dae99b5702c3581ec88db123a72cdf46f0b0347dfd314b",
+  "time_profile_sha256": "7fe4aa8199ce34caf9f0c8cfbf024592e183631c40235c6dc2a24e2d4f2c6701",
+  "raw_archive_sha256": "79b9e81be8193b9afdf5808f51ec1c037f95d833742d0a26b89fb6a04227c826",
+  "frozen_runtime_files": 117,
+  "raw_files": 167,
+  "all_frozen_files_match": true,
+  "original_research": {
+    "native_routes": 3,
+    "ideal_compilations": 5,
+    "new_shots": 0,
+    "mu": 0
+  },
+  "recovery_research": {
+    "native_routes": 0,
+    "ideal_compilations": 0,
+    "new_shots": 0
+  },
+  "recovery_software_tests": {
+    "passed": 298,
+    "seconds": 265.55,
+    "compile_free_replay_cases": 5
+  },
+  "source_raw_commit_files": {
+    ".gitattributes": "193648353c3b94c611a8cde85da820ba9ec1941c6bff4b243dc28aaa25847e07",
+    ".gitignore": "c9ebfcf461c89b8e8e728a5e61e27598a83f6a41cf46b405f84745f224130763",
+    "archives/manifest.json": "5489884d43133e7ba851b1aef1b22afb332dcc9f6f984558f31804ae09167be4",
+    "archives/native_port_state_2026-12-02.zip": "79b9e81be8193b9afdf5808f51ec1c037f95d833742d0a26b89fb6a04227c826",
+    "docs/figures/native_port_state_2026-12-02.png": "1833431d3c51fc29bb0746382917434b6f2e32198940e43ad7158cd0b890d836",
+    "native_port_state.py": "961e4d13515074c9057f6294241d0b61aee8e7b6de8977cb9f88fa31f391a6cb",
+    "native_port_validation.py": "68f0dccad8c82bae5ae049754ddf7688b36fa1b73aba4a7a6ee2ddab411a53d4",
+    "patches/wisq-native-port-state-v1.patch": "e2bff2f4aa1ba78a74c17523b193523aceec5476fdd890e661d69d7c33585292",
+    "plot_native_port_state.py": "e98cc61b07736e6759b97149ea11d3d56b114c23a5d6995cb054102fabcefe8a",
+    "results/native_port_state_2026-12-02/artifact_hashes.json": "078af1e72c57a82e74fb202721932c780f3ad78e722c2b8a57e7e8f495453b6f",
+    "results/native_port_state_2026-12-02/default_reference_checks.json": "7ca6112143c4fcb2efd35cf49a621284eec019c092bbb1e6ca2806f642f7a4bd",
+    "results/native_port_state_2026-12-02/freeze.json": "cbb897367a17906a0a69adf9997fb876d6b9a79ff8a856ff8a8ff103caf5b0ec",
+    "results/native_port_state_2026-12-02/journal.jsonl": "2b00ce3900f468a61517048a7854f067efda52409f12f49ecc0d26c59d5b4961",
+    "results/native_port_state_2026-12-02/pretest_log.txt": "0aba8185a4864a16e3ac6dc2fdea2538d0686afbf612d695f2b49bc86cf72fa2",
+    "results/native_port_state_2026-12-02/protocol.json": "c1c880cf6d56ad8fd4cfb9b644f2638e80aa8bfaa44cb2e68aef99a08f18dc15",
+    "results/native_port_state_2026-12-02/run_log.txt": "490c65ebd10b07742d454fbc4a68ed0e09e6926fc8243f4753a2611cb161aae1",
+    "results/native_port_state_2026-12-02/summary.json": "8245d93ba45d5a49f7c9101ab379d16314b58ad0d47d7ad0bf8cf4f620bb04f7",
+    "results/native_port_state_2026-12-02/timing.json": "bf97034ffad9f673a113632d9521e506764b0fa22f768841962def167f30ed5e",
+    "run_native_port_state.py": "cc70b739687de500099e64ed56356b0175f11e4c97b21408ec8ae3bf9e184005",
+    "tests/test_native_port_artifacts.py": "89cbbb9f22f49f4f851272758c64eebf2ed4ed3941638dcf7ccbf9ca69419eef",
+    "tests/test_native_port_state.py": "0e09bf6c407774dad4fd7a4acccf53ebb84735fe9f4f1f71b659ee699b964d25"
+  },
+  "publication_files": {
+    "AGENTS.md": "75420ef83ccff780fa064f1450b059ddc42fb88ff572695d279d1c85164b6fc2",
+    "README.md": "81644ef28747c2e7802688321b5adb3503209713c3e5bc5527ecaf615bc81e3e",
+    "docs/NATIVE_PORT_STATE_2026-12-02_ZH.md": "e1abac3af6c6752f94a270296a281a1a2bcbf54f15676b168bbf92a9706318ca",
+    "docs/POST_REPORT_DIRECTION_2026-11-30_ZH.md": "10766a931fc05b4a50c5318167cc79fda2717a37a15d061747e62b52e5e6e8bd",
+    "docs/POST_REPORT_RESEARCH_PLAN_2026-11-16_ZH.md": "5edb7a4476be257c426a8315c7481fb72544a99dd1b616d884062422e754adf8",
+    "docs/updates/2026-12-02-native-port-state-checkpoint-blocked.md": "fc3633dba3fb8c1eb74e94e852cf717f73571e2f1ca63d9753d6440d07cf6e25",
+    "docs/updates/2026-12-02-native-port-state.md": "b025f2c511066774e53b393ff83fcb6a65ce14e3ac3eb0afb901c81a31db5be5",
+    "results/native_port_state_2026-12-02/README_ZH.md": "b799f1d205d48a02c6a3156137ec33c10579e7eaae97c26a6b12f58736700b52",
+    "results/native_port_state_2026-12-02/full_test_log.txt": "2f57ae078a6c2426a48727e42d6adbeb62ce47baad62941f71b4d3429f0d8200",
+    "results/native_port_state_2026-12-02/recovery.json": "18e60b15d3c6bac88947b70505fbe07c3e3f93c8d8f0a31bb77a2e3193d32fc7",
+    "results/native_port_state_2026-12-02/recovery_install_log.txt": "d01a8c67efb7af97edb271fcbccbfb17dfcfd057f3b697b35aea623a77ca032d",
+    "results/native_port_state_2026-12-02/recovery_restore_log.txt": "0704abaf693bc8b171ab10202aa9e3d30d921f5bde8ba1af11a6677b9df05e13",
+    "results/native_port_state_2026-12-02/timing_profile.json": "7fe4aa8199ce34caf9f0c8cfbf024592e183631c40235c6dc2a24e2d4f2c6701",
+    "results/native_port_state_2026-12-02/verification.json": "11fab164d2ffca18949f147bbb1452eb66431890c3d99fd9a7b0e637c1c9de64",
+    "results/native_port_state_2026-12-02/verification_log.txt": "cd742475619208963e2d9308aa8d86368696f7cb2f61ccd20a13a5de6ec94515"
+  }
+}

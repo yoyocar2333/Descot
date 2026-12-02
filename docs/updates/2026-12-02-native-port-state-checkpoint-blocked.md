@@ -1,5 +1,7 @@
 # 12/02原生方向／actual-XY增量：驗證完成、提交前環境中斷
 
+> **後續恢復：**環境恢復後，117份runtime、167份raw與原ZIP SHA完整找回，沒有重跑研究route／compile。Python環境與部分暫存logs需重建；恢復後重新驗證並補上完整source／raw／圖／metadata，見[正式結果](../NATIVE_PORT_STATE_2026-12-02_ZH.md)及[重播入口](../../results/native_port_state_2026-12-02/README_ZH.md)。以下保留中斷當時的狀態，不覆蓋歷史觀察。
+
 2026-12-02，Asia/Taipei。此文件是第二個增量的交接紀錄。**原生方向新程式、5份新ideal電路、167份raw、圖與logs已在本輪工作區完成並驗證，但提交前環境再次斷線；它們尚未上傳。本文不是該增量已完成的可重現快照。**
 
 本文件新增前再次讀取遠端，研究分支HEAD仍為`e2fb772583276e7257d4127c7fd35a8c42543d53`。該commit的[canonical銜接／完整時間軸](../NATIVE_FT_TIMELINE_2026-12-02_ZH.md)與40份raw已公開、可重播，維持有效。本文件透過GitHub直接新增，只保存本輪已觀察到的數字、限制及恢復程序；不能把尚未公開的新程式／raw列成已提交成果。
