@@ -1,0 +1,60 @@
+{
+  "passed": 9,
+  "checks": [
+    {
+      "case": "spec_36gates_q3",
+      "result": "retained_all36",
+      "passed": true
+    },
+    {
+      "case": "bell_n4",
+      "result": "rejected_without_dropping",
+      "detail": "Unsupported source gate retained: rx(pi*-0.25) q[0]",
+      "passed": true
+    },
+    {
+      "case": "cat_state_n4",
+      "result": "rejected_without_dropping",
+      "detail": "Unsupported complete-source instruction retained: measure bits[0] -> c[0]",
+      "passed": true
+    },
+    {
+      "case": "hs4_n4",
+      "result": "rejected_without_dropping",
+      "detail": "Unsupported complete-source instruction retained: measure q[0] -> c[0]",
+      "passed": true
+    },
+    {
+      "case": "qec_en_n5",
+      "result": "rejected_without_dropping",
+      "detail": "Unsupported complete-source instruction retained: measure q[2] -> c[2]",
+      "passed": true
+    },
+    {
+      "case": "s q[0];",
+      "result": "rejected",
+      "detail": "S/Sdg require an implemented Clifford-frame contract",
+      "passed": true
+    },
+    {
+      "case": "if(c==1) x q[0];",
+      "result": "rejected",
+      "detail": "Unsupported source gate retained: if(c==1) x q[0]",
+      "passed": true
+    },
+    {
+      "case": "cx q[0];",
+      "result": "rejected",
+      "detail": "Wrong source gate arity: cx q[0]",
+      "passed": true
+    },
+    {
+      "case": "cx q[0],q[0];",
+      "result": "rejected",
+      "detail": "Repeated source qubit: cx q[0],q[0]",
+      "passed": true
+    }
+  ],
+  "patch_sha256": "154730387a3cd3479d1ebd7532cbba6e9d99c6d8efefb85cc32f32372ecaaf02",
+  "scope": "Input refusal guard only; no new FT support or performance claim."
+}

@@ -1,5 +1,7 @@
 # Improving DASCOT Routing
 
+**2026-12-02同學plan1202審查：** [採納建議、原碼問題與文獻核對](docs/PEER_PLAN1202_REVIEW_2026-12-02_ZH.md) · [200次模型重播／raw／9項input guard驗證](results/plan1202_peer_review_2026-12-02/README_ZH.md)。固定peer6e311db，全部表列ticks重現；322→177屬其抽象模型。保留動態移動原型與可視化，先修完整來源、surface-code協議及真實gating，再評估正式整合；不覆蓋現有原生DASCOT主線。0 new shots。
+
 **2026-12-02原生方向與實際路徑：** [原碼diff、結果與圖](docs/NATIVE_PORT_STATE_2026-12-02_ZH.md) · [raw／重播入口](results/native_port_state_2026-12-02/README_ZH.md)。原生front讀取完整來源H方向，全部選中XY頂點原樣進backend；2份default records對上既有paths／counters／RNG。5份完整ideal／相位／probe驗證通過；中斷後原117runtime／167raw／ZIP hashes完整找回，不重跑研究批次，恢復環境後的tests另存log。原3routes／5ideal compiles、0 new shots；main仍636TICK，未宣稱排程收益，nominald3與未量測fault distance分開。
 
 **2026-12-02完整來源FT時間軸：** [實作、實測與原碼界線](docs/NATIVE_FT_TIMELINE_2026-12-02_ZH.md) · [結果／raw／重播入口](results/native_ft_timeline_2026-12-02/README_ZH.md)。重建前次失聯的未提交增量，新run完整保留hs4的32操作與4輸出；原生2群組接到7H layers／27block-z／636TICK，20個logical-H牆型交換及完整存活／中間footprint可追溯。282項既有回歸＋10項本輪測試通過，獨立raw replay通過。1新route／1physical compile、0 new shots、μ=0。這是受限canonical-path銜接，下一步接原生方向state／path，不宣稱新scheduler收益。
