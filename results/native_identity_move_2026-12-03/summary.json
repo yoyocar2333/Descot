@@ -1,0 +1,653 @@
+{
+  "cases": [
+    {
+      "basis": "original_z",
+      "detectors": 3960,
+      "fault_channels": 1501870,
+      "id": "hold_original_z",
+      "ideal_sha256": "b249f43254a1d8d42a6a1eebde26061eb153b3a924b2fa7856893b25774fda5c",
+      "input_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "metrics": {
+        "data_patch_moments": 2800,
+        "emitted_moments": 700,
+        "h_layers": 7,
+        "identity_rotations": null,
+        "identity_transfers": 0,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": 618,
+        "protected_idle_patch_moments": 812,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "stim_ticks": 699,
+        "template_blocks_z": 30
+      },
+      "mode": "hold",
+      "observables": 4,
+      "original_outputs": 4,
+      "output_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "scoped_fault_distance": 3,
+      "source_operations": 32
+    },
+    {
+      "basis": "original_z",
+      "detectors": 3992,
+      "fault_channels": 1503862,
+      "id": "move_original_z",
+      "ideal_sha256": "86888e073117c9fbba0d30ba610bb50eeb91cabddf7830251d4a10fb6b73ae39",
+      "input_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "metrics": {
+        "data_patch_moments": 2800,
+        "emitted_moments": 700,
+        "h_layers": 7,
+        "identity_rotations": null,
+        "identity_transfers": 1,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": 618,
+        "protected_idle_patch_moments": 749,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "stim_ticks": 699,
+        "template_blocks_z": 30
+      },
+      "mode": "move",
+      "observables": 4,
+      "original_outputs": 4,
+      "output_xy": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "scoped_fault_distance": 3,
+      "source_operations": 32
+    },
+    {
+      "basis": "conjugate_x0",
+      "detectors": 3960,
+      "fault_channels": 1501870,
+      "id": "hold_conjugate_x0",
+      "ideal_sha256": "7bb1ecee4d8ff0211ea0f62abe135797336fc4cd705ddd963493cba1a5ab4b6b",
+      "input_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "metrics": {
+        "data_patch_moments": 2800,
+        "emitted_moments": 700,
+        "h_layers": 7,
+        "identity_rotations": null,
+        "identity_transfers": 0,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": 618,
+        "protected_idle_patch_moments": 812,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "stim_ticks": 699,
+        "template_blocks_z": 30
+      },
+      "mode": "hold",
+      "observables": 4,
+      "original_outputs": 4,
+      "output_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "scoped_fault_distance": 3,
+      "source_operations": 32
+    },
+    {
+      "basis": "conjugate_x0",
+      "detectors": 3992,
+      "fault_channels": 1503862,
+      "id": "move_conjugate_x0",
+      "ideal_sha256": "99949ba39543b89f056dffceb9da244aa807e22cc26fd88d998287f42c73933f",
+      "input_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "metrics": {
+        "data_patch_moments": 2800,
+        "emitted_moments": 700,
+        "h_layers": 7,
+        "identity_rotations": null,
+        "identity_transfers": 1,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": 618,
+        "protected_idle_patch_moments": 749,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "stim_ticks": 699,
+        "template_blocks_z": 30
+      },
+      "mode": "move",
+      "observables": 4,
+      "original_outputs": 4,
+      "output_xy": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "scoped_fault_distance": 3,
+      "source_operations": 32
+    },
+    {
+      "basis": "conjugate_x1",
+      "detectors": 3960,
+      "fault_channels": 1501870,
+      "id": "hold_conjugate_x1",
+      "ideal_sha256": "6e6bce3803cdbafb92c62a249cd9ed9b021b9e96befe1f0a5c7f1dbcd59e4833",
+      "input_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "metrics": {
+        "data_patch_moments": 2800,
+        "emitted_moments": 700,
+        "h_layers": 7,
+        "identity_rotations": null,
+        "identity_transfers": 0,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": 618,
+        "protected_idle_patch_moments": 812,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "stim_ticks": 699,
+        "template_blocks_z": 30
+      },
+      "mode": "hold",
+      "observables": 4,
+      "original_outputs": 4,
+      "output_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "scoped_fault_distance": 3,
+      "source_operations": 32
+    },
+    {
+      "basis": "conjugate_x1",
+      "detectors": 3992,
+      "fault_channels": 1503862,
+      "id": "move_conjugate_x1",
+      "ideal_sha256": "f1f865fec795d1429ed7ea6ec5a4ce2fffff09eda607532b4560256e43de0c51",
+      "input_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "metrics": {
+        "data_patch_moments": 2800,
+        "emitted_moments": 700,
+        "h_layers": 7,
+        "identity_rotations": null,
+        "identity_transfers": 1,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": 618,
+        "protected_idle_patch_moments": 749,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "stim_ticks": 699,
+        "template_blocks_z": 30
+      },
+      "mode": "move",
+      "observables": 4,
+      "original_outputs": 4,
+      "output_xy": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "scoped_fault_distance": 3,
+      "source_operations": 32
+    },
+    {
+      "basis": "conjugate_x2",
+      "detectors": 3960,
+      "fault_channels": 1501870,
+      "id": "hold_conjugate_x2",
+      "ideal_sha256": "a038ebacec4bec58d54686c6b49907fbedfacf0b457259060d84f7d1d6fd71b0",
+      "input_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "metrics": {
+        "data_patch_moments": 2800,
+        "emitted_moments": 700,
+        "h_layers": 7,
+        "identity_rotations": null,
+        "identity_transfers": 0,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": 618,
+        "protected_idle_patch_moments": 812,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "stim_ticks": 699,
+        "template_blocks_z": 30
+      },
+      "mode": "hold",
+      "observables": 4,
+      "original_outputs": 4,
+      "output_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "scoped_fault_distance": 3,
+      "source_operations": 32
+    },
+    {
+      "basis": "conjugate_x2",
+      "detectors": 3992,
+      "fault_channels": 1503862,
+      "id": "move_conjugate_x2",
+      "ideal_sha256": "34e5ed72242a017bc650773045d3897cd80d3dad92393f5b77255411434b572f",
+      "input_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "metrics": {
+        "data_patch_moments": 2800,
+        "emitted_moments": 700,
+        "h_layers": 7,
+        "identity_rotations": null,
+        "identity_transfers": 1,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": 618,
+        "protected_idle_patch_moments": 749,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "stim_ticks": 699,
+        "template_blocks_z": 30
+      },
+      "mode": "move",
+      "observables": 4,
+      "original_outputs": 4,
+      "output_xy": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "scoped_fault_distance": 3,
+      "source_operations": 32
+    },
+    {
+      "basis": "conjugate_x3",
+      "detectors": 3960,
+      "fault_channels": 1501870,
+      "id": "hold_conjugate_x3",
+      "ideal_sha256": "f81f33c81bdde06f15d264f3c371bfd0b19b19c8d89f5b6d890136616e80cf98",
+      "input_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "metrics": {
+        "data_patch_moments": 2800,
+        "emitted_moments": 700,
+        "h_layers": 7,
+        "identity_rotations": null,
+        "identity_transfers": 0,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": 618,
+        "protected_idle_patch_moments": 812,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "stim_ticks": 699,
+        "template_blocks_z": 30
+      },
+      "mode": "hold",
+      "observables": 4,
+      "original_outputs": 4,
+      "output_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "scoped_fault_distance": 3,
+      "source_operations": 32
+    },
+    {
+      "basis": "conjugate_x3",
+      "detectors": 3992,
+      "fault_channels": 1503862,
+      "id": "move_conjugate_x3",
+      "ideal_sha256": "57234b3fd98918500218963668c71abd8258fab36878b1ac057ca7cdaa63aa95",
+      "input_xy": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "metrics": {
+        "data_patch_moments": 2800,
+        "emitted_moments": 700,
+        "h_layers": 7,
+        "identity_rotations": null,
+        "identity_transfers": 1,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": 618,
+        "protected_idle_patch_moments": 749,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "stim_ticks": 699,
+        "template_blocks_z": 30
+      },
+      "mode": "move",
+      "observables": 4,
+      "original_outputs": 4,
+      "output_xy": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "scoped_fault_distance": 3,
+      "source_operations": 32
+    }
+  ],
+  "ci": null,
+  "counts": null,
+  "dem_sha256": null,
+  "interpretation": "Backend pure identity transfer after all source unitary gates, before complete terminal readout. Not native online movement, CNOT+free move, an equal-CPU method comparison or makespan improvement.",
+  "mu": 0,
+  "new_noisy_compilations": 0,
+  "new_routes": 0,
+  "new_shots": 0,
+  "noisy_sha256": null,
+  "phase_qualifications": 2,
+  "physical_compilations": 1,
+  "plan_sha256": "4f05002ac2b7c01cd4dae99b5702c3581ec88db123a72cdf46f0b0347dfd314b",
+  "prior_attempt_physical_compiles": 9,
+  "reused_physical_circuits": 9,
+  "reused_qualifications": 8,
+  "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+  "status": "complete",
+  "structural_scans": 2,
+  "total_new_physical_compiles_in_this_increment": 10
+}

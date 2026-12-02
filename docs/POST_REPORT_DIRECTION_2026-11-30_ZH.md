@@ -4,6 +4,8 @@
 
 ## 新的主問題
 
+**12/03操作資格增量：**[完整來源末端I位置轉移](NATIVE_IDENTITY_MOVE_2026-12-03_ZH.md)在原完整hs4的source unitaries後／全部讀出前，以backend支持的相容方向移動q0並加入等長hold；十件完整basis circuits保留32操作／4輸出，來源／相位／位置probe及宣告局部故障集合距離3通過。320測試通過，十次新ideal compiles總帳與原兩次失敗／中斷批次、exact reuse保留。Hold／move皆699TICK，原636TICK不刪，五個protocol pairs0／5／0；不是時間收益、online移動或CX+free-move。九次舊純編譯計時因中斷未保存，journal含I/O分開列，不能補作公平CPU比較。下一步將移動接到後續真實來源gate與原生位置／佔用state，再進競爭公開家族與預算凍結。Identity rotation／τ／QEC／ns與T／feedback仍待支援；0newshots、μ=0。
+
 **12/03幾何資格增量：**[actual-native-XY結構故障距離](NATIVE_FAULT_DISTANCE_2026-12-03_ZH.md)在固定完整五份ideal／basis circuits、完整4-observable basis與明確局部Pauli故障集合下，各枚舉1,370,956通道；排除所有weight1／2未偵測邏輯翻轉，全部4 observables有獨立重播的weight3 witness，故此profile距離3。310測試及5份replay通過；未改原source／plan／paths／ideal及舊null metadata。0新route／compile／noise／DEM／sampler／shots，μ=0，636TICK持平。下一步補backend支持的identity rotation／movement及操作時間，之後才進競爭公開來源與公平預算比較；不是通用FT／decoder改善主張。
 
 **12/02後續增量：**[原生方向state與實際XY接線](NATIVE_PORT_STATE_2026-12-02_ZH.md)以15additions／2deletions的小patch接入原driver端點選擇，保留搜尋／criticality／Dijkstra；2個default完整records對上舊paths／counters／RNG。完整hs4原生XY不再換canonical，5份ideal／相位／probe驗證通過，main仍636TICK，沒有makespan改善訊號；nominald3、未量測fault distance及未支持identity rotation／movement明列。提交前中斷後已找回相同117runtime／167raw／ZIP，無新route／compile，恢復軟體驗證另列。下一步補protocol／distance資格與可支持操作時間，再進競爭公開來源與公平time-aware比較，不加任意turn權重或新DEM成本。0newshots、μ=0。
