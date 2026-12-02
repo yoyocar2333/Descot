@@ -11,4 +11,5 @@ fi
 git -C "$TASK_EXTERNAL_ROOT/wisq" checkout 97c12a5e22cf16e37288c60a0a5735c58c6fe8ca
 "$TASK_PYTHON" -m venv "$TASK_PROJECT_ROOT/.venv"
 "$TASK_PROJECT_ROOT/.venv/bin/python" -m pip install -r "$TASK_PROJECT_ROOT/requirements-lock.txt"
+"$TASK_PROJECT_ROOT/.venv/bin/python" "$TASK_PROJECT_ROOT/restore_results.py"
 "$TASK_PROJECT_ROOT/.venv/bin/python" -m pytest "$TASK_PROJECT_ROOT/tests" -q

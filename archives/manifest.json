@@ -130,5 +130,12 @@
     "result_prefix": "results/native_trace_2026-11-30/records",
     "files": 84,
     "scope": "84 complete seen source/seed triples:252 native routing executions; original/patched-off/patched-on paths, all source operations, observer transitions, native occupancy/lifetimes and separate scorer/wall timing.0 physical compilations,0 shots; no FT time conversion."
+  },
+  "native_ft_timeline_2026-12-02.zip": {
+    "sha256": "bcbd84a5a6714dda870dd77b1582cad426a14e741ba18dd29c9a4544beb9831f",
+    "bytes": 87950,
+    "result_prefix": "results/native_ft_timeline_2026-12-02/artifacts",
+    "files": 40,
+    "scope": "One reconstructed full32-operation public hs4 native-group FT timeline:1 native route/1 ideal physical compilation; full DAG, original paths, canonical envelopes, actual graph/walls/28 emitted slices/lifetimes/16 signed inputs/4 output bits/4 faults.0shots. Prior12/01 lost2 routes/2 compiles remain separately recorded."
   }
 }

@@ -1,5 +1,7 @@
 # Improving DASCOT Routing
 
+**2026-12-02完整來源FT時間軸：** [實作、實測與原碼界線](docs/NATIVE_FT_TIMELINE_2026-12-02_ZH.md) · [結果／raw／重播入口](results/native_ft_timeline_2026-12-02/README_ZH.md)。重建前次失聯的未提交增量，新run完整保留hs4的32操作與4輸出；原生2群組接到7H layers／27block-z／636TICK，20個logical-H牆型交換及完整存活／中間footprint可追溯。282項既有回歸＋10項本輪測試通過，獨立raw replay通過。1新route／1physical compile、0 new shots、μ=0。這是受限canonical-path銜接，下一步接原生方向state／path，不宣稱新scheduler收益。
+
 **2026-11-30報告後方向：** [原生DASCOT、容錯電路與可驗證時間成本](docs/POST_REPORT_DIRECTION_2026-11-30_ZH.md)。報告已結束，舊簡報保留；依最新教授／助教回饋，先對齊logical input、SCMR time steps與lattice-surgery makespan，再於原生程式作可review的小改動。L-turn先作未驗證診斷，不直接加預設懲罰。
 
 **2026-11-30原生trace實作：** [15行作者原碼patch與完整契約](docs/NATIVE_TRACE_CONTRACT_2026-11-30_ZH.md) · [實測更新](docs/updates/2026-11-30-native-trace.md)。原碼／patch關閉／patch開啟共252次完整路由，各84/84對上舊Author hashes，搜尋counts與最終RNG亦相同；保留2724個觀測slots。原SCMR時間／佔用已可追溯，同來源FT事件時間模型為下一門檻。0 new shots。
