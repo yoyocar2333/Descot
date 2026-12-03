@@ -24,11 +24,11 @@ BENCHMARK_ORDER = [
     ("B", "cat_state_n4.qasm"),
     ("B", "hs4_n4.qasm"),
     ("B", "qec_en_n5.qasm"),
-    ("C", "parallel_t_n8.qasm"),
     ("C", "t_factory_bottleneck_n8.qasm"),
     ("C", "dense_cx_n12.qasm"),
     ("C", "mixed_dense_n16.qasm"),
     ("C", "dense_cx_n24.qasm"),
+    ("C", "adder_n28_clifford_t.qasm"),
 ]
 
 
