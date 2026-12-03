@@ -1,0 +1,40 @@
+{
+  "actual_source_file_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+  "diff_check_passed": true,
+  "isolated_diff_sha256": "3674b1a7e2a6e7e6349d2684cbc0427ddd25fbe8fb8d2e9db29ced71922c4e80",
+  "mu": 0,
+  "new_research_ideal_compiles": 5,
+  "new_research_routes": 2,
+  "original_and_isolated_wisq_head": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+  "peer_worktree_head": "55d85e4385d5ebb3f6f455d96f97e97910079192",
+  "pytest_reported_seconds": 275.86,
+  "replay": {
+    "elapsed_seconds": 239.40016258600008,
+    "exit_code": 0,
+    "new_compiles": 0,
+    "new_routes": 0,
+    "new_shots": 0,
+    "phase_calls": 5,
+    "scope": "Post-research compile-free independent replay, concurrent with software regression. Not performance comparison.",
+    "structural_scans": 5
+  },
+  "research_new_shots": 0,
+  "scope": "Research finished before concurrent software/replay checks. All raw retained; no equal-CPU or decoded-error comparison.",
+  "software_p0_or_deterministic_shots": 17812,
+  "software_stochastic_noise_shots": 0,
+  "suite": {
+    "elapsed_seconds": 276.07254002900004,
+    "exit_code": 0,
+    "research_new_shots": 0,
+    "scope": "Existing software fixtures only, counted separately from frozen research. No new noise/DEM cost or pilot.",
+    "software_sampler_accounting": {
+      "compile_detector_sampler_calls": 99,
+      "compile_sampler_calls": 450,
+      "p0_or_deterministic_test_shots": 17812,
+      "sample_calls": 549
+    }
+  },
+  "tests_passed": 328,
+  "total_research_and_replay_phase_calls": 10,
+  "total_research_and_replay_structural_scans": 10
+}

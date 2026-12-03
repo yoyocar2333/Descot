@@ -1,0 +1,64 @@
+{
+  "calibration_seconds": 0,
+  "decode_seconds": 0,
+  "default_native": {
+    "calibration_seconds": 0,
+    "decode_seconds": 0,
+    "monte_carlo_seconds": 0,
+    "physical_compile_seconds": 0,
+    "routing_wall_seconds": 0.0015088139999761552,
+    "scorer_inclusive_seconds": 3.2940001801762264e-06,
+    "search_other_seconds": 0.001505519999795979
+  },
+  "monte_carlo_seconds": 0,
+  "moving_native": {
+    "front_state_seconds": 0.4770149470000433,
+    "routing_wall_seconds": 0.477814737000017,
+    "scorer_inclusive_seconds": 3.1359998047264526e-06,
+    "search_other_seconds": 0.0007966540001689282
+  },
+  "native_lowering_seconds": 0.42287977400008003,
+  "physical_cases": [
+    {
+      "case": "original_z",
+      "graph_lowering_seconds": 0.03382190700006049,
+      "phase_qualification_seconds": 44.00638859200001,
+      "physical_compile_seconds": null,
+      "structural_distance_seconds": 3.0707019509999327,
+      "timeline_seconds": 0.05793302600000061
+    },
+    {
+      "case": "conjugate_x0",
+      "graph_lowering_seconds": 0.036876539999980196,
+      "phase_qualification_seconds": 43.387565510999934,
+      "physical_compile_seconds": 18.498682995999957,
+      "structural_distance_seconds": 3.0343853089999584,
+      "timeline_seconds": 0.060084540999923775
+    },
+    {
+      "case": "conjugate_x1",
+      "graph_lowering_seconds": 0.03600290400004269,
+      "phase_qualification_seconds": 43.32179994400008,
+      "physical_compile_seconds": 19.11141916600002,
+      "structural_distance_seconds": 3.031839429999991,
+      "timeline_seconds": 0.15778721200001655
+    },
+    {
+      "case": "conjugate_x2",
+      "graph_lowering_seconds": 0.03661014199997226,
+      "phase_qualification_seconds": 42.95239627299998,
+      "physical_compile_seconds": 19.15080452799998,
+      "structural_distance_seconds": 3.2629357339999387,
+      "timeline_seconds": 0.056288940000058574
+    },
+    {
+      "case": "conjugate_x3",
+      "graph_lowering_seconds": 0.03590021000013621,
+      "phase_qualification_seconds": 42.82627454899989,
+      "physical_compile_seconds": 18.831209874000024,
+      "structural_distance_seconds": 2.9896777980000024,
+      "timeline_seconds": 0.05830760399999235
+    }
+  ],
+  "scope": "Independent serial measured stages; journal persists each perf counter before artifact I/O. No equal-CPU comparison."
+}

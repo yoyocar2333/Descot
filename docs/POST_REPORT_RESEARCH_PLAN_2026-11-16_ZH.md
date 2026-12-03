@@ -2,6 +2,9 @@
 
 > **2026-11-30最新優先序：**本次報告已結束。依教授／助教的新回饋，現在以[報告後新方向](POST_REPORT_DIRECTION_2026-11-30_ZH.md)為主：直接在原生DASCOT上建立可驗證的容錯操作時間／X-Z邊界狀態與公平搜尋對照。普通輸入電路不是已完成的容錯實作；L-turn懲罰先列未驗證建議。保留既有路由成果及全部舊簡報，不自動製作新簡報。以下讀出／DEM計畫為歷史次要線，其物理／校準／取樣門檻仍保留，例行工作不預設接續該線。
 
+
+**12/04主線增量：**[中途移動後接回原生 CX／H／讀出](NATIVE_MOVING_FRONT_2026-12-04_ZH.md)已在同一完整32操作／4輸出的公開hs4，以既有小patch更新live mapping，原搜尋重新選後續path；五個basis來源／相位／位置／局部故障距離3通過。699TICK比保留原636多63，採納實作介面、不採納此固定移動為收益策略；contact bends四條皆2，不加L-turn權重。停止hs4 seed／權重救結果，下一步找真實競爭且完整backend支持的公開家族與固定split／CPU預算。全輪2routes／5ideal compiles，停止v1及exact reuse均封存；Python3.12.16與舊3.12.14分開，0 new research shots／μ0，不續secondary DEM／noisy線。
+
 初訂：2026-11-16；最近方向修訂：2026-11-30，Asia/Taipei。正式報告已完成；本計畫是後續研究，不修改已交付簡報。11/5、11/9 是歷史時程，不能當作下一輪截止日。使用者要求「天數壓縮，內容不壓縮」的完整性要求持續有效。
 
 12/03後續完成[完整來源末端I位置轉移資格](updates/2026-12-03-native-identity-move.md)：十件完整hs4 hold／move basis circuits保留32操作／4輸出，full-source／相位／位置probe及宣告故障集合距離3通過；320測試通過。全輪10新ideal compiles／0新研究routes／0newshots，兩個原始停止／中斷批次、exact reuse與未知呼叫保存。兩模式699TICK，相對原636TICK多63；不是時間改善或online移動方法。九次舊純compile計時因中斷未保存，journal含I/O不可當公平CPU；下一步先支持移動後的真實來源gate／原生位置與佔用state，再找具競爭排程完整公開家族並凍結預算。原基準、含T／feedback分母、held-out家族隔離及secondary門檻保留；identity rotation／τ／QEC／ns仍null、μ=0。

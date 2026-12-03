@@ -4,6 +4,8 @@
 
 ## 新的主問題
 
+**12/04原生位置增量：**[中途移動後的完整來源 CX／H](NATIVE_MOVING_FRONT_2026-12-04_ZH.md)把 q0 `(0,0)→(1,0)` 的純 I-transfer 接在兩個原生 fronts 之間，原 native patch／搜尋不變，後續 path 由新 mapping 重新選出；兩組並行 CX 不拆。五個完整 basis 的來源／相位／位置與局部故障距離3通過。皆699TICK，比保留的無移動636TICK多63；四條路徑 contact bends 都2，停止在此來源調 movement／L-turn／seed。採納動態 state／完整 physical 銜接能力，未採納為較好排程。原 unit-time hash 重現；全輪2routes／5ideal compiles，v1帳本漏 QUBIT_COORDS 的停止 runtime／raw保留，v2只修帳並 exact reuse。Python3.12.16及原依賴明列，不改舊3.12.14紀錄。下一門檻為完整backend且有真競爭的公開來源／家族split／公平CPU預算；identity rotation／T／feedback／τ／QEC／ns未完成。μ=0、0 new research shots，軟體回歸與獨立重播另帳；不開secondary noisy／DEM線。
+
 **12/03操作資格增量：**[完整來源末端I位置轉移](NATIVE_IDENTITY_MOVE_2026-12-03_ZH.md)在原完整hs4的source unitaries後／全部讀出前，以backend支持的相容方向移動q0並加入等長hold；十件完整basis circuits保留32操作／4輸出，來源／相位／位置probe及宣告局部故障集合距離3通過。320測試通過，十次新ideal compiles總帳與原兩次失敗／中斷批次、exact reuse保留。Hold／move皆699TICK，原636TICK不刪，五個protocol pairs0／5／0；不是時間收益、online移動或CX+free-move。九次舊純編譯計時因中斷未保存，journal含I/O分開列，不能補作公平CPU比較。下一步將移動接到後續真實來源gate與原生位置／佔用state，再進競爭公開家族與預算凍結。Identity rotation／τ／QEC／ns與T／feedback仍待支援；0newshots、μ=0。
 
 **12/03幾何資格增量：**[actual-native-XY結構故障距離](NATIVE_FAULT_DISTANCE_2026-12-03_ZH.md)在固定完整五份ideal／basis circuits、完整4-observable basis與明確局部Pauli故障集合下，各枚舉1,370,956通道；排除所有weight1／2未偵測邏輯翻轉，全部4 observables有獨立重播的weight3 witness，故此profile距離3。310測試及5份replay通過；未改原source／plan／paths／ideal及舊null metadata。0新route／compile／noise／DEM／sampler／shots，μ=0，636TICK持平。下一步補backend支持的identity rotation／movement及操作時間，之後才進競爭公開來源與公平預算比較；不是通用FT／decoder改善主張。
