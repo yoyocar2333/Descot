@@ -1,0 +1,374 @@
+{
+  "architecture": "O-Ring Compact 2x2 + Opt1=Off + Opt2=On + Opt3=On (exp5_optimal)",
+  "opts": {
+    "dual_rim_park": false,
+    "island_buffer_n28": true,
+    "congestion_early_abort": true
+  },
+  "circuits": [
+    {
+      "name": "spec_36gates_q3",
+      "qubits": 3,
+      "routable_ops": 31,
+      "ours": {
+        "grid": "4x4",
+        "width": 4,
+        "height": 4,
+        "tiles": 16,
+        "ticks": 22,
+        "rotations": 0,
+        "free_moves": 1,
+        "pure_moves": 1,
+        "turns": 50,
+        "volume": 352,
+        "routing_time_ms": 35.118
+      },
+      "miniflash": {
+        "grid": "2x7",
+        "tiles": 14,
+        "steps": 24,
+        "volume": 336,
+        "time_ms": 18.76,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "bell_n4",
+      "qubits": 4,
+      "routable_ops": 7,
+      "ours": {
+        "grid": "4x4",
+        "width": 4,
+        "height": 4,
+        "tiles": 16,
+        "ticks": 4,
+        "rotations": 0,
+        "free_moves": 1,
+        "pure_moves": 0,
+        "turns": 7,
+        "volume": 64,
+        "routing_time_ms": 12.724
+      },
+      "miniflash": {
+        "grid": "4x4",
+        "tiles": 16,
+        "steps": 6,
+        "volume": 96,
+        "time_ms": 13.92,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "cat_state_n4",
+      "qubits": 4,
+      "routable_ops": 3,
+      "ours": {
+        "grid": "4x4",
+        "width": 4,
+        "height": 4,
+        "tiles": 16,
+        "ticks": 3,
+        "rotations": 0,
+        "free_moves": 2,
+        "pure_moves": 0,
+        "turns": 2,
+        "volume": 48,
+        "routing_time_ms": 2.759
+      },
+      "miniflash": {
+        "grid": "2x5",
+        "tiles": 10,
+        "steps": 4,
+        "volume": 40,
+        "time_ms": 6.66,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "hs4_n4",
+      "qubits": 4,
+      "routable_ops": 4,
+      "ours": {
+        "grid": "4x4",
+        "width": 4,
+        "height": 4,
+        "tiles": 16,
+        "ticks": 2,
+        "rotations": 0,
+        "free_moves": 0,
+        "pure_moves": 0,
+        "turns": 4,
+        "volume": 32,
+        "routing_time_ms": 8.304
+      },
+      "miniflash": {
+        "grid": "4x3",
+        "tiles": 12,
+        "steps": 2,
+        "volume": 24,
+        "time_ms": 9.35,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "qec_en_n5",
+      "qubits": 5,
+      "routable_ops": 11,
+      "ours": {
+        "grid": "7x6",
+        "width": 7,
+        "height": 6,
+        "tiles": 42,
+        "ticks": 11,
+        "rotations": 0,
+        "free_moves": 1,
+        "pure_moves": 1,
+        "turns": 29,
+        "volume": 462,
+        "routing_time_ms": 23.487
+      },
+      "miniflash": {
+        "grid": "2x7",
+        "tiles": 14,
+        "steps": 11,
+        "volume": 154,
+        "time_ms": 26.69,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "t_factory_bottleneck_n8",
+      "qubits": 8,
+      "routable_ops": 80,
+      "ours": {
+        "grid": "7x6",
+        "width": 7,
+        "height": 6,
+        "tiles": 42,
+        "ticks": 21,
+        "rotations": 0,
+        "free_moves": 9,
+        "pure_moves": 1,
+        "turns": 138,
+        "volume": 882,
+        "routing_time_ms": 337.875
+      },
+      "miniflash": {
+        "grid": "5x7",
+        "tiles": 35,
+        "steps": 27,
+        "volume": 945,
+        "time_ms": 453.11,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "parallel_t_n8",
+      "qubits": 8,
+      "routable_ops": 64,
+      "ours": {
+        "grid": "7x6",
+        "width": 7,
+        "height": 6,
+        "tiles": 42,
+        "ticks": 18,
+        "rotations": 0,
+        "free_moves": 7,
+        "pure_moves": 2,
+        "turns": 109,
+        "volume": 756,
+        "routing_time_ms": 249.538
+      },
+      "miniflash": {
+        "grid": "5x8",
+        "tiles": 40,
+        "steps": 19,
+        "volume": 760,
+        "time_ms": 390.59,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "dense_cx_n12",
+      "qubits": 12,
+      "routable_ops": 60,
+      "ours": {
+        "grid": "7x9",
+        "width": 7,
+        "height": 9,
+        "tiles": 63,
+        "ticks": 17,
+        "rotations": 2,
+        "free_moves": 8,
+        "pure_moves": 3,
+        "turns": 134,
+        "volume": 1071,
+        "routing_time_ms": 138.171
+      },
+      "miniflash": {
+        "grid": "5x9",
+        "tiles": 45,
+        "steps": 20,
+        "volume": 900,
+        "time_ms": 244.96,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "qft_n16",
+      "qubits": 16,
+      "routable_ops": 210,
+      "ours": {
+        "grid": "7x9",
+        "width": 7,
+        "height": 9,
+        "tiles": 63,
+        "ticks": 122,
+        "rotations": 0,
+        "free_moves": 8,
+        "pure_moves": 6,
+        "turns": 408,
+        "volume": 7686,
+        "routing_time_ms": 211.303
+      },
+      "miniflash": {
+        "grid": "5x12",
+        "tiles": 60,
+        "steps": 107,
+        "volume": 6420,
+        "time_ms": 815.03,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "mixed_dense_n16",
+      "qubits": 16,
+      "routable_ops": 80,
+      "ours": {
+        "grid": "7x9",
+        "width": 7,
+        "height": 9,
+        "tiles": 63,
+        "ticks": 17,
+        "rotations": 0,
+        "free_moves": 11,
+        "pure_moves": 4,
+        "turns": 150,
+        "volume": 1071,
+        "routing_time_ms": 129.039
+      },
+      "miniflash": {
+        "grid": "7x9",
+        "tiles": 63,
+        "steps": 20,
+        "volume": 1260,
+        "time_ms": 437.28,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "ghz_n20",
+      "qubits": 20,
+      "routable_ops": 39,
+      "ours": {
+        "grid": "10x9",
+        "width": 10,
+        "height": 9,
+        "tiles": 90,
+        "ticks": 12,
+        "rotations": 2,
+        "free_moves": 7,
+        "pure_moves": 5,
+        "turns": 94,
+        "volume": 1080,
+        "routing_time_ms": 97.032
+      },
+      "miniflash": {
+        "grid": "8x9",
+        "tiles": 72,
+        "steps": 9,
+        "volume": 648,
+        "time_ms": 216.0,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "dense_cx_n24",
+      "qubits": 24,
+      "routable_ops": 80,
+      "ours": {
+        "grid": "10x9",
+        "width": 10,
+        "height": 9,
+        "tiles": 90,
+        "ticks": 14,
+        "rotations": 0,
+        "free_moves": 11,
+        "pure_moves": 7,
+        "turns": 147,
+        "volume": 1260,
+        "routing_time_ms": 134.425
+      },
+      "miniflash": {
+        "grid": "8x10",
+        "tiles": 80,
+        "steps": 15,
+        "volume": 1200,
+        "time_ms": 566.47,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "adder_n28_clifford_t",
+      "qubits": 28,
+      "routable_ops": 210,
+      "ours": {
+        "grid": "16x9",
+        "width": 16,
+        "height": 9,
+        "tiles": 144,
+        "ticks": 39,
+        "rotations": 0,
+        "free_moves": 15,
+        "pure_moves": 4,
+        "turns": 500,
+        "volume": 5616,
+        "routing_time_ms": 1802.591
+      },
+      "miniflash": {
+        "grid": "8x12",
+        "tiles": 96,
+        "steps": 36,
+        "volume": 3456,
+        "time_ms": 3418.92,
+        "status": "ok"
+      }
+    },
+    {
+      "name": "random_clifford_t_n32",
+      "qubits": 32,
+      "routable_ops": 256,
+      "ours": {
+        "grid": "19x9",
+        "width": 19,
+        "height": 9,
+        "tiles": 171,
+        "ticks": 49,
+        "rotations": 0,
+        "free_moves": 17,
+        "pure_moves": 4,
+        "turns": 596,
+        "volume": 8379,
+        "routing_time_ms": 2005.896
+      },
+      "miniflash": {
+        "grid": "10x12",
+        "tiles": 120,
+        "steps": 40,
+        "volume": 4800,
+        "time_ms": 2339.87,
+        "status": "ok"
+      }
+    }
+  ]
+}
