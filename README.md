@@ -1,5 +1,7 @@
 # Improving DASCOT Routing
 
+**2026-12-03五份補件核對：** [補件位置、重播與更新判定](docs/PEER_XZ_SUPPLEMENTS_2026-12-03_ZH.md)。Dev分支eed8107的四QASM／Pure2 JSON已收到，與固定XZ程式組合後，14來源原報表JSON／Markdown逐byte重建。新增8個模型全完成；Throughput四例全吻合，Compact的QFT122對119／adder43對44差異保留，沒有調參救表。缺件阻擋解除，其他完整FT／公平資源門檻保留；0 new shots。
+
 **2026-12-03同學XZ新版審查：** [進展、實測與局部對接建議](docs/PEER_XZ_TACTICAL_REVIEW_2026-12-03_ZH.md) · [30份模型raw／固定來源／guard](reviews/xz_tactical_2026-12-03/README_ZH.md)。20／20現有Compact／Throughput表列模型指標重現，端口約束已補；完整來源／protocol及共同資源尚未對齊。新增completion guard拒絕兩份未完成的current-Pure2回傳值，5項測試通過。採納候選／state／trace接口，暫不整支merge或採用FT效能headline；0 new shots。
 
 **2026-12-03完整來源位置轉移：** [操作、原文與時間判定](docs/NATIVE_IDENTITY_MOVE_2026-12-03_ZH.md) · [raw／凍結／重播](results/native_identity_move_2026-12-03/README_ZH.md)。完整hs4保留32操作／4輸出，新增q0末端純I位置轉移及等長hold，五組完整basis、相位／位置probe及局部故障距離3皆通過。320項測試及10件獨立重播通過；全輪10次新ideal compiles、0新研究route、**0 new shots／μ=0**。兩者699TICK，原636TICK基準保留：完成受限操作資格，沒有makespan改善；未完成online移動／identity rotation／τ換算。驗證器修正與連線中斷的完整原始批次、重用及未知呼叫均分帳封存。

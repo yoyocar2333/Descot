@@ -1,5 +1,7 @@
 # 同學XZ-aware新版：值得局部對接，先維持模型與backend的界線
 
+> **同日補件更新：**四份QASM及`recycle/pure2_missing4.json`已在dev分支eed8107補交，缺件阻擋已解除；XZ55d85e4程式＋補件的隔離副本可逐byte重建14例原報表。新增8個模型重播全完成，6組表列metrics吻合，Compact的QFT122對119／adder43對44差異保留。見[補件核對與更新判定](PEER_XZ_SUPPLEMENTS_2026-12-03_ZH.md)。下文是55d85e4單一快照的原始審查紀錄，原凍結source／raw不改寫。
+
 固定同學分支 `exp/xz-aware-tactical` 的 [55d85e4](https://github.com/yoyocar2333/Descot/tree/55d85e4385d5ebb3f6f455d96f97e97910079192/clean)，對照原 `dev/plan1202` [6e311db](https://github.com/yoyocar2333/Descot/commit/6e311db5b41d98be59c12f4528af4f98a4e22f75)；研究主線起點 [b514361](https://github.com/yoyocar2333/Descot/commit/b514361a1f578c647364642e628934ef8e384ab4)。本輪在獨立detached worktree檢查，沒有修改同學分支或其結果，也未聯絡任何人。
 
 **判定：值得局部對接。新版端口方向約束與位置／方向state是真正的程式進展；現有十來源、兩種架構的20份表列模型指標全部重現。優先採納事件／候選／state介面，讓它接主線完整IR與合格backend；暫不整支合併，也不採納「已改善完整容錯電路38.8%」或「物理上不可超越MiniFlash」的說法。** 這保留同學已做出的成果，且避免花時間同步兩套尚未共用語意與時間模型的完整系統。

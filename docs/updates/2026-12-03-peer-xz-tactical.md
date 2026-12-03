@@ -1,5 +1,7 @@
 # 同學XZ-aware新版：20份模型結果重現，採局部介面對接
 
+> **後續補件已收到：**dev分支eed8107的五份檔案已核對，原14例報表JSON／Markdown可重建；新增8模型全完成、6吻合2差異。下文保留55d85e4原快照的歷史缺件紀錄，最新判定見[補件更新](2026-12-03-peer-xz-supplements.md)，不再索取這五檔。
+
 依使用者新連結，固定`exp/xz-aware-tactical`55d85e4，對照舊6e311db及主線b514361。X/Z orientation state、A*起終端口限制、idle pre-alignment與2×2 islands確有新增；先前端點未按basis過濾的缺口已補。現有10QASM×Compact／Throughput兩組共20份，全部grid／ticks／rotations／free/pure moves／turns／volume重現，端口方向無違規，parsed IDs與dependencies完整。
 
 另重跑目前Pure2同compact的10個控制，全輪30模型calls，較早4次cat探索另計。Pure2有兩例達cap仍回傳：parallel_t完成45/64而回414；mixed_dense完成77/80而回510。新增`require_complete`拒絕缺失／重複／依賴違反後，5項guard測試及ZIP-only冷還原通過。這是新控制的反例，不斷言原報告Pure2以同樣原因失敗。
