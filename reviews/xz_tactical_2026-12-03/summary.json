@@ -1,0 +1,1081 @@
+{
+  "cases": [
+    {
+      "case": "spec_36gates_q3",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 31,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 31,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "compact",
+      "elapsed_seconds": 0.016261460999999144,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 1,
+        "grid": "4x4",
+        "pure_moves": 1,
+        "rotations": 0,
+        "ticks": 22,
+        "tiles": 16,
+        "volume": 352
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "spec_36gates_q3",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 31,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 31,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "current_pure2_compact",
+      "elapsed_seconds": 0.002181460000088009,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 0,
+        "grid": "4x4",
+        "pure_moves": 1,
+        "rotations": 0,
+        "ticks": 22,
+        "tiles": 16,
+        "volume": 352
+      },
+      "published_differences": {
+        "ticks": {
+          "published": 21,
+          "replay": 22
+        },
+        "volume": {
+          "published": 336,
+          "replay": 352
+        }
+      }
+    },
+    {
+      "case": "spec_36gates_q3",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 31,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 31,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "throughput",
+      "elapsed_seconds": 0.024964507000049707,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 1,
+        "grid": "5x8",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 21,
+        "tiles": 40,
+        "volume": 840
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "bell_n4",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 7,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 7,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "compact",
+      "elapsed_seconds": 0.0055541550000270945,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 1,
+        "grid": "4x4",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 4,
+        "tiles": 16,
+        "volume": 64
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "bell_n4",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 7,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 7,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "current_pure2_compact",
+      "elapsed_seconds": 0.0010564240000121572,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 0,
+        "grid": "4x4",
+        "pure_moves": 2,
+        "rotations": 0,
+        "ticks": 9,
+        "tiles": 16,
+        "volume": 144
+      },
+      "published_differences": {
+        "rotations": {
+          "published": 1,
+          "replay": 0
+        },
+        "ticks": {
+          "published": 12,
+          "replay": 9
+        },
+        "volume": {
+          "published": 192,
+          "replay": 144
+        }
+      }
+    },
+    {
+      "case": "bell_n4",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 7,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 7,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "throughput",
+      "elapsed_seconds": 0.009075259000042024,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 0,
+        "grid": "5x8",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 4,
+        "tiles": 40,
+        "volume": 160
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "cat_state_n4",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 3,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 3,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "compact",
+      "elapsed_seconds": 0.001317050000011477,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 2,
+        "grid": "4x4",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 3,
+        "tiles": 16,
+        "volume": 48
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "cat_state_n4",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 3,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 3,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "current_pure2_compact",
+      "elapsed_seconds": 0.0006774429999722997,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 0,
+        "grid": "4x4",
+        "pure_moves": 2,
+        "rotations": 0,
+        "ticks": 5,
+        "tiles": 16,
+        "volume": 80
+      },
+      "published_differences": {
+        "ticks": {
+          "published": 48,
+          "replay": 5
+        },
+        "volume": {
+          "published": 768,
+          "replay": 80
+        }
+      }
+    },
+    {
+      "case": "cat_state_n4",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 3,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 3,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "throughput",
+      "elapsed_seconds": 0.0019694559999834382,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 0,
+        "grid": "5x8",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 3,
+        "tiles": 40,
+        "volume": 120
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "hs4_n4",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 4,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 4,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "compact",
+      "elapsed_seconds": 0.0036758229999804826,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 0,
+        "grid": "4x4",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 2,
+        "tiles": 16,
+        "volume": 32
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "hs4_n4",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 4,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 4,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "current_pure2_compact",
+      "elapsed_seconds": 0.0002732450000166864,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 0,
+        "grid": "4x4",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 2,
+        "tiles": 16,
+        "volume": 32
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "hs4_n4",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 4,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 4,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "throughput",
+      "elapsed_seconds": 0.004242782000005718,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 0,
+        "grid": "5x8",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 2,
+        "tiles": 40,
+        "volume": 80
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "qec_en_n5",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 11,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 11,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "compact",
+      "elapsed_seconds": 0.010271379999949204,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 1,
+        "grid": "7x6",
+        "pure_moves": 1,
+        "rotations": 0,
+        "ticks": 11,
+        "tiles": 42,
+        "volume": 462
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "qec_en_n5",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 11,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 11,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "current_pure2_compact",
+      "elapsed_seconds": 0.0013462340000387485,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 1,
+        "grid": "7x6",
+        "pure_moves": 1,
+        "rotations": 0,
+        "ticks": 11,
+        "tiles": 42,
+        "volume": 462
+      },
+      "published_differences": {
+        "grid": {
+          "published": "7x4",
+          "replay": "7x6"
+        },
+        "ticks": {
+          "published": 13,
+          "replay": 11
+        },
+        "tiles": {
+          "published": 28,
+          "replay": 42
+        },
+        "volume": {
+          "published": 364,
+          "replay": 462
+        }
+      }
+    },
+    {
+      "case": "qec_en_n5",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 11,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 11,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "throughput",
+      "elapsed_seconds": 0.010031214000036925,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 0,
+        "grid": "7x8",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 11,
+        "tiles": 56,
+        "volume": 616
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "t_factory_bottleneck_n8",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 80,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 80,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "compact",
+      "elapsed_seconds": 0.14936511200005498,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 9,
+        "grid": "7x6",
+        "pure_moves": 1,
+        "rotations": 0,
+        "ticks": 21,
+        "tiles": 42,
+        "volume": 882
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "t_factory_bottleneck_n8",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 80,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 80,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "current_pure2_compact",
+      "elapsed_seconds": 0.011313182999970195,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 1,
+        "grid": "7x6",
+        "pure_moves": 1,
+        "rotations": 0,
+        "ticks": 21,
+        "tiles": 42,
+        "volume": 882
+      },
+      "published_differences": {
+        "grid": {
+          "published": "7x4",
+          "replay": "7x6"
+        },
+        "rotations": {
+          "published": 2,
+          "replay": 0
+        },
+        "ticks": {
+          "published": 42,
+          "replay": 21
+        },
+        "tiles": {
+          "published": 28,
+          "replay": 42
+        },
+        "volume": {
+          "published": 1176,
+          "replay": 882
+        }
+      }
+    },
+    {
+      "case": "t_factory_bottleneck_n8",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 80,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 80,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "throughput",
+      "elapsed_seconds": 0.2206451440000592,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 6,
+        "grid": "7x8",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 19,
+        "tiles": 56,
+        "volume": 1064
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "parallel_t_n8",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 64,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 64,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "compact",
+      "elapsed_seconds": 0.11411290000000918,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 7,
+        "grid": "7x6",
+        "pure_moves": 2,
+        "rotations": 0,
+        "ticks": 18,
+        "tiles": 42,
+        "volume": 756
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "parallel_t_n8",
+      "completion": {
+        "at_tick_cap": true,
+        "complete": false,
+        "completed": 45,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 64,
+        "missing": [
+          35,
+          39,
+          41,
+          49,
+          51,
+          54,
+          55,
+          58,
+          61,
+          63,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "unexpected": []
+      },
+      "config": "current_pure2_compact",
+      "elapsed_seconds": 0.01658402800001113,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 5,
+        "grid": "7x6",
+        "pure_moves": 5,
+        "rotations": 142,
+        "ticks": 414,
+        "tiles": 42,
+        "volume": 17388
+      },
+      "published_differences": {
+        "rotations": {
+          "published": 0,
+          "replay": 142
+        },
+        "ticks": {
+          "published": 19,
+          "replay": 414
+        },
+        "volume": {
+          "published": 798,
+          "replay": 17388
+        }
+      }
+    },
+    {
+      "case": "parallel_t_n8",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 64,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 64,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "throughput",
+      "elapsed_seconds": 0.1601584149999553,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 7,
+        "grid": "7x8",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 18,
+        "tiles": 56,
+        "volume": 1008
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "dense_cx_n12",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 60,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 60,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "compact",
+      "elapsed_seconds": 0.057548838000002434,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 8,
+        "grid": "7x9",
+        "pure_moves": 3,
+        "rotations": 2,
+        "ticks": 17,
+        "tiles": 63,
+        "volume": 1071
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "dense_cx_n12",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 60,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 60,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "current_pure2_compact",
+      "elapsed_seconds": 0.015224675000013121,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 3,
+        "grid": "7x9",
+        "pure_moves": 3,
+        "rotations": 0,
+        "ticks": 16,
+        "tiles": 63,
+        "volume": 1008
+      },
+      "published_differences": {
+        "grid": {
+          "published": "7x7",
+          "replay": "7x9"
+        },
+        "ticks": {
+          "published": 45,
+          "replay": 16
+        },
+        "tiles": {
+          "published": 49,
+          "replay": 63
+        },
+        "volume": {
+          "published": 2205,
+          "replay": 1008
+        }
+      }
+    },
+    {
+      "case": "dense_cx_n12",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 60,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 60,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "throughput",
+      "elapsed_seconds": 0.06901984600006017,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 6,
+        "grid": "7x11",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 12,
+        "tiles": 77,
+        "volume": 924
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "mixed_dense_n16",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 80,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 80,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "compact",
+      "elapsed_seconds": 0.05735880800000359,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 11,
+        "grid": "7x9",
+        "pure_moves": 4,
+        "rotations": 0,
+        "ticks": 17,
+        "tiles": 63,
+        "volume": 1071
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "mixed_dense_n16",
+      "completion": {
+        "at_tick_cap": true,
+        "complete": false,
+        "completed": 77,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 80,
+        "missing": [
+          66,
+          87,
+          90
+        ],
+        "unexpected": []
+      },
+      "config": "current_pure2_compact",
+      "elapsed_seconds": 0.026004878000094322,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 8,
+        "grid": "7x9",
+        "pure_moves": 8,
+        "rotations": 172,
+        "ticks": 510,
+        "tiles": 63,
+        "volume": 32130
+      },
+      "published_differences": {
+        "grid": {
+          "published": "7x7",
+          "replay": "7x9"
+        },
+        "rotations": {
+          "published": 8,
+          "replay": 172
+        },
+        "ticks": {
+          "published": 53,
+          "replay": 510
+        },
+        "tiles": {
+          "published": 49,
+          "replay": 63
+        },
+        "volume": {
+          "published": 2597,
+          "replay": 32130
+        }
+      }
+    },
+    {
+      "case": "mixed_dense_n16",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 80,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 80,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "throughput",
+      "elapsed_seconds": 0.0830038340000101,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 7,
+        "grid": "7x11",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 16,
+        "tiles": 77,
+        "volume": 1232
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "dense_cx_n24",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 80,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 80,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "compact",
+      "elapsed_seconds": 0.05928875600000083,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 11,
+        "grid": "10x9",
+        "pure_moves": 7,
+        "rotations": 0,
+        "ticks": 14,
+        "tiles": 90,
+        "volume": 1260
+      },
+      "published_differences": {}
+    },
+    {
+      "case": "dense_cx_n24",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 80,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 80,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "current_pure2_compact",
+      "elapsed_seconds": 0.01811134900003708,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 12,
+        "grid": "10x9",
+        "pure_moves": 12,
+        "rotations": 4,
+        "ticks": 16,
+        "tiles": 90,
+        "volume": 1440
+      },
+      "published_differences": {
+        "grid": {
+          "published": "10x7",
+          "replay": "10x9"
+        },
+        "rotations": {
+          "published": 6,
+          "replay": 4
+        },
+        "ticks": {
+          "published": 44,
+          "replay": 16
+        },
+        "tiles": {
+          "published": 70,
+          "replay": 90
+        },
+        "volume": {
+          "published": 3080,
+          "replay": 1440
+        }
+      }
+    },
+    {
+      "case": "dense_cx_n24",
+      "completion": {
+        "at_tick_cap": false,
+        "complete": true,
+        "completed": 80,
+        "dependency_violations": [],
+        "duplicates": [],
+        "expected": 80,
+        "missing": [],
+        "unexpected": []
+      },
+      "config": "throughput",
+      "elapsed_seconds": 0.08967286899996907,
+      "endpoint_violations": [],
+      "metrics": {
+        "free_moves": 7,
+        "grid": "10x11",
+        "pure_moves": 0,
+        "rotations": 0,
+        "ticks": 12,
+        "tiles": 110,
+        "volume": 1320
+      },
+      "published_differences": {}
+    }
+  ],
+  "exploratory_calls": 4,
+  "model_calls": 30,
+  "mu": 0,
+  "native_routing_calls": 0,
+  "new_shots": 0,
+  "physical_compilations": 0,
+  "source_audit": [
+    {
+      "ignored_statements": [],
+      "name": "spec_36gates_q3",
+      "output_measurements_retained": false,
+      "parsed_operations": 36,
+      "routable_operations": 31,
+      "source_statements": 36
+    },
+    {
+      "ignored_statements": [
+        "rx(pi*-0.25) q[0]",
+        "ry(pi*-0.5) q[2]",
+        "u3(pi*0.5,0,pi*0.75) q[3]",
+        "u3(pi*0.5,0,pi*0.25) q[2]",
+        "rx(pi*0.5) q[3]",
+        "rx(pi*0.25) q[3]",
+        "ry(pi*0.5) q[2]",
+        "rx(pi*-0.5) q[2]",
+        "rz(pi*0.5) q[2]",
+        "u3(pi*0.5,pi*0.5,pi*1.0) q[3]",
+        "u3(pi*0.5,pi*1.0,pi*1.0) q[2]",
+        "ry(pi*0.5) q[2]",
+        "ry(pi*-0.5) q[0]",
+        "u3(pi*0.5,0,pi*0.75) q[1]",
+        "u3(pi*0.5,0,pi*0.25) q[0]",
+        "rx(pi*0.5) q[1]",
+        "rx(pi*0.25) q[1]",
+        "ry(pi*0.5) q[0]",
+        "rx(pi*-0.5) q[0]",
+        "rz(pi*0.5) q[0]",
+        "u3(pi*0.5,pi*0.5,pi*1.0) q[1]",
+        "u3(pi*0.5,pi*1.0,pi*1.0) q[0]",
+        "ry(pi*0.5) q[0]",
+        "measure q[2] -> m_b[0]",
+        "measure q[3] -> m_y[0]",
+        "measure q[0] -> m_a[0]",
+        "measure q[1] -> m_x[0]"
+      ],
+      "name": "bell_n4",
+      "output_measurements_retained": false,
+      "parsed_operations": 10,
+      "routable_operations": 7,
+      "source_statements": 37
+    },
+    {
+      "ignored_statements": [
+        "measure bits[0] -> c[0]",
+        "measure bits[1] -> c[1]",
+        "measure bits[2] -> c[2]",
+        "measure bits[3] -> c[3]"
+      ],
+      "name": "cat_state_n4",
+      "output_measurements_retained": false,
+      "parsed_operations": 4,
+      "routable_operations": 3,
+      "source_statements": 8
+    },
+    {
+      "ignored_statements": [
+        "measure q[0] -> c[0]",
+        "measure q[1] -> c[1]",
+        "measure q[2] -> c[2]",
+        "measure q[3] -> c[3]"
+      ],
+      "name": "hs4_n4",
+      "output_measurements_retained": false,
+      "parsed_operations": 28,
+      "routable_operations": 4,
+      "source_statements": 32
+    },
+    {
+      "ignored_statements": [
+        "measure q[2] -> c[2]",
+        "measure q[4] -> c[4]",
+        "measure q[0] -> c[0]",
+        "measure q[1] -> c[1]",
+        "measure q[3] -> c[3]"
+      ],
+      "name": "qec_en_n5",
+      "output_measurements_retained": false,
+      "parsed_operations": 25,
+      "routable_operations": 11,
+      "source_statements": 30
+    },
+    {
+      "ignored_statements": [],
+      "name": "t_factory_bottleneck_n8",
+      "output_measurements_retained": false,
+      "parsed_operations": 90,
+      "routable_operations": 80,
+      "source_statements": 90
+    },
+    {
+      "ignored_statements": [],
+      "name": "parallel_t_n8",
+      "output_measurements_retained": false,
+      "parsed_operations": 75,
+      "routable_operations": 64,
+      "source_statements": 75
+    },
+    {
+      "ignored_statements": [],
+      "name": "dense_cx_n12",
+      "output_measurements_retained": false,
+      "parsed_operations": 84,
+      "routable_operations": 60,
+      "source_statements": 84
+    },
+    {
+      "ignored_statements": [],
+      "name": "mixed_dense_n16",
+      "output_measurements_retained": false,
+      "parsed_operations": 100,
+      "routable_operations": 80,
+      "source_statements": 100
+    },
+    {
+      "ignored_statements": [],
+      "name": "dense_cx_n24",
+      "output_measurements_retained": false,
+      "parsed_operations": 84,
+      "routable_operations": 80,
+      "source_statements": 84
+    }
+  ]
+}
