@@ -1,0 +1,53 @@
+{
+  "calibration_seconds": 0,
+  "decode_seconds": 0,
+  "monte_carlo_seconds": 0,
+  "native_lowering_seconds": 0.006210726000063005,
+  "physical_cases": [
+    {
+      "case": "original_z",
+      "graph_lowering_seconds": 0.042445572000133325,
+      "phase_qualification_seconds": 44.136554511999975,
+      "physical_compile_seconds": 19.52494109500003,
+      "structural_distance_seconds": 3.072271095000133,
+      "timeline_seconds": 0.06754314200020417
+    },
+    {
+      "case": "conjugate_x0",
+      "graph_lowering_seconds": 0.04768836099992768,
+      "phase_qualification_seconds": 45.76799869999991,
+      "physical_compile_seconds": 20.88098440800013,
+      "structural_distance_seconds": 3.1377848050001376,
+      "timeline_seconds": 0.06587919899993722
+    },
+    {
+      "case": "conjugate_x1",
+      "graph_lowering_seconds": 0.04741934699995909,
+      "phase_qualification_seconds": 45.44205044099999,
+      "physical_compile_seconds": 21.587345852,
+      "structural_distance_seconds": 3.099390893999953,
+      "timeline_seconds": 0.16377187800003412
+    },
+    {
+      "case": "conjugate_x2",
+      "graph_lowering_seconds": 0.0441971459999877,
+      "phase_qualification_seconds": 45.30220785200004,
+      "physical_compile_seconds": 20.395592081999894,
+      "structural_distance_seconds": 3.2046880429998055,
+      "timeline_seconds": 0.05814408099990942
+    },
+    {
+      "case": "conjugate_x3",
+      "graph_lowering_seconds": 0.0496311730000798,
+      "phase_qualification_seconds": 46.99053656900014,
+      "physical_compile_seconds": 22.626335376000043,
+      "structural_distance_seconds": 2.948412859999962,
+      "timeline_seconds": 0.05896965299984913
+    }
+  ],
+  "reused_native_timing_source": "/workspace/scratch/d6aede0507f0/Descot/results/native_reorientation_2026-12-05/timing.json",
+  "routing_seconds": 0,
+  "scope": "Independent serial measured stages; journal persists each perf counter before artifact I/O. No equal-CPU comparison.",
+  "scorer_seconds": 0,
+  "state_replay_seconds": 0.4585966880001706
+}

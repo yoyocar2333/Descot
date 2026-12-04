@@ -1,0 +1,57 @@
+{"utc": "2026-12-04T19:02:41.972835+00:00", "stage": "default_native_route", "status": "start"}
+{"utc": "2026-12-04T19:02:41.976555+00:00", "stage": "default_native_route", "status": "complete", "elapsed_seconds": 0.0016359919999331396}
+{"utc": "2026-12-04T19:02:41.977790+00:00", "stage": "reorientation_native_route", "status": "start"}
+{"utc": "2026-12-04T19:02:42.489979+00:00", "stage": "reorientation_native_route", "status": "complete", "elapsed_seconds": 0.5113166259999389}
+{"utc": "2026-12-04T19:02:42.493698+00:00", "stage": "native_lowering", "status": "start"}
+{"utc": "2026-12-04T19:02:42.498217+00:00", "stage": "native_lowering", "status": "complete", "elapsed_seconds": 0.003569269999957214}
+{"utc": "2026-12-04T19:02:42.801375+00:00", "stage": "graph_lowering", "status": "start", "case": "original_z"}
+{"utc": "2026-12-04T19:02:42.836031+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.03343957899994621, "case": "original_z"}
+{"utc": "2026-12-04T19:02:42.839375+00:00", "stage": "physical_compile", "status": "start", "case": "original_z"}
+{"utc": "2026-12-04T19:03:01.938779+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 19.09819204200005, "case": "original_z"}
+{"utc": "2026-12-04T19:03:01.948967+00:00", "stage": "timeline", "status": "start", "case": "original_z"}
+{"utc": "2026-12-04T19:03:02.007010+00:00", "stage": "timeline", "status": "complete", "elapsed_seconds": 0.05717200699996283, "case": "original_z"}
+{"utc": "2026-12-04T19:03:02.020335+00:00", "stage": "full_phase_qualification", "status": "start", "case": "original_z"}
+{"utc": "2026-12-04T19:03:47.167644+00:00", "stage": "full_phase_qualification", "status": "complete", "elapsed_seconds": 45.146237126000074, "case": "original_z"}
+{"utc": "2026-12-04T19:03:47.170893+00:00", "stage": "structural_distance", "status": "start", "case": "original_z"}
+{"utc": "2026-12-04T19:03:50.392719+00:00", "stage": "structural_distance", "status": "complete", "elapsed_seconds": 3.220754104999969, "case": "original_z"}
+{"utc": "2026-12-04T19:03:52.375286+00:00", "stage": "graph_lowering", "status": "start", "case": "conjugate_x0"}
+{"utc": "2026-12-04T19:03:52.422650+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.045703320000029635, "case": "conjugate_x0"}
+{"utc": "2026-12-04T19:03:52.518741+00:00", "stage": "physical_compile", "status": "start", "case": "conjugate_x0"}
+{"utc": "2026-12-04T19:04:13.794991+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 21.27491899000006, "case": "conjugate_x0"}
+{"utc": "2026-12-04T19:04:13.806936+00:00", "stage": "timeline", "status": "start", "case": "conjugate_x0"}
+{"utc": "2026-12-04T19:04:13.994313+00:00", "stage": "timeline", "status": "complete", "elapsed_seconds": 0.186252841000055, "case": "conjugate_x0"}
+{"utc": "2026-12-04T19:04:14.013211+00:00", "stage": "full_phase_qualification", "status": "start", "case": "conjugate_x0"}
+{"utc": "2026-12-04T19:05:01.988699+00:00", "stage": "full_phase_qualification", "status": "complete", "elapsed_seconds": 47.97402298700001, "case": "conjugate_x0"}
+{"utc": "2026-12-04T19:05:01.992210+00:00", "stage": "structural_distance", "status": "start", "case": "conjugate_x0"}
+{"utc": "2026-12-04T19:05:05.234156+00:00", "stage": "structural_distance", "status": "complete", "elapsed_seconds": 3.2408909550000544, "case": "conjugate_x0"}
+{"utc": "2026-12-04T19:05:06.998114+00:00", "stage": "graph_lowering", "status": "start", "case": "conjugate_x1"}
+{"utc": "2026-12-04T19:05:07.036887+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.03736193700001422, "case": "conjugate_x1"}
+{"utc": "2026-12-04T19:05:07.040902+00:00", "stage": "physical_compile", "status": "start", "case": "conjugate_x1"}
+{"utc": "2026-12-04T19:05:29.539516+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 22.497638961999996, "case": "conjugate_x1"}
+{"utc": "2026-12-04T19:05:29.551880+00:00", "stage": "timeline", "status": "start", "case": "conjugate_x1"}
+{"utc": "2026-12-04T19:05:29.613931+00:00", "stage": "timeline", "status": "complete", "elapsed_seconds": 0.06090964099996654, "case": "conjugate_x1"}
+{"utc": "2026-12-04T19:05:29.632752+00:00", "stage": "full_phase_qualification", "status": "start", "case": "conjugate_x1"}
+{"utc": "2026-12-04T19:06:17.128412+00:00", "stage": "full_phase_qualification", "status": "complete", "elapsed_seconds": 47.49446946399996, "case": "conjugate_x1"}
+{"utc": "2026-12-04T19:06:17.131714+00:00", "stage": "structural_distance", "status": "start", "case": "conjugate_x1"}
+{"utc": "2026-12-04T19:06:20.225954+00:00", "stage": "structural_distance", "status": "complete", "elapsed_seconds": 3.093166330000031, "case": "conjugate_x1"}
+{"utc": "2026-12-04T19:06:22.019988+00:00", "stage": "graph_lowering", "status": "start", "case": "conjugate_x2"}
+{"utc": "2026-12-04T19:06:22.067141+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.04510963899997478, "case": "conjugate_x2"}
+{"utc": "2026-12-04T19:06:22.072831+00:00", "stage": "physical_compile", "status": "start", "case": "conjugate_x2"}
+{"utc": "2026-12-04T19:06:44.205886+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 22.131422036999993, "case": "conjugate_x2"}
+{"utc": "2026-12-04T19:06:44.219177+00:00", "stage": "timeline", "status": "start", "case": "conjugate_x2"}
+{"utc": "2026-12-04T19:06:44.288047+00:00", "stage": "timeline", "status": "complete", "elapsed_seconds": 0.0675898669999242, "case": "conjugate_x2"}
+{"utc": "2026-12-04T19:06:44.306463+00:00", "stage": "full_phase_qualification", "status": "start", "case": "conjugate_x2"}
+{"utc": "2026-12-04T19:07:31.609057+00:00", "stage": "full_phase_qualification", "status": "complete", "elapsed_seconds": 47.301422634000005, "case": "conjugate_x2"}
+{"utc": "2026-12-04T19:07:31.612072+00:00", "stage": "structural_distance", "status": "start", "case": "conjugate_x2"}
+{"utc": "2026-12-04T19:07:34.748903+00:00", "stage": "structural_distance", "status": "complete", "elapsed_seconds": 3.1357245310000508, "case": "conjugate_x2"}
+{"utc": "2026-12-04T19:07:36.323399+00:00", "stage": "graph_lowering", "status": "start", "case": "conjugate_x3"}
+{"utc": "2026-12-04T19:07:36.362084+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.037126092999983484, "case": "conjugate_x3"}
+{"utc": "2026-12-04T19:07:36.366259+00:00", "stage": "physical_compile", "status": "start", "case": "conjugate_x3"}
+{"utc": "2026-12-04T19:07:58.151894+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 21.784445360000063, "case": "conjugate_x3"}
+{"utc": "2026-12-04T19:07:58.164033+00:00", "stage": "timeline", "status": "start", "case": "conjugate_x3"}
+{"utc": "2026-12-04T19:07:58.232575+00:00", "stage": "timeline", "status": "complete", "elapsed_seconds": 0.0671681000000035, "case": "conjugate_x3"}
+{"utc": "2026-12-04T19:07:58.252034+00:00", "stage": "full_phase_qualification", "status": "start", "case": "conjugate_x3"}
+{"utc": "2026-12-04T19:08:49.281683+00:00", "stage": "full_phase_qualification", "status": "complete", "elapsed_seconds": 51.02813768999988, "case": "conjugate_x3"}
+{"utc": "2026-12-04T19:08:49.285537+00:00", "stage": "structural_distance", "status": "start", "case": "conjugate_x3"}
+{"utc": "2026-12-04T19:08:52.949584+00:00", "stage": "structural_distance", "status": "complete", "elapsed_seconds": 3.6626849960000527, "case": "conjugate_x3"}
+{"utc": "2026-12-04T19:08:54.848282+00:00", "stage": "run", "status": "complete"}

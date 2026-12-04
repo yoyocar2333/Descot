@@ -1,0 +1,65 @@
+[
+  {
+    "canonical_time_profile": {
+      "block_temporal_height": [
+        2,
+        -1
+      ],
+      "cx_stage_block_z": 3,
+      "distance_nominal": 3,
+      "h_stage_block_z": 3,
+      "id": "native_ports_exact_xy_two_slice_v1",
+      "identity_patch_rotation": null,
+      "k": 1,
+      "ls_makespan_tau": null,
+      "movement": null,
+      "ns": null,
+      "qec_rounds": null,
+      "spacing": 3,
+      "verified_fault_distance": null
+    },
+    "id": "no_move",
+    "source_protocol": "results/native_port_state_2026-12-02/protocol.json",
+    "time_profile_sha256": "3b6d028c66d29fd71fbb8aebcf5a496b9fbe517359b2969f6f001d3949d19bc1"
+  },
+  {
+    "canonical_time_profile": {
+      "block_temporal_height": [
+        2,
+        -1
+      ],
+      "cx_blocks_z": 3,
+      "h_blocks_z": 3,
+      "identity_rotation": null,
+      "k": 1,
+      "nanoseconds": null,
+      "scmr_to_tau": null,
+      "stim_tick_to_qec": null,
+      "tau_to_qec": null,
+      "transfer_blocks_z": 3
+    },
+    "id": "gallery_plus_memory",
+    "source_protocol": "results/native_reorientation_2026-12-05/protocol.json",
+    "time_profile_sha256": "fff9cb11e969c93720f87c0007b52f7278e37234c50c29690ea5bad6fe1b290f"
+  },
+  {
+    "canonical_time_profile": {
+      "block_temporal_height": [
+        2,
+        -1
+      ],
+      "cx_blocks_z": 3,
+      "h_blocks_z": 3,
+      "identity_rotation": null,
+      "k": 1,
+      "nanoseconds": null,
+      "scmr_to_tau": null,
+      "stim_tick_to_qec": null,
+      "tau_to_qec": null,
+      "transfer_blocks_z": 2
+    },
+    "id": "gallery_native",
+    "source_protocol": "results/native_reorientation_compact_2026-12-05/protocol.json",
+    "time_profile_sha256": "c6bdeea07163ed7166da5ad4770d8df35e89739ff15a52dfabc59a6db52e2ee7"
+  }
+]
