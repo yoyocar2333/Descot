@@ -1,0 +1,87 @@
+{
+  "denominator": 8,
+  "mu": 0,
+  "new_shots": 0,
+  "records": [
+    {
+      "decoded_any_error_qualified": false,
+      "frontend": "rejected_full_source_retained",
+      "native_ideal_full_readout": "not_qualified_in_active_profile",
+      "path": "benchmarks/public_2026-11-02/qasmbench/bell_n4.qasm",
+      "reason": "Unsupported source instruction retained and rejected",
+      "source_sha256": "1f3a1115385d87f6a444189776e521d6bba1d300f96454e85cb58bb3e297bf81"
+    },
+    {
+      "decoded_any_error_qualified": false,
+      "frontend": "complete_admitted",
+      "native_ideal_full_readout": "not_qualified_in_active_profile",
+      "operation_counts": {
+        "cx": 3,
+        "h": 1,
+        "measure": 4
+      },
+      "path": "benchmarks/public_2026-11-02/qasmbench/cat_state_n4.qasm",
+      "source_sha256": "caa882935bb73087db2edbee2aa77133965bdda3aec9687166f9e96b9a2ef8ff"
+    },
+    {
+      "decoded_any_error_qualified": false,
+      "frontend": "rejected_full_source_retained",
+      "native_ideal_full_readout": "not_qualified_in_active_profile",
+      "path": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+      "reason": "Unsupported complete source retained and rejected",
+      "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5"
+    },
+    {
+      "decoded_any_error_qualified": "previous_domain_only",
+      "evidence": "results/native_port_state_2026-12-02/summary.json",
+      "frontend": "complete_admitted",
+      "native_ideal_full_readout": "previous_frozen_qualification",
+      "operation_counts": {
+        "cx": 4,
+        "h": 20,
+        "measure": 4,
+        "x": 4
+      },
+      "path": "benchmarks/public_2026-11-02/qasmbench/hs4_n4.qasm",
+      "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63"
+    },
+    {
+      "decoded_any_error_qualified": false,
+      "frontend": "rejected_full_source_retained",
+      "native_ideal_full_readout": "not_qualified_in_active_profile",
+      "path": "benchmarks/public_2026-11-02/qasmbench/qec_en_n5.qasm",
+      "reason": "Unsupported complete source retained and rejected",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58"
+    },
+    {
+      "decoded_any_error_qualified": false,
+      "frontend": "rejected_full_source_retained",
+      "native_ideal_full_readout": "not_qualified_in_active_profile",
+      "path": "benchmarks/public_2026-11-02/qasmbench/qec_sm_n5.qasm",
+      "reason": "Unsupported source instruction retained and rejected",
+      "source_sha256": "dcf8d069188a5cf96a04aaaed23ff6f78e3663523c429609676e066a90332598"
+    },
+    {
+      "decoded_any_error_qualified": false,
+      "frontend": "rejected_full_source_retained",
+      "native_ideal_full_readout": "not_qualified_in_active_profile",
+      "path": "benchmarks/public_2026-11-02/qasmbench/simon_n6.qasm",
+      "reason": "Unsupported source instruction retained and rejected",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9"
+    },
+    {
+      "decoded_any_error_qualified": false,
+      "evidence": "results/native_lpn_2026-12-06/summary.json",
+      "frontend": "complete_admitted",
+      "native_ideal_full_readout": "qualified_in_this_increment",
+      "operation_counts": {
+        "cx": 2,
+        "h": 9,
+        "measure": 5
+      },
+      "path": "benchmarks/public_2026-12-06/qasmbench/lpn_n5.qasm",
+      "source_sha256": "4216e9b4fdf9f22e6ae4f92a67aac8c634209093db4e3f0290f5413165b4de87"
+    }
+  ],
+  "scope": "Active native actual-XY complete-source/ideal-readout profile. Preserve old7 sources plus LPN. Historical other adapters and their coverage not overwritten. Frontend admission alone is not physical qualification."
+}

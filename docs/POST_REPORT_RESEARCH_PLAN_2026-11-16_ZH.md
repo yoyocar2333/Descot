@@ -2,6 +2,7 @@
 
 > **2026-11-30最新優先序：**本次報告已結束。依教授／助教的新回饋，現在以[報告後新方向](POST_REPORT_DIRECTION_2026-11-30_ZH.md)為主：直接在原生DASCOT上建立可驗證的容錯操作時間／X-Z邊界狀態與公平搜尋對照。普通輸入電路不是已完成的容錯實作；L-turn懲罰先列未驗證建議。保留既有路由成果及全部舊簡報，不自動製作新簡報。以下讀出／DEM計畫為歷史次要線，其物理／校準／取樣門檻仍保留，例行工作不預設接續該線。
 
+**12/06主線增量：**[完整LPN來源與全部隨機輸出資格](NATIVE_LPN_READOUT_2026-12-06_ZH.md)保留16原操作／5outputs／逆向CX及兩條CX-inactive完整data lifetime；原生default hash重現，七個完整boundary cases覆蓋10source generators、phase／probe／宣告basis局部distance3通過。原應用五輸出全部32signed inputs×32characters=1024精確檢查，理想00000／10110各1/2；rank4相關式不代替五輸出error basis。426TICK／427moments／18block-z，terminal classical latency／τ／QEC／nsnull；385tests及七案full replay通過。採納random-readout／reverse-CX支援，不宣稱singleton LPN有scheduler收益；下一步真競爭完整公開來源／必要gate與family／resource／CPU-budget凍結。已見GHZ-like development，不開held-out；2research routes／7new ideal compiles／0newshots／μ0，secondary封存。
 
 **12/05主線增量：**[已知backend move-rotation的完整成本資格](NATIVE_REORIENTATION_2026-12-05_ZH.md)完成source H-parity／physical boundary分離；原生兩block678TICK、padded控制699，原無移動636仍較好。完整32操作／4輸出與兩組並行CX保留，十個basis circuits的source／phase／局部距離3通過；344tests與五份完整replay通過。採納受限操作成本，不宣稱scheduler收益；停止hs4動作／權重／seed增生。公開42-source intake不替代完整benchmark，下一步完整競爭來源與readout／gate支援、家族split及公平CPU預算。0newresearchshots／μ0，secondary線與held-out封存。
 

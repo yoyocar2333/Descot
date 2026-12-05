@@ -1,0 +1,79 @@
+{"utc": "2026-12-05T18:55:50.939079+00:00", "stage": "existing_default_hash_route", "status": "start"}
+{"utc": "2026-12-05T18:55:50.942978+00:00", "stage": "existing_default_hash_route", "status": "complete", "elapsed_seconds": 0.0016029639999715073}
+{"utc": "2026-12-05T18:55:50.944163+00:00", "stage": "complete_lpn_native_route", "status": "start"}
+{"utc": "2026-12-05T18:55:50.946376+00:00", "stage": "complete_lpn_native_route", "status": "complete", "elapsed_seconds": 0.0012909949999766468}
+{"utc": "2026-12-05T18:55:50.947692+00:00", "stage": "native_lowering", "status": "start"}
+{"utc": "2026-12-05T18:55:50.948827+00:00", "stage": "native_lowering", "status": "complete", "elapsed_seconds": 0.0002868609999495675}
+{"utc": "2026-12-05T18:55:53.136390+00:00", "stage": "graph_lowering", "status": "start", "case": "original_z"}
+{"utc": "2026-12-05T18:55:53.155430+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.01772980800001278, "case": "original_z"}
+{"utc": "2026-12-05T18:55:53.158319+00:00", "stage": "physical_compile", "status": "start", "case": "original_z"}
+{"utc": "2026-12-05T18:56:06.914831+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 13.755374611999969, "case": "original_z"}
+{"utc": "2026-12-05T18:56:06.924692+00:00", "stage": "complete_timeline", "status": "start", "case": "original_z"}
+{"utc": "2026-12-05T18:56:06.954178+00:00", "stage": "complete_timeline", "status": "complete", "elapsed_seconds": 0.02860206599996218, "case": "original_z"}
+{"utc": "2026-12-05T18:56:06.957965+00:00", "stage": "full_source_generator_phase", "status": "start", "case": "original_z"}
+{"utc": "2026-12-05T18:56:32.704403+00:00", "stage": "full_source_generator_phase", "status": "complete", "elapsed_seconds": 25.74555494899994, "case": "original_z"}
+{"utc": "2026-12-05T18:56:32.706335+00:00", "stage": "complete_original_output_distribution", "status": "start", "case": "original_z"}
+{"utc": "2026-12-05T18:56:33.413361+00:00", "stage": "complete_original_output_distribution", "status": "complete", "elapsed_seconds": 0.7062721629999942, "case": "original_z"}
+{"utc": "2026-12-05T18:56:33.414835+00:00", "stage": "declared_basis_structural_distance", "status": "start", "case": "original_z"}
+{"utc": "2026-12-05T18:56:35.294677+00:00", "stage": "declared_basis_structural_distance", "status": "complete", "elapsed_seconds": 1.8790572830000656, "case": "original_z"}
+{"utc": "2026-12-05T18:56:36.534969+00:00", "stage": "graph_lowering", "status": "start", "case": "basis_01"}
+{"utc": "2026-12-05T18:56:36.555735+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.01941098499992222, "case": "basis_01"}
+{"utc": "2026-12-05T18:56:36.559077+00:00", "stage": "physical_compile", "status": "start", "case": "basis_01"}
+{"utc": "2026-12-05T18:56:51.480142+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 14.920281169999953, "case": "basis_01"}
+{"utc": "2026-12-05T18:56:51.488460+00:00", "stage": "complete_timeline", "status": "start", "case": "basis_01"}
+{"utc": "2026-12-05T18:56:51.520103+00:00", "stage": "complete_timeline", "status": "complete", "elapsed_seconds": 0.030699096000034842, "case": "basis_01"}
+{"utc": "2026-12-05T18:56:51.524709+00:00", "stage": "full_source_generator_phase", "status": "start", "case": "basis_01"}
+{"utc": "2026-12-05T18:57:18.102141+00:00", "stage": "full_source_generator_phase", "status": "complete", "elapsed_seconds": 26.57671220599991, "case": "basis_01"}
+{"utc": "2026-12-05T18:57:18.106294+00:00", "stage": "declared_basis_structural_distance", "status": "start", "case": "basis_01"}
+{"utc": "2026-12-05T18:57:19.867391+00:00", "stage": "declared_basis_structural_distance", "status": "complete", "elapsed_seconds": 1.760025775000031, "case": "basis_01"}
+{"utc": "2026-12-05T18:57:20.997217+00:00", "stage": "graph_lowering", "status": "start", "case": "basis_02"}
+{"utc": "2026-12-05T18:57:21.017178+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.01892657500002315, "case": "basis_02"}
+{"utc": "2026-12-05T18:57:21.019976+00:00", "stage": "physical_compile", "status": "start", "case": "basis_02"}
+{"utc": "2026-12-05T18:57:35.755369+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 14.734570435000023, "case": "basis_02"}
+{"utc": "2026-12-05T18:57:35.763009+00:00", "stage": "complete_timeline", "status": "start", "case": "basis_02"}
+{"utc": "2026-12-05T18:57:35.796091+00:00", "stage": "complete_timeline", "status": "complete", "elapsed_seconds": 0.03211670599989702, "case": "basis_02"}
+{"utc": "2026-12-05T18:57:35.801644+00:00", "stage": "full_source_generator_phase", "status": "start", "case": "basis_02"}
+{"utc": "2026-12-05T18:58:02.457367+00:00", "stage": "full_source_generator_phase", "status": "complete", "elapsed_seconds": 26.654835589999948, "case": "basis_02"}
+{"utc": "2026-12-05T18:58:02.459670+00:00", "stage": "declared_basis_structural_distance", "status": "start", "case": "basis_02"}
+{"utc": "2026-12-05T18:58:04.484527+00:00", "stage": "declared_basis_structural_distance", "status": "complete", "elapsed_seconds": 2.0233494510000583, "case": "basis_02"}
+{"utc": "2026-12-05T18:58:05.708780+00:00", "stage": "graph_lowering", "status": "start", "case": "basis_03"}
+{"utc": "2026-12-05T18:58:05.728732+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.018365475999871705, "case": "basis_03"}
+{"utc": "2026-12-05T18:58:05.731648+00:00", "stage": "physical_compile", "status": "start", "case": "basis_03"}
+{"utc": "2026-12-05T18:58:20.157416+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 14.424548651999885, "case": "basis_03"}
+{"utc": "2026-12-05T18:58:20.165798+00:00", "stage": "complete_timeline", "status": "start", "case": "basis_03"}
+{"utc": "2026-12-05T18:58:20.195658+00:00", "stage": "complete_timeline", "status": "complete", "elapsed_seconds": 0.028962614999954894, "case": "basis_03"}
+{"utc": "2026-12-05T18:58:20.199868+00:00", "stage": "full_source_generator_phase", "status": "start", "case": "basis_03"}
+{"utc": "2026-12-05T18:58:46.527573+00:00", "stage": "full_source_generator_phase", "status": "complete", "elapsed_seconds": 26.326654053999846, "case": "basis_03"}
+{"utc": "2026-12-05T18:58:46.530080+00:00", "stage": "declared_basis_structural_distance", "status": "start", "case": "basis_03"}
+{"utc": "2026-12-05T18:58:48.350761+00:00", "stage": "declared_basis_structural_distance", "status": "complete", "elapsed_seconds": 1.8197615200001565, "case": "basis_03"}
+{"utc": "2026-12-05T18:58:49.521367+00:00", "stage": "graph_lowering", "status": "start", "case": "basis_04"}
+{"utc": "2026-12-05T18:58:49.541438+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.01894726399996216, "case": "basis_04"}
+{"utc": "2026-12-05T18:58:49.544461+00:00", "stage": "physical_compile", "status": "start", "case": "basis_04"}
+{"utc": "2026-12-05T18:59:04.126567+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 14.581260697000062, "case": "basis_04"}
+{"utc": "2026-12-05T18:59:04.135238+00:00", "stage": "complete_timeline", "status": "start", "case": "basis_04"}
+{"utc": "2026-12-05T18:59:04.167050+00:00", "stage": "complete_timeline", "status": "complete", "elapsed_seconds": 0.030815334000180883, "case": "basis_04"}
+{"utc": "2026-12-05T18:59:04.171331+00:00", "stage": "full_source_generator_phase", "status": "start", "case": "basis_04"}
+{"utc": "2026-12-05T18:59:30.718939+00:00", "stage": "full_source_generator_phase", "status": "complete", "elapsed_seconds": 26.546606161, "case": "basis_04"}
+{"utc": "2026-12-05T18:59:30.721584+00:00", "stage": "declared_basis_structural_distance", "status": "start", "case": "basis_04"}
+{"utc": "2026-12-05T18:59:32.661676+00:00", "stage": "declared_basis_structural_distance", "status": "complete", "elapsed_seconds": 1.9392963880000025, "case": "basis_04"}
+{"utc": "2026-12-05T18:59:33.892195+00:00", "stage": "graph_lowering", "status": "start", "case": "basis_05"}
+{"utc": "2026-12-05T18:59:33.912411+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.018858285000078467, "case": "basis_05"}
+{"utc": "2026-12-05T18:59:33.915586+00:00", "stage": "physical_compile", "status": "start", "case": "basis_05"}
+{"utc": "2026-12-05T18:59:48.342635+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 14.426190579999911, "case": "basis_05"}
+{"utc": "2026-12-05T18:59:48.350442+00:00", "stage": "complete_timeline", "status": "start", "case": "basis_05"}
+{"utc": "2026-12-05T18:59:48.382331+00:00", "stage": "complete_timeline", "status": "complete", "elapsed_seconds": 0.030923238000013953, "case": "basis_05"}
+{"utc": "2026-12-05T18:59:48.386898+00:00", "stage": "full_source_generator_phase", "status": "start", "case": "basis_05"}
+{"utc": "2026-12-05T19:00:14.754131+00:00", "stage": "full_source_generator_phase", "status": "complete", "elapsed_seconds": 26.366211021000026, "case": "basis_05"}
+{"utc": "2026-12-05T19:00:14.755895+00:00", "stage": "declared_basis_structural_distance", "status": "start", "case": "basis_05"}
+{"utc": "2026-12-05T19:00:16.701015+00:00", "stage": "declared_basis_structural_distance", "status": "complete", "elapsed_seconds": 1.9442291899999873, "case": "basis_05"}
+{"utc": "2026-12-05T19:00:17.868135+00:00", "stage": "graph_lowering", "status": "start", "case": "basis_06"}
+{"utc": "2026-12-05T19:00:17.889518+00:00", "stage": "graph_lowering", "status": "complete", "elapsed_seconds": 0.020254626999985703, "case": "basis_06"}
+{"utc": "2026-12-05T19:00:17.892732+00:00", "stage": "physical_compile", "status": "start", "case": "basis_06"}
+{"utc": "2026-12-05T19:00:32.281733+00:00", "stage": "physical_compile", "status": "complete", "elapsed_seconds": 14.388174228000025, "case": "basis_06"}
+{"utc": "2026-12-05T19:00:32.288966+00:00", "stage": "complete_timeline", "status": "start", "case": "basis_06"}
+{"utc": "2026-12-05T19:00:32.319276+00:00", "stage": "complete_timeline", "status": "complete", "elapsed_seconds": 0.029062865000014426, "case": "basis_06"}
+{"utc": "2026-12-05T19:00:32.323769+00:00", "stage": "full_source_generator_phase", "status": "start", "case": "basis_06"}
+{"utc": "2026-12-05T19:00:58.756087+00:00", "stage": "full_source_generator_phase", "status": "complete", "elapsed_seconds": 26.43144305199985, "case": "basis_06"}
+{"utc": "2026-12-05T19:00:58.758685+00:00", "stage": "declared_basis_structural_distance", "status": "start", "case": "basis_06"}
+{"utc": "2026-12-05T19:01:00.662484+00:00", "stage": "declared_basis_structural_distance", "status": "complete", "elapsed_seconds": 1.9028529680001611, "case": "basis_06"}
+{"utc": "2026-12-05T19:01:01.884032+00:00", "stage": "run", "status": "complete"}

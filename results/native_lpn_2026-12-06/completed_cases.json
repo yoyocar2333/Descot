@@ -1,0 +1,194 @@
+[
+  {
+    "basis_scoped_distance": 3,
+    "deterministic_constraint_rank": 4,
+    "fault_channels": 890733,
+    "id": "original_z",
+    "ideal_sha256": "d3774e9efd8c513a96b667b232af6c9210983e7167b70c3eafa4c6fbe4b17985",
+    "metrics": {
+      "data_movements": null,
+      "data_patch_moments": 2135,
+      "emitted_moments": 427,
+      "h_layers": 4,
+      "identity_patch_rotations": null,
+      "ls_makespan_tau": null,
+      "nanoseconds": null,
+      "physical_sites": 575,
+      "protected_idle_patch_moments": 1148,
+      "qec_rounds": null,
+      "scmr_routing_time_steps": 2,
+      "stim_ticks": 426,
+      "template_blocks_z": 18
+    },
+    "original_outputs": 5,
+    "source_operations": 16,
+    "targets": [
+      "Z0",
+      "Z1",
+      "Z3",
+      "Z4"
+    ]
+  },
+  {
+    "basis_scoped_distance": 3,
+    "deterministic_constraint_rank": 3,
+    "fault_channels": 890733,
+    "id": "basis_01",
+    "ideal_sha256": "ed7fa2945568b5a8e742edafc855698513fea74f948de7dfdbc908c3275a22ba",
+    "metrics": {
+      "data_movements": null,
+      "data_patch_moments": 2135,
+      "emitted_moments": 427,
+      "h_layers": 4,
+      "identity_patch_rotations": null,
+      "ls_makespan_tau": null,
+      "nanoseconds": null,
+      "physical_sites": 575,
+      "protected_idle_patch_moments": 1148,
+      "qec_rounds": null,
+      "scmr_routing_time_steps": 2,
+      "stim_ticks": 426,
+      "template_blocks_z": 18
+    },
+    "original_outputs": 5,
+    "source_operations": 16,
+    "targets": [
+      "Z2"
+    ]
+  },
+  {
+    "basis_scoped_distance": 3,
+    "deterministic_constraint_rank": 4,
+    "fault_channels": 890733,
+    "id": "basis_02",
+    "ideal_sha256": "b3ea036ed718399089afe5bc98ad3aaa6ad387229defc56833f9c5d3bc4f759c",
+    "metrics": {
+      "data_movements": null,
+      "data_patch_moments": 2135,
+      "emitted_moments": 427,
+      "h_layers": 4,
+      "identity_patch_rotations": null,
+      "ls_makespan_tau": null,
+      "nanoseconds": null,
+      "physical_sites": 575,
+      "protected_idle_patch_moments": 1148,
+      "qec_rounds": null,
+      "scmr_routing_time_steps": 2,
+      "stim_ticks": 426,
+      "template_blocks_z": 18
+    },
+    "original_outputs": 5,
+    "source_operations": 16,
+    "targets": [
+      "X0"
+    ]
+  },
+  {
+    "basis_scoped_distance": 3,
+    "deterministic_constraint_rank": 4,
+    "fault_channels": 890733,
+    "id": "basis_03",
+    "ideal_sha256": "c860dfb6ddcb2d9f6e1f8dffe39c468846b50fdac0368858dcc42692ed495050",
+    "metrics": {
+      "data_movements": null,
+      "data_patch_moments": 2135,
+      "emitted_moments": 427,
+      "h_layers": 4,
+      "identity_patch_rotations": null,
+      "ls_makespan_tau": null,
+      "nanoseconds": null,
+      "physical_sites": 575,
+      "protected_idle_patch_moments": 1148,
+      "qec_rounds": null,
+      "scmr_routing_time_steps": 2,
+      "stim_ticks": 426,
+      "template_blocks_z": 18
+    },
+    "original_outputs": 5,
+    "source_operations": 16,
+    "targets": [
+      "X1"
+    ]
+  },
+  {
+    "basis_scoped_distance": 3,
+    "deterministic_constraint_rank": 5,
+    "fault_channels": 890733,
+    "id": "basis_04",
+    "ideal_sha256": "343c67b04cf86f6c55c3cd80242b3be92503d3adf043397b4edcdc4b05b904cf",
+    "metrics": {
+      "data_movements": null,
+      "data_patch_moments": 2135,
+      "emitted_moments": 427,
+      "h_layers": 4,
+      "identity_patch_rotations": null,
+      "ls_makespan_tau": null,
+      "nanoseconds": null,
+      "physical_sites": 575,
+      "protected_idle_patch_moments": 1148,
+      "qec_rounds": null,
+      "scmr_routing_time_steps": 2,
+      "stim_ticks": 426,
+      "template_blocks_z": 18
+    },
+    "original_outputs": 5,
+    "source_operations": 16,
+    "targets": [
+      "X2"
+    ]
+  },
+  {
+    "basis_scoped_distance": 3,
+    "deterministic_constraint_rank": 4,
+    "fault_channels": 890733,
+    "id": "basis_05",
+    "ideal_sha256": "f87d3d05aba774b479282c925c2e07c83935ad5be7bfcdcd85f91a71ab06d0d2",
+    "metrics": {
+      "data_movements": null,
+      "data_patch_moments": 2135,
+      "emitted_moments": 427,
+      "h_layers": 4,
+      "identity_patch_rotations": null,
+      "ls_makespan_tau": null,
+      "nanoseconds": null,
+      "physical_sites": 575,
+      "protected_idle_patch_moments": 1148,
+      "qec_rounds": null,
+      "scmr_routing_time_steps": 2,
+      "stim_ticks": 426,
+      "template_blocks_z": 18
+    },
+    "original_outputs": 5,
+    "source_operations": 16,
+    "targets": [
+      "X3"
+    ]
+  },
+  {
+    "basis_scoped_distance": 3,
+    "deterministic_constraint_rank": 4,
+    "fault_channels": 890733,
+    "id": "basis_06",
+    "ideal_sha256": "b0192da7598f8fea82e7e7eb3453648dfae157def2767961ff9707017bc68d10",
+    "metrics": {
+      "data_movements": null,
+      "data_patch_moments": 2135,
+      "emitted_moments": 427,
+      "h_layers": 4,
+      "identity_patch_rotations": null,
+      "ls_makespan_tau": null,
+      "nanoseconds": null,
+      "physical_sites": 575,
+      "protected_idle_patch_moments": 1148,
+      "qec_rounds": null,
+      "scmr_routing_time_steps": 2,
+      "stim_ticks": 426,
+      "template_blocks_z": 18
+    },
+    "original_outputs": 5,
+    "source_operations": 16,
+    "targets": [
+      "X4"
+    ]
+  }
+]
