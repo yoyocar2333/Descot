@@ -1,0 +1,17 @@
+{
+  "schema": "post_report_native_graphstate_family_development_v1",
+  "development_families": [
+    "mqt_graph_state_all_sizes_degrees_seeds"
+  ],
+  "source": "benchmarks/public_2026-12-07/mqt/graphstate_n4_d2_s1.qasm",
+  "source_sha256": "c8c4932c7d490d3a01e12dddd39b7d2c86c957b6c7cf3582f8675260b6423118",
+  "generator_revision": "b57dd56fad0eb121f3acb94b57c682255b49fe5e",
+  "prior_reserved_policy": "benchmarks/POST_REPORT_FAMILY_SPLIT_2026-11-18.json",
+  "prior_reserved_policy_sha256": "a1e3461a100ca15d764724a58461ec984c45bc19fa9afd84830d21c1e1784e9b",
+  "held_out_access": false,
+  "held_out_sampling_allowed": false,
+  "evaluation_freeze": "not_started",
+  "family_note": "Public graph-state generator is a separate API from reserved random_clifford_circuit generator;all graph-state relatives are development,not independent held-out evaluations. Four-qubit instance does not establish broad cross-family efficacy.",
+  "new_shots": 0,
+  "mu": 0
+}

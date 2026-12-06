@@ -1,0 +1,111 @@
+{
+  "additional_focused_checks": {
+    "new_samples": 0,
+    "passed": 8,
+    "seconds": 0.78,
+    "source": "tests/test_graphstate_exact_replay.py"
+  },
+  "cold_software_regression": {
+    "elapsed_seconds": 302.60299439199935,
+    "exit_code": 0,
+    "research_new_shots": 0,
+    "scope": "Existing software fixtures only, counted separately from frozen research. No new noise/DEM cost or pilot.",
+    "software_sampler_accounting": {
+      "compile_detector_sampler_calls": 99,
+      "compile_sampler_calls": 450,
+      "p0_or_deterministic_test_shots": 17812,
+      "sample_calls": 549
+    }
+  },
+  "current_completed_stage_counts": {
+    "basis_structural_scan": 16,
+    "full_original_distribution": 2,
+    "full_timeline": 27,
+    "graph_lowering": 27,
+    "graph_lowering_freeze": 27,
+    "native_lowering": 3,
+    "native_route": 2,
+    "original_source_events": 27,
+    "physical_compile": 18,
+    "source_phase": 18
+  },
+  "exact_predicate_preflight": {
+    "elapsed_seconds": 2.837401932000148,
+    "exact_signed_baseline_relations": 5219,
+    "measurement_flow_certificate": {
+      "measurement_relation_rank": 5219,
+      "method": "Known signed stabilizer-flow elimination including input transpose; no DEM/sampler/noise",
+      "quantum_elimination_rank": 1370,
+      "stim_flow_generators": 6589
+    },
+    "phase_source_position_fields_equal": true,
+    "scope": "One independent exact-measurement-flow predicate preflight on existing research circuit;0newroute/compile/structuralscan/distribution/samples.",
+    "stim_randomized_baseline_calls": 0
+  },
+  "independent_replay": {
+    "candidate_basis_records": 27,
+    "elapsed_seconds": 141.30530442800045,
+    "full_original_distribution_checks": 2,
+    "new_compiles": 0,
+    "new_routes": 0,
+    "new_shots": 0,
+    "scope": "Complete independent exact signed stabilizer-flow elimination plus known F2 position/source probes;legacy randomized bound not claimed as an executed call here. Rank0 original readouts fully checked;distance remains scoped to nonempty deterministic bases.",
+    "status": "pass",
+    "stim_randomized_baseline_calls": 0,
+    "structural_scans": 16,
+    "unique_exact_phase_proofs": 18
+  },
+  "mu": 0,
+  "research_total": {
+    "decode_calls": 0,
+    "dem_calls": 0,
+    "exact_physical_proof_aliases": 9,
+    "exact_signed_input_character_checks": 512,
+    "full_original_joint_distribution_checks": 2,
+    "full_public_source_native_routes": 3,
+    "legacy_default_hash_control_routes": 1,
+    "monte_carlo_calls": 0,
+    "new_ideal_physical_compiles": 18,
+    "new_native_routes": 4,
+    "new_research_shots": 0,
+    "noisy_compiles": 0,
+    "requested_candidate_basis_records": 27,
+    "reused_native_records": 2,
+    "source_phase_checks": 18,
+    "structural_scans": 16
+  },
+  "scope": "Research execution counts are separate from software fixture calls. No duplicated native reuse or exact graph aliases counted as new research routing/physical compilations;original elapsed retained.",
+  "software_fixture_native_route_calls_not_instrumented": null,
+  "software_fixture_physical_compiles_not_instrumented": null,
+  "software_regression": {
+    "elapsed_seconds": 302.51215640300006,
+    "exit_code": 0,
+    "research_new_shots": 0,
+    "scope": "Existing software fixtures only, counted separately from frozen research. No new noise/DEM cost or pilot.",
+    "software_sampler_accounting": {
+      "compile_detector_sampler_calls": 99,
+      "compile_sampler_calls": 450,
+      "p0_or_deterministic_test_shots": 17812,
+      "sample_calls": 549
+    }
+  },
+  "software_two_suite_totals": {
+    "compile_detector_sampler_calls": 198,
+    "compile_sampler_calls": 900,
+    "p0_or_deterministic_test_shots": 35624,
+    "sample_calls": 1098
+  },
+  "stopped_v1_completed": {
+    "default_hash_route": 1,
+    "graph_lowering_freeze": 9,
+    "native_lowering": 1,
+    "native_route": 1
+  },
+  "transport_validation": {
+    "assembled_zip_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+    "regression_tests": 407,
+    "research_route_compile_scan_samples": 0,
+    "restored_raw_files": 1184,
+    "transport_tests_in_full_suite": 5
+  }
+}

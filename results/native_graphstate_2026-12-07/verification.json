@@ -1,0 +1,94 @@
+{
+  "additional_focused_tests": 8,
+  "all4_original_output_joint_distributions": true,
+  "all8_unitary_generators_per_geometry": true,
+  "all_original_macro_dependencies_verified": true,
+  "all_raw_hashes_verified": 1184,
+  "archive": {
+    "archive": "native_graphstate_2026-12-07.zip",
+    "bytes": 27425038,
+    "files": 1184,
+    "parts_manifest": "results/native_graphstate_2026-12-07/archive_parts.json",
+    "result_prefix": "results/native_graphstate_2026-12-07",
+    "sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+    "storage": "multipart"
+  },
+  "changed_markdown_relative_links": {
+    "checked": 90,
+    "missing": []
+  },
+  "cold_full_regression_tests": 407,
+  "cold_regression_seconds": 302.60299439199935,
+  "common_physical_catalogue_sites": 1379,
+  "critical_path_bound700_achieved_all3": true,
+  "current_raw_absent_for_cold_suite": true,
+  "declared_nonempty_basis_distance": 3,
+  "expanded_implementation_events": 21,
+  "frozen_runtime_files_verified": 133,
+  "generated_report_byte_idempotent": true,
+  "geometry_figure_reviewed": true,
+  "independent_replay_summary": {
+    "candidate_basis_records": 27,
+    "elapsed_seconds": 141.30530442800045,
+    "full_original_distribution_checks": 2,
+    "new_compiles": 0,
+    "new_routes": 0,
+    "new_shots": 0,
+    "scope": "Complete independent exact signed stabilizer-flow elimination plus known F2 position/source probes;legacy randomized bound not claimed as an executed call here. Rank0 original readouts fully checked;distance remains scoped to nonempty deterministic bases.",
+    "status": "pass",
+    "stim_randomized_baseline_calls": 0,
+    "structural_scans": 16,
+    "unique_exact_phase_proofs": 18
+  },
+  "initial_full_regression_tests": 394,
+  "mu": 0,
+  "multipart_parts_verified": 7,
+  "multipart_restored_raw": 1184,
+  "new_research_shots": 0,
+  "ordinary_full_public_sources": 1,
+  "original_outputs": 4,
+  "original_source_operations": 13,
+  "original_zip_byte_identical": true,
+  "preservation": {
+    "held_out_access": false,
+    "held_out_policy_unchanged": true,
+    "initial_restore_before_transport_split": {
+      "archives_verified": 33,
+      "restored": 0,
+      "unchanged": 5704
+    },
+    "peer_branches_touched": false,
+    "presentations_touched": false,
+    "prior_archive_entries_unchanged": 31,
+    "prior_frozen_runtime_verified": 131,
+    "transport_validation": {
+      "all_current_raw_byte_identical": true,
+      "current_frozen_runtime_verified": 133,
+      "legacy": {
+        "archives_verified": 32,
+        "restored": 0,
+        "unchanged": 4520
+      },
+      "logical_raw_files": 5704,
+      "logical_snapshots": 33,
+      "multipart": {
+        "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+        "files": 1184,
+        "logical_snapshots_verified": 1,
+        "parts_verified": 7,
+        "research_new_shots": 0,
+        "restored": 1184,
+        "unchanged": 0
+      },
+      "original_zip_byte_identical": true
+    }
+  },
+  "rank0_error_distance": null,
+  "status": "pass",
+  "timeline_figure_reviewed": true,
+  "whitespace_check": {
+    "excluded_path": "results/native_graphstate_2026-12-07/native_worktree.diff",
+    "reason": "Preserve exact git diff review artifact;its blank context line has the required single-space unified-diff prefix. Source/code/documents pass whitespace check.",
+    "status": "pass_except_standard_unified_diff_context"
+  }
+}

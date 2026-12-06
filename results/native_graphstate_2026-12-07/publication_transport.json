@@ -1,0 +1,24 @@
+{
+  "branch_publication": "Commit/ref update is verified separately;this file does not claim publication.",
+  "connector_large_blob": {
+    "bytes": 27425038,
+    "cause_unconfirmed": true,
+    "status": "HTTP_transport_failed_before_ref_update"
+  },
+  "fallback": "Publish same verified ZIP in7small parts through authenticated connector;restore_snapshot.py verifies all part hashes and exact original ZIP hash before preserving/restoring raw.",
+  "local_restore_backup_retry": {
+    "first_status": "stopped_before_assembly",
+    "fix": "shutil.move for own backup;no raw/scientific changes",
+    "reason": "Path.rename cannot cross filesystem into /tmp",
+    "recovery": "successful exact seven-part reassembly and1184raw checks"
+  },
+  "multipart_blobs_uploaded": 7,
+  "multipart_reassembly": "pass:all7part hashes,originalZIP hash,and1184raw hashes verified",
+  "native_git_dry_run": {
+    "reason": "could not read Username for https://github.com",
+    "status": "unavailable"
+  },
+  "original_zip_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+  "research_new_shots": 0,
+  "scientific_results_changed": false
+}

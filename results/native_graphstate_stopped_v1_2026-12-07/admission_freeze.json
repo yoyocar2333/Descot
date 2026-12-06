@@ -1,0 +1,25 @@
+{
+  "prepared_utc": "2026-12-06T18:45:48.897794+00:00",
+  "source_revision": "b57dd56fad0eb121f3acb94b57c682255b49fe5e",
+  "source_git_blob": "9af5b82ce79a99fe75b70c790830f52dc87fda34",
+  "parameters": {
+    "num_qubits": 4,
+    "degree": 2,
+    "seed": 1
+  },
+  "selection": "Minimal4-vertex degree2 graph with full native backend alphabet via exact CZ=Htarget,CX,Htarget. Parameters fixed before generation/routing/physical results; no alternatives or seed rescue.",
+  "cohort": "graph_state_development_family;not random_clifford_circuit reserved family",
+  "native_modes": [
+    "author",
+    "native_order_ascending",
+    "native_order_descending"
+  ],
+  "routing_seed": 1,
+  "planned_research_routes": 4,
+  "maximum_unique_ideal_compiles": 27,
+  "all_source_XZ_generators": true,
+  "all_original_joint_characters": true,
+  "held_out_access": false,
+  "new_shots": 0,
+  "mu": 0
+}

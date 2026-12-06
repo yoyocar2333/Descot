@@ -1,0 +1,9 @@
+{
+  "completed_stage_counts": {
+    "default_hash_route": 1,
+    "graph_lowering_freeze": 9,
+    "native_lowering": 1,
+    "native_route": 1
+  },
+  "traceback": "Traceback (most recent call last):\n  File \"/workspace/scratch/d6aede0507f0/Descot/run_native_graphstate.py\", line 122, in run\n    flows=[s.external_stabilizer(ports) for s in component_correlation_surfaces(g)];meta['external_flows']=flows\n                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/d6aede0507f0/Descot/schedule_circuit.py\", line 157, in component_correlation_surfaces\n    surfaces.extend(subgraph.find_correlation_surfaces())\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/scratch/d6aede0507f0/Descot/.venv/lib/python3.12/site-packages/tqec/computation/block_graph.py\", line 628, in find_correlation_surfaces\n    raise TQECError(\ntqec.utils.exceptions.TQECError: There is no observable in the block graph that has a deterministic parity in the absence of errors. TQEC does not yet support simulating non-deterministic observables.\n"
+}
