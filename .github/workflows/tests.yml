@@ -8,6 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -20,5 +22,7 @@ jobs:
           mkdir -p ../external
           git clone https://github.com/qqq-wisc/wisq.git ../external/wisq
           git -C ../external/wisq checkout 97c12a5e22cf16e37288c60a0a5735c58c6fe8ca
+      - name: Restore frozen regression fixtures
+        run: python restore_results.py
       - name: Run tests
         run: python -m pytest tests -q

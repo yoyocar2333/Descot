@@ -1,0 +1,45 @@
+{
+  "ci_environment_fix": "checkout fetch-depth0 for incremental historical bundles;restore_results before tests. Local repaired restore32archives/18retried tests pass;remote CI status not claimed.",
+  "initial_full": {
+    "exit_code": 1,
+    "failed": 18,
+    "passed": 397
+  },
+  "legacy_restore": {
+    "archives_verified": 32,
+    "restored": 3181,
+    "unchanged": 1339
+  },
+  "mu": 0,
+  "new_physical_compilations": 0,
+  "new_research_routes": 3,
+  "new_research_shots": 0,
+  "old_archive_manifest_unchanged": true,
+  "prior_runtime_hashes_unchanged": 133,
+  "retry_after_prerequisite_repair": {
+    "exit_code": 0,
+    "passed": 18
+  },
+  "retry_before_successful_restore": {
+    "exit_code": 1,
+    "failed": 18
+  },
+  "showcase_branch_touched": false,
+  "software_sampler_totals": {
+    "compile_detector_sampler_calls": 99,
+    "compile_sampler_calls": 450,
+    "p0_or_deterministic_test_shots": 17812,
+    "sample_calls": 549
+  },
+  "software_stochastic_noise_shots": 0,
+  "status": "pass_after_exact_raw_restore",
+  "unique_tests_eventually_passed": 415,
+  "whitespace_check_exception": {
+    "paths": [
+      "results/native_time_2026-12-08/native_worktree.diff",
+      "results/native_time_2026-12-08/test_missing_raw.log",
+      "results/native_time_2026-12-08/test_retry_before_restore.log"
+    ],
+    "reason": "Preserve exact unified-diff context prefixes and literal pytest failure stdout;all production code/docs pass whitespace checks."
+  }
+}

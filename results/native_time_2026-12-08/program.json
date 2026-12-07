@@ -1,0 +1,1610 @@
+{
+  "all_unitaries_clifford": true,
+  "classical_bits": 6,
+  "dag_depth_unit": "One original logical instruction, including retained barriers and measurements; not routing steps, QEC cycles, or physical TICKs.",
+  "dag_fronts": [
+    {
+      "cx_ids": [],
+      "cx_pairs": [],
+      "operation_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cx_ids": [],
+      "cx_pairs": [],
+      "operation_ids": [
+        6,
+        9,
+        12,
+        15,
+        18
+      ]
+    },
+    {
+      "cx_ids": [
+        7
+      ],
+      "cx_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "operation_ids": [
+        7
+      ]
+    },
+    {
+      "cx_ids": [
+        10
+      ],
+      "cx_pairs": [
+        [
+          0,
+          3
+        ]
+      ],
+      "operation_ids": [
+        8,
+        10
+      ]
+    },
+    {
+      "cx_ids": [
+        13,
+        16
+      ],
+      "cx_pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "operation_ids": [
+        11,
+        13,
+        16
+      ]
+    },
+    {
+      "cx_ids": [
+        19
+      ],
+      "cx_pairs": [
+        [
+          1,
+          5
+        ]
+      ],
+      "operation_ids": [
+        14,
+        17,
+        19,
+        21
+      ]
+    },
+    {
+      "cx_ids": [
+        22
+      ],
+      "cx_pairs": [
+        [
+          2,
+          3
+        ]
+      ],
+      "operation_ids": [
+        20,
+        22,
+        24
+      ]
+    },
+    {
+      "cx_ids": [
+        25
+      ],
+      "cx_pairs": [
+        [
+          2,
+          4
+        ]
+      ],
+      "operation_ids": [
+        23,
+        25,
+        27
+      ]
+    },
+    {
+      "cx_ids": [
+        28
+      ],
+      "cx_pairs": [
+        [
+          3,
+          5
+        ]
+      ],
+      "operation_ids": [
+        26,
+        28
+      ]
+    },
+    {
+      "cx_ids": [],
+      "cx_pairs": [],
+      "operation_ids": [
+        29
+      ]
+    },
+    {
+      "cx_ids": [],
+      "cx_pairs": [],
+      "operation_ids": [
+        30
+      ]
+    },
+    {
+      "cx_ids": [
+        31
+      ],
+      "cx_pairs": [
+        [
+          4,
+          5
+        ]
+      ],
+      "operation_ids": [
+        31
+      ]
+    },
+    {
+      "cx_ids": [],
+      "cx_pairs": [],
+      "operation_ids": [
+        32
+      ]
+    },
+    {
+      "cx_ids": [],
+      "cx_pairs": [],
+      "operation_ids": [
+        33
+      ]
+    },
+    {
+      "cx_ids": [],
+      "cx_pairs": [],
+      "operation_ids": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "decomposition": "Exact CZ(c,t)=H(t),CX(c,t),H(t); no adjacent-H cancellation; original source macro predecessors retained in first part.",
+  "dynamic_or_opaque_names": [],
+  "expanded_custom_gates": [],
+  "front_metric_scope": "Ready-CX count in the recorded ASAP instruction fronts; not the maximum over all delayed schedules. Incomparable CX pairs separately capture other legal choices.",
+  "full_physical_profile_supported": false,
+  "incomparable_cx_pairs": [
+    [
+      10,
+      16
+    ],
+    [
+      10,
+      19
+    ],
+    [
+      13,
+      16
+    ],
+    [
+      13,
+      19
+    ],
+    [
+      13,
+      22
+    ],
+    [
+      13,
+      28
+    ],
+    [
+      19,
+      22
+    ],
+    [
+      19,
+      25
+    ],
+    [
+      25,
+      28
+    ]
+  ],
+  "logical_qubits": 6,
+  "max_ready_cx": 2,
+  "model": "Pinned author SCMR abstraction: CX/T/TDG occupy one routed step; local Clifford/readout retained as zero-duration logical events. No physical gate timing/noise claims.",
+  "name": "graphstate_n6_d3_s1_expanded",
+  "non_clifford_operation_names": [],
+  "operation_counts": {
+    "barrier": 1,
+    "cx": 9,
+    "h": 24,
+    "measure": 6
+  },
+  "operations": [
+    {
+      "clbits": [],
+      "id": 0,
+      "name": "h",
+      "original_source_id": 0,
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        0
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 1,
+      "name": "h",
+      "original_source_id": 1,
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        1
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 2,
+      "name": "h",
+      "original_source_id": 2,
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        2
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 3,
+      "name": "h",
+      "original_source_id": 3,
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        3
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 4,
+      "name": "h",
+      "original_source_id": 4,
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        4
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 5,
+      "name": "h",
+      "original_source_id": 5,
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        5
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 6,
+      "name": "h",
+      "original_source_id": 6,
+      "params": [],
+      "predecessors": [
+        0,
+        1
+      ],
+      "qubits": [
+        1
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 7,
+      "name": "cx",
+      "original_source_id": 6,
+      "params": [],
+      "predecessors": [
+        0,
+        6
+      ],
+      "qubits": [
+        0,
+        1
+      ],
+      "source_implementation_part": 1
+    },
+    {
+      "clbits": [],
+      "id": 8,
+      "name": "h",
+      "original_source_id": 6,
+      "params": [],
+      "predecessors": [
+        7
+      ],
+      "qubits": [
+        1
+      ],
+      "source_implementation_part": 2
+    },
+    {
+      "clbits": [],
+      "id": 9,
+      "name": "h",
+      "original_source_id": 7,
+      "params": [],
+      "predecessors": [
+        3,
+        8
+      ],
+      "qubits": [
+        3
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 10,
+      "name": "cx",
+      "original_source_id": 7,
+      "params": [],
+      "predecessors": [
+        7,
+        9
+      ],
+      "qubits": [
+        0,
+        3
+      ],
+      "source_implementation_part": 1
+    },
+    {
+      "clbits": [],
+      "id": 11,
+      "name": "h",
+      "original_source_id": 7,
+      "params": [],
+      "predecessors": [
+        10
+      ],
+      "qubits": [
+        3
+      ],
+      "source_implementation_part": 2
+    },
+    {
+      "clbits": [],
+      "id": 12,
+      "name": "h",
+      "original_source_id": 8,
+      "params": [],
+      "predecessors": [
+        4,
+        11
+      ],
+      "qubits": [
+        4
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 13,
+      "name": "cx",
+      "original_source_id": 8,
+      "params": [],
+      "predecessors": [
+        10,
+        12
+      ],
+      "qubits": [
+        0,
+        4
+      ],
+      "source_implementation_part": 1
+    },
+    {
+      "clbits": [],
+      "id": 14,
+      "name": "h",
+      "original_source_id": 8,
+      "params": [],
+      "predecessors": [
+        13
+      ],
+      "qubits": [
+        4
+      ],
+      "source_implementation_part": 2
+    },
+    {
+      "clbits": [],
+      "id": 15,
+      "name": "h",
+      "original_source_id": 9,
+      "params": [],
+      "predecessors": [
+        2,
+        8
+      ],
+      "qubits": [
+        2
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 16,
+      "name": "cx",
+      "original_source_id": 9,
+      "params": [],
+      "predecessors": [
+        8,
+        15
+      ],
+      "qubits": [
+        1,
+        2
+      ],
+      "source_implementation_part": 1
+    },
+    {
+      "clbits": [],
+      "id": 17,
+      "name": "h",
+      "original_source_id": 9,
+      "params": [],
+      "predecessors": [
+        16
+      ],
+      "qubits": [
+        2
+      ],
+      "source_implementation_part": 2
+    },
+    {
+      "clbits": [],
+      "id": 18,
+      "name": "h",
+      "original_source_id": 10,
+      "params": [],
+      "predecessors": [
+        5,
+        17
+      ],
+      "qubits": [
+        5
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 19,
+      "name": "cx",
+      "original_source_id": 10,
+      "params": [],
+      "predecessors": [
+        16,
+        18
+      ],
+      "qubits": [
+        1,
+        5
+      ],
+      "source_implementation_part": 1
+    },
+    {
+      "clbits": [],
+      "id": 20,
+      "name": "h",
+      "original_source_id": 10,
+      "params": [],
+      "predecessors": [
+        19
+      ],
+      "qubits": [
+        5
+      ],
+      "source_implementation_part": 2
+    },
+    {
+      "clbits": [],
+      "id": 21,
+      "name": "h",
+      "original_source_id": 11,
+      "params": [],
+      "predecessors": [
+        11,
+        17
+      ],
+      "qubits": [
+        3
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 22,
+      "name": "cx",
+      "original_source_id": 11,
+      "params": [],
+      "predecessors": [
+        17,
+        21
+      ],
+      "qubits": [
+        2,
+        3
+      ],
+      "source_implementation_part": 1
+    },
+    {
+      "clbits": [],
+      "id": 23,
+      "name": "h",
+      "original_source_id": 11,
+      "params": [],
+      "predecessors": [
+        22
+      ],
+      "qubits": [
+        3
+      ],
+      "source_implementation_part": 2
+    },
+    {
+      "clbits": [],
+      "id": 24,
+      "name": "h",
+      "original_source_id": 12,
+      "params": [],
+      "predecessors": [
+        14,
+        23
+      ],
+      "qubits": [
+        4
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 25,
+      "name": "cx",
+      "original_source_id": 12,
+      "params": [],
+      "predecessors": [
+        22,
+        24
+      ],
+      "qubits": [
+        2,
+        4
+      ],
+      "source_implementation_part": 1
+    },
+    {
+      "clbits": [],
+      "id": 26,
+      "name": "h",
+      "original_source_id": 12,
+      "params": [],
+      "predecessors": [
+        25
+      ],
+      "qubits": [
+        4
+      ],
+      "source_implementation_part": 2
+    },
+    {
+      "clbits": [],
+      "id": 27,
+      "name": "h",
+      "original_source_id": 13,
+      "params": [],
+      "predecessors": [
+        20,
+        23
+      ],
+      "qubits": [
+        5
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 28,
+      "name": "cx",
+      "original_source_id": 13,
+      "params": [],
+      "predecessors": [
+        23,
+        27
+      ],
+      "qubits": [
+        3,
+        5
+      ],
+      "source_implementation_part": 1
+    },
+    {
+      "clbits": [],
+      "id": 29,
+      "name": "h",
+      "original_source_id": 13,
+      "params": [],
+      "predecessors": [
+        28
+      ],
+      "qubits": [
+        5
+      ],
+      "source_implementation_part": 2
+    },
+    {
+      "clbits": [],
+      "id": 30,
+      "name": "h",
+      "original_source_id": 14,
+      "params": [],
+      "predecessors": [
+        26,
+        29
+      ],
+      "qubits": [
+        5
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [],
+      "id": 31,
+      "name": "cx",
+      "original_source_id": 14,
+      "params": [],
+      "predecessors": [
+        26,
+        30
+      ],
+      "qubits": [
+        4,
+        5
+      ],
+      "source_implementation_part": 1
+    },
+    {
+      "clbits": [],
+      "id": 32,
+      "name": "h",
+      "original_source_id": 14,
+      "params": [],
+      "predecessors": [
+        31
+      ],
+      "qubits": [
+        5
+      ],
+      "source_implementation_part": 2
+    },
+    {
+      "clbits": [],
+      "id": 33,
+      "name": "barrier",
+      "original_source_id": 15,
+      "params": [],
+      "predecessors": [
+        13,
+        14,
+        19,
+        20,
+        25,
+        26,
+        28,
+        29,
+        31,
+        32
+      ],
+      "qubits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [
+        0
+      ],
+      "id": 34,
+      "name": "measure",
+      "original_source_id": 16,
+      "params": [],
+      "predecessors": [
+        33
+      ],
+      "qubits": [
+        0
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [
+        1
+      ],
+      "id": 35,
+      "name": "measure",
+      "original_source_id": 17,
+      "params": [],
+      "predecessors": [
+        33
+      ],
+      "qubits": [
+        1
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [
+        2
+      ],
+      "id": 36,
+      "name": "measure",
+      "original_source_id": 18,
+      "params": [],
+      "predecessors": [
+        33
+      ],
+      "qubits": [
+        2
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [
+        3
+      ],
+      "id": 37,
+      "name": "measure",
+      "original_source_id": 19,
+      "params": [],
+      "predecessors": [
+        33
+      ],
+      "qubits": [
+        3
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [
+        4
+      ],
+      "id": 38,
+      "name": "measure",
+      "original_source_id": 20,
+      "params": [],
+      "predecessors": [
+        33
+      ],
+      "qubits": [
+        4
+      ],
+      "source_implementation_part": 0
+    },
+    {
+      "clbits": [
+        5
+      ],
+      "id": 39,
+      "name": "measure",
+      "original_source_id": 21,
+      "params": [],
+      "predecessors": [
+        33
+      ],
+      "qubits": [
+        5
+      ],
+      "source_implementation_part": 0
+    }
+  ],
+  "original_operation_counts": {
+    "barrier": 1,
+    "cz": 9,
+    "h": 6,
+    "measure": 6
+  },
+  "original_operations": [
+    {
+      "clbits": [],
+      "id": 0,
+      "name": "h",
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 1,
+      "name": "h",
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 2,
+      "name": "h",
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 3,
+      "name": "h",
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 4,
+      "name": "h",
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 5,
+      "name": "h",
+      "params": [],
+      "predecessors": [],
+      "qubits": [
+        5
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 6,
+      "name": "cz",
+      "params": [],
+      "predecessors": [
+        0,
+        1
+      ],
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 7,
+      "name": "cz",
+      "params": [],
+      "predecessors": [
+        3,
+        6
+      ],
+      "qubits": [
+        0,
+        3
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 8,
+      "name": "cz",
+      "params": [],
+      "predecessors": [
+        4,
+        7
+      ],
+      "qubits": [
+        0,
+        4
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 9,
+      "name": "cz",
+      "params": [],
+      "predecessors": [
+        2,
+        6
+      ],
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 10,
+      "name": "cz",
+      "params": [],
+      "predecessors": [
+        5,
+        9
+      ],
+      "qubits": [
+        1,
+        5
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 11,
+      "name": "cz",
+      "params": [],
+      "predecessors": [
+        7,
+        9
+      ],
+      "qubits": [
+        2,
+        3
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 12,
+      "name": "cz",
+      "params": [],
+      "predecessors": [
+        8,
+        11
+      ],
+      "qubits": [
+        2,
+        4
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 13,
+      "name": "cz",
+      "params": [],
+      "predecessors": [
+        10,
+        11
+      ],
+      "qubits": [
+        3,
+        5
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 14,
+      "name": "cz",
+      "params": [],
+      "predecessors": [
+        12,
+        13
+      ],
+      "qubits": [
+        4,
+        5
+      ]
+    },
+    {
+      "clbits": [],
+      "id": 15,
+      "name": "barrier",
+      "params": [],
+      "predecessors": [
+        8,
+        10,
+        12,
+        13,
+        14
+      ],
+      "qubits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "clbits": [
+        0
+      ],
+      "id": 16,
+      "name": "measure",
+      "params": [],
+      "predecessors": [
+        15
+      ],
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "clbits": [
+        1
+      ],
+      "id": 17,
+      "name": "measure",
+      "params": [],
+      "predecessors": [
+        15
+      ],
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "clbits": [
+        2
+      ],
+      "id": 18,
+      "name": "measure",
+      "params": [],
+      "predecessors": [
+        15
+      ],
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "clbits": [
+        3
+      ],
+      "id": 19,
+      "name": "measure",
+      "params": [],
+      "predecessors": [
+        15
+      ],
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "clbits": [
+        4
+      ],
+      "id": 20,
+      "name": "measure",
+      "params": [],
+      "predecessors": [
+        15
+      ],
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "clbits": [
+        5
+      ],
+      "id": 21,
+      "name": "measure",
+      "params": [],
+      "predecessors": [
+        15
+      ],
+      "qubits": [
+        5
+      ]
+    }
+  ],
+  "original_source_sha256": "4653a16264d49aac12232466317f48e35cab239f527ef00745422fa662572c97",
+  "physical_rejection_reasons": [
+    "Current homogeneous-basis CNOT profile does not preserve these original operations: barrier, h"
+  ],
+  "routed_active_qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "routed_source_ids": [
+    7,
+    10,
+    13,
+    16,
+    19,
+    22,
+    25,
+    28,
+    31
+  ],
+  "routing_gates": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "routing_operations": [
+    "cx",
+    "cx",
+    "cx",
+    "cx",
+    "cx",
+    "cx",
+    "cx",
+    "cx",
+    "cx"
+  ],
+  "semantics_policy": "All original operations and classical dependencies retained; custom definitions expanded without deleting gates. No CNOT-only projection is called a full benchmark.",
+  "source_expansion": [
+    {
+      "clbits": [],
+      "expanded_ids": [
+        0
+      ],
+      "name": "h",
+      "original_predecessors": [],
+      "original_source_id": 0,
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        1
+      ],
+      "name": "h",
+      "original_predecessors": [],
+      "original_source_id": 1,
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        2
+      ],
+      "name": "h",
+      "original_predecessors": [],
+      "original_source_id": 2,
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        3
+      ],
+      "name": "h",
+      "original_predecessors": [],
+      "original_source_id": 3,
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        4
+      ],
+      "name": "h",
+      "original_predecessors": [],
+      "original_source_id": 4,
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        5
+      ],
+      "name": "h",
+      "original_predecessors": [],
+      "original_source_id": 5,
+      "qubits": [
+        5
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        6,
+        7,
+        8
+      ],
+      "name": "cz",
+      "original_predecessors": [
+        0,
+        1
+      ],
+      "original_source_id": 6,
+      "qubits": [
+        0,
+        1
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        9,
+        10,
+        11
+      ],
+      "name": "cz",
+      "original_predecessors": [
+        3,
+        6
+      ],
+      "original_source_id": 7,
+      "qubits": [
+        0,
+        3
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        12,
+        13,
+        14
+      ],
+      "name": "cz",
+      "original_predecessors": [
+        4,
+        7
+      ],
+      "original_source_id": 8,
+      "qubits": [
+        0,
+        4
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        15,
+        16,
+        17
+      ],
+      "name": "cz",
+      "original_predecessors": [
+        2,
+        6
+      ],
+      "original_source_id": 9,
+      "qubits": [
+        1,
+        2
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        18,
+        19,
+        20
+      ],
+      "name": "cz",
+      "original_predecessors": [
+        5,
+        9
+      ],
+      "original_source_id": 10,
+      "qubits": [
+        1,
+        5
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        21,
+        22,
+        23
+      ],
+      "name": "cz",
+      "original_predecessors": [
+        7,
+        9
+      ],
+      "original_source_id": 11,
+      "qubits": [
+        2,
+        3
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        24,
+        25,
+        26
+      ],
+      "name": "cz",
+      "original_predecessors": [
+        8,
+        11
+      ],
+      "original_source_id": 12,
+      "qubits": [
+        2,
+        4
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        27,
+        28,
+        29
+      ],
+      "name": "cz",
+      "original_predecessors": [
+        10,
+        11
+      ],
+      "original_source_id": 13,
+      "qubits": [
+        3,
+        5
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        30,
+        31,
+        32
+      ],
+      "name": "cz",
+      "original_predecessors": [
+        12,
+        13
+      ],
+      "original_source_id": 14,
+      "qubits": [
+        4,
+        5
+      ]
+    },
+    {
+      "clbits": [],
+      "expanded_ids": [
+        33
+      ],
+      "name": "barrier",
+      "original_predecessors": [
+        8,
+        10,
+        12,
+        13,
+        14
+      ],
+      "original_source_id": 15,
+      "qubits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "clbits": [
+        0
+      ],
+      "expanded_ids": [
+        34
+      ],
+      "name": "measure",
+      "original_predecessors": [
+        15
+      ],
+      "original_source_id": 16,
+      "qubits": [
+        0
+      ]
+    },
+    {
+      "clbits": [
+        1
+      ],
+      "expanded_ids": [
+        35
+      ],
+      "name": "measure",
+      "original_predecessors": [
+        15
+      ],
+      "original_source_id": 17,
+      "qubits": [
+        1
+      ]
+    },
+    {
+      "clbits": [
+        2
+      ],
+      "expanded_ids": [
+        36
+      ],
+      "name": "measure",
+      "original_predecessors": [
+        15
+      ],
+      "original_source_id": 18,
+      "qubits": [
+        2
+      ]
+    },
+    {
+      "clbits": [
+        3
+      ],
+      "expanded_ids": [
+        37
+      ],
+      "name": "measure",
+      "original_predecessors": [
+        15
+      ],
+      "original_source_id": 19,
+      "qubits": [
+        3
+      ]
+    },
+    {
+      "clbits": [
+        4
+      ],
+      "expanded_ids": [
+        38
+      ],
+      "name": "measure",
+      "original_predecessors": [
+        15
+      ],
+      "original_source_id": 20,
+      "qubits": [
+        4
+      ]
+    },
+    {
+      "clbits": [
+        5
+      ],
+      "expanded_ids": [
+        39
+      ],
+      "name": "measure",
+      "original_predecessors": [
+        15
+      ],
+      "original_source_id": 21,
+      "qubits": [
+        5
+      ]
+    }
+  ],
+  "source_sha256": "29270c413cf9ff3ffee753eaf32b92cd2042de324706a57af784c2359bee75ca",
+  "strict_instruction_depth": 15,
+  "terminal_readout": [
+    {
+      "classical_bit": 0,
+      "qubit": 0
+    },
+    {
+      "classical_bit": 1,
+      "qubit": 1
+    },
+    {
+      "classical_bit": 2,
+      "qubit": 2
+    },
+    {
+      "classical_bit": 3,
+      "qubit": 3
+    },
+    {
+      "classical_bit": 4,
+      "qubit": 4
+    },
+    {
+      "classical_bit": 5,
+      "qubit": 5
+    }
+  ]
+}

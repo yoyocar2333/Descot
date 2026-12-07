@@ -14,6 +14,7 @@
 
 - **原方法可重現**：固定 wisq revision；原碼、trace 關閉、trace 開啟，各 84 份完整排程的 hashes 一致。[原生基準證據](results/native_trace_2026-11-30/README_ZH.md)
 - **已接上編碼時間軸**：完整 hs4、LPN、MQT graph-state 的受限支援域保留原 gates／讀出，連到原生 paths、完整 data lifetime 與實際編碼事件。[目前結果與支援範圍](results/README.md)
+- **編譯前時間門檻**：原生輸出的 clock estimator 對上 39 份既有 emitted timelines；新固定 6q graph-state 的兩份合法候選均達 profile 下界，依事前規則停止縮時調參。[工具、證據與範圍](results/native_time_2026-12-08/README_ZH.md)
 - **最新資源取捨**：graph-state 的 native-order 控制使 ancilla 路徑面數總和 60→44；三個控制皆為 700 emitted moments／699 Stim TICK，達到當前固定 profile 的時間下界。[完整證據](docs/NATIVE_GRAPHSTATE_2026-12-07_ZH.md)
 - **接下來**：尋找有不同合法完整 makespan 的公開來源，或補必要 gate／protocol 支援，再於原生搜尋內做時間成本比較。μ 維持 0。
 

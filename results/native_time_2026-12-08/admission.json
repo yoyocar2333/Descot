@@ -1,0 +1,42 @@
+{
+  "schema": "native_precompile_time_eligibility_v1",
+  "date": "2026-12-08 Asia/Taipei",
+  "base_commit": "917ff3d0662304f9e85c3a0036780456f909344d",
+  "source_generator_revision": "b57dd56fad0eb121f3acb94b57c682255b49fe5e",
+  "source_generator": "benchmarks/public_2026-12-07/mqt/graphstate.py",
+  "parameters": {
+    "num_qubits": 6,
+    "degree": 3,
+    "seed": 1
+  },
+  "family": "mqt_graph_state_all_sizes_degrees_seeds",
+  "cohort": "development only;not independent held-out family",
+  "rationale": "First supported maximum6q case with possible three simultaneous source-disjoint CXs;one predetermined structural stress case,not a new seed/weight rescue for4q.",
+  "controls": [
+    "author",
+    "native_order_descending"
+  ],
+  "routing_seed": 1,
+  "spacing": 3,
+  "native_parameters": {
+    "temperature": 10,
+    "cooling_rate": 0.1,
+    "termination_temp": 0.1,
+    "order_fraction": 1,
+    "timeout": 300,
+    "initial_order": "random",
+    "reward": "criticality",
+    "take_first_ms": false
+  },
+  "additional_cap": null,
+  "preserve_all_native_trials": true,
+  "physical_compile_gate": "Compile candidate only if exact native-path lowering passes and precompile source profile has distinct legal time costs or positive gap requiring qualification. If both attain model DAG bound,stop all time-score tuning here;no source/seed/layout alternatives.",
+  "model_scope": "Existing H-first/all-data-live TQEC actual-XY profile;not a global FT protocol optimum;new clock estimator must be independently checked against prior emitted-circuit timelines.",
+  "resource_scope": "Fixed existing backend-native diagonal placement/board policy,all complete paths/lifetimes retained,no chip cap or equalCPU claim.",
+  "held_out_access": false,
+  "default_scorer": "unchanged native criticality",
+  "noise": null,
+  "decoder": null,
+  "new_shots": 0,
+  "mu": 0
+}

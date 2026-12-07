@@ -8,12 +8,13 @@
 
 | 要看什麼 | 已有成果／判定 | 詳細入口 |
 |---|---|---|
+| 編譯前 clock gate：先判斷是否有時間訊號 | 39 份既有完整電路的事件／時鐘／完整 data lifetime 精確對上；新固定 6q graph-state 兩份原生候選皆預測 1106 moments＝profile DAG 下界，依預先規則停止。新 source 是 precompile-only，未增加 physical 覆蓋 | [工具、raw 與重播](native_time_2026-12-08/README_ZH.md) |
 | 最新完整公開來源：MQT graph-state | 保留 13 原操作／4 輸出；18 次 ideal compile、兩份互異完整幾何；ancilla 路徑面數總和 60→44。三控制同為 699 TICK／700 moments，達固定 profile 下界；保留資源取捨，停止此例縮時調參 | [方法與圖](../docs/NATIVE_GRAPHSTATE_2026-12-07_ZH.md) · [raw／重播](native_graphstate_2026-12-07/README_ZH.md) |
 | 完整原始隨機輸出：LPN | 保留 16 原操作／5 輸出與全部 lifetime；7 個完整 boundary cases 覆蓋 10 個 source generators；原輸出分布精確核對。426 TICK；兩個 CX 共 target，採納支援，不當競爭排程收益 | [方法](../docs/NATIVE_LPN_READOUT_2026-12-06_ZH.md) · [raw／重播](native_lpn_2026-12-06/README_ZH.md) |
 | 受限移動／X-Z 狀態操作：hs4 | 原 636 TICK 無移動基準保留；gallery move-rotation 的 compact 版本 678、padded 699 TICK。完成狀態／後續 source gates／操作成本資格；這些動作未優於原基準 | [操作與成本](../docs/NATIVE_REORIENTATION_2026-12-05_ZH.md) · [compact raw／重播](native_reorientation_compact_2026-12-05/README_ZH.md) |
 | 原作者基準可重現 | 原碼／trace 關閉／trace 開啟各 84 份完整 schedule hashes 一致；搜尋 counts／最終 RNG 亦核對 | [trace 契約](../docs/NATIVE_TRACE_CONTRACT_2026-11-30_ZH.md) · [raw／重播](native_trace_2026-11-30/README_ZH.md) |
 
-完整 gate／output 支援範圍見 [active native 支援分母](../benchmarks/NATIVE_FULL_SOURCE_SUPPORT_2026-12-07.json)；它不取代歷史其他 adapter 或 42-source intake 的分母。T／feedback 等未完成完整 physical 支援的來源保留拒絕原因。
+完整 gate／output 支援範圍見 [active native 支援分母](native_time_2026-12-08/support.json)：新增 6q precompile-only 來源後為 10 份，frontend 5／10、完整 native ideal/readout 3／10；它不取代歷史其他 adapter 或 42-source intake 的分母。T／feedback 等未完成完整 physical 支援的來源保留拒絕原因。
 
 ## 原 SCMR 搜尋成果：保留成功，也分清方法
 

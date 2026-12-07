@@ -1,0 +1,1472 @@
+{
+  "new_compiles": 0,
+  "new_routes": 0,
+  "new_shots": 0,
+  "records": 39,
+  "rows": [
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/author/basis_00/timeline.json",
+      "timeline_sha256": "0f689004bb920881a4fdbfd4203333dbc083c1a8057434cc2e76622c77b59301"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/author/basis_01/timeline.json",
+      "timeline_sha256": "ba16e0a6ac588cf8d778146007f6d53cbc7a1c90ef35907aff414de261bde747"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/author/basis_02/timeline.json",
+      "timeline_sha256": "4fc5973fc7b6b1824205391b1bcadc9881be0243e12c98af7b89b80823fc36d6"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/author/basis_03/timeline.json",
+      "timeline_sha256": "cd7ad52f56b7468e252cdff2e2b43f5c05e2f1da640032eb396cda1a04c64785"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/author/basis_04/timeline.json",
+      "timeline_sha256": "fcd21b5c7eb9b1e00461bfbc39260509bec0510da4c74c1822d0b66c47755bd8"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/author/basis_05/timeline.json",
+      "timeline_sha256": "761f3527f536677c1e88bfcfc9941ab8d1bfb066e19dd9165ac208942dda3ffe"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/author/basis_06/timeline.json",
+      "timeline_sha256": "98d7be9ea03673a497dfc9436ca373d82db7a909128869b29819d1161f143415"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/author/basis_07/timeline.json",
+      "timeline_sha256": "a4ec4a54c49cbe97b254150268d2348efdb969700ac520166993495690c5f61b"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/author/original_z/timeline.json",
+      "timeline_sha256": "af66dd587ecab62c0977dea106fe7b2ccc2b1c7448a877402dfd00e2a9cea70e"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_ascending/basis_00/timeline.json",
+      "timeline_sha256": "0f689004bb920881a4fdbfd4203333dbc083c1a8057434cc2e76622c77b59301"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_ascending/basis_01/timeline.json",
+      "timeline_sha256": "ba16e0a6ac588cf8d778146007f6d53cbc7a1c90ef35907aff414de261bde747"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_ascending/basis_02/timeline.json",
+      "timeline_sha256": "4fc5973fc7b6b1824205391b1bcadc9881be0243e12c98af7b89b80823fc36d6"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_ascending/basis_03/timeline.json",
+      "timeline_sha256": "cd7ad52f56b7468e252cdff2e2b43f5c05e2f1da640032eb396cda1a04c64785"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_ascending/basis_04/timeline.json",
+      "timeline_sha256": "fcd21b5c7eb9b1e00461bfbc39260509bec0510da4c74c1822d0b66c47755bd8"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_ascending/basis_05/timeline.json",
+      "timeline_sha256": "761f3527f536677c1e88bfcfc9941ab8d1bfb066e19dd9165ac208942dda3ffe"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_ascending/basis_06/timeline.json",
+      "timeline_sha256": "98d7be9ea03673a497dfc9436ca373d82db7a909128869b29819d1161f143415"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_ascending/basis_07/timeline.json",
+      "timeline_sha256": "a4ec4a54c49cbe97b254150268d2348efdb969700ac520166993495690c5f61b"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_ascending/original_z/timeline.json",
+      "timeline_sha256": "af66dd587ecab62c0977dea106fe7b2ccc2b1c7448a877402dfd00e2a9cea70e"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_descending/basis_00/timeline.json",
+      "timeline_sha256": "5b05e8cea6b9a734875f8585a1874e5c1b5d76150e38a2d0940bc8320e0fb202"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_descending/basis_01/timeline.json",
+      "timeline_sha256": "cf01e406374aa7819b15bf990b6a4a47e66c8d1d6a8bbdfb4a5d1ebbe5ff0f39"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_descending/basis_02/timeline.json",
+      "timeline_sha256": "a40503de8073226e8f83fc4aaf64d931b3aa14601673798a851a96b6b2860fa2"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_descending/basis_03/timeline.json",
+      "timeline_sha256": "d25d8089f7cf5886c650539daf919202642aa4496596201525eec862ca50bf6b"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_descending/basis_04/timeline.json",
+      "timeline_sha256": "3f242260900d85cb948c764630916fcc281be4d29479298b00f1a170d8d9a7b2"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_descending/basis_05/timeline.json",
+      "timeline_sha256": "3f4e897855699e1fa129ff9f1be8a6f669ff61f76abb7711168035841c44d34c"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_descending/basis_06/timeline.json",
+      "timeline_sha256": "beab18eba500e15da13b3a500e6b238137a20c24bdd4b5af66d52f3daf32f0c8"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_descending/basis_07/timeline.json",
+      "timeline_sha256": "bfb06d93e2a3e87c5b77808158042a2921c3858ef108c93ba8a81017325d0365"
+    },
+    {
+      "archive": "native_graphstate_2026-12-07.zip",
+      "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+      "predicted": {
+        "data_patch_moments": 2800,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 700,
+        "predicted_stim_ticks": 699,
+        "protected_idle_patch_moments": 1372,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 3,
+        "template_blocks_z": 30
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "emitted_moments": 700,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "7e408e726a87a0290af312905b03d7f21e620152261ee3228abdd97337a81ca1",
+      "timeline": "results/native_graphstate_2026-12-07/artifacts/native_order_descending/original_z/timeline.json",
+      "timeline_sha256": "cc17a611d118b8408c566a2fe0fa5eafcf3c41774e1dc0ffed8560be46502cf5"
+    },
+    {
+      "archive": "native_lpn_2026-12-06.zip",
+      "archive_sha256": "ed5ccfc060fa8c15c929270cb19c1e2cec1cb878c03c35a675a8895b0cfef166",
+      "predicted": {
+        "data_patch_moments": 2135,
+        "h_layers": 4,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 427,
+        "predicted_stim_ticks": 426,
+        "protected_idle_patch_moments": 1148,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 18
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          2,
+          4,
+          5,
+          6,
+          11
+        ],
+        "emitted_moments": 287,
+        "gap": 140,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "4216e9b4fdf9f22e6ae4f92a67aac8c634209093db4e3f0290f5413165b4de87",
+      "timeline": "results/native_lpn_2026-12-06/artifacts/basis_01/timeline.json",
+      "timeline_sha256": "0c66810131aef90c985aba5b6e615ae57715a2b0510a3eae73b2549f70b5615f"
+    },
+    {
+      "archive": "native_lpn_2026-12-06.zip",
+      "archive_sha256": "ed5ccfc060fa8c15c929270cb19c1e2cec1cb878c03c35a675a8895b0cfef166",
+      "predicted": {
+        "data_patch_moments": 2135,
+        "h_layers": 4,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 427,
+        "predicted_stim_ticks": 426,
+        "protected_idle_patch_moments": 1148,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 18
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          2,
+          4,
+          5,
+          6,
+          11
+        ],
+        "emitted_moments": 287,
+        "gap": 140,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "4216e9b4fdf9f22e6ae4f92a67aac8c634209093db4e3f0290f5413165b4de87",
+      "timeline": "results/native_lpn_2026-12-06/artifacts/basis_02/timeline.json",
+      "timeline_sha256": "69d79a9685f13319cac21fbecbcce6e3039278dc8cd9cf86519839d96b42b496"
+    },
+    {
+      "archive": "native_lpn_2026-12-06.zip",
+      "archive_sha256": "ed5ccfc060fa8c15c929270cb19c1e2cec1cb878c03c35a675a8895b0cfef166",
+      "predicted": {
+        "data_patch_moments": 2135,
+        "h_layers": 4,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 427,
+        "predicted_stim_ticks": 426,
+        "protected_idle_patch_moments": 1148,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 18
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          2,
+          4,
+          5,
+          6,
+          11
+        ],
+        "emitted_moments": 287,
+        "gap": 140,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "4216e9b4fdf9f22e6ae4f92a67aac8c634209093db4e3f0290f5413165b4de87",
+      "timeline": "results/native_lpn_2026-12-06/artifacts/basis_03/timeline.json",
+      "timeline_sha256": "fd6545099ec434750b7aca3d4f3d1f0d792c2d5d2c501b5209757fe900359379"
+    },
+    {
+      "archive": "native_lpn_2026-12-06.zip",
+      "archive_sha256": "ed5ccfc060fa8c15c929270cb19c1e2cec1cb878c03c35a675a8895b0cfef166",
+      "predicted": {
+        "data_patch_moments": 2135,
+        "h_layers": 4,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 427,
+        "predicted_stim_ticks": 426,
+        "protected_idle_patch_moments": 1148,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 18
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          2,
+          4,
+          5,
+          6,
+          11
+        ],
+        "emitted_moments": 287,
+        "gap": 140,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "4216e9b4fdf9f22e6ae4f92a67aac8c634209093db4e3f0290f5413165b4de87",
+      "timeline": "results/native_lpn_2026-12-06/artifacts/basis_04/timeline.json",
+      "timeline_sha256": "fdf2f72d1476b64593441f39dc2e76b033cfb93a9d9e4c68f349364762f49462"
+    },
+    {
+      "archive": "native_lpn_2026-12-06.zip",
+      "archive_sha256": "ed5ccfc060fa8c15c929270cb19c1e2cec1cb878c03c35a675a8895b0cfef166",
+      "predicted": {
+        "data_patch_moments": 2135,
+        "h_layers": 4,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 427,
+        "predicted_stim_ticks": 426,
+        "protected_idle_patch_moments": 1148,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 18
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          2,
+          4,
+          5,
+          6,
+          11
+        ],
+        "emitted_moments": 287,
+        "gap": 140,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "4216e9b4fdf9f22e6ae4f92a67aac8c634209093db4e3f0290f5413165b4de87",
+      "timeline": "results/native_lpn_2026-12-06/artifacts/basis_05/timeline.json",
+      "timeline_sha256": "77f4782615adbf815aa544f42f8ac3eaec0c4065b20e741de8ef697ce1c3b66b"
+    },
+    {
+      "archive": "native_lpn_2026-12-06.zip",
+      "archive_sha256": "ed5ccfc060fa8c15c929270cb19c1e2cec1cb878c03c35a675a8895b0cfef166",
+      "predicted": {
+        "data_patch_moments": 2135,
+        "h_layers": 4,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 427,
+        "predicted_stim_ticks": 426,
+        "protected_idle_patch_moments": 1148,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 18
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          2,
+          4,
+          5,
+          6,
+          11
+        ],
+        "emitted_moments": 287,
+        "gap": 140,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "4216e9b4fdf9f22e6ae4f92a67aac8c634209093db4e3f0290f5413165b4de87",
+      "timeline": "results/native_lpn_2026-12-06/artifacts/basis_06/timeline.json",
+      "timeline_sha256": "4e7185dcafadcd107375ffd6eca40eff79992d13a62d4404e9ce71701c7402b7"
+    },
+    {
+      "archive": "native_lpn_2026-12-06.zip",
+      "archive_sha256": "ed5ccfc060fa8c15c929270cb19c1e2cec1cb878c03c35a675a8895b0cfef166",
+      "predicted": {
+        "data_patch_moments": 2135,
+        "h_layers": 4,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 427,
+        "predicted_stim_ticks": 426,
+        "protected_idle_patch_moments": 1148,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 18
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          2,
+          4,
+          5,
+          6,
+          11
+        ],
+        "emitted_moments": 287,
+        "gap": 140,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "4216e9b4fdf9f22e6ae4f92a67aac8c634209093db4e3f0290f5413165b4de87",
+      "timeline": "results/native_lpn_2026-12-06/artifacts/original_z/timeline.json",
+      "timeline_sha256": "6b15a2c2678affe33b9b7313ab7aa26c51f0e6f687b57f1a7a01426c2b4a6182"
+    },
+    {
+      "archive": "native_port_state_2026-12-02.zip",
+      "archive_sha256": "79b9e81be8193b9afdf5808f51ec1c037f95d833742d0a26b89fb6a04227c826",
+      "predicted": {
+        "data_patch_moments": 2548,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 637,
+        "predicted_stim_ticks": 636,
+        "protected_idle_patch_moments": 560,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 27
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          1,
+          6,
+          8,
+          10,
+          15,
+          18,
+          20,
+          22,
+          25,
+          29
+        ],
+        "emitted_moments": 637,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+      "timeline": "results/native_port_state_2026-12-02/artifacts/conjugate_x0/timeline.json",
+      "timeline_sha256": "ba2880cc6726d52cc8526574c81be4adfc1c0dc59476782552a9d031af23ef0f"
+    },
+    {
+      "archive": "native_port_state_2026-12-02.zip",
+      "archive_sha256": "79b9e81be8193b9afdf5808f51ec1c037f95d833742d0a26b89fb6a04227c826",
+      "predicted": {
+        "data_patch_moments": 2548,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 637,
+        "predicted_stim_ticks": 636,
+        "protected_idle_patch_moments": 560,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 27
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          1,
+          6,
+          8,
+          10,
+          15,
+          18,
+          20,
+          22,
+          25,
+          29
+        ],
+        "emitted_moments": 637,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+      "timeline": "results/native_port_state_2026-12-02/artifacts/conjugate_x1/timeline.json",
+      "timeline_sha256": "9a8b015bd790c63cd54e1ce766817088b2660a82ac357c65ae0145f8ded95c23"
+    },
+    {
+      "archive": "native_port_state_2026-12-02.zip",
+      "archive_sha256": "79b9e81be8193b9afdf5808f51ec1c037f95d833742d0a26b89fb6a04227c826",
+      "predicted": {
+        "data_patch_moments": 2548,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 637,
+        "predicted_stim_ticks": 636,
+        "protected_idle_patch_moments": 560,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 27
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          1,
+          6,
+          8,
+          10,
+          15,
+          18,
+          20,
+          22,
+          25,
+          29
+        ],
+        "emitted_moments": 637,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+      "timeline": "results/native_port_state_2026-12-02/artifacts/conjugate_x2/timeline.json",
+      "timeline_sha256": "6ddbf0836700f4b42ee63e60449f42465877b601960d6298dc5c3bb16ad4c133"
+    },
+    {
+      "archive": "native_port_state_2026-12-02.zip",
+      "archive_sha256": "79b9e81be8193b9afdf5808f51ec1c037f95d833742d0a26b89fb6a04227c826",
+      "predicted": {
+        "data_patch_moments": 2548,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 637,
+        "predicted_stim_ticks": 636,
+        "protected_idle_patch_moments": 560,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 27
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          1,
+          6,
+          8,
+          10,
+          15,
+          18,
+          20,
+          22,
+          25,
+          29
+        ],
+        "emitted_moments": 637,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+      "timeline": "results/native_port_state_2026-12-02/artifacts/conjugate_x3/timeline.json",
+      "timeline_sha256": "63533eb4939c5773cb04e0e27ed468282ffb6dacc8f2a173d30907ce1111404b"
+    },
+    {
+      "archive": "native_port_state_2026-12-02.zip",
+      "archive_sha256": "79b9e81be8193b9afdf5808f51ec1c037f95d833742d0a26b89fb6a04227c826",
+      "predicted": {
+        "data_patch_moments": 2548,
+        "h_layers": 7,
+        "ls_makespan_tau": null,
+        "nanoseconds": null,
+        "physical_sites": null,
+        "predicted_emitted_moments": 637,
+        "predicted_stim_ticks": 636,
+        "protected_idle_patch_moments": 560,
+        "qec_rounds": null,
+        "scmr_routing_time_steps": 2,
+        "template_blocks_z": 27
+      },
+      "source_DAG_bound": {
+        "critical_source_ids": [
+          1,
+          6,
+          8,
+          10,
+          15,
+          18,
+          20,
+          22,
+          25,
+          29
+        ],
+        "emitted_moments": 637,
+        "gap": 0,
+        "scope": "Fixed noncancelled source DAG and calibrated primitive profile only;not global FT/device optimum"
+      },
+      "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+      "timeline": "results/native_port_state_2026-12-02/artifacts/original_z/timeline.json",
+      "timeline_sha256": "86bd12304b000a3772abe5bc27a9995db230625f80051bbaa81a6e964a01fb4a"
+    }
+  ],
+  "scope": "Independent prediction versus frozen emitted-circuit clocks/events/lifetimes,not re-running compiler or source/fault qualification",
+  "status": "pass"
+}

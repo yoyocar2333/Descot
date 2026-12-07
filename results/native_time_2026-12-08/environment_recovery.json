@@ -1,0 +1,24 @@
+{
+  "initial_full_suite": "397pass/18missing-raw failures",
+  "first_retry": "18missing-raw failures;0sampler calls",
+  "initial_legacy_restore": "Stopped importing incremental bundle because shallow checkout lacked prerequisite b1cd78433fe4e6d6b946d8056182924db3638c34",
+  "fix": "Fetched only missing historical prerequisite commit objects from original remote;no branch moved and no result overwritten",
+  "additional_bundle_checks": [
+    {
+      "bundle": "archives/public_candidates_pretest_2026-11-02.bundle",
+      "missing_prerequisites": []
+    },
+    {
+      "bundle": "archives/public_bell_pretest_2026-11-04.bundle",
+      "missing_prerequisites": [
+        "ba77e98574c0c7104027ff03ec56189334fc7cb7"
+      ]
+    },
+    {
+      "bundle": "archives/transfer_pretest_2026-11-05.bundle",
+      "missing_prerequisites": [
+        "2009762a24ccd052feae8e81d2e57ca76aeb33ed"
+      ]
+    }
+  ]
+}

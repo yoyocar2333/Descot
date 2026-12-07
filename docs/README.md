@@ -50,6 +50,7 @@
 | 原生 trace 與小 patch | [native_trace.py](../native_trace.py)、[patches/](../patches/) | [trace 契約](NATIVE_TRACE_CONTRACT_2026-11-30_ZH.md) |
 | X/Z state、actual native path 與 source DAG | [native_port_state.py](../native_port_state.py) | [端口與實際 XY](NATIVE_PORT_STATE_2026-12-02_ZH.md) |
 | 完整操作時間／讀出記錄對應 | [native_ft_timeline.py](../native_ft_timeline.py)、[native_moving_front.py](../native_moving_front.py) | [完整時間軸](NATIVE_FT_TIMELINE_2026-12-02_ZH.md) |
+| 編譯前 clock／DAG 下界與停止門檻 | [native_clock.py::estimate](../native_clock.py)；原生 driver／搜尋不變 | [39 份 emitted timeline 對照、新完整 6q 來源與停止決策](../results/native_time_2026-12-08/README_ZH.md) |
 | 有 backend 依據的受限移動／轉向 | [native_identity_move.py](../native_identity_move.py)、[native_reorientation.py](../native_reorientation.py)、[native_reorientation_compact.py](../native_reorientation_compact.py) | [實際操作與原 gallery 成本](NATIVE_REORIENTATION_2026-12-05_ZH.md) |
 | 完整隨機輸出與故障資格 | [native_random_readout.py](../native_random_readout.py)、[native_fault_distance.py](../native_fault_distance.py) | [LPN 完整輸出](NATIVE_LPN_READOUT_2026-12-06_ZH.md) |
 | CZ 完整來源與原生 order 控制 | [native_graphstate.py](../native_graphstate.py)、[run_native_graphstate.py](../run_native_graphstate.py) | [graph-state 方法與原文](NATIVE_GRAPHSTATE_2026-12-07_ZH.md) |
@@ -108,4 +109,4 @@ git -C ../external/wisq-review diff -- src/wisq/sarouting.py
 
 本次整理只更新入口／說明與後續維護規則：0 新研究 routing、0 physical compilations、**0 new shots**，沒有重跑或改寫上述實驗。
 
-整理驗證（Python 3.12.16）：三頁共 100 個本地連結／錨點通過；目前 protocol 的 133 份 runtime hashes 不變。兩 patch 依序套入全新 pinned wisq 副本成功，合計 30 additions／2 deletions、只改兩個函式；移除 trace additions 後的 AST 與原碼相同。這是本次實際執行的文件／patch 檢查，不另稱重跑完整研究測試或基準實驗。
+12/07 入口整理當時的驗證（Python 3.12.16）：三頁共 100 個本地連結／錨點通過；目前 protocol 的 133 份 runtime hashes 不變。兩 patch 依序套入全新 pinned wisq 副本成功，合計 30 additions／2 deletions、只改兩個函式；移除 trace additions 後的 AST 與原碼相同。這是本次實際執行的文件／patch 檢查，不另稱重跑完整研究測試或基準實驗。

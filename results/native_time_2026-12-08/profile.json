@@ -1,0 +1,26 @@
+{
+  "backend_revision": "50fa2210597632a79bd266b56a5fb8d9b00747bb",
+  "backend_sha256": {
+    "compile/graph.py": "1fe3fe8fe899f0b16439eb16736b63ba23646b7141fb5d9daa5738762b771cf8",
+    "compile/tree/node.py": "89e6d8760143a251006a8b8303cd6c09d525c3fe03513d8fa9ccf1a81f0ed767",
+    "compile/tree/tree.py": "796a403cd38e7e51f3290eae948a1b8e977bb669b64f83d40681f90e9071ea46",
+    "computation/cube.py": "34d2ea5857db5a3186cfea596dd31a0749e92a94d9ba67f93d9f31c275ee76f2",
+    "computation/pipe.py": "82ab897255a114cac0634508883e347dcc8bdba46141110f80d4c6b3ca34eb31"
+  },
+  "block_temporal_height": [
+    2,
+    -1
+  ],
+  "id": "native_hfirst_emitted_clock_v1",
+  "k": 1,
+  "primitive_emitted_moments": {
+    "barrier": 0,
+    "cx": 63,
+    "h": 70,
+    "measure": 21,
+    "x": 0
+  },
+  "reschedule_measurements": true,
+  "scope": "Empirical exact H-first/all-live clock calibrated against3 complete source domains;new6q prediction is NOT physical qualification.",
+  "spacing": 3
+}

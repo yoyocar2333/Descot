@@ -1,0 +1,614 @@
+FFFFFFFFFFFFFFFFFF                                                       [100%]
+=================================== FAILURES ===================================
+_ test_complete_source_and_all_other_live_positions_are_retained[None-expected0] _
+
+move_qubit = None, expected = [0, 0]
+
+    @pytest.mark.parametrize("move_qubit,expected", [(None, [0, 0]), (0, [0, 1])])
+    def test_complete_source_and_all_other_live_positions_are_retained(move_qubit, expected):
+>       case, plan, routes = inputs()
+                             ^^^^^^^^
+
+tests/test_native_identity_move.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_identity_move.py:17: in inputs
+    case = json.loads((RAW / "input.json").read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_ test_complete_source_and_all_other_live_positions_are_retained[0-expected1] __
+
+move_qubit = 0, expected = [0, 1]
+
+    @pytest.mark.parametrize("move_qubit,expected", [(None, [0, 0]), (0, [0, 1])])
+    def test_complete_source_and_all_other_live_positions_are_retained(move_qubit, expected):
+>       case, plan, routes = inputs()
+                             ^^^^^^^^
+
+tests/test_native_identity_move.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_identity_move.py:17: in inputs
+    case = json.loads((RAW / "input.json").read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+__________ test_incompatible_full_source_is_rejected_before_lowering ___________
+
+    def test_incompatible_full_source_is_rejected_before_lowering():
+>       case, plan, routes = inputs()
+                             ^^^^^^^^
+
+tests/test_native_identity_move.py:51: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_identity_move.py:17: in inputs
+    case = json.loads((RAW / "input.json").read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+__ test_position_ledger_keeps_full_lifetimes_and_source_readout_dependencies ___
+
+    def test_position_ledger_keeps_full_lifetimes_and_source_readout_dependencies():
+        # Synthetic clocks only, to test ledger geometry separately from compilation.
+>       case, plan, routes = inputs()
+                             ^^^^^^^^
+
+tests/test_native_identity_move.py:103: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_identity_move.py:17: in inputs
+    case = json.loads((RAW / "input.json").read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+______________ test_live_mapping_and_full_dag_at_subsequent_front ______________
+
+    def test_live_mapping_and_full_dag_at_subsequent_front():
+>       case,adapter,steps=fixture();s=adapter.states[1]
+                           ^^^^^^^^^
+
+tests/test_native_moving_front.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_moving_front.py:12: in fixture
+    case,_,_=load_inputs();program=case['program'];mapping=case['mapping']
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+______________ test_source_identity_and_all_worldlines_after_move ______________
+
+    def test_source_identity_and_all_worldlines_after_move():
+>       case,adapter,steps=fixture()
+                           ^^^^^^^^^
+
+tests/test_native_moving_front.py:36: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_moving_front.py:12: in fixture
+    case,_,_=load_inputs();program=case['program'];mapping=case['mapping']
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+___________ test_corrupt_position_transitions_are_rejected[input_xy] ___________
+
+field = 'input_xy'
+
+    @pytest.mark.parametrize('field',['input_xy','logical_block_xy','mapped_faces'])
+    def test_corrupt_position_transitions_are_rejected(field):
+>       case,adapter,steps=fixture();states=deepcopy(adapter.states);states[1][field]=[]
+                           ^^^^^^^^^
+
+tests/test_native_moving_front.py:49: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_moving_front.py:12: in fixture
+    case,_,_=load_inputs();program=case['program'];mapping=case['mapping']
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_______ test_corrupt_position_transitions_are_rejected[logical_block_xy] _______
+
+field = 'logical_block_xy'
+
+    @pytest.mark.parametrize('field',['input_xy','logical_block_xy','mapped_faces'])
+    def test_corrupt_position_transitions_are_rejected(field):
+>       case,adapter,steps=fixture();states=deepcopy(adapter.states);states[1][field]=[]
+                           ^^^^^^^^^
+
+tests/test_native_moving_front.py:49: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_moving_front.py:12: in fixture
+    case,_,_=load_inputs();program=case['program'];mapping=case['mapping']
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_________ test_corrupt_position_transitions_are_rejected[mapped_faces] _________
+
+field = 'mapped_faces'
+
+    @pytest.mark.parametrize('field',['input_xy','logical_block_xy','mapped_faces'])
+    def test_corrupt_position_transitions_are_rejected(field):
+>       case,adapter,steps=fixture();states=deepcopy(adapter.states);states[1][field]=[]
+                           ^^^^^^^^^
+
+tests/test_native_moving_front.py:49: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_moving_front.py:12: in fixture
+    case,_,_=load_inputs();program=case['program'];mapping=case['mapping']
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_______ test_unknown_mapping_and_complete_source_unsupported_gate_reject _______
+
+    def test_unknown_mapping_and_complete_source_unsupported_gate_reject():
+>       case,adapter,steps=fixture()
+                           ^^^^^^^^^
+
+tests/test_native_moving_front.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_moving_front.py:12: in fixture
+    case,_,_=load_inputs();program=case['program'];mapping=case['mapping']
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+______ test_source_and_physical_orientation_are_separate_at_native_front _______
+
+    def test_source_and_physical_orientation_are_separate_at_native_front():
+>       case,a,steps=fixture();s=a.states[1]
+                     ^^^^^^^^^
+
+tests/test_native_reorientation.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_reorientation.py:28: in fixture
+    case,_,_=load_inputs();a=ReorientationFront(case['program'],case['architecture'],case['mapping'])
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+__ test_corrupt_orientation_state_cannot_silently_lower[logical_orientations] __
+
+field = 'logical_orientations'
+
+    @pytest.mark.parametrize('field',['logical_orientations','orientations','compiler_orientation_delta'])
+    def test_corrupt_orientation_state_cannot_silently_lower(field):
+>       case,a,steps=fixture();states=deepcopy(a.states);states[1][field][0]^=1
+                     ^^^^^^^^^
+
+tests/test_native_reorientation.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_reorientation.py:28: in fixture
+    case,_,_=load_inputs();a=ReorientationFront(case['program'],case['architecture'],case['mapping'])
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+______ test_corrupt_orientation_state_cannot_silently_lower[orientations] ______
+
+field = 'orientations'
+
+    @pytest.mark.parametrize('field',['logical_orientations','orientations','compiler_orientation_delta'])
+    def test_corrupt_orientation_state_cannot_silently_lower(field):
+>       case,a,steps=fixture();states=deepcopy(a.states);states[1][field][0]^=1
+                     ^^^^^^^^^
+
+tests/test_native_reorientation.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_reorientation.py:28: in fixture
+    case,_,_=load_inputs();a=ReorientationFront(case['program'],case['architecture'],case['mapping'])
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_ test_corrupt_orientation_state_cannot_silently_lower[compiler_orientation_delta] _
+
+field = 'compiler_orientation_delta'
+
+    @pytest.mark.parametrize('field',['logical_orientations','orientations','compiler_orientation_delta'])
+    def test_corrupt_orientation_state_cannot_silently_lower(field):
+>       case,a,steps=fixture();states=deepcopy(a.states);states[1][field][0]^=1
+                     ^^^^^^^^^
+
+tests/test_native_reorientation.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_reorientation.py:28: in fixture
+    case,_,_=load_inputs();a=ReorientationFront(case['program'],case['architecture'],case['mapping'])
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+___ test_complete_source_native_paths_and_all_lifetimes_survive_contraction ____
+
+    def test_complete_source_native_paths_and_all_lifetimes_survive_contraction():
+>       case,a,steps=fixture();p,r=lower_compact(case['program'],case['architecture'],case['mapping'],steps,a.states)
+                     ^^^^^^^^^
+
+tests/test_native_reorientation_compact.py:39: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_native_reorientation_compact.py:30: in fixture
+    case,_,_=load_inputs();a=CompactFront(case['program'],case['architecture'],case['mapping'])
+             ^^^^^^^^^^^^^
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+______ test_native_replay_accepts_exact_json_roundtrip_without_new_search ______
+
+    def test_native_replay_accepts_exact_json_roundtrip_without_new_search():
+        from run_native_reorientation_compact import replay_native
+>       case,_,_=load_inputs();r=replay_native(case)
+                 ^^^^^^^^^^^^^
+
+tests/test_native_reorientation_compact.py:62: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+run_native_identity_move.py:54: in load_inputs
+    assert sha((raw / path).read_bytes()) == hashes[path], path
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json')
+mode = 'rb', buffering = -1, encoding = None, errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/d6aede0507f0/Descot/results/native_port_state_2026-12-02/artifacts/input.json'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+___ test_source_trace_preserves_all_original_gates_readouts_and_dependencies ___
+
+    def test_source_trace_preserves_all_original_gates_readouts_and_dependencies():
+        for path in (DEFAULT/'inputs').glob('*.json'):
+            source=json.loads(path.read_text())['program']
+            assert len(source['operations'])==sum(source['operation_counts'].values())
+>           record=next((DEFAULT/'records').glob(path.stem+'_original_s01.json'))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           StopIteration
+
+tests/test_original_objective.py:17: StopIteration
+_______ test_every_public_record_is_legal_and_within_shared_front_budget _______
+
+    def test_every_public_record_is_legal_and_within_shared_front_budget():
+        from validation import validate
+>       files=list((DEFAULT/'records').glob('*.json'));assert len(files)==180
+                                                       ^^^^^^^^^^^^^^^^^^^^^^
+E       assert 0 == 180
+E        +  where 0 = len([])
+
+tests/test_original_objective.py:37: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_native_identity_move.py::test_complete_source_and_all_other_live_positions_are_retained[None-expected0]
+FAILED tests/test_native_identity_move.py::test_complete_source_and_all_other_live_positions_are_retained[0-expected1]
+FAILED tests/test_native_identity_move.py::test_incompatible_full_source_is_rejected_before_lowering
+FAILED tests/test_native_identity_move.py::test_position_ledger_keeps_full_lifetimes_and_source_readout_dependencies
+FAILED tests/test_native_moving_front.py::test_live_mapping_and_full_dag_at_subsequent_front
+FAILED tests/test_native_moving_front.py::test_source_identity_and_all_worldlines_after_move
+FAILED tests/test_native_moving_front.py::test_corrupt_position_transitions_are_rejected[input_xy]
+FAILED tests/test_native_moving_front.py::test_corrupt_position_transitions_are_rejected[logical_block_xy]
+FAILED tests/test_native_moving_front.py::test_corrupt_position_transitions_are_rejected[mapped_faces]
+FAILED tests/test_native_moving_front.py::test_unknown_mapping_and_complete_source_unsupported_gate_reject
+FAILED tests/test_native_reorientation.py::test_source_and_physical_orientation_are_separate_at_native_front
+FAILED tests/test_native_reorientation.py::test_corrupt_orientation_state_cannot_silently_lower[logical_orientations]
+FAILED tests/test_native_reorientation.py::test_corrupt_orientation_state_cannot_silently_lower[orientations]
+FAILED tests/test_native_reorientation.py::test_corrupt_orientation_state_cannot_silently_lower[compiler_orientation_delta]
+FAILED tests/test_native_reorientation_compact.py::test_complete_source_native_paths_and_all_lifetimes_survive_contraction
+FAILED tests/test_native_reorientation_compact.py::test_native_replay_accepts_exact_json_roundtrip_without_new_search
+FAILED tests/test_original_objective.py::test_source_trace_preserves_all_original_gates_readouts_and_dependencies
+FAILED tests/test_original_objective.py::test_every_public_record_is_legal_and_within_shared_front_budget
+18 failed in 1.11s
