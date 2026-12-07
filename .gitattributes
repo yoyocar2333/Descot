@@ -1,5 +1,0 @@
-# Preserve pinned upstream benchmark bytes, including their original line endings.
-benchmarks/public_2026-11-02/qasmbench/** -text
-# Unified diff context lines contain a required leading space on blank lines.
-patches/*.patch -whitespace
-results/native_moving_front_2026-12-04/native_wisq.diff -whitespace
