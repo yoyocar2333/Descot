@@ -8,6 +8,7 @@
 
 | 要看什麼 | 已有成果／判定 | 詳細入口 |
 |---|---|---|
+| 助教成本表的完整公開 S† 來源 | 119原操作／5輸出，原Compact與SquareSparse皆96 TA time steps＝模型DAG下界；10個signed generators／32個joint輸出機率精確一致，並行保留。採納S†完整來源支持，停止此來源調參 | [實測、raw與只讀重播](ta_complete_2026-12-09/README_ZH.md) |
 | 助教指定 time-step 成本 | 完整 qec_en_n5：33 time steps、compile 0.008977 s；30 原操作／5 輸出、cold magic 準備10＋運送2＋T1＋10CX×2。原碼與新模式關閉的 hash／counts／RNG 一致。這是指定模型實作，不與舊 Stim 時間互換 | [成本、程式差異、raw／重播](ta_cost_2026-12-09/README_ZH.md) |
 | 編譯前 clock gate：先判斷是否有時間訊號 | 39 份既有完整電路的事件／時鐘／完整 data lifetime 精確對上；新固定 6q graph-state 兩份原生候選皆預測 1106 moments＝profile DAG 下界，依預先規則停止。新 source 是 precompile-only，未增加 physical 覆蓋 | [工具、raw 與重播](native_time_2026-12-08/README_ZH.md) |
 | 最新完整公開來源：MQT graph-state | 保留 13 原操作／4 輸出；18 次 ideal compile、兩份互異完整幾何；ancilla 路徑面數總和 60→44。三控制同為 699 TICK／700 moments，達固定 profile 下界；保留資源取捨，停止此例縮時調參 | [方法與圖](../docs/NATIVE_GRAPHSTATE_2026-12-07_ZH.md) · [raw／重播](native_graphstate_2026-12-07/README_ZH.md) |

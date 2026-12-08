@@ -2,6 +2,8 @@
 
 [回首頁](../README.md) · [結果總覽](../results/README.md)
 
+**完整公開 S† 已接通：**[119原操作／5輸出，96-step下界與停止判定](../results/ta_complete_2026-12-09/README_ZH.md)。這批直接重用下方TA原碼patch／compiler，不再增生搜尋器。最新只讀重播為 `.venv/bin/python results/ta_complete_2026-12-09/verify.py`，同時核對舊runtime／TA raw；舊快照包含的五個導航頁依原publication commit核對，讓入口仍可維護而不改舊manifest。
+
 **最新助教成本表：**[實作與原碼 diff](../results/ta_cost_2026-12-09/README_ZH.md)；入口 `.venv/bin/python -m ta_cost.run`，程式集中於 [ta_cost/](../ta_cost/)。此模式在隔離原碼套用 trace 後接 TA patch，**不再疊舊 port-state patch**。舊兩 patch、physical backend 與全部結果保留。
 
 ## 原作者與本組的界線

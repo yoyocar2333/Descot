@@ -1,0 +1,86 @@
+{
+  "corpus": "Original7 whole public QASMBench intake; separate from active physical10 corpus",
+  "source_revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+  "ta_model_complete_sources": 2,
+  "denominator": 7,
+  "prior_physical_support": {
+    "path": "results/native_time_2026-12-08/support.json",
+    "sha256": "af834591b805921030c7d7b1a288b6e72d3229f50be7e55c62eae98ec4c614c4",
+    "qualified": 3,
+    "denominator": 10,
+    "changed": false
+  },
+  "rows": [
+    {
+      "name": "qec_sm_n5",
+      "path": "benchmarks/public_2026-11-02/qasmbench/qec_sm_n5.qasm",
+      "source_sha256": "dcf8d069188a5cf96a04aaaed23ff6f78e3663523c429609676e066a90332598",
+      "family_role": "development;previously exposed",
+      "ta_model_complete_source_validated": false,
+      "status": "not_executed_in_TA_profile",
+      "physical_support_inferred": false,
+      "historical_gate_blocker": "Feedback rejection retained; not supported by TA terminal-readout contract"
+    },
+    {
+      "name": "qec_en_n5",
+      "path": "benchmarks/public_2026-11-02/qasmbench/qec_en_n5.qasm",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "family_role": "development;previously exposed",
+      "ta_model_complete_source_validated": true,
+      "status": "complete_source_validated",
+      "physical_support_inferred": false,
+      "evidence": "results/ta_cost_2026-12-09/summary.json",
+      "time_step": 33
+    },
+    {
+      "name": "cat_state_n4",
+      "path": "benchmarks/public_2026-11-02/qasmbench/cat_state_n4.qasm",
+      "source_sha256": "caa882935bb73087db2edbee2aa77133965bdda3aec9687166f9e96b9a2ef8ff",
+      "family_role": "development;previously exposed",
+      "ta_model_complete_source_validated": false,
+      "status": "not_executed_in_TA_profile",
+      "physical_support_inferred": false
+    },
+    {
+      "name": "error_correctiond3_n5",
+      "path": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+      "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+      "family_role": "development;previously exposed",
+      "ta_model_complete_source_validated": true,
+      "status": "complete_source_validated",
+      "physical_support_inferred": false,
+      "evidence": "results/ta_complete_2026-12-09/{compact,square_sparse}/analysis.json",
+      "time_step": 96
+    },
+    {
+      "name": "hs4_n4",
+      "path": "benchmarks/public_2026-11-02/qasmbench/hs4_n4.qasm",
+      "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+      "family_role": "development;previously exposed",
+      "ta_model_complete_source_validated": false,
+      "status": "not_executed_in_TA_profile",
+      "physical_support_inferred": false
+    },
+    {
+      "name": "bell_n4",
+      "path": "benchmarks/public_2026-11-02/qasmbench/bell_n4.qasm",
+      "source_sha256": "1f3a1115385d87f6a444189776e521d6bba1d300f96454e85cb58bb3e297bf81",
+      "family_role": "development;previously exposed",
+      "ta_model_complete_source_validated": false,
+      "status": "not_executed_in_TA_profile",
+      "physical_support_inferred": false
+    },
+    {
+      "name": "simon_n6",
+      "path": "benchmarks/public_2026-11-02/qasmbench/simon_n6.qasm",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "family_role": "development;previously exposed",
+      "ta_model_complete_source_validated": false,
+      "status": "not_executed_in_TA_profile",
+      "physical_support_inferred": false
+    }
+  ],
+  "unseen_family_status": "Sealed, no held-out evaluation",
+  "new_shots": 0,
+  "mu": 0
+}

@@ -12,6 +12,7 @@
 
 ## 目前做到哪裡
 
+- **完整 S† 公開來源**：沿用原生搜尋與助教成本表，完整 `error_correctiond3_n5` 的119操作／5輸出，Compact／SquareSparse皆96 time steps；精確邏輯與完整輸出重播通過，已達模型下界，停止此例調參。[結果與只讀重播](results/ta_complete_2026-12-09/README_ZH.md)
 - **助教指定成本模式**：已直接接入原生 DASCOT，完整 `qec_en_n5` 為 **33 time steps／compile 0.008977 s**；保留全部 30 操作／5 輸出，含 magic-state 準備與運送。這是指定 tile 模型；[成本、原碼差異與重播](results/ta_cost_2026-12-09/README_ZH.md)集中在同一入口。
 - **原方法可重現**：固定 wisq revision；原碼、trace 關閉、trace 開啟，各 84 份完整排程的 hashes 一致。[原生基準證據](results/native_trace_2026-11-30/README_ZH.md)
 - **已接上編碼時間軸**：完整 hs4、LPN、MQT graph-state 的受限支援域保留原 gates／讀出，連到原生 paths、完整 data lifetime 與實際編碼事件。[目前結果與支援範圍](results/README.md)

@@ -1,0 +1,61 @@
+{
+  "full_suite": {
+    "passed": 434,
+    "seconds": 312.96,
+    "log": "tests.log"
+  },
+  "new_logical_contract_tests": 6,
+  "prior_TA_contract_tests": 13,
+  "link_count": 142,
+  "prior_integrity": {
+    "current_artifact_hashes": 27,
+    "historical_live_pages": 5,
+    "historical_commit": "36eab532ea0abb1566dd47888367facd7f02cc20",
+    "old_runtime_unchanged": 135
+  },
+  "read_only_replays": [
+    {
+      "layout": "compact",
+      "clock": {
+        "complete_source_operations": 119,
+        "outputs": 5,
+        "resource_reservations": 51,
+        "checked_actions": 225,
+        "time_step": 96,
+        "valid": true
+      },
+      "signed_generators": 10,
+      "joint_readout_probabilities": 32,
+      "time_step": 96,
+      "bound_gap": 0,
+      "new_routes": 0,
+      "new_physical_compiles": 0,
+      "new_shots": 0
+    },
+    {
+      "layout": "square_sparse",
+      "clock": {
+        "complete_source_operations": 119,
+        "outputs": 5,
+        "resource_reservations": 51,
+        "checked_actions": 225,
+        "time_step": 96,
+        "valid": true
+      },
+      "signed_generators": 10,
+      "joint_readout_probabilities": 32,
+      "time_step": 96,
+      "bound_gap": 0,
+      "new_routes": 0,
+      "new_physical_compiles": 0,
+      "new_shots": 0
+    }
+  ],
+  "research_native_routes": 6,
+  "new_physical_compiles": 0,
+  "new_research_shots": 0,
+  "mu": 0,
+  "software_sampling": "Existing suite p0/deterministic fixtures; not separately instrumented in this execution. New logical tests use exact tableau/characters and no sampler.",
+  "navigation_policy": "Live pages verified at historical publication36eab53 for old snapshots; omitted from new current-byte freeze",
+  "research_scope": "TA cost-model full-source qualification and stopping decision; no physical support count promotion or method speedup"
+}

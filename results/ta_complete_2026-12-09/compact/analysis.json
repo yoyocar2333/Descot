@@ -1,0 +1,448 @@
+{
+  "action_counts": {
+    "commit": 96,
+    "cx": 49,
+    "h": 62,
+    "id": 1,
+    "initialize": 5,
+    "measure": 5,
+    "release": 5,
+    "sdg": 2
+  },
+  "ancilla_tile_steps": 340,
+  "bound_gap": 0,
+  "compile_wall_seconds": 0.02871592500002862,
+  "complete_source_operations": 119,
+  "data_patch_steps": 480,
+  "decision": "STOP source/seed/weight tuning",
+  "dem_sha256": null,
+  "fronts_with_feasible_not_selected": 0,
+  "fronts_with_source_ready_not_selected": 0,
+  "ideal_sha256": null,
+  "independent_validation": {
+    "checked_actions": 225,
+    "complete_source_operations": 119,
+    "logical_qualification_seconds": 0.005471963000047708,
+    "outputs": 5,
+    "replay_wall_seconds": 0.009493146000011166,
+    "resource_reservations": 51,
+    "time_step": 96,
+    "valid": true
+  },
+  "logical_qualification": {
+    "complete_source_operations": 119,
+    "emitted_logical_stim_sha256": "0ca0b82e3edee4ad167f36090232337bc125d8f246f7df977c2db2f1ebad4e6c",
+    "exact_output_probabilities": [
+      {
+        "bits_c0_first": "00000",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "10000",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "01000",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "11000",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "00100",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "10100",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "01100",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "11100",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "00010",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "10010",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "01010",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "11010",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "00110",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "10110",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "01110",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "11110",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "00001",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "10001",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "01001",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "11001",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "00101",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "10101",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "01101",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "11101",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "00011",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "10011",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "01011",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "11011",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "00111",
+        "denominator": 1,
+        "numerator": 0
+      },
+      {
+        "bits_c0_first": "10111",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "01111",
+        "denominator": 16,
+        "numerator": 1
+      },
+      {
+        "bits_c0_first": "11111",
+        "denominator": 1,
+        "numerator": 0
+      }
+    ],
+    "joint_z_characters": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "mu": 0,
+    "new_shots": 0,
+    "original_logical_stim_sha256": "d54f3c20ecd8869a55b0d90a4ff7861067945139eb5222a773ab9e68eb673335",
+    "output_map": [
+      {
+        "clbit": 0,
+        "qubit": 0,
+        "source_id": 114,
+        "time_step": 84
+      },
+      {
+        "clbit": 1,
+        "qubit": 1,
+        "source_id": 115,
+        "time_step": 91
+      },
+      {
+        "clbit": 2,
+        "qubit": 2,
+        "source_id": 116,
+        "time_step": 96
+      },
+      {
+        "clbit": 3,
+        "qubit": 3,
+        "source_id": 117,
+        "time_step": 64
+      },
+      {
+        "clbit": 4,
+        "qubit": 4,
+        "source_id": 118,
+        "time_step": 96
+      }
+    ],
+    "physical_channel_qualified": false,
+    "physical_ideal_sha256": null,
+    "signed_generators": [
+      {
+        "emitted_x": "+Z__Z_",
+        "emitted_z": "+X_XZZ",
+        "qubit": 0,
+        "source_x": "+Z__Z_",
+        "source_z": "+X_XZZ"
+      },
+      {
+        "emitted_x": "+_Z_ZZ",
+        "emitted_z": "+ZXY_Z",
+        "qubit": 1,
+        "source_x": "+_Z_ZZ",
+        "source_z": "+ZXY_Z"
+      },
+      {
+        "emitted_x": "+_ZX_Z",
+        "emitted_z": "+ZZZZZ",
+        "qubit": 2,
+        "source_x": "+_ZX_Z",
+        "source_z": "+ZZZZZ"
+      },
+      {
+        "emitted_x": "+___Z_",
+        "emitted_z": "-XYYY_",
+        "qubit": 3,
+        "source_x": "+___Z_",
+        "source_z": "-XYYY_"
+      },
+      {
+        "emitted_x": "+____Z",
+        "emitted_z": "+ZY_ZY",
+        "qubit": 4,
+        "source_x": "+____Z",
+        "source_z": "+ZY_ZY"
+      }
+    ],
+    "signed_generators_checked": 10
+  },
+  "max_feasible_front": 2,
+  "max_selected_native_front": 2,
+  "model_valid": true,
+  "mu": 0,
+  "native_launch_fronts": 48,
+  "new_native_routes": 3,
+  "new_physical_compiles": 0,
+  "new_shots": 0,
+  "noisy_sha256": null,
+  "original_scmr_slots": 48,
+  "output_measurements": 5,
+  "physical_qualified": false,
+  "plan_sha256": "6e96fd3a537ae2c9794aa4bbc66f3d758b1c7fcef90f9ba8559bc837eba03b48",
+  "profile_sha256": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+  "protected_idle_patch_steps": 282,
+  "resource_model": {
+    "additional_cap": null,
+    "declared_data": 5,
+    "factory_policy": "Original reserved sites retained even though this source has no T",
+    "factory_sites": 10,
+    "height": 5,
+    "mapping": [
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        22
+      ],
+      [
+        2,
+        26
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        12
+      ]
+    ],
+    "width": 7
+  },
+  "scorer_search_note": "Original native parameters retained. Shared300s timeout is a common ceiling, not equal actual CPU. Layouts have different hardware model areas, not a fixed-resource method comparison.",
+  "source": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+  "source_DAG_bound": {
+    "critical_source_ids": [
+      1,
+      5,
+      6,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      19,
+      21,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      39,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47,
+      48,
+      49,
+      51,
+      52,
+      54,
+      55,
+      56,
+      59,
+      60,
+      62,
+      63,
+      65,
+      66,
+      67,
+      68,
+      70,
+      71,
+      73,
+      74,
+      75,
+      77,
+      78,
+      80,
+      81,
+      82,
+      83,
+      85,
+      86,
+      88,
+      89,
+      91,
+      93,
+      95,
+      98,
+      99,
+      101,
+      102,
+      103,
+      104,
+      106,
+      107,
+      109
+    ],
+    "scope": "Fixed full-source DAG and declared primitive costs; ignores resource conflicts/rotations, not global protocol optimum",
+    "time_step": 96
+  },
+  "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+  "time_step": 96,
+  "timing": {
+    "calibration_seconds": 0,
+    "compile_wall_seconds": 0.02871592500002862,
+    "decode_seconds": 0,
+    "frontend_seconds": 0.01972926300004474,
+    "monte_carlo_seconds": 0,
+    "native_driver_inclusive_seconds": 0.008614266000051884,
+    "native_search_inclusive_seconds": 0.002991556000097262,
+    "physical_compile_seconds": 0,
+    "scorer_inclusive_seconds": 1.4610000675929768e-06,
+    "time_model_lowering_seconds": 0.005622709999954623
+  }
+}

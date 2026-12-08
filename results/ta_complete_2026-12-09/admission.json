@@ -1,0 +1,44 @@
+{
+  "prepared_utc": "2026-12-08T18:53:12.886355+00:00",
+  "base_commit": "36eab532ea0abb1566dd47888367facd7f02cc20",
+  "source": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+  "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+  "source_revision": "pnnl/QASMBench357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+  "code_sha256": {
+    "results/ta_complete_2026-12-09/run.py": "5ebad9d34c7577cd9e612693549c8a2e53a69fe5e1b402dab095c9c3795c6481",
+    "tests/test_ta_complete.py": "f29704a8bb56a0412a86c841930807e6aee3e9c857444e4412853f60e1715a55"
+  },
+  "layouts": [
+    "compact",
+    "square_sparse"
+  ],
+  "cases": [
+    "error_correctiond3_n5_compact",
+    "error_correctiond3_n5_square_sparse"
+  ],
+  "seeds": [
+    1
+  ],
+  "repeats": 1,
+  "controls_per_layout": [
+    "original_unit_time",
+    "patched_off_unit_time",
+    "ta_tile_clock"
+  ],
+  "planned_native_routes": 6,
+  "time_profile": "ta_tile_cost_v1_2026-12-09",
+  "primary": "Complete Sdg1 full-source resource/time integration and exact logical channel, NOT new scorer or physical gate support",
+  "timing_policy": "Sequential research runs; no concurrent software suite. Warm-import in-memory compiler wall, native/scorer/model separately.300s shared per-route ceiling, not equal consumed CPU.",
+  "stop": "One attempt per mode per layout. Preserve any failures and do not change seed/layout/profile; reach model DAG bound or all feasible ready gates selected => stop this source before new selector/tuning.",
+  "development": "Previously exposed error-correction family, not independent held-out; reserved Qiskit/MQT held-out unchanged",
+  "preserved": [
+    "v1 TA code/profile/patch/results",
+    "all prior frozen native/runtime/raw",
+    "peer branches",
+    "showcase/clean",
+    "submitted slides"
+  ],
+  "physical_compiles": 0,
+  "new_shots": 0,
+  "mu": 0
+}

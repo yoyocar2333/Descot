@@ -1,0 +1,3111 @@
+{
+  "base_commit": "36eab532ea0abb1566dd47888367facd7f02cc20",
+  "case": "error_correctiond3_n5_square_sparse",
+  "code_sha256": {
+    "native_trace.py": "076f866aa3c8762ead0ac84768968d526c31543a24ce3abbb89519adde2cc54a",
+    "patches/wisq-native-ta-cost-v1.patch": "381e529843bd307c17a87abec8f083786d075dfc343f71c9730bf4b43c9422d7",
+    "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9",
+    "results/ta_complete_2026-12-09/run.py": "5ebad9d34c7577cd9e612693549c8a2e53a69fe5e1b402dab095c9c3795c6481",
+    "run_native_trace.py": "3f59c144cd424a3687874629c4c20d7567be02928eb8589497e55d99e4736a66",
+    "run_public_audit.py": "98a866e7ce1403b93715756d3af369e66728e97f7f6ad225923b156c62d1ad0a",
+    "saturation.py": "6ab5c2e9d520d2d1fb8d9d0cd2b1ea3250cba8c2cad743fec54b147adab10341",
+    "ta_cost/__init__.py": "41e4e0df0930abef6ff280e62986ca6c082dd800be2402ec4cde808f8eb4cc84",
+    "ta_cost/model.py": "1ef703c41aafeb69051ffe074228ca27ea6f8c4dd9fba1f3f7fef270fc1c02df",
+    "ta_cost/profile.json": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+    "ta_cost/run.py": "9fb09e813c75dcbca41ad8e332a36d63f913e38b12f4bb624a1d2a45026e9b98",
+    "ta_cost/verify.py": "42c8cfb84c5938a694aad3009b5b7f90d09e8298fe11001d2fefe17273b5697f"
+  },
+  "compile_timing": "Warm-import in-memory QASM parse + full DAG admission + event-model initialization + native search/clock/lowering + result construction; excludes imports, git/setup, baseline controls, serialization/disk I/O and independent verification. Wall seconds, not CPU equality.",
+  "controls": [
+    "original_unit_time",
+    "patched_off_unit_time",
+    "ta_tile_clock"
+  ],
+  "development": "Entire previously exposed QASMBench error-correction family; not a new independent held-out family",
+  "environment": {
+    "packages": {
+      "asttokens": "3.0.2",
+      "comm": "0.2.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "dill": "0.4.1",
+      "executing": "2.3.0",
+      "fonttools": "4.68.0",
+      "iniconfig": "2.3.1",
+      "ipython": "9.18.0",
+      "ipython-pygments-lexers": "1.1.1",
+      "ipywidgets": "8.1.9",
+      "jedi": "0.20.1",
+      "jupyterlab-widgets": "3.0.17",
+      "kiwisolver": "1.5.1",
+      "lark": "1.3.1",
+      "markdown-it-py": "4.2.0",
+      "matplotlib": "3.11.2",
+      "matplotlib-inline": "0.2.2",
+      "mdurl": "0.1.2",
+      "networkx": "3.7",
+      "numpy": "2.5.4",
+      "packaging": "26.3",
+      "parso": "0.8.7",
+      "pexpect": "4.9.0",
+      "pillow": "13.0.0",
+      "platformdirs": "4.14.0",
+      "pluggy": "1.7.0",
+      "prompt-toolkit": "3.0.53",
+      "psutil": "7.2.2",
+      "ptyprocess": "0.7.0",
+      "pure-eval": "0.2.4",
+      "pycollada": "0.9.3",
+      "pygments": "2.21.0",
+      "pymatching": "2.4.0",
+      "pyparsing": "3.3.3",
+      "pyperclip": "1.11.0",
+      "pytest": "9.2.0",
+      "python-dateutil": "3.0.0",
+      "python-sat": "1.9.dev15",
+      "pyzx": "0.10.7",
+      "qiskit": "2.5.2",
+      "rich": "15.0.0",
+      "rustworkx": "0.18.1",
+      "scipy": "1.18.1",
+      "semver": "3.1.0",
+      "sinter": "1.16.0",
+      "six": "1.17.0",
+      "stack-data": "0.6.3",
+      "stevedore": "5.9.1",
+      "stim": "1.16.0",
+      "svg-py": "1.10.0",
+      "tqdm": "4.70.1",
+      "tqecd": "0.2.1",
+      "traitlets": "5.16.1",
+      "typing-extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "wcwidth": "0.9.4",
+      "widgetsnbextension": "4.0.16"
+    },
+    "python": "3.12.16"
+  },
+  "evidence_scope": "Necessary full public S-dagger model qualification; no new selector or claim of equal CPU/method gain",
+  "mu": 0,
+  "native_input": {
+    "architecture": {
+      "alg_qubits": [
+        20,
+        22,
+        24,
+        38,
+        40,
+        42,
+        56,
+        58,
+        60
+      ],
+      "height": 9,
+      "magic_states": [
+        1,
+        3,
+        5,
+        7,
+        17,
+        35,
+        53,
+        71,
+        79,
+        77,
+        75,
+        73,
+        9,
+        27,
+        45,
+        63
+      ],
+      "width": 9
+    },
+    "cohort": "public_development",
+    "id": "error_correctiond3_n5_square_sparse",
+    "input_path": "results/original_objective_2026-11-30/inputs/error_correctiond3_n5_square_sparse.json",
+    "input_sha256": "40ea677cd5ac8132ebb15d93ef182f6c0a93ddb254eb6e792b359c872359a7bd",
+    "mapping": [
+      [
+        0,
+        20
+      ],
+      [
+        1,
+        38
+      ],
+      [
+        2,
+        56
+      ],
+      [
+        3,
+        60
+      ],
+      [
+        4,
+        40
+      ]
+    ],
+    "program": {
+      "all_unitaries_clifford": true,
+      "canonical_qasm_sha256": "ef2671fa49bd54bfa6819c7950d36ae92745336fe7422a1dfb6e6dd58de80068",
+      "classical_bits": 5,
+      "dag_depth_unit": "One original logical instruction, including retained barriers and measurements; not routing steps, QEC cycles, or physical TICKs.",
+      "dag_fronts": [
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "cx_ids": [
+            5
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            5
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            6,
+            7
+          ]
+        },
+        {
+          "cx_ids": [
+            8
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            8
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            9,
+            10
+          ]
+        },
+        {
+          "cx_ids": [
+            11
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            11
+          ]
+        },
+        {
+          "cx_ids": [
+            12
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            12
+          ]
+        },
+        {
+          "cx_ids": [
+            13
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            13,
+            20
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            14,
+            15
+          ]
+        },
+        {
+          "cx_ids": [
+            16
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            16
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            17,
+            18
+          ]
+        },
+        {
+          "cx_ids": [
+            19
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            19
+          ]
+        },
+        {
+          "cx_ids": [
+            21
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            21
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            22
+          ]
+        },
+        {
+          "cx_ids": [
+            23
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            23
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            24,
+            58
+          ]
+        },
+        {
+          "cx_ids": [
+            25
+          ],
+          "cx_pairs": [
+            [
+              0,
+              2
+            ]
+          ],
+          "operation_ids": [
+            25
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            26,
+            27
+          ]
+        },
+        {
+          "cx_ids": [
+            28
+          ],
+          "cx_pairs": [
+            [
+              0,
+              2
+            ]
+          ],
+          "operation_ids": [
+            28
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            29,
+            30
+          ]
+        },
+        {
+          "cx_ids": [
+            31
+          ],
+          "cx_pairs": [
+            [
+              0,
+              2
+            ]
+          ],
+          "operation_ids": [
+            31
+          ]
+        },
+        {
+          "cx_ids": [
+            32
+          ],
+          "cx_pairs": [
+            [
+              3,
+              2
+            ]
+          ],
+          "operation_ids": [
+            32
+          ]
+        },
+        {
+          "cx_ids": [
+            33
+          ],
+          "cx_pairs": [
+            [
+              0,
+              2
+            ]
+          ],
+          "operation_ids": [
+            33
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            34,
+            35
+          ]
+        },
+        {
+          "cx_ids": [
+            36
+          ],
+          "cx_pairs": [
+            [
+              0,
+              2
+            ]
+          ],
+          "operation_ids": [
+            36
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            37,
+            38
+          ]
+        },
+        {
+          "cx_ids": [
+            39
+          ],
+          "cx_pairs": [
+            [
+              0,
+              2
+            ]
+          ],
+          "operation_ids": [
+            39
+          ]
+        },
+        {
+          "cx_ids": [
+            40
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            40
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            41,
+            42
+          ]
+        },
+        {
+          "cx_ids": [
+            43
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            43
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            44,
+            45
+          ]
+        },
+        {
+          "cx_ids": [
+            46
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            46
+          ]
+        },
+        {
+          "cx_ids": [
+            47
+          ],
+          "cx_pairs": [
+            [
+              3,
+              2
+            ]
+          ],
+          "operation_ids": [
+            47
+          ]
+        },
+        {
+          "cx_ids": [
+            48
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            48
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            49,
+            50
+          ]
+        },
+        {
+          "cx_ids": [
+            51
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            51
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            52,
+            53
+          ]
+        },
+        {
+          "cx_ids": [
+            54
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            54
+          ]
+        },
+        {
+          "cx_ids": [
+            55
+          ],
+          "cx_pairs": [
+            [
+              3,
+              2
+            ]
+          ],
+          "operation_ids": [
+            55
+          ]
+        },
+        {
+          "cx_ids": [
+            56
+          ],
+          "cx_pairs": [
+            [
+              0,
+              2
+            ]
+          ],
+          "operation_ids": [
+            56,
+            57
+          ]
+        },
+        {
+          "cx_ids": [
+            59
+          ],
+          "cx_pairs": [
+            [
+              3,
+              2
+            ]
+          ],
+          "operation_ids": [
+            59
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            60,
+            61
+          ]
+        },
+        {
+          "cx_ids": [
+            62
+          ],
+          "cx_pairs": [
+            [
+              3,
+              2
+            ]
+          ],
+          "operation_ids": [
+            62
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            63,
+            64
+          ]
+        },
+        {
+          "cx_ids": [
+            65
+          ],
+          "cx_pairs": [
+            [
+              3,
+              2
+            ]
+          ],
+          "operation_ids": [
+            65
+          ]
+        },
+        {
+          "cx_ids": [
+            66
+          ],
+          "cx_pairs": [
+            [
+              0,
+              2
+            ]
+          ],
+          "operation_ids": [
+            66
+          ]
+        },
+        {
+          "cx_ids": [
+            67
+          ],
+          "cx_pairs": [
+            [
+              3,
+              2
+            ]
+          ],
+          "operation_ids": [
+            67
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            68,
+            69
+          ]
+        },
+        {
+          "cx_ids": [
+            70
+          ],
+          "cx_pairs": [
+            [
+              3,
+              2
+            ]
+          ],
+          "operation_ids": [
+            70
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            71,
+            72
+          ]
+        },
+        {
+          "cx_ids": [
+            73
+          ],
+          "cx_pairs": [
+            [
+              3,
+              2
+            ]
+          ],
+          "operation_ids": [
+            73
+          ]
+        },
+        {
+          "cx_ids": [
+            74
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            74,
+            112
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            75,
+            76,
+            117
+          ]
+        },
+        {
+          "cx_ids": [
+            77
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            77
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            78,
+            79
+          ]
+        },
+        {
+          "cx_ids": [
+            80
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            80
+          ]
+        },
+        {
+          "cx_ids": [
+            81
+          ],
+          "cx_pairs": [
+            [
+              0,
+              2
+            ]
+          ],
+          "operation_ids": [
+            81
+          ]
+        },
+        {
+          "cx_ids": [
+            82
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            82
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            83,
+            84
+          ]
+        },
+        {
+          "cx_ids": [
+            85
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            85
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            86,
+            87
+          ]
+        },
+        {
+          "cx_ids": [
+            88
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            88
+          ]
+        },
+        {
+          "cx_ids": [
+            89
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            89
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            90
+          ]
+        },
+        {
+          "cx_ids": [
+            91
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            91
+          ]
+        },
+        {
+          "cx_ids": [
+            93
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            92,
+            93
+          ]
+        },
+        {
+          "cx_ids": [
+            94
+          ],
+          "cx_pairs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "operation_ids": [
+            94,
+            95,
+            96
+          ]
+        },
+        {
+          "cx_ids": [
+            98
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            97,
+            98,
+            114
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            99,
+            100
+          ]
+        },
+        {
+          "cx_ids": [
+            101
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            101
+          ]
+        },
+        {
+          "cx_ids": [
+            102
+          ],
+          "cx_pairs": [
+            [
+              1,
+              2
+            ]
+          ],
+          "operation_ids": [
+            102
+          ]
+        },
+        {
+          "cx_ids": [
+            103
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            103,
+            110
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            104,
+            105,
+            115
+          ]
+        },
+        {
+          "cx_ids": [
+            106
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            106
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            107,
+            108
+          ]
+        },
+        {
+          "cx_ids": [
+            109
+          ],
+          "cx_pairs": [
+            [
+              4,
+              2
+            ]
+          ],
+          "operation_ids": [
+            109
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            111,
+            113
+          ]
+        },
+        {
+          "cx_ids": [],
+          "cx_pairs": [],
+          "operation_ids": [
+            116,
+            118
+          ]
+        }
+      ],
+      "dynamic_or_opaque_names": [],
+      "expanded_custom_gates": [],
+      "front_metric_scope": "Ready-CX count in the recorded ASAP instruction fronts; not the maximum over all delayed schedules. Incomparable CX pairs separately capture other legal choices.",
+      "full_physical_profile_supported": false,
+      "incomparable_cx_pairs": [
+        [
+          93,
+          94
+        ],
+        [
+          94,
+          98
+        ],
+        [
+          94,
+          101
+        ]
+      ],
+      "logical_qubits": 5,
+      "max_ready_cx": 1,
+      "model": "Pinned author SCMR abstraction: CX/T/TDG occupy one routed step; local Clifford/readout retained as zero-duration logical events. No physical gate timing/noise claims.",
+      "name": "error_correctiond3_n5",
+      "native_canonical_route_count": 49,
+      "native_original_text_route_count": 48,
+      "non_clifford_operation_names": [],
+      "operation_counts": {
+        "cx": 49,
+        "h": 62,
+        "id": 1,
+        "measure": 5,
+        "sdg": 2
+      },
+      "operations": [
+        {
+          "clbits": [],
+          "id": 0,
+          "name": "h",
+          "params": [],
+          "predecessors": [],
+          "qubits": [
+            0
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 1,
+          "name": "h",
+          "params": [],
+          "predecessors": [],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 2,
+          "name": "id",
+          "params": [],
+          "predecessors": [],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 3,
+          "name": "h",
+          "params": [],
+          "predecessors": [],
+          "qubits": [
+            3
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 4,
+          "name": "h",
+          "params": [],
+          "predecessors": [],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 5,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            1,
+            2
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 6,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            5
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 7,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            5
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 8,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            6,
+            7
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 9,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            8
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 10,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            8
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 11,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            9,
+            10
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 12,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            4,
+            11
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 13,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            11,
+            12
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 14,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            13
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 15,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            13
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 16,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            14,
+            15
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 17,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            16
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 18,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            16
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 19,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            17,
+            18
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 20,
+          "name": "sdg",
+          "params": [],
+          "predecessors": [
+            12
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 21,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            19,
+            20
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 22,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            21
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 23,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            21,
+            22
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 24,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            23
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 25,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            0,
+            24
+          ],
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 26,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            25
+          ],
+          "qubits": [
+            0
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 27,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            25
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 28,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            26,
+            27
+          ],
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 29,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            28
+          ],
+          "qubits": [
+            0
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 30,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            28
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 31,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            29,
+            30
+          ],
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 32,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            3,
+            31
+          ],
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 33,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            31,
+            32
+          ],
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 34,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            33
+          ],
+          "qubits": [
+            0
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 35,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            33
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 36,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            34,
+            35
+          ],
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 37,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            36
+          ],
+          "qubits": [
+            0
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 38,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            36
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 39,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            37,
+            38
+          ],
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 40,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            19,
+            39
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 41,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            40
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 42,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            40
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 43,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            41,
+            42
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 44,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            43
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 45,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            43
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 46,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            44,
+            45
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 47,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            32,
+            46
+          ],
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 48,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            46,
+            47
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 49,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            48
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 50,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            48
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 51,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            49,
+            50
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 52,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            51
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 53,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            51
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 54,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            52,
+            53
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 55,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            47,
+            54
+          ],
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 56,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            39,
+            55
+          ],
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 57,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            55
+          ],
+          "qubits": [
+            3
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 58,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            23
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 59,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            56,
+            57
+          ],
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 60,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            59
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 61,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            59
+          ],
+          "qubits": [
+            3
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 62,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            60,
+            61
+          ],
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 63,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            62
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 64,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            62
+          ],
+          "qubits": [
+            3
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 65,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            63,
+            64
+          ],
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 66,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            56,
+            65
+          ],
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 67,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            65,
+            66
+          ],
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 68,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            67
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 69,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            67
+          ],
+          "qubits": [
+            3
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 70,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            68,
+            69
+          ],
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 71,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            70
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 72,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            70
+          ],
+          "qubits": [
+            3
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 73,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            71,
+            72
+          ],
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 74,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            58,
+            73
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 75,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            74
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 76,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            74
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 77,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            75,
+            76
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 78,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            77
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 79,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            77
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 80,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            78,
+            79
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 81,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            66,
+            80
+          ],
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 82,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            80,
+            81
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 83,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            82
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 84,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            82
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 85,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            83,
+            84
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 86,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            85
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 87,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            85
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 88,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            86,
+            87
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 89,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            54,
+            88
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 90,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            89
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 91,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            89,
+            90
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 92,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            91
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 93,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            88,
+            91
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 94,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            81,
+            92
+          ],
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 95,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            93
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 96,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            93
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 97,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            94
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 98,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            95,
+            96
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 99,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            98
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 100,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            98
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 101,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            99,
+            100
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 102,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            97,
+            101
+          ],
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 103,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            101,
+            102
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 104,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            103
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 105,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            103
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 106,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            104,
+            105
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 107,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            106
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 108,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            106
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 109,
+          "name": "cx",
+          "params": [],
+          "predecessors": [
+            107,
+            108
+          ],
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 110,
+          "name": "sdg",
+          "params": [],
+          "predecessors": [
+            102
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 111,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            109
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 112,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            73
+          ],
+          "qubits": [
+            3
+          ]
+        },
+        {
+          "clbits": [],
+          "id": 113,
+          "name": "h",
+          "params": [],
+          "predecessors": [
+            109
+          ],
+          "qubits": [
+            4
+          ]
+        },
+        {
+          "clbits": [
+            0
+          ],
+          "id": 114,
+          "name": "measure",
+          "params": [],
+          "predecessors": [
+            94
+          ],
+          "qubits": [
+            0
+          ]
+        },
+        {
+          "clbits": [
+            1
+          ],
+          "id": 115,
+          "name": "measure",
+          "params": [],
+          "predecessors": [
+            110
+          ],
+          "qubits": [
+            1
+          ]
+        },
+        {
+          "clbits": [
+            2
+          ],
+          "id": 116,
+          "name": "measure",
+          "params": [],
+          "predecessors": [
+            111
+          ],
+          "qubits": [
+            2
+          ]
+        },
+        {
+          "clbits": [
+            3
+          ],
+          "id": 117,
+          "name": "measure",
+          "params": [],
+          "predecessors": [
+            112
+          ],
+          "qubits": [
+            3
+          ]
+        },
+        {
+          "clbits": [
+            4
+          ],
+          "id": 118,
+          "name": "measure",
+          "params": [],
+          "predecessors": [
+            113
+          ],
+          "qubits": [
+            4
+          ]
+        }
+      ],
+      "physical_rejection_reasons": [
+        "Current homogeneous-basis CNOT profile does not preserve these original operations: h, id, sdg",
+        "Fixed diagonal embedding does not support reverse CNOTs"
+      ],
+      "routed_active_qubits": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "routed_source_ids": [
+        5,
+        8,
+        11,
+        12,
+        13,
+        16,
+        19,
+        21,
+        23,
+        25,
+        28,
+        31,
+        32,
+        33,
+        36,
+        39,
+        40,
+        43,
+        46,
+        47,
+        48,
+        51,
+        54,
+        55,
+        56,
+        59,
+        62,
+        65,
+        66,
+        67,
+        70,
+        73,
+        74,
+        77,
+        80,
+        81,
+        82,
+        85,
+        88,
+        89,
+        91,
+        93,
+        94,
+        98,
+        101,
+        102,
+        103,
+        106,
+        109
+      ],
+      "routing_gates": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "routing_operations": [
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx",
+        "cx"
+      ],
+      "semantics_policy": "All original operations and classical dependencies retained; custom definitions expanded without deleting gates. No CNOT-only projection is called a full benchmark.",
+      "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+      "strict_instruction_depth": 78,
+      "terminal_readout": [
+        {
+          "classical_bit": 0,
+          "qubit": 0
+        },
+        {
+          "classical_bit": 1,
+          "qubit": 1
+        },
+        {
+          "classical_bit": 2,
+          "qubit": 2
+        },
+        {
+          "classical_bit": 3,
+          "qubit": 3
+        },
+        {
+          "classical_bit": 4,
+          "qubit": 4
+        }
+      ]
+    },
+    "reference": {
+      "1": "d0d4beb136a7accd3cdb91f581828fa2238c45ec9ae6ef6350353f97b25b3142",
+      "10": "1c46effb08898de4a2b91393a421f721f4ba5e463eec61c28f201ac15386680d",
+      "2": "1c46effb08898de4a2b91393a421f721f4ba5e463eec61c28f201ac15386680d",
+      "3": "1c46effb08898de4a2b91393a421f721f4ba5e463eec61c28f201ac15386680d",
+      "4": "d0d4beb136a7accd3cdb91f581828fa2238c45ec9ae6ef6350353f97b25b3142",
+      "5": "d0d4beb136a7accd3cdb91f581828fa2238c45ec9ae6ef6350353f97b25b3142",
+      "6": "1c46effb08898de4a2b91393a421f721f4ba5e463eec61c28f201ac15386680d",
+      "7": "d0d4beb136a7accd3cdb91f581828fa2238c45ec9ae6ef6350353f97b25b3142",
+      "8": "d0d4beb136a7accd3cdb91f581828fa2238c45ec9ae6ef6350353f97b25b3142",
+      "9": "1c46effb08898de4a2b91393a421f721f4ba5e463eec61c28f201ac15386680d"
+    },
+    "reused_mapping_seconds": 0.000620630999947025,
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "native_original_sha256": "0217c7b3c19b4f7f36e4832bf2291797fe21c7d905d7085d3ad4de9528d1a762",
+  "native_parameters": {
+    "cooling_rate": 0.1,
+    "initial_order": "random",
+    "order_fraction": 1,
+    "reward": "criticality",
+    "take_first_ms": false,
+    "temperature": 10,
+    "termination_temp": 0.1
+  },
+  "new_logical_checks": "Exact 10 signed Clifford generators and all32 joint original readout probabilities, not physical qualification",
+  "new_shots": 0,
+  "patched_router_sha256": "c2fca255445776c47631cd7edd9ceea3464b4b5c15296c0b61ff4ac802155af1",
+  "physical_compiles": 0,
+  "prepared_utc": "2026-12-08T18:53:14.471885+00:00",
+  "repetitions": 1,
+  "resource_scope": {
+    "additional_cap": null,
+    "declared_data": 5,
+    "factory_policy": "Original reserved sites retained even though this source has no T",
+    "factory_sites": 16,
+    "height": 9,
+    "mapping": [
+      [
+        0,
+        20
+      ],
+      [
+        1,
+        38
+      ],
+      [
+        2,
+        56
+      ],
+      [
+        3,
+        60
+      ],
+      [
+        4,
+        40
+      ]
+    ],
+    "width": 9
+  },
+  "seeds": [
+    1
+  ],
+  "source": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+  "source_revision": "pnnl/QASMBench357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+  "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+  "stop": {
+    "model_steps": 10000,
+    "native_timeout_seconds": 300,
+    "no_parameter_or_seed_retry": true
+  },
+  "stop_after": "One frozen seed and one execution per mode/layout. No source, seed, layout or weight rescue. If model reaches DAG bound or no candidate competition, stop tuning this source.",
+  "time_profile": {
+    "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+    "correction": "T/TDG model includes ideal instantaneous tracked correction/frame handling; no physical injection/correction/decoder circuit emitted",
+    "costs": {
+      "barrier": 0,
+      "commit": 1,
+      "cx": 2,
+      "h": 0,
+      "id": 0,
+      "initialize": 0,
+      "measure": 0,
+      "move": 1,
+      "prepare_magic": 10,
+      "release": 0,
+      "rotate": 3,
+      "s": 1,
+      "sdg": 1,
+      "t": 1,
+      "tdg": 1,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+    "h": "Swap X/Z boundary state immediately; not identity rotation",
+    "id": "ta_tile_cost_v1_2026-12-09",
+    "initial_orientation": "Z vertical, X horizontal",
+    "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+    "magic_supply": "Cold, declared native factory tiles; demand preparation for ready T/TDG, 10 consecutive steps, prepared state held until consumed",
+    "mu": 0,
+    "nanoseconds": null,
+    "physical_qualified": false,
+    "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+    "qec_rounds": null,
+    "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+    "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+    "stim_ticks": null,
+    "t_transport": "Original native Dijkstra path to factory; move prepared magic patch one neighboring tile per step, then T/TDG for 1 step at data Z boundary; consume one state, no free remote injection",
+    "template_blocks_z": null,
+    "transport_reservation": "Conservatively reserve complete selected corridor and data endpoint until injection completes; each intermediate Move footprint is also recorded",
+    "units": "TA-defined time step"
+  },
+  "worktree": "/workspace/scratch/d6aede0507f0/external/wisq-ta-complete-square_sparse"
+}

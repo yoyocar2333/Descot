@@ -1,0 +1,73 @@
+{
+  "action_counts": {
+    "commit": 96,
+    "cx": 49,
+    "h": 62,
+    "id": 1,
+    "initialize": 5,
+    "measure": 5,
+    "release": 5,
+    "sdg": 2
+  },
+  "compile_wall_seconds": 0.02871592500002862,
+  "complete_source_operations": 119,
+  "dem_sha256": null,
+  "ideal_sha256": null,
+  "model_valid": true,
+  "mu": 0,
+  "native_launch_fronts": 48,
+  "new_native_routes": 3,
+  "new_physical_compiles": 0,
+  "new_shots": 0,
+  "noisy_sha256": null,
+  "original_scmr_slots": 48,
+  "output_measurements": 5,
+  "physical_qualified": false,
+  "plan_sha256": "6e96fd3a537ae2c9794aa4bbc66f3d758b1c7fcef90f9ba8559bc837eba03b48",
+  "profile_sha256": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+  "resource_model": {
+    "additional_cap": null,
+    "declared_data": 5,
+    "factory_policy": "Original reserved sites retained even though this source has no T",
+    "factory_sites": 10,
+    "height": 5,
+    "mapping": [
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        22
+      ],
+      [
+        2,
+        26
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        12
+      ]
+    ],
+    "width": 7
+  },
+  "source": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+  "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+  "time_step": 96,
+  "timing": {
+    "calibration_seconds": 0,
+    "compile_wall_seconds": 0.02871592500002862,
+    "decode_seconds": 0,
+    "frontend_seconds": 0.01972926300004474,
+    "monte_carlo_seconds": 0,
+    "native_driver_inclusive_seconds": 0.008614266000051884,
+    "native_search_inclusive_seconds": 0.002991556000097262,
+    "physical_compile_seconds": 0,
+    "scorer_inclusive_seconds": 1.4610000675929768e-06,
+    "time_model_lowering_seconds": 0.005622709999954623
+  }
+}
