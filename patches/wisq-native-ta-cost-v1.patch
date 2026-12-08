@@ -1,0 +1,75 @@
+--- a/src/wisq/sarouting.py
++++ b/src/wisq/sarouting.py
+@@ -21,6 +21,9 @@
+ def route_gate(
+     indexed_gate, grid_len, grid_height, msf_faces, mapping, to_remove, take_first_ms
+ ):
++    tile_clock = getattr(mapping, "tile_clock", None)
++    if tile_clock is not None:
++        to_remove.update(tile_clock.active_tiles())
+     device_graph = rx.generators.grid_graph(rows=grid_height, cols=grid_len)
+     device_graph.remove_nodes_from(list(to_remove))
+     shortest_path_len = 2**31 - 1
+@@ -59,6 +62,8 @@
+                 magic_state, grid_len, grid_height, omitted_edges=[]
+             )
+         ]
++    if tile_clock is not None:
++        pairs = tile_clock.pairs(indexed_gate, mapping, to_remove)
+     pairs = filter(
+         lambda p: device_graph.has_node(p[0]) and device_graph.has_node(p[1]), pairs
+     )
+@@ -86,6 +91,8 @@
+             path = [s] + path
+         if t not in path:
+             path.append(t)
++        if tile_clock is not None:
++            path = tile_clock.accepted(indexed_gate, path, mapping)
+         route = [(id, gate, path)]
+         for v in path:
+             to_remove.add(v)
+@@ -97,6 +104,9 @@
+ def try_order(
+     order, executable, grid_len, grid_height, msf_faces, mapping, take_first_ms
+ ):
++    tile_clock = getattr(mapping, "tile_clock", None)
++    if tile_clock is not None:
++        mapping = tile_clock.trial_mapping(mapping)
+     step = []
+     to_remove = initialize_to_remove(msf_faces, mapping)
+     for i in range(len(executable)):
+@@ -395,6 +405,7 @@
+     reward_name="criticality",
+     take_first_ms=True,
+     trace=None,
++    tile_clock=None,
+ ):
+     signal.signal(signal.SIGALRM, timeout_handler)
+     signal.alarm(timeout)
+@@ -411,6 +422,8 @@
+             if trace is not None:
+                 trace_before = tuple(gates_id_table)
+             executable, remaining = executable_subset(gates_id_table)
++            if tile_clock is not None:
++                executable, remaining, mapping = tile_clock.front(gates_id_table, executable, remaining, mapping)
+             step, tried = best_realizable_set_found(
+                 gates_id_table,
+                 executable,
+@@ -425,6 +438,8 @@
+                 reward_name=reward_name,
+                 take_first_ms=take_first_ms,
+             )
++            if tile_clock is not None:
++                tile_clock.after(step)
+             tried_steps += tried
+             timesteps.append(step)
+             routed_ids = [x[0] for x in step]
+@@ -444,6 +459,8 @@
+                     "remaining_after": tuple(gates_id_table),
+                     "orders_tried": tried,
+                 })
++        if tile_clock is not None:
++            tile_clock.finish()
+     except TimeoutException:
+         interrupted = True
+     finally:

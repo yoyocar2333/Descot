@@ -2,6 +2,8 @@
 
 [回首頁](../README.md) · [結果總覽](../results/README.md)
 
+**最新助教成本表：**[實作與原碼 diff](../results/ta_cost_2026-12-09/README_ZH.md)；入口 `.venv/bin/python -m ta_cost.run`，程式集中於 [ta_cost/](../ta_cost/)。此模式在隔離原碼套用 trace 後接 TA patch，**不再疊舊 port-state patch**。舊兩 patch、physical backend 與全部結果保留。
+
 ## 原作者與本組的界線
 
 **原生 DASCOT 是主幹，我們在其上加觀測、狀態與 backend 連接；沒有重寫整套路由器。** 原始碼固定在 [wisq 97c12a5](https://github.com/qqq-wisc/wisq/tree/97c12a5e22cf16e37288c60a0a5735c58c6fe8ca)。目前直接原碼 patch 都作用於 `src/wisq/sarouting.py`；外接工具則在本 repo。
@@ -21,7 +23,7 @@
 
 上述是直接核對 pinned 原碼與本組現有實作後的對照，不是宣稱整個作者 CLI 都被我們原封不動執行。Upstream `sat_scmr.py` 未修改；這兩個 patch 不新增或修改 SAT clauses。TQEC graph／compiler 與已知 patch 操作屬上游工作，本組新增的是接線、狀態帳、比較與驗證介面。
 
-## 直接改原碼的兩個 patch
+## 既有 trace／port-state 兩個 patch
 
 | 套用順序 | 改哪個函式 | 具體內容 | 原本模式 |
 |---|---|---|---|
@@ -107,6 +109,6 @@ git -C ../external/wisq-review diff -- src/wisq/sarouting.py
 
 </details>
 
-本次整理只更新入口／說明與後續維護規則：0 新研究 routing、0 physical compilations、**0 new shots**，沒有重跑或改寫上述實驗。
+12/07 入口整理當時只更新入口／說明與後續維護規則：0 新研究 routing、0 physical compilations、**0 new shots**；後續增量以本頁開頭與各批結果為準。
 
 12/07 入口整理當時的驗證（Python 3.12.16）：三頁共 100 個本地連結／錨點通過；目前 protocol 的 133 份 runtime hashes 不變。兩 patch 依序套入全新 pinned wisq 副本成功，合計 30 additions／2 deletions、只改兩個函式；移除 trace additions 後的 AST 與原碼相同。這是本次實際執行的文件／patch 檢查，不另稱重跑完整研究測試或基準實驗。

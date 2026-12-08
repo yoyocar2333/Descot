@@ -1,0 +1,19 @@
+{
+  "id": "ta_tile_cost_v1_2026-12-09",
+  "units": "TA-defined time step",
+  "costs": {"cx": 2, "t": 1, "tdg": 1, "prepare_magic": 10, "s": 1, "sdg": 1, "h": 0, "move": 1, "rotate": 3, "commit": 1, "x": 0, "y": 0, "z": 0, "id": 0, "initialize": 0, "measure": 0, "release": 0, "barrier": 0},
+  "initial_orientation": "Z vertical, X horizontal",
+  "h": "Swap X/Z boundary state immediately; not identity rotation",
+  "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+  "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+  "magic_supply": "Cold, declared native factory tiles; demand preparation for ready T/TDG, 10 consecutive steps, prepared state held until consumed",
+  "t_transport": "Original native Dijkstra path to factory; move prepared magic patch one neighboring tile per step, then T/TDG for 1 step at data Z boundary; consume one state, no free remote injection",
+  "transport_reservation": "Conservatively reserve complete selected corridor and data endpoint until injection completes; each intermediate Move footprint is also recorded",
+  "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+  "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+  "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+  "correction": "T/TDG model includes ideal instantaneous tracked correction/frame handling; no physical injection/correction/decoder circuit emitted",
+  "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+  "qec_rounds": null, "stim_ticks": null, "template_blocks_z": null, "nanoseconds": null,
+  "physical_qualified": false, "mu": 0
+}

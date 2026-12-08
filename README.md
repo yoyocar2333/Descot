@@ -12,6 +12,7 @@
 
 ## 目前做到哪裡
 
+- **助教指定成本模式**：已直接接入原生 DASCOT，完整 `qec_en_n5` 為 **33 time steps／compile 0.008977 s**；保留全部 30 操作／5 輸出，含 magic-state 準備與運送。這是指定 tile 模型；[成本、原碼差異與重播](results/ta_cost_2026-12-09/README_ZH.md)集中在同一入口。
 - **原方法可重現**：固定 wisq revision；原碼、trace 關閉、trace 開啟，各 84 份完整排程的 hashes 一致。[原生基準證據](results/native_trace_2026-11-30/README_ZH.md)
 - **已接上編碼時間軸**：完整 hs4、LPN、MQT graph-state 的受限支援域保留原 gates／讀出，連到原生 paths、完整 data lifetime 與實際編碼事件。[目前結果與支援範圍](results/README.md)
 - **編譯前時間門檻**：原生輸出的 clock estimator 對上 39 份既有 emitted timelines；新固定 6q graph-state 的兩份合法候選均達 profile 下界，依事前規則停止縮時調參。[工具、證據與範圍](results/native_time_2026-12-08/README_ZH.md)
@@ -27,7 +28,7 @@
 | 位置 | 用途 |
 |---|---|
 | `../external/wisq` | setup 使用的 pinned upstream；新 patch 在另外的隔離 working copy 套用 |
-| [patches/](patches/) | 直接對原作者 `sarouting.py` 的兩個小 patch |
+| [patches/](patches/) | 原 trace／port-state patch，以及可選 TA 成本 patch；[套用方式與差異](results/ta_cost_2026-12-09/README_ZH.md) |
 | 根目錄 `native_*.py`、`run_native_*.py` | 我們的原生 state／lowering／驗證與執行入口；[按功能找檔案](docs/README.md#按功能找檔案) |
 | [benchmarks/](benchmarks/) | 固定來源、license、完整來源支援與家族分組 |
 | [results/](results/README.md)、[archives/](archives/) | 結果索引與不可改寫的原始快照 |

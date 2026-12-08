@@ -1,0 +1,696 @@
+{
+  "counters": {
+    "front_calls": 11,
+    "front_records": [
+      {
+        "cnots": 0,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 9.012200007418869e-05,
+        "t_gates": 1
+      },
+      {
+        "cnots": 1,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 6.187000008139876e-05,
+        "t_gates": 0
+      },
+      {
+        "cnots": 1,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 5.891699993298971e-05,
+        "t_gates": 0
+      },
+      {
+        "cnots": 1,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 5.849600006513356e-05,
+        "t_gates": 0
+      },
+      {
+        "cnots": 1,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 5.98669998908008e-05,
+        "t_gates": 0
+      },
+      {
+        "cnots": 1,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 0.00022023299993634282,
+        "t_gates": 0
+      },
+      {
+        "cnots": 1,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 6.237200000214216e-05,
+        "t_gates": 0
+      },
+      {
+        "cnots": 1,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 6.032900000718655e-05,
+        "t_gates": 0
+      },
+      {
+        "cnots": 1,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 5.5720999853292597e-05,
+        "t_gates": 0
+      },
+      {
+        "cnots": 1,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 4.4935999994777376e-05,
+        "t_gates": 0
+      },
+      {
+        "cnots": 1,
+        "orders": 1,
+        "ready": 1,
+        "regime": "single",
+        "routed": 1,
+        "saturation_stop": false,
+        "seconds": 5.856600000697654e-05,
+        "t_gates": 0
+      }
+    ],
+    "full_fronts": 11,
+    "gate_route_calls": 32,
+    "order_evaluation_seconds": 0.0007359149999501824,
+    "order_evaluations": 11,
+    "saturation_stops": 0
+  },
+  "observed": [
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        0
+      ],
+      "remaining_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining_before": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "selected": [
+        [
+          0,
+          [
+            2
+          ],
+          [
+            55,
+            46,
+            45
+          ]
+        ]
+      ],
+      "slot_index": 0
+    },
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        1
+      ],
+      "remaining_after": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "selected": [
+        [
+          1,
+          [
+            1,
+            2
+          ],
+          [
+            37,
+            46,
+            47
+          ]
+        ]
+      ],
+      "slot_index": 1
+    },
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        2
+      ],
+      "remaining_after": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining_before": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "selected": [
+        [
+          2,
+          [
+            0,
+            2
+          ],
+          [
+            19,
+            28,
+            37,
+            46,
+            47
+          ]
+        ]
+      ],
+      "slot_index": 2
+    },
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        3
+      ],
+      "remaining_after": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining_before": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "selected": [
+        [
+          3,
+          [
+            3,
+            2
+          ],
+          [
+            59,
+            58,
+            49,
+            48,
+            47
+          ]
+        ]
+      ],
+      "slot_index": 3
+    },
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        4
+      ],
+      "remaining_after": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining_before": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "selected": [
+        [
+          4,
+          [
+            3,
+            2
+          ],
+          [
+            51,
+            50,
+            49,
+            48,
+            57
+          ]
+        ]
+      ],
+      "slot_index": 4
+    },
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        5
+      ],
+      "remaining_after": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining_before": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "selected": [
+        [
+          5,
+          [
+            0,
+            2
+          ],
+          [
+            29,
+            28,
+            37,
+            46,
+            55
+          ]
+        ]
+      ],
+      "slot_index": 5
+    },
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        6
+      ],
+      "remaining_after": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "remaining_before": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "selected": [
+        [
+          6,
+          [
+            1,
+            2
+          ],
+          [
+            47,
+            46,
+            55
+          ]
+        ]
+      ],
+      "slot_index": 6
+    },
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        7
+      ],
+      "remaining_after": [
+        8,
+        9,
+        10
+      ],
+      "remaining_before": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "selected": [
+        [
+          7,
+          [
+            4,
+            2
+          ],
+          [
+            39,
+            48,
+            47
+          ]
+        ]
+      ],
+      "slot_index": 7
+    },
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        8
+      ],
+      "remaining_after": [
+        9,
+        10
+      ],
+      "remaining_before": [
+        8,
+        9,
+        10
+      ],
+      "selected": [
+        [
+          8,
+          [
+            4,
+            2
+          ],
+          [
+            49,
+            58,
+            57
+          ]
+        ]
+      ],
+      "slot_index": 8
+    },
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        9
+      ],
+      "remaining_after": [
+        10
+      ],
+      "remaining_before": [
+        9,
+        10
+      ],
+      "selected": [
+        [
+          9,
+          [
+            1,
+            2
+          ],
+          [
+            47,
+            46,
+            55
+          ]
+        ]
+      ],
+      "slot_index": 9
+    },
+    {
+      "orders_tried": 1,
+      "ready_ids": [
+        10
+      ],
+      "remaining_after": [],
+      "remaining_before": [
+        10
+      ],
+      "selected": [
+        [
+          10,
+          [
+            3,
+            2
+          ],
+          [
+            51,
+            50,
+            49,
+            48,
+            57
+          ]
+        ]
+      ],
+      "slot_index": 10
+    }
+  ],
+  "orders_tried": 11,
+  "schedule_sha256": "18467ae79ff4b9d80ba4dba010345e8b09bfba24ed4d937946884ec693929ebf",
+  "steps": [
+    [
+      [
+        0,
+        [
+          2
+        ],
+        [
+          55,
+          46,
+          45
+        ]
+      ]
+    ],
+    [
+      [
+        1,
+        [
+          1,
+          2
+        ],
+        [
+          37,
+          46,
+          47
+        ]
+      ]
+    ],
+    [
+      [
+        2,
+        [
+          0,
+          2
+        ],
+        [
+          19,
+          28,
+          37,
+          46,
+          47
+        ]
+      ]
+    ],
+    [
+      [
+        3,
+        [
+          3,
+          2
+        ],
+        [
+          59,
+          58,
+          49,
+          48,
+          47
+        ]
+      ]
+    ],
+    [
+      [
+        4,
+        [
+          3,
+          2
+        ],
+        [
+          51,
+          50,
+          49,
+          48,
+          57
+        ]
+      ]
+    ],
+    [
+      [
+        5,
+        [
+          0,
+          2
+        ],
+        [
+          29,
+          28,
+          37,
+          46,
+          55
+        ]
+      ]
+    ],
+    [
+      [
+        6,
+        [
+          1,
+          2
+        ],
+        [
+          47,
+          46,
+          55
+        ]
+      ]
+    ],
+    [
+      [
+        7,
+        [
+          4,
+          2
+        ],
+        [
+          39,
+          48,
+          47
+        ]
+      ]
+    ],
+    [
+      [
+        8,
+        [
+          4,
+          2
+        ],
+        [
+          49,
+          58,
+          57
+        ]
+      ]
+    ],
+    [
+      [
+        9,
+        [
+          1,
+          2
+        ],
+        [
+          47,
+          46,
+          55
+        ]
+      ]
+    ],
+    [
+      [
+        10,
+        [
+          3,
+          2
+        ],
+        [
+          51,
+          50,
+          49,
+          48,
+          57
+        ]
+      ]
+    ]
+  ],
+  "time_model_route_probes": 21
+}

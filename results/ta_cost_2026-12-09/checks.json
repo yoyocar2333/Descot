@@ -1,0 +1,26 @@
+{
+  "python": "3.12.16",
+  "full_suite": {
+    "passed": 428,
+    "seconds": 311.42,
+    "log": "tests.log"
+  },
+  "new_contract_tests": 13,
+  "original_mode_equivalence": [
+    "full schedule hash",
+    "orders tried",
+    "order evaluations",
+    "gate calls",
+    "final Python/NumPy RNG"
+  ],
+  "prior_runtime_hashes_unchanged": 135,
+  "local_document_links_checked": 137,
+  "legacy_archives_verified": 32,
+  "raw_replay_valid": true,
+  "new_research_routes": 3,
+  "new_physical_compiles": 0,
+  "new_research_shots": 0,
+  "software_sampling": "Existing p0/deterministic regression fixtures run; this execution not separately instrumented; new TA tests have no quantum sampler",
+  "time_profile": "TA model only; no QEC/TICK/ns conversion",
+  "mu": 0
+}

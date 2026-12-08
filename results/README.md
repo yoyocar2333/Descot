@@ -2,12 +2,13 @@
 
 [回首頁](../README.md) · [原碼差異／執行方式](../docs/README.md)
 
-**先選一列，再進該批 README；不需要遍歷全部資料夾。** 以下數字是既有凍結結果，不是本次整理新增的實驗。SCMR slots、template block-z、Stim TICK、emitted moments 和編譯 wall seconds 各有定義，不能互換。
+**先選一列，再進該批 README；不需要遍歷全部資料夾。** 各列數字指所連結批次的凍結結果。TA time steps、SCMR slots、template block-z、Stim TICK、emitted moments 和編譯 wall seconds 各有定義，不能互換。
 
 ## 目前主線：原生 DASCOT 到編碼事件時間軸
 
 | 要看什麼 | 已有成果／判定 | 詳細入口 |
 |---|---|---|
+| 助教指定 time-step 成本 | 完整 qec_en_n5：33 time steps、compile 0.008977 s；30 原操作／5 輸出、cold magic 準備10＋運送2＋T1＋10CX×2。原碼與新模式關閉的 hash／counts／RNG 一致。這是指定模型實作，不與舊 Stim 時間互換 | [成本、程式差異、raw／重播](ta_cost_2026-12-09/README_ZH.md) |
 | 編譯前 clock gate：先判斷是否有時間訊號 | 39 份既有完整電路的事件／時鐘／完整 data lifetime 精確對上；新固定 6q graph-state 兩份原生候選皆預測 1106 moments＝profile DAG 下界，依預先規則停止。新 source 是 precompile-only，未增加 physical 覆蓋 | [工具、raw 與重播](native_time_2026-12-08/README_ZH.md) |
 | 最新完整公開來源：MQT graph-state | 保留 13 原操作／4 輸出；18 次 ideal compile、兩份互異完整幾何；ancilla 路徑面數總和 60→44。三控制同為 699 TICK／700 moments，達固定 profile 下界；保留資源取捨，停止此例縮時調參 | [方法與圖](../docs/NATIVE_GRAPHSTATE_2026-12-07_ZH.md) · [raw／重播](native_graphstate_2026-12-07/README_ZH.md) |
 | 完整原始隨機輸出：LPN | 保留 16 原操作／5 輸出與全部 lifetime；7 個完整 boundary cases 覆蓋 10 個 source generators；原輸出分布精確核對。426 TICK；兩個 CX 共 target，採納支援，不當競爭排程收益 | [方法](../docs/NATIVE_LPN_READOUT_2026-12-06_ZH.md) · [raw／重播](native_lpn_2026-12-06/README_ZH.md) |
