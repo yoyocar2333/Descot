@@ -1,0 +1,166 @@
+{
+  "snapshot_checked": false,
+  "cases": [
+    {
+      "method": "native",
+      "time_step": 120,
+      "complete_source_operations": 36,
+      "data_qubits_live": 16,
+      "spectator_qubits": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "active_unitary_max_error": 1.7763568394002505e-15,
+      "native_trials_replayed": 51,
+      "selector_disagreements": 2,
+      "clock": {
+        "complete_source_operations": 36,
+        "outputs": 0,
+        "resource_reservations": 59,
+        "checked_actions": 274,
+        "time_step": 120,
+        "valid": true
+      },
+      "geometry": {
+        "allocated_tile_steps": 5154,
+        "reserved_lease_tile_steps": 1142,
+        "complete_cnot_contact_bends": 55,
+        "complete_magic_contact_bends": 36,
+        "cnot_path_faces_sum": 105,
+        "action_counts": {
+          "commit": 120,
+          "cx": 17,
+          "h": 4,
+          "initialize": 16,
+          "move": 72,
+          "prepare_magic": 14,
+          "release": 16,
+          "t": 8,
+          "tdg": 6,
+          "x": 1
+        },
+        "footprint_policy": "Per-step union of all16 live data,all20 reserved factory sites and all intermediate leases; no double-counting",
+        "bend_policy": "Complete data-to-path contacts included; bends are not data rotation or an extra reward/time cost"
+      }
+    },
+    {
+      "method": "time_bound",
+      "time_step": 122,
+      "complete_source_operations": 36,
+      "data_qubits_live": 16,
+      "spectator_qubits": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "active_unitary_max_error": 1.7763568394002505e-15,
+      "native_trials_replayed": 51,
+      "selector_disagreements": 3,
+      "clock": {
+        "complete_source_operations": 36,
+        "outputs": 0,
+        "resource_reservations": 59,
+        "checked_actions": 264,
+        "time_step": 122,
+        "valid": true
+      },
+      "geometry": {
+        "allocated_tile_steps": 5094,
+        "reserved_lease_tile_steps": 998,
+        "complete_cnot_contact_bends": 55,
+        "complete_magic_contact_bends": 30,
+        "cnot_path_faces_sum": 105,
+        "action_counts": {
+          "commit": 122,
+          "cx": 17,
+          "h": 4,
+          "initialize": 16,
+          "move": 60,
+          "prepare_magic": 14,
+          "release": 16,
+          "t": 8,
+          "tdg": 6,
+          "x": 1
+        },
+        "footprint_policy": "Per-step union of all16 live data,all20 reserved factory sites and all intermediate leases; no double-counting",
+        "bend_policy": "Complete data-to-path contacts included; bends are not data rotation or an extra reward/time cost"
+      }
+    }
+  ],
+  "first_same_pool_witness": {
+    "front_index": 2,
+    "time_step": 12,
+    "candidate_pool_sha256": "470dc5e15c6c6b8ee7c1e52ba1a0f685d369d4752f1c21a9b3b8979d60964813",
+    "original": {
+      "bound": 59,
+      "r1": 19,
+      "step": [
+        [
+          2,
+          [
+            1
+          ],
+          [
+            79,
+            80,
+            69,
+            58,
+            47,
+            36,
+            25,
+            14,
+            13,
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    "time_selected": {
+      "bound": 51,
+      "r1": 18,
+      "step": [
+        [
+          4,
+          [
+            0
+          ],
+          [
+            25,
+            14,
+            13,
+            2,
+            3
+          ]
+        ]
+      ]
+    }
+  },
+  "new_routes": 0,
+  "route_gate_calls": 0,
+  "mapping_runs": 0,
+  "physical_compiles": 0,
+  "new_shots": 0,
+  "mu": 0
+}

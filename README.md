@@ -12,13 +12,14 @@
 
 ## 目前做到哪裡
 
+- **完整原作者含T來源與真實候選池**：`3_17_13`全部36操作／16宣告wires納入助教模型；原生120 time steps／compile 0.025245 s，time-bound selector為122／0.029818 s。採納完整資源支援與可重播對照，停止這個未改善selector的調參。[原碼差異、完整證據](results/native_time_pool_2026-12-10/README_ZH.md)
 - **完整 S† 公開來源**：沿用原生搜尋與助教成本表，完整 `error_correctiond3_n5` 的119操作／5輸出，Compact／SquareSparse皆96 time steps；精確邏輯與完整輸出重播通過，已達模型下界，停止此例調參。[結果與只讀重播](results/ta_complete_2026-12-09/README_ZH.md)
 - **助教指定成本模式**：已直接接入原生 DASCOT，完整 `qec_en_n5` 為 **33 time steps／compile 0.008977 s**；保留全部 30 操作／5 輸出，含 magic-state 準備與運送。這是指定 tile 模型；[成本、原碼差異與重播](results/ta_cost_2026-12-09/README_ZH.md)集中在同一入口。
 - **原方法可重現**：固定 wisq revision；原碼、trace 關閉、trace 開啟，各 84 份完整排程的 hashes 一致。[原生基準證據](results/native_trace_2026-11-30/README_ZH.md)
 - **已接上編碼時間軸**：完整 hs4、LPN、MQT graph-state 的受限支援域保留原 gates／讀出，連到原生 paths、完整 data lifetime 與實際編碼事件。[目前結果與支援範圍](results/README.md)
 - **編譯前時間門檻**：原生輸出的 clock estimator 對上 39 份既有 emitted timelines；新固定 6q graph-state 的兩份合法候選均達 profile 下界，依事前規則停止縮時調參。[工具、證據與範圍](results/native_time_2026-12-08/README_ZH.md)
 - **最新資源取捨**：graph-state 的 native-order 控制使 ancilla 路徑面數總和 60→44；三個控制皆為 700 emitted moments／699 Stim TICK，達到當前固定 profile 的時間下界。[完整證據](docs/NATIVE_GRAPHSTATE_2026-12-07_ZH.md)
-- **接下來**：尋找有不同合法完整 makespan 的公開來源，或補必要 gate／protocol 支援，再於原生搜尋內做時間成本比較。μ 維持 0。
+- **接下來**：先釐清候選下界忽略future factory／資源衝突的影響，有可驗證依據才另凍結修訂；含T physical支援與公平CPU／未見來源門檻仍保留。μ 維持 0。
 
 既有 SCMR 搜尋收益、Author＋Two 直接對照、同學分支審查與次要 physical／DEM 研究，均在[結果總覽](results/README.md)分區保留。同學最新 [T 雙分支審查](reviews/peer_t_2026-12-09/README_ZH.md)：兩份62／90 TICK幾何與局部距離3精確重現，可採納；magic-state／T作用／條件式S尚待補，不提升完整T支援。
 

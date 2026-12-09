@@ -1,0 +1,1209 @@
+{
+  "architecture": {
+    "alg_qubits": [
+      24,
+      26,
+      28,
+      30,
+      46,
+      48,
+      50,
+      52,
+      68,
+      70,
+      72,
+      74,
+      90,
+      92,
+      94,
+      96
+    ],
+    "height": 11,
+    "magic_states": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      21,
+      43,
+      65,
+      87,
+      109,
+      119,
+      117,
+      115,
+      113,
+      111,
+      11,
+      33,
+      55,
+      77,
+      99
+    ],
+    "width": 11
+  },
+  "base_commit": "f316d625fc7148d6d442c4fb1b13a13445108957",
+  "candidate_policy": "All actual tried native nonempty paths retained, original winner must be in pool. Native criticality/enumeration-SA are unchanged. Both modes compute the same bound shadow in each visited state; only returned winner changes.",
+  "code_sha256": {
+    "core.py": "774c55c9cd3884e992fb72fe880be33c72117fbd178129fee913f23ab1c6920f",
+    "native_trace.py": "076f866aa3c8762ead0ac84768968d526c31543a24ce3abbb89519adde2cc54a",
+    "patches/wisq-native-ta-cost-v1.patch": "381e529843bd307c17a87abec8f083786d075dfc343f71c9730bf4b43c9422d7",
+    "patches/wisq-native-trace-v1.patch": "4d3b1b87781a92ca57a11ea3d843fecaccba637627651b40aae9ba00e306cb82",
+    "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9",
+    "results/native_time_pool_2026-12-10/run.py": "0266e0273f6902c7116de520e77069d7e7ca7ce23dd0f0d72e5c3710db26b648",
+    "run_native_trace.py": "3f59c144cd424a3687874629c4c20d7567be02928eb8589497e55d99e4736a66",
+    "run_original_objective.py": "947c38ee1a4293ba389c0282bc470cfdd86af9e2e6837c62da862529fb46b317",
+    "run_public_audit.py": "98a866e7ce1403b93715756d3af369e66728e97f7f6ad225923b156c62d1ad0a",
+    "saturation.py": "6ab5c2e9d520d2d1fb8d9d0cd2b1ea3250cba8c2cad743fec54b147adab10341",
+    "ta_cost/model.py": "1ef703c41aafeb69051ffe074228ca27ea6f8c4dd9fba1f3f7fef270fc1c02df",
+    "ta_cost/profile.json": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+    "ta_cost/run.py": "9fb09e813c75dcbca41ad8e332a36d63f913e38b12f4bb624a1d2a45026e9b98",
+    "ta_cost/verify.py": "42c8cfb84c5938a694aad3009b5b7f90d09e8298fe11001d2fefe17273b5697f",
+    "tests/test_native_time_pool.py": "f715feaba982ec65eb0daada913199cddaae21bf9756fb7e59796521bcf7d4fd",
+    "validation.py": "ffdfb4a56aa55d014c8a4afb8cd79d9e0308557787b25928dce00fe64e8cddd3"
+  },
+  "comparison_scope": "Same-pool local score ablation at each decision; future states/pools may diverge. Common300s ceiling, NOT identical global pool or equal consumed CPU. No rollout/new candidate calls.",
+  "development": "Previously exposed original3_17_13 family; no held-out exposure",
+  "environment": {
+    "packages": {
+      "asttokens": "3.0.2",
+      "comm": "0.2.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "dill": "0.4.1",
+      "executing": "2.3.0",
+      "fonttools": "4.68.0",
+      "iniconfig": "2.3.1",
+      "ipython": "9.18.0",
+      "ipython-pygments-lexers": "1.1.1",
+      "ipywidgets": "8.1.9",
+      "jedi": "0.20.1",
+      "jupyterlab-widgets": "3.0.17",
+      "kiwisolver": "1.5.1",
+      "lark": "1.3.1",
+      "markdown-it-py": "4.2.0",
+      "matplotlib": "3.11.2",
+      "matplotlib-inline": "0.2.2",
+      "mdurl": "0.1.2",
+      "networkx": "3.7",
+      "numpy": "2.5.4",
+      "packaging": "26.3",
+      "parso": "0.8.7",
+      "pexpect": "4.9.0",
+      "pillow": "13.0.0",
+      "platformdirs": "4.14.0",
+      "pluggy": "1.7.0",
+      "prompt-toolkit": "3.0.53",
+      "psutil": "7.2.2",
+      "ptyprocess": "0.7.0",
+      "pure-eval": "0.2.4",
+      "pycollada": "0.9.3",
+      "pygments": "2.21.0",
+      "pymatching": "2.4.0",
+      "pyparsing": "3.3.3",
+      "pyperclip": "1.11.0",
+      "pytest": "9.2.0",
+      "python-dateutil": "3.0.0",
+      "python-sat": "1.9.dev15",
+      "pyzx": "0.10.7",
+      "qiskit": "2.5.2",
+      "rich": "15.0.0",
+      "rustworkx": "0.18.1",
+      "scipy": "1.18.1",
+      "semver": "3.1.0",
+      "sinter": "1.16.0",
+      "six": "1.17.0",
+      "stack-data": "0.6.3",
+      "stevedore": "5.9.1",
+      "stim": "1.16.0",
+      "svg-py": "1.10.0",
+      "tqdm": "4.70.1",
+      "tqecd": "0.2.1",
+      "traitlets": "5.16.1",
+      "typing-extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "wcwidth": "0.9.4",
+      "widgetsnbextension": "4.0.16"
+    },
+    "python": "3.12.16"
+  },
+  "full16_controls": [
+    "untouched",
+    "patched_off"
+  ],
+  "id": "native_tried_pool_TA_bound_v1",
+  "inactive_policy": "All16 declared wires mapped to original16-data square_sparse layout;13 spectators live throughout. No larger-board/old3-active performance comparison.",
+  "legacy_control": "3_17_13_square_sparse seed1 old3-active mapping hash, regression only",
+  "mapping_policy": {
+    "cooling_rate": ".1/routed_depth",
+    "function": "Original phased_graph.build_phased_map",
+    "include_t": true,
+    "initial_temp": 100,
+    "qubits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "seed": 1001,
+    "term_temp": "1/routed_depth",
+    "timeout": 300
+  },
+  "methods": [
+    "native",
+    "time_bound"
+  ],
+  "model_step_limit": 10000,
+  "mu": 0,
+  "native_parameters": {
+    "cooling_rate": 0.1,
+    "initial_order": "random",
+    "order_fraction": 1,
+    "reward": "criticality",
+    "take_first_ms": false,
+    "temperature": 10,
+    "termination_temp": 0.1
+  },
+  "native_revision": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+  "native_timeout_seconds": 300,
+  "original_router_sha256": "0217c7b3c19b4f7f36e4832bf2291797fe21c7d905d7085d3ad4de9528d1a762",
+  "patched_router_sha256": "c2fca255445776c47631cd7edd9ceea3464b4b5c15296c0b61ff4ac802155af1",
+  "physical_compiles": 0,
+  "physical_support_promoted": false,
+  "planned_native_routes": 5,
+  "prepared_utc": "2026-12-09T18:44:05.112542+00:00",
+  "profile": {
+    "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+    "correction": "T/TDG model includes ideal instantaneous tracked correction/frame handling; no physical injection/correction/decoder circuit emitted",
+    "costs": {
+      "barrier": 0,
+      "commit": 1,
+      "cx": 2,
+      "h": 0,
+      "id": 0,
+      "initialize": 0,
+      "measure": 0,
+      "move": 1,
+      "prepare_magic": 10,
+      "release": 0,
+      "rotate": 3,
+      "s": 1,
+      "sdg": 1,
+      "t": 1,
+      "tdg": 1,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+    "h": "Swap X/Z boundary state immediately; not identity rotation",
+    "id": "ta_tile_cost_v1_2026-12-09",
+    "initial_orientation": "Z vertical, X horizontal",
+    "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+    "magic_supply": "Cold, declared native factory tiles; demand preparation for ready T/TDG, 10 consecutive steps, prepared state held until consumed",
+    "mu": 0,
+    "nanoseconds": null,
+    "physical_qualified": false,
+    "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+    "qec_rounds": null,
+    "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+    "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+    "stim_ticks": null,
+    "t_transport": "Original native Dijkstra path to factory; move prepared magic patch one neighboring tile per step, then T/TDG for 1 step at data Z boundary; consume one state, no free remote injection",
+    "template_blocks_z": null,
+    "transport_reservation": "Conservatively reserve complete selected corridor and data endpoint until injection completes; each intermediate Move footprint is also recorded",
+    "units": "TA-defined time step"
+  },
+  "program": {
+    "all_unitaries_clifford": false,
+    "classical_bits": 16,
+    "dag_depth_unit": "One original logical instruction, including retained barriers and measurements; not routing steps, QEC cycles, or physical TICKs.",
+    "dag_fronts": [
+      {
+        "cx_ids": [],
+        "cx_pairs": [],
+        "operation_ids": [
+          0
+        ]
+      },
+      {
+        "cx_ids": [
+          1
+        ],
+        "cx_pairs": [
+          [
+            0,
+            2
+          ]
+        ],
+        "operation_ids": [
+          1
+        ]
+      },
+      {
+        "cx_ids": [
+          2
+        ],
+        "cx_pairs": [
+          [
+            2,
+            1
+          ]
+        ],
+        "operation_ids": [
+          2,
+          3
+        ]
+      },
+      {
+        "cx_ids": [],
+        "cx_pairs": [],
+        "operation_ids": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "cx_ids": [
+          7
+        ],
+        "cx_pairs": [
+          [
+            2,
+            1
+          ]
+        ],
+        "operation_ids": [
+          7
+        ]
+      },
+      {
+        "cx_ids": [
+          8
+        ],
+        "cx_pairs": [
+          [
+            0,
+            2
+          ]
+        ],
+        "operation_ids": [
+          8
+        ]
+      },
+      {
+        "cx_ids": [
+          9
+        ],
+        "cx_pairs": [
+          [
+            1,
+            0
+          ]
+        ],
+        "operation_ids": [
+          9,
+          10
+        ]
+      },
+      {
+        "cx_ids": [
+          11
+        ],
+        "cx_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "operation_ids": [
+          11,
+          14
+        ]
+      },
+      {
+        "cx_ids": [],
+        "cx_pairs": [],
+        "operation_ids": [
+          12,
+          13
+        ]
+      },
+      {
+        "cx_ids": [
+          15
+        ],
+        "cx_pairs": [
+          [
+            0,
+            2
+          ]
+        ],
+        "operation_ids": [
+          15
+        ]
+      },
+      {
+        "cx_ids": [
+          16
+        ],
+        "cx_pairs": [
+          [
+            1,
+            0
+          ]
+        ],
+        "operation_ids": [
+          16
+        ]
+      },
+      {
+        "cx_ids": [
+          17
+        ],
+        "cx_pairs": [
+          [
+            2,
+            1
+          ]
+        ],
+        "operation_ids": [
+          17,
+          18
+        ]
+      },
+      {
+        "cx_ids": [],
+        "cx_pairs": [],
+        "operation_ids": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "cx_ids": [
+          23
+        ],
+        "cx_pairs": [
+          [
+            1,
+            0
+          ]
+        ],
+        "operation_ids": [
+          22,
+          23
+        ]
+      },
+      {
+        "cx_ids": [
+          24
+        ],
+        "cx_pairs": [
+          [
+            2,
+            1
+          ]
+        ],
+        "operation_ids": [
+          24
+        ]
+      },
+      {
+        "cx_ids": [
+          25
+        ],
+        "cx_pairs": [
+          [
+            0,
+            2
+          ]
+        ],
+        "operation_ids": [
+          25,
+          26
+        ]
+      },
+      {
+        "cx_ids": [
+          27
+        ],
+        "cx_pairs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "operation_ids": [
+          27,
+          30
+        ]
+      },
+      {
+        "cx_ids": [],
+        "cx_pairs": [],
+        "operation_ids": [
+          28,
+          29
+        ]
+      },
+      {
+        "cx_ids": [
+          31
+        ],
+        "cx_pairs": [
+          [
+            2,
+            1
+          ]
+        ],
+        "operation_ids": [
+          31
+        ]
+      },
+      {
+        "cx_ids": [
+          32
+        ],
+        "cx_pairs": [
+          [
+            0,
+            2
+          ]
+        ],
+        "operation_ids": [
+          32
+        ]
+      },
+      {
+        "cx_ids": [
+          33
+        ],
+        "cx_pairs": [
+          [
+            1,
+            0
+          ]
+        ],
+        "operation_ids": [
+          33,
+          34
+        ]
+      },
+      {
+        "cx_ids": [
+          35
+        ],
+        "cx_pairs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "operation_ids": [
+          35
+        ]
+      }
+    ],
+    "dynamic_or_opaque_names": [],
+    "expanded_custom_gates": [],
+    "front_metric_scope": "Ready-CX count in the recorded ASAP instruction fronts; not the maximum over all delayed schedules. Incomparable CX pairs separately capture other legal choices.",
+    "full_physical_profile_supported": false,
+    "incomparable_cx_pairs": [],
+    "logical_qubits": 16,
+    "max_ready_cx": 1,
+    "model": "Pinned author SCMR abstraction: CX/T/TDG occupy one routed step; local Clifford/readout retained as zero-duration logical events. No physical gate timing/noise claims.",
+    "name": "3_17_13",
+    "non_clifford_operation_names": [
+      "t",
+      "tdg"
+    ],
+    "operation_counts": {
+      "cx": 17,
+      "h": 4,
+      "t": 8,
+      "tdg": 6,
+      "x": 1
+    },
+    "operations": [
+      {
+        "clbits": [],
+        "id": 0,
+        "name": "x",
+        "params": [],
+        "predecessors": [],
+        "qubits": [
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 1,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          0
+        ],
+        "qubits": [
+          0,
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 2,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          1
+        ],
+        "qubits": [
+          2,
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 3,
+        "name": "h",
+        "params": [],
+        "predecessors": [
+          1
+        ],
+        "qubits": [
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 4,
+        "name": "t",
+        "params": [],
+        "predecessors": [
+          2
+        ],
+        "qubits": [
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 5,
+        "name": "t",
+        "params": [],
+        "predecessors": [
+          2
+        ],
+        "qubits": [
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 6,
+        "name": "t",
+        "params": [],
+        "predecessors": [
+          3
+        ],
+        "qubits": [
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 7,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          4,
+          5
+        ],
+        "qubits": [
+          2,
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 8,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          6,
+          7
+        ],
+        "qubits": [
+          0,
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 9,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          7,
+          8
+        ],
+        "qubits": [
+          1,
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 10,
+        "name": "tdg",
+        "params": [],
+        "predecessors": [
+          8
+        ],
+        "qubits": [
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 11,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          9,
+          10
+        ],
+        "qubits": [
+          1,
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 12,
+        "name": "tdg",
+        "params": [],
+        "predecessors": [
+          11
+        ],
+        "qubits": [
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 13,
+        "name": "tdg",
+        "params": [],
+        "predecessors": [
+          11
+        ],
+        "qubits": [
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 14,
+        "name": "t",
+        "params": [],
+        "predecessors": [
+          9
+        ],
+        "qubits": [
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 15,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          13,
+          14
+        ],
+        "qubits": [
+          0,
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 16,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          12,
+          15
+        ],
+        "qubits": [
+          1,
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 17,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          15,
+          16
+        ],
+        "qubits": [
+          2,
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 18,
+        "name": "h",
+        "params": [],
+        "predecessors": [
+          16
+        ],
+        "qubits": [
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 19,
+        "name": "h",
+        "params": [],
+        "predecessors": [
+          17
+        ],
+        "qubits": [
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 20,
+        "name": "t",
+        "params": [],
+        "predecessors": [
+          18
+        ],
+        "qubits": [
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 21,
+        "name": "t",
+        "params": [],
+        "predecessors": [
+          17
+        ],
+        "qubits": [
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 22,
+        "name": "t",
+        "params": [],
+        "predecessors": [
+          19
+        ],
+        "qubits": [
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 23,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          20,
+          21
+        ],
+        "qubits": [
+          1,
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 24,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          22,
+          23
+        ],
+        "qubits": [
+          2,
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 25,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          23,
+          24
+        ],
+        "qubits": [
+          0,
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 26,
+        "name": "tdg",
+        "params": [],
+        "predecessors": [
+          24
+        ],
+        "qubits": [
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 27,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          25,
+          26
+        ],
+        "qubits": [
+          0,
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 28,
+        "name": "tdg",
+        "params": [],
+        "predecessors": [
+          27
+        ],
+        "qubits": [
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 29,
+        "name": "tdg",
+        "params": [],
+        "predecessors": [
+          27
+        ],
+        "qubits": [
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 30,
+        "name": "t",
+        "params": [],
+        "predecessors": [
+          25
+        ],
+        "qubits": [
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 31,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          29,
+          30
+        ],
+        "qubits": [
+          2,
+          1
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 32,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          28,
+          31
+        ],
+        "qubits": [
+          0,
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 33,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          31,
+          32
+        ],
+        "qubits": [
+          1,
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 34,
+        "name": "h",
+        "params": [],
+        "predecessors": [
+          32
+        ],
+        "qubits": [
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 35,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          33,
+          34
+        ],
+        "qubits": [
+          1,
+          2
+        ]
+      }
+    ],
+    "physical_rejection_reasons": [
+      "Current homogeneous-basis CNOT profile does not preserve these original operations: h, t, tdg, x",
+      "The physical profile supports 2..6 logical qubits",
+      "Fixed diagonal embedding does not support reverse CNOTs",
+      "Source routing profile requires all declared logical qubits to participate",
+      "Non-Clifford operations: t, tdg"
+    ],
+    "routed_active_qubits": [
+      0,
+      1,
+      2
+    ],
+    "routed_source_ids": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35
+    ],
+    "routing_gates": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "routing_operations": [
+      "cx",
+      "cx",
+      "t",
+      "t",
+      "t",
+      "cx",
+      "cx",
+      "cx",
+      "tdg",
+      "cx",
+      "tdg",
+      "tdg",
+      "t",
+      "cx",
+      "cx",
+      "cx",
+      "t",
+      "t",
+      "t",
+      "cx",
+      "cx",
+      "cx",
+      "tdg",
+      "cx",
+      "tdg",
+      "tdg",
+      "t",
+      "cx",
+      "cx",
+      "cx",
+      "cx"
+    ],
+    "semantics_policy": "All original operations and classical dependencies retained; custom definitions expanded without deleting gates. No CNOT-only projection is called a full benchmark.",
+    "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+    "strict_instruction_depth": 22,
+    "terminal_readout": []
+  },
+  "repetitions": 1,
+  "routing_seed": 1,
+  "shots": 0,
+  "source": "benchmarks/original_route_2026-11-30/3_17_13.qasm",
+  "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+  "stop": "One mapping, one seed per mode, no rescue. On failure retain partial record and stop that mode. If all tried scores/timelines collapse, stop this source before new parameters.",
+  "timing_scope": "Warm-import QASM frontend, clock setup, driver/event lowering, ledger construction; excludes mapping/setup/control routes, I/O and independent verification. Native/scorer/model separately timed."
+}

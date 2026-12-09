@@ -1,0 +1,2620 @@
+[
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "3df6a4c854368ce3a17bc7ccd85353cd128aab6fa6ea8f56b904bebc031a8000",
+    "candidates": [
+      {
+        "bound": 42,
+        "r1": 21,
+        "step": [
+          [
+            0,
+            [
+              0,
+              2
+            ],
+            [
+              37,
+              38,
+              49,
+              60,
+              71,
+              82,
+              93
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            0,
+            [
+              0,
+              2
+            ],
+            [
+              37,
+              38,
+              49,
+              60,
+              71,
+              82,
+              93
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      0
+    ],
+    "time_selected_index": 0,
+    "time_step": 0
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "92d7e0d6ae485822df860cbd9c68ac6969f372fc29d9cf29da1d583daef3fc25",
+    "candidates": [
+      {
+        "bound": 42,
+        "r1": 20,
+        "step": [
+          [
+            1,
+            [
+              2,
+              1
+            ],
+            [
+              83,
+              82,
+              81,
+              80,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            1,
+            [
+              2,
+              1
+            ],
+            [
+              83,
+              82,
+              81,
+              80,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      1
+    ],
+    "time_selected_index": 0,
+    "time_step": 2
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "470dc5e15c6c6b8ee7c1e52ba1a0f685d369d4752f1c21a9b3b8979d60964813",
+    "candidates": [
+      {
+        "bound": 59,
+        "r1": 19,
+        "step": [
+          [
+            2,
+            [
+              1
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "bound": 59,
+        "r1": 19,
+        "step": [
+          [
+            3,
+            [
+              2
+            ],
+            [
+              83,
+              82,
+              71,
+              60,
+              49,
+              38,
+              27,
+              16,
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "bound": 51,
+        "r1": 18,
+        "step": [
+          [
+            4,
+            [
+              0
+            ],
+            [
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "step": [
+          [
+            2,
+            [
+              1
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "step": [
+          [
+            3,
+            [
+              2
+            ],
+            [
+              83,
+              82,
+              71,
+              60,
+              49,
+              38,
+              27,
+              16,
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "step": [
+          [
+            4,
+            [
+              0
+            ],
+            [
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "step": [
+          [
+            3,
+            [
+              2
+            ],
+            [
+              83,
+              82,
+              71,
+              60,
+              49,
+              38,
+              27,
+              16,
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "step": [
+          [
+            2,
+            [
+              1
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "step": [
+          [
+            4,
+            [
+              0
+            ],
+            [
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "step": [
+          [
+            2,
+            [
+              1
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      4,
+      2,
+      3
+    ],
+    "time_selected_index": 2,
+    "time_step": 12
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "4011858d929e8bb1241bcfd03758749b653fa1b87967832dbb40208d30ca0140",
+    "candidates": [
+      {
+        "bound": 59,
+        "r1": 37,
+        "step": [
+          [
+            4,
+            [
+              0
+            ],
+            [
+              27,
+              16,
+              15,
+              4,
+              5
+            ]
+          ],
+          [
+            3,
+            [
+              2
+            ],
+            [
+              105,
+              104,
+              103,
+              102,
+              101,
+              100,
+              89,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "bound": 59,
+        "r1": 37,
+        "step": [
+          [
+            3,
+            [
+              2
+            ],
+            [
+              105,
+              104,
+              103,
+              102,
+              101,
+              100,
+              89,
+              78,
+              77
+            ]
+          ],
+          [
+            4,
+            [
+              0
+            ],
+            [
+              27,
+              16,
+              15,
+              4,
+              5
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0,
+          1
+        ],
+        "step": [
+          [
+            4,
+            [
+              0
+            ],
+            [
+              27,
+              16,
+              15,
+              4,
+              5
+            ]
+          ],
+          [
+            3,
+            [
+              2
+            ],
+            [
+              105,
+              104,
+              103,
+              102,
+              101,
+              100,
+              89,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          0,
+          1
+        ],
+        "step": [
+          [
+            4,
+            [
+              0
+            ],
+            [
+              27,
+              16,
+              15,
+              4,
+              5
+            ]
+          ],
+          [
+            3,
+            [
+              2
+            ],
+            [
+              105,
+              104,
+              103,
+              102,
+              101,
+              100,
+              89,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          1,
+          0
+        ],
+        "step": [
+          [
+            3,
+            [
+              2
+            ],
+            [
+              105,
+              104,
+              103,
+              102,
+              101,
+              100,
+              89,
+              78,
+              77
+            ]
+          ],
+          [
+            4,
+            [
+              0
+            ],
+            [
+              27,
+              16,
+              15,
+              4,
+              5
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      4,
+      3
+    ],
+    "time_selected_index": 0,
+    "time_step": 14
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "18cfc635ab2bba2c4d3fbd2d00d093f45039528d3f356242e764a8c850f14572",
+    "candidates": [
+      {
+        "bound": 59,
+        "r1": 18,
+        "step": [
+          [
+            5,
+            [
+              2,
+              1
+            ],
+            [
+              83,
+              82,
+              81,
+              80,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            5,
+            [
+              2,
+              1
+            ],
+            [
+              83,
+              82,
+              81,
+              80,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      5
+    ],
+    "time_selected_index": 0,
+    "time_step": 23
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "d0bd6f46a7a1a4486b6456c365ff248f00633279fd877232665d7694a4954cdb",
+    "candidates": [
+      {
+        "bound": 59,
+        "r1": 17,
+        "step": [
+          [
+            6,
+            [
+              0,
+              2
+            ],
+            [
+              27,
+              38,
+              49,
+              60,
+              71,
+              82,
+              93
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            6,
+            [
+              0,
+              2
+            ],
+            [
+              27,
+              38,
+              49,
+              60,
+              71,
+              82,
+              93
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      6
+    ],
+    "time_selected_index": 0,
+    "time_step": 25
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "a052639ba59a3a88b9bcb570fb61ccac340bfec43fd7da68903650cf161361c3",
+    "candidates": [
+      {
+        "bound": 59,
+        "r1": 16,
+        "step": [
+          [
+            7,
+            [
+              1,
+              0
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              37
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            7,
+            [
+              1,
+              0
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              37
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      7
+    ],
+    "time_selected_index": 0,
+    "time_step": 27
+  },
+  {
+    "actual_selected_index": 1,
+    "candidate_pool_sha256": "1e44893d334e07cfc5313f5dab98766eddcd19642c5f45d345eb7ee0004bce9d",
+    "candidates": [
+      {
+        "bound": 74,
+        "r1": 14,
+        "step": [
+          [
+            12,
+            [
+              0
+            ],
+            [
+              25,
+              36,
+              47,
+              58,
+              69,
+              80,
+              91,
+              102,
+              103,
+              114,
+              115
+            ]
+          ]
+        ]
+      },
+      {
+        "bound": 70,
+        "r1": 16,
+        "step": [
+          [
+            8,
+            [
+              2
+            ],
+            [
+              105,
+              116,
+              115
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 1,
+    "raw_trials": [
+      {
+        "order": [
+          1,
+          0
+        ],
+        "step": [
+          [
+            12,
+            [
+              0
+            ],
+            [
+              25,
+              36,
+              47,
+              58,
+              69,
+              80,
+              91,
+              102,
+              103,
+              114,
+              115
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          0,
+          1
+        ],
+        "step": [
+          [
+            8,
+            [
+              2
+            ],
+            [
+              105,
+              116,
+              115
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          1,
+          0
+        ],
+        "step": [
+          [
+            12,
+            [
+              0
+            ],
+            [
+              25,
+              36,
+              47,
+              58,
+              69,
+              80,
+              91,
+              102,
+              103,
+              114,
+              115
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      8,
+      12
+    ],
+    "time_selected_index": 1,
+    "time_step": 37
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "c691eab79d259c3c6c6778f688f3917bad724d131e08623f3099a60a817e170a",
+    "candidates": [
+      {
+        "bound": 78,
+        "r1": 14,
+        "step": [
+          [
+            12,
+            [
+              0
+            ],
+            [
+              27,
+              38,
+              49,
+              60,
+              61,
+              62,
+              73,
+              84,
+              95,
+              106,
+              107,
+              118,
+              117
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            12,
+            [
+              0
+            ],
+            [
+              27,
+              38,
+              49,
+              60,
+              61,
+              62,
+              73,
+              84,
+              95,
+              106,
+              107,
+              118,
+              117
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      12
+    ],
+    "time_selected_index": 0,
+    "time_step": 39
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "8f651afaff42f9ab8d6e46fc9c8d82e3e3976e5195fa2afb07204c943cf2f38d",
+    "candidates": [
+      {
+        "bound": 78,
+        "r1": 15,
+        "step": [
+          [
+            9,
+            [
+              1,
+              2
+            ],
+            [
+              79,
+              80,
+              81,
+              82,
+              93
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            9,
+            [
+              1,
+              2
+            ],
+            [
+              79,
+              80,
+              81,
+              82,
+              93
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      9
+    ],
+    "time_selected_index": 0,
+    "time_step": 40
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "44d0a189c67db181c570b73bdcb1fb2ddc6fdf812248710cbc965e2af25f5f93",
+    "candidates": [
+      {
+        "bound": 81,
+        "r1": 27,
+        "step": [
+          [
+            11,
+            [
+              2
+            ],
+            [
+              105,
+              116,
+              115
+            ]
+          ],
+          [
+            10,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "bound": 81,
+        "r1": 27,
+        "step": [
+          [
+            10,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ],
+          [
+            11,
+            [
+              2
+            ],
+            [
+              105,
+              116,
+              115
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          1,
+          0
+        ],
+        "step": [
+          [
+            11,
+            [
+              2
+            ],
+            [
+              105,
+              116,
+              115
+            ]
+          ],
+          [
+            10,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          0,
+          1
+        ],
+        "step": [
+          [
+            10,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ],
+          [
+            11,
+            [
+              2
+            ],
+            [
+              105,
+              116,
+              115
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          1,
+          0
+        ],
+        "step": [
+          [
+            11,
+            [
+              2
+            ],
+            [
+              105,
+              116,
+              115
+            ]
+          ],
+          [
+            10,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      10,
+      11
+    ],
+    "time_selected_index": 0,
+    "time_step": 52
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "2fda8ed95b13ec30dcbc27afb36eeeb7e0eeb783d5ee05b7ffd5723b24f93883",
+    "candidates": [
+      {
+        "bound": 81,
+        "r1": 13,
+        "step": [
+          [
+            13,
+            [
+              0,
+              2
+            ],
+            [
+              27,
+              38,
+              49,
+              60,
+              71,
+              82,
+              93
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            13,
+            [
+              0,
+              2
+            ],
+            [
+              27,
+              38,
+              49,
+              60,
+              71,
+              82,
+              93
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      13
+    ],
+    "time_selected_index": 0,
+    "time_step": 55
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "6d0819f1640478679f12501cbf35d6b08a320029e4854ba0c7393012f1f39bbe",
+    "candidates": [
+      {
+        "bound": 81,
+        "r1": 12,
+        "step": [
+          [
+            14,
+            [
+              1,
+              0
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              37
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            14,
+            [
+              1,
+              0
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              37
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      14
+    ],
+    "time_selected_index": 0,
+    "time_step": 57
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "9f5576277c26bc4c771a054e8470021ec36c0d897f6bf98cb9c1f8169f3e5d1d",
+    "candidates": [
+      {
+        "bound": 81,
+        "r1": 11,
+        "step": [
+          [
+            15,
+            [
+              2,
+              1
+            ],
+            [
+              83,
+              82,
+              81,
+              80,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            15,
+            [
+              2,
+              1
+            ],
+            [
+              83,
+              82,
+              81,
+              80,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      15
+    ],
+    "time_selected_index": 0,
+    "time_step": 59
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "7fc4bd635de7f90b1a8a9594dec1859b286b2698d567d52f8c156103b6b77aff",
+    "candidates": [
+      {
+        "bound": 98,
+        "r1": 10,
+        "step": [
+          [
+            17,
+            [
+              1
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "bound": 96,
+        "r1": 9,
+        "step": [
+          [
+            18,
+            [
+              2
+            ],
+            [
+              93,
+              82,
+              71,
+              60,
+              49,
+              38,
+              27,
+              16,
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "bound": 90,
+        "r1": 10,
+        "step": [
+          [
+            16,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "step": [
+          [
+            17,
+            [
+              1
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          1,
+          2,
+          0
+        ],
+        "step": [
+          [
+            17,
+            [
+              1
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          2,
+          1,
+          0
+        ],
+        "step": [
+          [
+            18,
+            [
+              2
+            ],
+            [
+              93,
+              82,
+              71,
+              60,
+              49,
+              38,
+              27,
+              16,
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          0,
+          2,
+          1
+        ],
+        "step": [
+          [
+            16,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          2,
+          0,
+          1
+        ],
+        "step": [
+          [
+            18,
+            [
+              2
+            ],
+            [
+              93,
+              82,
+              71,
+              60,
+              49,
+              38,
+              27,
+              16,
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          1,
+          0,
+          2
+        ],
+        "step": [
+          [
+            17,
+            [
+              1
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          0,
+          1,
+          2
+        ],
+        "step": [
+          [
+            16,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      16,
+      17,
+      18
+    ],
+    "time_selected_index": 2,
+    "time_step": 69
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "30900bf877e1da404b14821c940b0ac6343b08185ab853299dfd78f7d5de808a",
+    "candidates": [
+      {
+        "bound": 98,
+        "r1": 19,
+        "step": [
+          [
+            16,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              5
+            ]
+          ],
+          [
+            18,
+            [
+              2
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              101,
+              100,
+              89,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "bound": 98,
+        "r1": 19,
+        "step": [
+          [
+            18,
+            [
+              2
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              101,
+              100,
+              89,
+              78,
+              77
+            ]
+          ],
+          [
+            16,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              5
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0,
+          1
+        ],
+        "step": [
+          [
+            16,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              5
+            ]
+          ],
+          [
+            18,
+            [
+              2
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              101,
+              100,
+              89,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          0,
+          1
+        ],
+        "step": [
+          [
+            16,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              5
+            ]
+          ],
+          [
+            18,
+            [
+              2
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              101,
+              100,
+              89,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          1,
+          0
+        ],
+        "step": [
+          [
+            18,
+            [
+              2
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              101,
+              100,
+              89,
+              78,
+              77
+            ]
+          ],
+          [
+            16,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              5
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      16,
+      18
+    ],
+    "time_selected_index": 0,
+    "time_step": 71
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "774b2bcaecbfccbb26f558abed8b4ba97bf94e013950fc5b861cf156a52a775d",
+    "candidates": [
+      {
+        "bound": 98,
+        "r1": 9,
+        "step": [
+          [
+            19,
+            [
+              1,
+              0
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            19,
+            [
+              1,
+              0
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      19
+    ],
+    "time_selected_index": 0,
+    "time_step": 80
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "4246027c7df9a44a0b091e8da268115edf299363548cce363c0a90ac12360105",
+    "candidates": [
+      {
+        "bound": 98,
+        "r1": 8,
+        "step": [
+          [
+            20,
+            [
+              2,
+              1
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            20,
+            [
+              2,
+              1
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      20
+    ],
+    "time_selected_index": 0,
+    "time_step": 82
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "9ec78fac1cb9a287bcd07f892cd10c3052bd500c49e213150c5131ebe3602f8e",
+    "candidates": [
+      {
+        "bound": 98,
+        "r1": 7,
+        "step": [
+          [
+            21,
+            [
+              0,
+              2
+            ],
+            [
+              37,
+              38,
+              49,
+              60,
+              71,
+              82,
+              83
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            21,
+            [
+              0,
+              2
+            ],
+            [
+              37,
+              38,
+              49,
+              60,
+              71,
+              82,
+              83
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      21
+    ],
+    "time_selected_index": 0,
+    "time_step": 84
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "f45a1ddbcc977c4249e51525d2aa9b89796ade7a53395a34f2ff22232c7e9b30",
+    "candidates": [
+      {
+        "bound": 109,
+        "r1": 7,
+        "step": [
+          [
+            22,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "bound": 109,
+        "r1": 5,
+        "step": [
+          [
+            26,
+            [
+              2
+            ],
+            [
+              93,
+              82,
+              81,
+              80,
+              79,
+              78,
+              77
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0,
+          1
+        ],
+        "step": [
+          [
+            22,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          1,
+          0
+        ],
+        "step": [
+          [
+            26,
+            [
+              2
+            ],
+            [
+              93,
+              82,
+              81,
+              80,
+              79,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          0,
+          1
+        ],
+        "step": [
+          [
+            22,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      22,
+      26
+    ],
+    "time_selected_index": 0,
+    "time_step": 94
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "17892046abd561805dfcad8485aafc7d3e58de7b5149dbcda815d5784354f5b4",
+    "candidates": [
+      {
+        "bound": 111,
+        "r1": 5,
+        "step": [
+          [
+            26,
+            [
+              2
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              101,
+              100,
+              99
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            26,
+            [
+              2
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              101,
+              100,
+              99
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      26
+    ],
+    "time_selected_index": 0,
+    "time_step": 96
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "35b43fdada93e4a1a62c2ec57085731a654268b8b8fe53462e4dc597385bd34d",
+    "candidates": [
+      {
+        "bound": 111,
+        "r1": 6,
+        "step": [
+          [
+            23,
+            [
+              0,
+              1
+            ],
+            [
+              37,
+              36,
+              47,
+              58,
+              69,
+              80,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            23,
+            [
+              0,
+              1
+            ],
+            [
+              37,
+              36,
+              47,
+              58,
+              69,
+              80,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      23
+    ],
+    "time_selected_index": 0,
+    "time_step": 97
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "ddcc496484c41de0f2bdfab22c328cc7ce87cd2de563a17d8261601226167957",
+    "candidates": [
+      {
+        "bound": 120,
+        "r1": 9,
+        "step": [
+          [
+            25,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ],
+          [
+            24,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "bound": 120,
+        "r1": 9,
+        "step": [
+          [
+            24,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              3
+            ]
+          ],
+          [
+            25,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          1,
+          0
+        ],
+        "step": [
+          [
+            25,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ],
+          [
+            24,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          0,
+          1
+        ],
+        "step": [
+          [
+            24,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              3
+            ]
+          ],
+          [
+            25,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ]
+        ]
+      },
+      {
+        "order": [
+          1,
+          0
+        ],
+        "step": [
+          [
+            25,
+            [
+              1
+            ],
+            [
+              79,
+              78,
+              77
+            ]
+          ],
+          [
+            24,
+            [
+              0
+            ],
+            [
+              15,
+              4,
+              3
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      24,
+      25
+    ],
+    "time_selected_index": 0,
+    "time_step": 109
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "dd05b155e550a674d4418b0fa686f712b9a2ae003a93ca9441b429cce335250d",
+    "candidates": [
+      {
+        "bound": 120,
+        "r1": 4,
+        "step": [
+          [
+            27,
+            [
+              2,
+              1
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            27,
+            [
+              2,
+              1
+            ],
+            [
+              93,
+              104,
+              103,
+              102,
+              91
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      27
+    ],
+    "time_selected_index": 0,
+    "time_step": 112
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "742f36296406183604961b0846325c5dd7463e1d2377f9475f59ebb13bb79792",
+    "candidates": [
+      {
+        "bound": 120,
+        "r1": 3,
+        "step": [
+          [
+            28,
+            [
+              0,
+              2
+            ],
+            [
+              37,
+              38,
+              49,
+              60,
+              71,
+              82,
+              83
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            28,
+            [
+              0,
+              2
+            ],
+            [
+              37,
+              38,
+              49,
+              60,
+              71,
+              82,
+              83
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      28
+    ],
+    "time_selected_index": 0,
+    "time_step": 114
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "fdb506a6279422e660a9699b115a511d6d171bbe223494839c465e6e81062043",
+    "candidates": [
+      {
+        "bound": 120,
+        "r1": 2,
+        "step": [
+          [
+            29,
+            [
+              1,
+              0
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            29,
+            [
+              1,
+              0
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      29
+    ],
+    "time_selected_index": 0,
+    "time_step": 116
+  },
+  {
+    "actual_selected_index": 0,
+    "candidate_pool_sha256": "45d867e7d21401dcf8e37966cdc4a55ab22aa5ae3eeaad344b8b0aea9c17be3e",
+    "candidates": [
+      {
+        "bound": 120,
+        "r1": 1,
+        "step": [
+          [
+            30,
+            [
+              1,
+              2
+            ],
+            [
+              79,
+              80,
+              81,
+              82,
+              93
+            ]
+          ]
+        ]
+      }
+    ],
+    "mode": "native",
+    "native_selected_index": 0,
+    "raw_trials": [
+      {
+        "order": [
+          0
+        ],
+        "step": [
+          [
+            30,
+            [
+              1,
+              2
+            ],
+            [
+              79,
+              80,
+              81,
+              82,
+              93
+            ]
+          ]
+        ]
+      }
+    ],
+    "ready_native_ids": [
+      30
+    ],
+    "time_selected_index": 0,
+    "time_step": 118
+  }
+]

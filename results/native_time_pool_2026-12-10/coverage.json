@@ -1,0 +1,39 @@
+{
+  "scope": "TA model supports the3 complete sources of original-objective corpus;separate from QASMBench7 and physical10 ledgers",
+  "original_objective_TA_complete": 3,
+  "original_objective_denominator": 3,
+  "sources": [
+    {
+      "name": "3_17_13",
+      "declared_qubits": 16,
+      "active_qubits": 3,
+      "operations": 36,
+      "readouts": 0,
+      "status": "TA complete unitary checked; physical T unsupported",
+      "evidence": "results/native_time_pool_2026-12-10/summary.json"
+    },
+    {
+      "name": "qec_en_n5",
+      "declared_qubits": 5,
+      "operations": 30,
+      "readouts": 5,
+      "status": "TA complete",
+      "evidence": "results/ta_cost_2026-12-09/summary.json"
+    },
+    {
+      "name": "error_correctiond3_n5",
+      "declared_qubits": 5,
+      "operations": 119,
+      "readouts": 5,
+      "status": "TA complete",
+      "evidence": "results/ta_complete_2026-12-09/compact/summary.json"
+    }
+  ],
+  "QASMBench_TA_complete": 2,
+  "QASMBench_denominator": 7,
+  "physical_complete": 3,
+  "physical_denominator": 10,
+  "held_out": "Unopened;all sources previously exposed development",
+  "new_shots": 0,
+  "mu": 0
+}

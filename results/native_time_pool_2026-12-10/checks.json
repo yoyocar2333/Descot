@@ -1,0 +1,89 @@
+{
+  "full_suite": {
+    "passed": 445,
+    "seconds": 292.0,
+    "log": "tests.log"
+  },
+  "new_software_contract_tests": 6,
+  "prior_integrity": {
+    "current_artifact_hashes": 27,
+    "historical_live_pages": 5,
+    "historical_commit": "36eab532ea0abb1566dd47888367facd7f02cc20",
+    "old_runtime_unchanged": 135
+  },
+  "previous_complete_TA_replays": [
+    {
+      "layout": "compact",
+      "clock": {
+        "complete_source_operations": 119,
+        "outputs": 5,
+        "resource_reservations": 51,
+        "checked_actions": 225,
+        "time_step": 96,
+        "valid": true
+      },
+      "signed_generators": 10,
+      "joint_readout_probabilities": 32,
+      "time_step": 96,
+      "bound_gap": 0,
+      "new_routes": 0,
+      "new_physical_compiles": 0,
+      "new_shots": 0
+    },
+    {
+      "layout": "square_sparse",
+      "clock": {
+        "complete_source_operations": 119,
+        "outputs": 5,
+        "resource_reservations": 51,
+        "checked_actions": 225,
+        "time_step": 96,
+        "valid": true
+      },
+      "signed_generators": 10,
+      "joint_readout_probabilities": 32,
+      "time_step": 96,
+      "bound_gap": 0,
+      "new_routes": 0,
+      "new_physical_compiles": 0,
+      "new_shots": 0
+    }
+  ],
+  "peer_readonly_replay": {
+    "snapshot_checked": true,
+    "cases": [
+      {
+        "id": "t_gate_outcome0_direct",
+        "ticks": 62,
+        "fault_channels": 30990,
+        "exact_distance_in_declared_fault_set": 3,
+        "geometry_distance_adopt": true,
+        "t_injection_claim_adopt": false
+      },
+      {
+        "id": "t_gate_outcome1_s_corrected",
+        "ticks": 90,
+        "fault_channels": 41801,
+        "exact_distance_in_declared_fault_set": 3,
+        "geometry_distance_adopt": true,
+        "t_injection_claim_adopt": false
+      }
+    ],
+    "new_physical_compiles": 0,
+    "deterministic_rescans": 0,
+    "new_routes": 0,
+    "new_shots": 0
+  },
+  "research": {
+    "mapping_runs": 1,
+    "native_routes": 5,
+    "physical_compiles": 0,
+    "monte_carlo": 0,
+    "decode": 0,
+    "new_shots": 0,
+    "mu": 0
+  },
+  "software_sampling": "Existing suite p0/deterministic fixtures are separate and not instrumented in this execution;the new6tests use no sampler",
+  "decision": "STOP this bound selector on this development source, preserve negative result; no new seed/weight/layout rescue",
+  "timing": "Serial research comparison before software suite;warm-import frontend/native/model/ledger;common300s ceiling,not equal consumed CPU"
+}
