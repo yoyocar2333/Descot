@@ -1,0 +1,259 @@
+{
+  "certificate_exact_match": true,
+  "certificate_scan_seconds": 0.07208836499995641,
+  "claimed": {
+    "compile_seconds": 5.839591,
+    "exact_distance_in_declared_fault_set": 3,
+    "fault_channels": 41801,
+    "id": "t_gate_outcome1_s_corrected",
+    "ideal_sha256": "1334ae825cc7557039a7aef6de2d9b215d33458c812e631a0591686bd45f9b4d",
+    "num_detectors": 224,
+    "num_observables": 1,
+    "num_qubits": 109,
+    "qualification_seconds": 0.252289,
+    "stim_ticks": 90,
+    "visuals": {
+      "block_graph_3d_html": "visuals/t_gate_outcome1_s_corrected_3d_block_graph.html",
+      "crumble_html": "visuals/t_gate_outcome1_s_corrected_crumble.html",
+      "detslice_svg": "visuals/t_gate_outcome1_s_corrected_detslice.svg",
+      "timeline_svg": "visuals/t_gate_outcome1_s_corrected_timeline.svg"
+    },
+    "with_conditional_s_correction": true
+  },
+  "compile_wall_seconds": 1.2847406320000232,
+  "geometry_distance_adopt": true,
+  "graph": {
+    "arbitrary_input_output_channel_present": false,
+    "branch_selection": "Compile-time Python boolean; no measurement outcome selected or postselected",
+    "conditional_cubes": false,
+    "cube_kinds": [
+      "XZZ",
+      "XZZ",
+      "XZZ",
+      "XZZ",
+      "XZZ",
+      "XZZ",
+      "ZXZ",
+      "ZXX"
+    ],
+    "cubes": [
+      {
+        "kind": "XZZ",
+        "label": "data_init",
+        "position": "(0,0,0)"
+      },
+      {
+        "kind": "XZZ",
+        "label": "factory_magic_prep",
+        "position": "(0,3,0)"
+      },
+      {
+        "kind": "XZZ",
+        "label": "data_t_merge",
+        "position": "(0,0,1)"
+      },
+      {
+        "kind": "XZZ",
+        "label": "bridge_1",
+        "position": "(0,1,1)"
+      },
+      {
+        "kind": "XZZ",
+        "label": "bridge_2",
+        "position": "(0,2,1)"
+      },
+      {
+        "kind": "XZZ",
+        "label": "factory_consume",
+        "position": "(0,3,1)"
+      },
+      {
+        "kind": "ZXZ",
+        "label": "data_s_correction",
+        "position": "(0,0,2)"
+      },
+      {
+        "kind": "ZXX",
+        "label": "data_readout",
+        "position": "(0,0,3)"
+      }
+    ],
+    "external_magic_resource_present": false,
+    "hadamard_pipes": 1,
+    "num_ports": 0,
+    "zx_phases_pi_units": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "id": "t_gate_outcome1_s_corrected",
+  "inventory": {
+    "complex_phase_unitary_names": [],
+    "detector_count": 224,
+    "instruction_counts": {
+      "CX": 59,
+      "CZ": 54,
+      "DETECTOR": 224,
+      "H": 1,
+      "M": 2,
+      "MX": 13,
+      "OBSERVABLE_INCLUDE": 2,
+      "QUBIT_COORDS": 109,
+      "R": 3,
+      "RX": 13,
+      "TICK": 90
+    },
+    "measurement_count": 281,
+    "observable_count": 1,
+    "physical_qubits": 109,
+    "record_controlled_operations": [],
+    "resource_scope": "Known R/RX initializations plus real Clifford operations and Pauli measurements; no declared external magic-state resource",
+    "stim_ticks": 90
+  },
+  "reasons": [
+    "No external non-Clifford magic state in graph or physical circuit",
+    "Closed preparation/measurement graph with zero arbitrary-input ports",
+    "Compile-time boolean is not measured branch selection/postselection",
+    "Corrected graph adds a Hadamard pipe, not an S transformation",
+    "Distance cert covers one measured observable under a no-magic-state fault profile, not the T process"
+  ],
+  "recompile_byte_exact": true,
+  "recompiled_ideal_sha256": "1334ae825cc7557039a7aef6de2d9b215d33458c812e631a0591686bd45f9b4d",
+  "recomputed_certificate": {
+    "all_pair_combinations_covered_by_syndrome_equality": true,
+    "channels_by_kind": {
+      "after_gate": 12090,
+      "measurement_report": 281,
+      "tick_site": 29430
+    },
+    "detector_syndrome_classes": 3029,
+    "detectors": 224,
+    "exact_distance_in_declared_fault_set": 3,
+    "fault_channels": 41801,
+    "independent_forward_witness_checks": [
+      {
+        "detector_flips": 0,
+        "faults": [
+          {
+            "instruction": 556,
+            "kind": "measurement_report",
+            "measurement_index": 265,
+            "paulis": "",
+            "qubits": [
+              16
+            ]
+          },
+          {
+            "instruction": 556,
+            "kind": "measurement_report",
+            "measurement_index": 271,
+            "paulis": "",
+            "qubits": [
+              47
+            ]
+          },
+          {
+            "instruction": 556,
+            "kind": "measurement_report",
+            "measurement_index": 277,
+            "paulis": "",
+            "qubits": [
+              78
+            ]
+          }
+        ],
+        "observable_flip_mask": 1
+      },
+      {
+        "detector_flips": 0,
+        "faults": [
+          {
+            "instruction": 556,
+            "kind": "measurement_report",
+            "measurement_index": 265,
+            "paulis": "",
+            "qubits": [
+              16
+            ]
+          },
+          {
+            "instruction": 556,
+            "kind": "measurement_report",
+            "measurement_index": 271,
+            "paulis": "",
+            "qubits": [
+              47
+            ]
+          },
+          {
+            "instruction": 556,
+            "kind": "measurement_report",
+            "measurement_index": 277,
+            "paulis": "",
+            "qubits": [
+              78
+            ]
+          }
+        ],
+        "observable_flip_mask": 1
+      }
+    ],
+    "independent_stim_region_ticks": [
+      0,
+      1,
+      2,
+      45,
+      88,
+      89
+    ],
+    "lower_bound": 3,
+    "new_shots": 0,
+    "observables": 1,
+    "scope": "Declared basis/local-fault support only. No decoder, probability, DEM or full arbitrary-input FT theorem.",
+    "signature_classes": 3029,
+    "upper_bound": 3,
+    "weight1_undetected_logical": false,
+    "weight2_undetected_logical": false,
+    "witness_by_observable": {
+      "0": [
+        {
+          "instruction": 556,
+          "kind": "measurement_report",
+          "measurement_index": 265,
+          "paulis": "",
+          "qubits": [
+            16
+          ]
+        },
+        {
+          "instruction": 556,
+          "kind": "measurement_report",
+          "measurement_index": 271,
+          "paulis": "",
+          "qubits": [
+            47
+          ]
+        },
+        {
+          "instruction": 556,
+          "kind": "measurement_report",
+          "measurement_index": 277,
+          "paulis": "",
+          "qubits": [
+            78
+          ]
+        }
+      ]
+    },
+    "zero_signature_channels": 21906
+  },
+  "signature_catalog_exact_match": true,
+  "source_ideal_sha256": "1334ae825cc7557039a7aef6de2d9b215d33458c812e631a0591686bd45f9b4d",
+  "t_injection_claim_adopt": false
+}

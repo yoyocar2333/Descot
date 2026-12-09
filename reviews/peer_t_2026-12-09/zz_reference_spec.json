@@ -1,0 +1,182 @@
+{
+  "scope": "Post-run desired-spec algebra for ZZ parity plus magic X readout, not peer T qualification",
+  "requires_external_magic_state": true,
+  "classical_bits": [
+    "ZZ parity p",
+    "magic X measurement b"
+  ],
+  "correction": "S**p Z**b, with global phase (-1)**(p*b) exp(i*pi*p/4)",
+  "branch_checks": [
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 0,
+      "input": "0",
+      "probability": 0.25,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 0,
+      "input": "1",
+      "probability": 0.25,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 0,
+      "input": "+",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 0,
+      "input": "-",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 0,
+      "input": "+i",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 0,
+      "input": "-i",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 1,
+      "input": "0",
+      "probability": 0.25,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 1,
+      "input": "1",
+      "probability": 0.25,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 1,
+      "input": "+",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 1,
+      "input": "-",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 1,
+      "input": "+i",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 0,
+      "magic_x_bit": 1,
+      "input": "-i",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 0,
+      "input": "0",
+      "probability": 0.25,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 0,
+      "input": "1",
+      "probability": 0.25,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 0,
+      "input": "+",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 0.9999999999999998
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 0,
+      "input": "-",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 0.9999999999999998
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 0,
+      "input": "+i",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 0.9999999999999998
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 0,
+      "input": "-i",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 0.9999999999999998
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 1,
+      "input": "0",
+      "probability": 0.25,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 1,
+      "input": "1",
+      "probability": 0.25,
+      "fidelity_up_to_global_phase": 1.0
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 1,
+      "input": "+",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 0.9999999999999998
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 1,
+      "input": "-",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 0.9999999999999998
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 1,
+      "input": "+i",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 0.9999999999999998
+    },
+    {
+      "zz_parity_bit": 1,
+      "magic_x_bit": 1,
+      "input": "-i",
+      "probability": 0.24999999999999994,
+      "fidelity_up_to_global_phase": 0.9999999999999998
+    }
+  ],
+  "logical_cases": 24,
+  "new_physical_compiles": 0,
+  "new_shots": 0
+}

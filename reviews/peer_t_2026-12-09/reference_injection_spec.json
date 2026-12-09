@@ -1,0 +1,92 @@
+{
+  "corrected_branch_state_checks": [
+    {
+      "fidelity_up_to_global_phase": 1.0,
+      "input": "0",
+      "outcome": 0,
+      "probability": 0.4999999999999999
+    },
+    {
+      "fidelity_up_to_global_phase": 1.0,
+      "input": "1",
+      "outcome": 0,
+      "probability": 0.4999999999999999
+    },
+    {
+      "fidelity_up_to_global_phase": 0.9999999999999996,
+      "input": "+",
+      "outcome": 0,
+      "probability": 0.49999999999999983
+    },
+    {
+      "fidelity_up_to_global_phase": 0.9999999999999996,
+      "input": "-",
+      "outcome": 0,
+      "probability": 0.49999999999999983
+    },
+    {
+      "fidelity_up_to_global_phase": 1.0,
+      "input": "+i",
+      "outcome": 0,
+      "probability": 0.4999999999999998
+    },
+    {
+      "fidelity_up_to_global_phase": 1.0,
+      "input": "-i",
+      "outcome": 0,
+      "probability": 0.4999999999999998
+    },
+    {
+      "fidelity_up_to_global_phase": 1.0,
+      "input": "0",
+      "outcome": 1,
+      "probability": 0.4999999999999999
+    },
+    {
+      "fidelity_up_to_global_phase": 1.0,
+      "input": "1",
+      "outcome": 1,
+      "probability": 0.4999999999999999
+    },
+    {
+      "fidelity_up_to_global_phase": 0.9999999999999998,
+      "input": "+",
+      "outcome": 1,
+      "probability": 0.4999999999999998
+    },
+    {
+      "fidelity_up_to_global_phase": 0.9999999999999998,
+      "input": "-",
+      "outcome": 1,
+      "probability": 0.4999999999999998
+    },
+    {
+      "fidelity_up_to_global_phase": 0.9999999999999998,
+      "input": "+i",
+      "outcome": 1,
+      "probability": 0.49999999999999983
+    },
+    {
+      "fidelity_up_to_global_phase": 0.9999999999999998,
+      "input": "-i",
+      "outcome": 1,
+      "probability": 0.49999999999999983
+    }
+  ],
+  "correction_sends_x_to_y": true,
+  "hadamard_equals_s_up_to_global_phase": false,
+  "hadamard_sends_x_to_z": true,
+  "kraus_equations": [
+    "K0=T/sqrt(2)",
+    "K1=exp(i*pi/4)*T_dagger/sqrt(2)",
+    "S*K1=exp(i*pi/4)*T/sqrt(2)"
+  ],
+  "magic_state_bloch_xyz": [
+    0.7071067811865475,
+    0.7071067811865474,
+    0.0
+  ],
+  "new_shots": 0,
+  "scope": "Independent desired logical-injection specification; not peer circuit validation",
+  "t_sends_x_to_nonpauli": true
+}

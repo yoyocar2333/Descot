@@ -105,6 +105,7 @@ git -C ../external/wisq-review diff -- src/wisq/sarouting.py
 - [目前方向](POST_REPORT_DIRECTION_2026-11-30_ZH.md)優先；[11/16 計畫](POST_REPORT_RESEARCH_PLAN_2026-11-16_ZH.md)、[原 ROADMAP](ROADMAP_2026-11-09_ZH.md)、[原 benchmark／novelty 計畫](BENCHMARK_AND_NOVELTY_PLAN_ZH.md)保留歷史及未完成門檻；舊日期不是未來截止日。
 - [文獻差異紀錄](RELATED_WORK_2026-11-16_GATE_ZH.md)：lookahead、方向／時間感知、已知 Pauli 傳播均不能因改名而稱首創。
 - 同學內容：[plan1202](PEER_PLAN1202_REVIEW_2026-12-02_ZH.md)、[XZ tactical](PEER_XZ_TACTICAL_REVIEW_2026-12-03_ZH.md)、[五份補件](PEER_XZ_SUPPLEMENTS_2026-12-03_ZH.md)。原分支與審查快照保留，沒有整支合併。
+- 同學最新T內容：[9e2e9a0固定commit審查](../reviews/peer_t_2026-12-09/README_ZH.md)。62／90 TICK與兩份局部distance3全重現；目前raw為無magic state／無feedforward的穩定子電路，第二份多H而非S。可用報告段落與完整T最低驗收門檻集中於該頁，主線T支持不升格。
 - [日期更新全集](updates/)供追溯；[整理前完整首頁](https://github.com/yoyocar2333/Descot/blob/7b4cd7e0dd6843e566c3b89384f589d5a8687c91/README.md)保留原連結與歷史命令，不另複製一份。
 - 原作者：[DASCOT 論文 v3](https://arxiv.org/abs/2311.18042v3)／[DOI](https://doi.org/10.1145/3720416)；[pinned wisq 原碼](https://github.com/qqq-wisc/wisq/tree/97c12a5e22cf16e37288c60a0a5735c58c6fe8ca)。
 - Backend：[TQEC pinned revision](https://github.com/tqec/tqec/tree/50fa2210597632a79bd266b56a5fb8d9b00747bb)；操作時間來源及 O3LS／Litinski 對照見[目前方向的時間定義](POST_REPORT_DIRECTION_2026-11-30_ZH.md#time-step不能只改標籤)。

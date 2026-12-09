@@ -1,0 +1,46 @@
+{
+  "all_distances_three": true,
+  "cases": [
+    {
+      "compile_seconds": 5.771621,
+      "exact_distance_in_declared_fault_set": 3,
+      "fault_channels": 30990,
+      "id": "t_gate_outcome0_direct",
+      "ideal_sha256": "8a3b713a0100cb6bc29c265895de0f1a5425d35ac0d1235717acb753eb5f337b",
+      "num_detectors": 192,
+      "num_observables": 1,
+      "num_qubits": 109,
+      "qualification_seconds": 0.114432,
+      "stim_ticks": 62,
+      "visuals": {
+        "block_graph_3d_html": "visuals/t_gate_outcome0_direct_3d_block_graph.html",
+        "crumble_html": "visuals/t_gate_outcome0_direct_crumble.html",
+        "detslice_svg": "visuals/t_gate_outcome0_direct_detslice.svg",
+        "timeline_svg": "visuals/t_gate_outcome0_direct_timeline.svg"
+      },
+      "with_conditional_s_correction": false
+    },
+    {
+      "compile_seconds": 5.839591,
+      "exact_distance_in_declared_fault_set": 3,
+      "fault_channels": 41801,
+      "id": "t_gate_outcome1_s_corrected",
+      "ideal_sha256": "1334ae825cc7557039a7aef6de2d9b215d33458c812e631a0591686bd45f9b4d",
+      "num_detectors": 224,
+      "num_observables": 1,
+      "num_qubits": 109,
+      "qualification_seconds": 0.252289,
+      "stim_ticks": 90,
+      "visuals": {
+        "block_graph_3d_html": "visuals/t_gate_outcome1_s_corrected_3d_block_graph.html",
+        "crumble_html": "visuals/t_gate_outcome1_s_corrected_crumble.html",
+        "detslice_svg": "visuals/t_gate_outcome1_s_corrected_detslice.svg",
+        "timeline_svg": "visuals/t_gate_outcome1_s_corrected_timeline.svg"
+      },
+      "with_conditional_s_correction": true
+    }
+  ],
+  "fault_support_id": "local_pauli_support_all_tick_sites_v1",
+  "status": "complete",
+  "timestamp_utc": "2026-12-09T08:58:07.117115+00:00"
+}

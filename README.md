@@ -20,7 +20,7 @@
 - **最新資源取捨**：graph-state 的 native-order 控制使 ancilla 路徑面數總和 60→44；三個控制皆為 700 emitted moments／699 Stim TICK，達到當前固定 profile 的時間下界。[完整證據](docs/NATIVE_GRAPHSTATE_2026-12-07_ZH.md)
 - **接下來**：尋找有不同合法完整 makespan 的公開來源，或補必要 gate／protocol 支援，再於原生搜尋內做時間成本比較。μ 維持 0。
 
-既有 SCMR 搜尋收益、Author＋Two 直接對照、同學分支審查與次要 physical／DEM 研究，均在[結果總覽](results/README.md)分區保留。
+既有 SCMR 搜尋收益、Author＋Two 直接對照、同學分支審查與次要 physical／DEM 研究，均在[結果總覽](results/README.md)分區保留。同學最新 [T 雙分支審查](reviews/peer_t_2026-12-09/README_ZH.md)：兩份62／90 TICK幾何與局部距離3精確重現，可採納；magic-state／T作用／條件式S尚待補，不提升完整T支援。
 
 ## 原始碼在哪裡
 

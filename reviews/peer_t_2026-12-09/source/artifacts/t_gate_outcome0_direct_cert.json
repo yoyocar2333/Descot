@@ -1,0 +1,128 @@
+{
+  "all_pair_combinations_covered_by_syndrome_equality": true,
+  "channels_by_kind": {
+    "after_gate": 10467,
+    "measurement_report": 249,
+    "tick_site": 20274
+  },
+  "detector_syndrome_classes": 2577,
+  "detectors": 192,
+  "exact_distance_in_declared_fault_set": 3,
+  "fault_channels": 30990,
+  "independent_forward_witness_checks": [
+    {
+      "detector_flips": 0,
+      "faults": [
+        {
+          "instruction": 454,
+          "kind": "measurement_report",
+          "measurement_index": 240,
+          "paulis": "",
+          "qubits": [
+            16
+          ]
+        },
+        {
+          "instruction": 454,
+          "kind": "measurement_report",
+          "measurement_index": 243,
+          "paulis": "",
+          "qubits": [
+            47
+          ]
+        },
+        {
+          "instruction": 454,
+          "kind": "measurement_report",
+          "measurement_index": 246,
+          "paulis": "",
+          "qubits": [
+            78
+          ]
+        }
+      ],
+      "observable_flip_mask": 1
+    },
+    {
+      "detector_flips": 0,
+      "faults": [
+        {
+          "instruction": 454,
+          "kind": "measurement_report",
+          "measurement_index": 240,
+          "paulis": "",
+          "qubits": [
+            16
+          ]
+        },
+        {
+          "instruction": 454,
+          "kind": "measurement_report",
+          "measurement_index": 243,
+          "paulis": "",
+          "qubits": [
+            47
+          ]
+        },
+        {
+          "instruction": 454,
+          "kind": "measurement_report",
+          "measurement_index": 246,
+          "paulis": "",
+          "qubits": [
+            78
+          ]
+        }
+      ],
+      "observable_flip_mask": 1
+    }
+  ],
+  "independent_stim_region_ticks": [
+    0,
+    1,
+    2,
+    31,
+    60,
+    61
+  ],
+  "lower_bound": 3,
+  "new_shots": 0,
+  "observables": 1,
+  "scope": "Declared basis/local-fault support only. No decoder, probability, DEM or full arbitrary-input FT theorem.",
+  "signature_classes": 2577,
+  "upper_bound": 3,
+  "weight1_undetected_logical": false,
+  "weight2_undetected_logical": false,
+  "witness_by_observable": {
+    "0": [
+      {
+        "instruction": 454,
+        "kind": "measurement_report",
+        "measurement_index": 240,
+        "paulis": "",
+        "qubits": [
+          16
+        ]
+      },
+      {
+        "instruction": 454,
+        "kind": "measurement_report",
+        "measurement_index": 243,
+        "paulis": "",
+        "qubits": [
+          47
+        ]
+      },
+      {
+        "instruction": 454,
+        "kind": "measurement_report",
+        "measurement_index": 246,
+        "paulis": "",
+        "qubits": [
+          78
+        ]
+      }
+    ]
+  },
+  "zero_signature_channels": 13884
+}

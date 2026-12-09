@@ -37,6 +37,7 @@ One48／Two48 與 Author＋Two 的候選搜尋改動不同；[程式差異表](.
 |---|---|---|
 | 同學 plan1202 | [審查與採納判定](../docs/PEER_PLAN1202_REVIEW_2026-12-02_ZH.md) | 模型重播、完整來源與 protocol 邊界分開 |
 | 同學 XZ tactical／五份補件 | [XZ 審查](../docs/PEER_XZ_TACTICAL_REVIEW_2026-12-03_ZH.md) · [補件核對](../docs/PEER_XZ_SUPPLEMENTS_2026-12-03_ZH.md) | 保留可用 state／trace 介面與全部未吻合紀錄，不整支 merge |
+| 同學T雙分支9e2e9a0 | [固定原碼、raw、證書與報告段落](../reviews/peer_t_2026-12-09/README_ZH.md) | 62／90TICK、30990／41801faults與局部d3精確重現；採納穩定子幾何／可視化，T資源／作用與S feedback待補，不當T已支持 |
 | Readout／DEM 等次要研究 | [11/16 歷史計畫與證據連結](../docs/POST_REPORT_RESEARCH_PLAN_2026-11-16_ZH.md) | 保留校準／完整 composition／held-out 門檻；例行工作不續跑 noisy pilot |
 | Bell／hs4 完整 physical pilots | [Bell 日期紀錄](../docs/updates/2026-11-04.md) · [hs4 日期紀錄](../docs/updates/2026-11-02-public-hs4.md) | 歷史 noise／decoder／observable scope 各自獨立，不能當成新主線 FT makespan 收益 |
 | 更早的研究紀錄 | [日期更新全集](../docs/updates/) · [原 Phase 1 重現說明](../docs/phase1/REPRODUCTION.md) | 依日期找原始設計、來源、raw 與停止結果 |
