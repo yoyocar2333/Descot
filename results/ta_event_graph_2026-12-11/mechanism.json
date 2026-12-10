@@ -1,0 +1,306 @@
+{
+  "cases": {
+    "author_bound": {
+      "actual_join_start": 25,
+      "first_pool_sha256": "470dc5e15c6c6b8ee7c1e52ba1a0f685d369d4752f1c21a9b3b8979d60964813",
+      "first_time": 12,
+      "join_parents": [
+        {
+          "clbits": [],
+          "end": 17,
+          "name": "t",
+          "predecessors": [
+            2
+          ],
+          "qubits": [
+            1
+          ],
+          "source_id": 4,
+          "start": 14
+        },
+        {
+          "clbits": [],
+          "end": 25,
+          "name": "t",
+          "predecessors": [
+            2
+          ],
+          "qubits": [
+            2
+          ],
+          "source_id": 5,
+          "start": 14
+        }
+      ],
+      "join_source_id": 7,
+      "next_actual_index": 1,
+      "next_candidates": [
+        {
+          "bound": 67,
+          "candidate_index": 0,
+          "first_CX_join_ready": 31,
+          "front": 3,
+          "legal_saved_candidate": true,
+          "pool_sha256": "5af0399c6f7065d9678ee54740519badec928dbdc9729785c015d0a2111df108",
+          "r1": 38,
+          "step": [
+            [
+              3,
+              [
+                2
+              ],
+              [
+                83,
+                82,
+                81,
+                80,
+                79,
+                78,
+                77
+              ]
+            ],
+            [
+              2,
+              [
+                1
+              ],
+              [
+                101,
+                102,
+                103,
+                104,
+                105,
+                106,
+                95,
+                84,
+                73,
+                62,
+                51,
+                40,
+                29,
+                18,
+                17,
+                6,
+                5
+              ]
+            ]
+          ],
+          "time_step": 14
+        },
+        {
+          "bound": 61,
+          "candidate_index": 1,
+          "first_CX_join_ready": 25,
+          "front": 3,
+          "legal_saved_candidate": true,
+          "pool_sha256": "5af0399c6f7065d9678ee54740519badec928dbdc9729785c015d0a2111df108",
+          "r1": 38,
+          "step": [
+            [
+              2,
+              [
+                1
+              ],
+              [
+                79,
+                78,
+                77
+              ]
+            ],
+            [
+              3,
+              [
+                2
+              ],
+              [
+                83,
+                82,
+                71,
+                60,
+                49,
+                38,
+                27,
+                16,
+                15,
+                4,
+                5
+              ]
+            ]
+          ],
+          "time_step": 14
+        }
+      ],
+      "next_native_index": 0,
+      "next_time": 14,
+      "selected": {
+        "bound": 51,
+        "r1": 18,
+        "step": [
+          [
+            4,
+            [
+              0
+            ],
+            [
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      }
+    },
+    "author_native": {
+      "actual_join_start": 23,
+      "first_pool_sha256": "470dc5e15c6c6b8ee7c1e52ba1a0f685d369d4752f1c21a9b3b8979d60964813",
+      "first_time": 12,
+      "join_parents": [
+        {
+          "clbits": [],
+          "end": 23,
+          "name": "t",
+          "predecessors": [
+            2
+          ],
+          "qubits": [
+            1
+          ],
+          "source_id": 4,
+          "start": 12
+        },
+        {
+          "clbits": [],
+          "end": 23,
+          "name": "t",
+          "predecessors": [
+            2
+          ],
+          "qubits": [
+            2
+          ],
+          "source_id": 5,
+          "start": 14
+        }
+      ],
+      "join_source_id": 7,
+      "next_actual_index": 0,
+      "next_candidates": [
+        {
+          "bound": 59,
+          "candidate_index": 0,
+          "first_CX_join_ready": 23,
+          "front": 3,
+          "legal_saved_candidate": true,
+          "pool_sha256": "4011858d929e8bb1241bcfd03758749b653fa1b87967832dbb40208d30ca0140",
+          "r1": 37,
+          "step": [
+            [
+              4,
+              [
+                0
+              ],
+              [
+                27,
+                16,
+                15,
+                4,
+                5
+              ]
+            ],
+            [
+              3,
+              [
+                2
+              ],
+              [
+                105,
+                104,
+                103,
+                102,
+                101,
+                100,
+                89,
+                78,
+                77
+              ]
+            ]
+          ],
+          "time_step": 14
+        },
+        {
+          "bound": 59,
+          "candidate_index": 1,
+          "first_CX_join_ready": 23,
+          "front": 3,
+          "legal_saved_candidate": true,
+          "pool_sha256": "4011858d929e8bb1241bcfd03758749b653fa1b87967832dbb40208d30ca0140",
+          "r1": 37,
+          "step": [
+            [
+              3,
+              [
+                2
+              ],
+              [
+                105,
+                104,
+                103,
+                102,
+                101,
+                100,
+                89,
+                78,
+                77
+              ]
+            ],
+            [
+              4,
+              [
+                0
+              ],
+              [
+                27,
+                16,
+                15,
+                4,
+                5
+              ]
+            ]
+          ],
+          "time_step": 14
+        }
+      ],
+      "next_native_index": 0,
+      "next_time": 14,
+      "selected": {
+        "bound": 59,
+        "r1": 19,
+        "step": [
+          [
+            2,
+            [
+              1
+            ],
+            [
+              79,
+              80,
+              69,
+              58,
+              47,
+              36,
+              25,
+              14,
+              13,
+              2,
+              3
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "decision": "Future source spans alone still rank72vs70 incorrectly;observed supply-readiness graph explains120vs122. Keep stopped selector stopped;no new weight/seed/path trial.",
+  "scope": "Observed two-decision trajectories and local saved-pool branch checks. Not a single-decision causal intervention or a complete new benchmark schedule."
+}

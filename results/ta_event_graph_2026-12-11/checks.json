@@ -1,0 +1,117 @@
+{
+  "full_suite": {
+    "passed": 455,
+    "seconds": 326.75,
+    "log": "tests.log"
+  },
+  "new_contract_checks": {
+    "passed": 10,
+    "seconds": 0.98
+  },
+  "local_link_targets": 148,
+  "previous_pool_snapshot_hashes": 177,
+  "prior_integrity": {
+    "current_artifact_hashes": 27,
+    "historical_live_pages": 5,
+    "historical_commit": "36eab532ea0abb1566dd47888367facd7f02cc20",
+    "old_runtime_unchanged": 135
+  },
+  "previous_complete_TA_replays": [
+    {
+      "layout": "compact",
+      "clock": {
+        "complete_source_operations": 119,
+        "outputs": 5,
+        "resource_reservations": 51,
+        "checked_actions": 225,
+        "time_step": 96,
+        "valid": true
+      },
+      "signed_generators": 10,
+      "joint_readout_probabilities": 32,
+      "time_step": 96,
+      "bound_gap": 0,
+      "new_routes": 0,
+      "new_physical_compiles": 0,
+      "new_shots": 0
+    },
+    {
+      "layout": "square_sparse",
+      "clock": {
+        "complete_source_operations": 119,
+        "outputs": 5,
+        "resource_reservations": 51,
+        "checked_actions": 225,
+        "time_step": 96,
+        "valid": true
+      },
+      "signed_generators": 10,
+      "joint_readout_probabilities": 32,
+      "time_step": 96,
+      "bound_gap": 0,
+      "new_routes": 0,
+      "new_physical_compiles": 0,
+      "new_shots": 0
+    }
+  ],
+  "peer_readonly_replay": {
+    "snapshot_checked": true,
+    "cases": [
+      {
+        "id": "t_gate_outcome0_direct",
+        "ticks": 62,
+        "fault_channels": 30990,
+        "exact_distance_in_declared_fault_set": 3,
+        "geometry_distance_adopt": true,
+        "t_injection_claim_adopt": false
+      },
+      {
+        "id": "t_gate_outcome1_s_corrected",
+        "ticks": 90,
+        "fault_channels": 41801,
+        "exact_distance_in_declared_fault_set": 3,
+        "geometry_distance_adopt": true,
+        "t_injection_claim_adopt": false
+      }
+    ],
+    "new_physical_compiles": 0,
+    "deterministic_rescans": 0,
+    "new_routes": 0,
+    "new_shots": 0
+  },
+  "research": {
+    "new_mapping": 0,
+    "new_routes": 0,
+    "new_compile_runs": 0,
+    "new_physical_compiles": 0,
+    "new_MC": 0,
+    "new_decode": 0,
+    "new_shots": 0,
+    "mu": 0
+  },
+  "formal_analysis": {
+    "existing_full_plans": 5,
+    "saved_state_candidate_checks": 74,
+    "candidate_definition": "Per-front ordered gate/path tuples;different orders may share physical geometry",
+    "analysis_scope": "Ex-post observed demand-policy/fixed-plan certificate,not prospective efficacy",
+    "new_compile_wall_seconds": null
+  },
+  "software_sampling": "Existing suite p0/deterministic fixtures remain separate;new10tests and event analyzer call no sampler. No separately instrumented sampler count in this execution.",
+  "runtime": "Python3.12.16/locked dependencies,pinned originalwisq97c12a5;all route/search/driver functions are forbidden in newreader",
+  "old_archive_restore": {
+    "restored": 3918,
+    "unchanged": 602,
+    "archives_verified": 32
+  },
+  "graph_archive_restore": {
+    "logical_snapshots_verified": 1,
+    "parts_verified": 7,
+    "files": 1184,
+    "restored": 1184,
+    "unchanged": 0,
+    "archive_sha256": "e192bb035dcdf801f133a6f42eae23decacbc4a57c3c4031f3592f2854d0f26b",
+    "research_new_shots": 0
+  },
+  "environment_interruption": "One transient exec transport timeout,then same restored checkout resumed;no frozen artifact changed or research execution lost",
+  "navigation_policy": "Five mutable navigation pages excluded;old historical publication-byte rule preserved"
+}
