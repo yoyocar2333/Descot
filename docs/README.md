@@ -2,7 +2,7 @@
 
 [回首頁](../README.md) · [結果總覽](../results/README.md)
 
-**最新原生事件圖增量：**[完整供應與critical-path證書](../results/ta_event_graph_2026-12-11/README_ZH.md)直接重用原`executable_subset`與既有TA clock，五份完整plan逐步重播、全部74個已存候選footprint合法。來源DAG僅加事後path spans仍會錯排，供應readiness才能精確重建120／122；原selector維持停止。沒有新routing／compile或改預設reward，程式／raw集中一個結果目錄。[前輪原碼hook與完整16-wire差異](../results/native_time_pool_2026-12-10/README_ZH.md)保留。
+**最新事前原生前推增量：**[完整16-wire、三控制120／122／124步與停止判定](../results/native_ready_group_2026-12-12/README_ZH.md)從當前state複製cold供應／pending／XZ與租用，前推原native policy以預測ready群完成，決策不讀未來raw。局部完成較早仍延後critical CX；採納前推／成本帳，停止此目標。原native／舊bound控制完整timeline逐byte重現，沒有改預設scheduler。[先前完整事件圖](../results/ta_event_graph_2026-12-11/README_ZH.md)與[原碼hook差異](../results/native_time_pool_2026-12-10/README_ZH.md)仍在原路徑。
 
 **完整公開 S† 已接通：**[119原操作／5輸出，96-step下界與停止判定](../results/ta_complete_2026-12-09/README_ZH.md)。這批直接重用下方TA原碼patch／compiler，不再增生搜尋器。最新只讀重播為 `.venv/bin/python results/ta_complete_2026-12-09/verify.py`，同時核對舊runtime／TA raw；舊快照包含的五個導航頁依原publication commit核對，讓入口仍可維護而不改舊manifest。
 
@@ -61,7 +61,7 @@
 | 完整隨機輸出與故障資格 | [native_random_readout.py](../native_random_readout.py)、[native_fault_distance.py](../native_fault_distance.py) | [LPN 完整輸出](NATIVE_LPN_READOUT_2026-12-06_ZH.md) |
 | CZ 完整來源與原生 order 控制 | [native_graphstate.py](../native_graphstate.py)、[run_native_graphstate.py](../run_native_graphstate.py) | [graph-state 方法與原文](NATIVE_GRAPHSTATE_2026-12-07_ZH.md) |
 | 原生 reward-only lookahead 對照 | [author_two_step.py](../author_two_step.py)、[run_author_native_two.py](../run_author_native_two.py) | [Author＋Two 原始結果](../results/author_native_two_2026-11-28/README_ZH.md) |
-| 原生已試候選的時間score消融 | [native_pool／projected_bound](../results/native_time_pool_2026-12-10/run.py)；不新增path呼叫 | [完整16-wire、候選池、負結果與停止](../results/native_time_pool_2026-12-10/README_ZH.md) |
+| 原生已試候選的時間score與事前資源前推 | [forecast／chooser](../results/native_ready_group_2026-12-12/run.py)，沿用原native搜尋，額外future path工作另帳；[舊bound](../results/native_time_pool_2026-12-10/run.py)保留 | [完整來源、凍結預算、三控制與停止](../results/native_ready_group_2026-12-12/README_ZH.md) |
 | 完整按需供應／critical-path事件圖 | [replay／event_graph／longest](../results/ta_event_graph_2026-12-11/run.py)；直接沿用原ready subset與已存paths | [五來源、無錨點證書與排序失準機制](../results/ta_event_graph_2026-12-11/README_ZH.md) |
 
 `run_*.py` 通常是批次執行；`verify_*.py`／`report_*.py` 是各自里程碑的核對或報表，仍須讀該次 README 確認是否有額外計算。`results/<批次>/` 中的腳本屬該批凍結／後處理，不必逐份當成新的主程式。這些分類是閱讀順序，不是聲稱所有舊模組已合併成單一新 scheduler。

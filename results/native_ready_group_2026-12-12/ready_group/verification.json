@@ -1,0 +1,42 @@
+{
+  "clock": {
+    "checked_actions": 276,
+    "complete_source_operations": 36,
+    "outputs": 0,
+    "resource_reservations": 59,
+    "time_step": 124,
+    "valid": true
+  },
+  "logical": {
+    "active_matrix_shape": [
+      8,
+      8
+    ],
+    "active_qubits": [
+      0,
+      1,
+      2
+    ],
+    "complete_source_operations": 36,
+    "emitted_logical_matrix_sha256": "0f0ab73b7fdec0788d11d03c62734b56ef7ae4180619fc1bf3f6326e577cdecf",
+    "full_unitary": "U(active0,1,2) tensor I(on13 untouched spectator wires)",
+    "max_error": 1.7763568394002505e-15,
+    "scope": "Full ideal source gate semantics by support factorization, not physical T injection/encoding qualification",
+    "source_logical_matrix_sha256": "0f0ab73b7fdec0788d11d03c62734b56ef7ae4180619fc1bf3f6326e577cdecf",
+    "spectator_qubits": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  }
+}
