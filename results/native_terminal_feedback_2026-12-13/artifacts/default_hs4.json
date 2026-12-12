@@ -1,0 +1,172 @@
+{
+  "gate_route_calls": 12,
+  "observed": [
+    {
+      "orders_tried": 3,
+      "ready_ids": [
+        0,
+        1
+      ],
+      "remaining_after": [
+        2,
+        3
+      ],
+      "remaining_before": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected": [
+        [
+          0,
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            12,
+            23,
+            34,
+            35
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            3
+          ],
+          [
+            83,
+            84,
+            95,
+            106,
+            107
+          ]
+        ]
+      ],
+      "slot_index": 0
+    },
+    {
+      "orders_tried": 3,
+      "ready_ids": [
+        2,
+        3
+      ],
+      "remaining_after": [],
+      "remaining_before": [
+        2,
+        3
+      ],
+      "selected": [
+        [
+          3,
+          [
+            2,
+            3
+          ],
+          [
+            83,
+            84,
+            95,
+            106,
+            107
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ],
+          [
+            11,
+            12,
+            23,
+            34,
+            35
+          ]
+        ]
+      ],
+      "slot_index": 1
+    }
+  ],
+  "order_evaluations": 6,
+  "orders_tried": 6,
+  "rng_final_sha256": "a215be9bfedd3c19c963d489b5a35a73bd780eadcae3a845889a98adb7e9bd9f",
+  "schedule_sha256": "77710032365db26c2c073a0de60c5cd652f1c91f2e9ff5937722a70b91413a92",
+  "score_calls": 8,
+  "steps": [
+    [
+      [
+        0,
+        [
+          0,
+          1
+        ],
+        [
+          11,
+          12,
+          23,
+          34,
+          35
+        ]
+      ],
+      [
+        1,
+        [
+          2,
+          3
+        ],
+        [
+          83,
+          84,
+          95,
+          106,
+          107
+        ]
+      ]
+    ],
+    [
+      [
+        3,
+        [
+          2,
+          3
+        ],
+        [
+          83,
+          84,
+          95,
+          106,
+          107
+        ]
+      ],
+      [
+        2,
+        [
+          0,
+          1
+        ],
+        [
+          11,
+          12,
+          23,
+          34,
+          35
+        ]
+      ]
+    ]
+  ],
+  "timing": {
+    "calibration_seconds": 0,
+    "decode_seconds": 0,
+    "monte_carlo_seconds": 0,
+    "physical_compile_seconds": 0,
+    "routing_wall_seconds": 0.001349258999880476,
+    "scorer_inclusive_seconds": 3.3149995033454616e-06,
+    "search_other_seconds": 0.0013459440003771306
+  }
+}

@@ -1,0 +1,722 @@
+{
+  "any_error_pair_checks": 1024,
+  "arbitrary_input_density_matrix": true,
+  "complete_joint_outputs": 32,
+  "complete_output_bijection": true,
+  "controller_truth_table": [
+    {
+      "decoded_logical_bits": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "original_classical_bits": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "original_classical_bits": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "original_classical_bits": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "original_classical_bits": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "original_classical_bits": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "original_classical_bits": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "original_classical_bits": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "original_classical_bits": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "original_classical_bits": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "original_classical_bits": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "original_classical_bits": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "original_classical_bits": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "original_classical_bits": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "original_classical_bits": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "original_classical_bits": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "original_classical_bits": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "original_classical_bits": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "original_classical_bits": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "original_classical_bits": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "original_classical_bits": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "original_classical_bits": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "original_classical_bits": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "original_classical_bits": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "original_classical_bits": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "original_classical_bits": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "original_classical_bits": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "original_classical_bits": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "original_classical_bits": [
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "original_classical_bits": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "original_classical_bits": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "original_classical_bits": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "decoded_logical_bits": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "original_classical_bits": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "effect_sha256": "7e720f82f9acc5de3892ae35b67ce9d4ee5cd7f65c403e4992aa6a7def68af10",
+      "max_error": 0.0,
+      "output": 0,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "c725199caf3e6c8b9febf325c4fe5d475232cbf8bd0c1782add442eee792dcda",
+      "max_error": 0.0,
+      "output": 1,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "ca4fe118fe5facc3bd6b992b4826c5ad4c220471a61bae415dc335ec8fb6c55c",
+      "max_error": 0.0,
+      "output": 2,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "de01cba1cf8325b9ccb318c52ce9a91218386c1b651764d5828acfa3c53c6c7a",
+      "max_error": 0.0,
+      "output": 3,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "d5d784a8ccc035a4110f16012bb9a926ac21cdf6a8abd56c5e3fbbf66c655367",
+      "max_error": 0.0,
+      "output": 4,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "27de04ed9b922191734e0268afe38a30b9d03022e27805f911d9e0ebf072315f",
+      "max_error": 0.0,
+      "output": 5,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "47e3e4791bb3b2b8f3bafcecf766f6034935ceb740da2cd7be0b07a1fbd7098e",
+      "max_error": 0.0,
+      "output": 6,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "300a02a49a1f07f7d8eb9b046a91d31f2e3b75a5572d3ae50452db9bfc558aab",
+      "max_error": 0.0,
+      "output": 7,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "9e97833609b1841890a5a22cfca5dd99957eee8f019e2b060b82fabe44b6f8b9",
+      "max_error": 0.0,
+      "output": 8,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "c0803908b5f693da276d4d052f15cc81ac0ce0914652e7d493d08b6074cfe394",
+      "max_error": 0.0,
+      "output": 9,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "a7c36431e0156f9fc92030de3275bcb66cee72687bfa9e6b91d899374ec0da20",
+      "max_error": 0.0,
+      "output": 10,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "fa5992231b50d413ffec369405f3e3f06fa530555b3c11b993c90dd16cbe11ac",
+      "max_error": 0.0,
+      "output": 11,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "e05f08cd175646bcd5787f6119401f149daa4db01baa577f7d150e7a616506ea",
+      "max_error": 0.0,
+      "output": 12,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "4c07ff5ba118234ebcfccf4ec7e9045564c3b1fcf7d9ca64144ed62f3ef0c86a",
+      "max_error": 0.0,
+      "output": 13,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "87448064b2b043c6f4f79ba6fa5e66f461018bd0ad39fcb784846b7f73653337",
+      "max_error": 0.0,
+      "output": 14,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "2bd6984700d79c5d3234c68d10147b955b66e011a684b83974fe317c04135106",
+      "max_error": 0.0,
+      "output": 15,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "03d36e63ae22540af07dc796c24e3ce977aeca96b855342048fffb6a543c8e32",
+      "max_error": 0.0,
+      "output": 16,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "3e2a236622dae7047ed70e189485cda32b17018864323eebb10a66cdbe353be0",
+      "max_error": 0.0,
+      "output": 17,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "b8bd4a1f5840e8e0c874fbf6b981912d582b295efa50312f2932d532cf868348",
+      "max_error": 0.0,
+      "output": 18,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "a0681e0815970425b9e53a878a5b59c666feb07cbb09d77d39c71e96554b279c",
+      "max_error": 0.0,
+      "output": 19,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "807938932967d3e7c7c723fa8f7f18879d46c89bad163381388af73aa389e3f1",
+      "max_error": 0.0,
+      "output": 20,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "b44003e478b19a888ab993a27fb4f731f4a941e0ca9af38959922ddf1c5125a5",
+      "max_error": 0.0,
+      "output": 21,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "4a79de79709b32951355c377f8d71de477992a349d988feba6b16196ee35f6c3",
+      "max_error": 0.0,
+      "output": 22,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "dfb66537b64f2f9ff8f585c092c94b79d86696646e2cf205e7daef5273d19f39",
+      "max_error": 0.0,
+      "output": 23,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "9b511d22f9b5764384d02008038c28d5219ad98ef4abcc6232626706e95c07b1",
+      "max_error": 0.0,
+      "output": 24,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "247fdaf332429b434d9af0f077d449635fdd29b7b79224f75e7a603346e596c9",
+      "max_error": 0.0,
+      "output": 25,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "72009901f8127381d9d136f59255b23e1331563f3767cc5362ae8efe30c44130",
+      "max_error": 0.0,
+      "output": 26,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "289b9b2cb0d2d068f920f5636ad262ee7641ac0074ad4ba068de39bbe5ca1b2a",
+      "max_error": 0.0,
+      "output": 27,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "3cdef9f4dee0ab5e6730539168273160256b255971dc2da508518a7428e6dddb",
+      "max_error": 0.0,
+      "output": 28,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "79286b44dafe95be1a65536bc5892de842867d74c201c6f791daf4ddb0ba6165",
+      "max_error": 0.0,
+      "output": 29,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "7cb6f4a292487cbc941028cf903cdba2d85f60f890c465e54e38f9de589fdaba",
+      "max_error": 0.0,
+      "output": 30,
+      "rank": 1
+    },
+    {
+      "effect_sha256": "0a7ab5fb157e505d0079b4ee59a07e6aa79cf64247564242b6c950f389553cba",
+      "max_error": 0.0,
+      "output": 31,
+      "rank": 1
+    }
+  ],
+  "identity_resolution": true,
+  "matrix_shape": [
+    32,
+    32
+  ],
+  "new_shots": 0,
+  "scope": "Joint classical instrument POVM only; terminal quantum output is measured. Reliable classical controller assumed; no general feedback, latency or error-rate improvement.",
+  "worst_effect_error": 0.0
+}

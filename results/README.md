@@ -8,6 +8,7 @@
 
 | 要看什麼 | 已有成果／判定 | 詳細入口 |
 |---|---|---|
+| 完整終端Pauli回授：qec_sm | 保留14事件／3條件式X／5輸出，32完整POVM effects等價；兩個編碼基底各272TICK／d3，原來源warm compile23.198579s。量子component＋controller合成完整來源；classical latency未知，完整hybrid makespan為null；舊physical3/10不改寫 | [原碼差異、raw與只讀重播](native_terminal_feedback_2026-12-13/README_ZH.md) · [分母](native_terminal_feedback_2026-12-13/support.json) |
 | 完整原作者含T來源／事前供應前推 | 36操作／16wires；native／舊bound／ready群三控制120／122／124 TA步，含相同shadow前推compile0.127757／0.117699／0.123165s。局部群52→48卻使critical CX／供應更晚，停止局部目標；54前推prefix／全部資源與完整unitary重播，physical T不升格 | [最新實測、原碼差異與raw](native_ready_group_2026-12-12/README_ZH.md) · [事件圖](ta_event_graph_2026-12-11/README_ZH.md) · [舊pool與計時](native_time_pool_2026-12-10/README_ZH.md) |
 | 助教成本表的完整公開 S† 來源 | 119原操作／5輸出，原Compact與SquareSparse皆96 TA time steps＝模型DAG下界；10個signed generators／32個joint輸出機率精確一致，並行保留。採納S†完整來源支持，停止此來源調參 | [實測、raw與只讀重播](ta_complete_2026-12-09/README_ZH.md) |
 | 助教指定 time-step 成本 | 完整 qec_en_n5：33 time steps、compile 0.008977 s；30 原操作／5 輸出、cold magic 準備10＋運送2＋T1＋10CX×2。原碼與新模式關閉的 hash／counts／RNG 一致。這是指定模型實作，不與舊 Stim 時間互換 | [成本、程式差異、raw／重播](ta_cost_2026-12-09/README_ZH.md) |
@@ -17,7 +18,7 @@
 | 受限移動／X-Z 狀態操作：hs4 | 原 636 TICK 無移動基準保留；gallery move-rotation 的 compact 版本 678、padded 699 TICK。完成狀態／後續 source gates／操作成本資格；這些動作未優於原基準 | [操作與成本](../docs/NATIVE_REORIENTATION_2026-12-05_ZH.md) · [compact raw／重播](native_reorientation_compact_2026-12-05/README_ZH.md) |
 | 原作者基準可重現 | 原碼／trace 關閉／trace 開啟各 84 份完整 schedule hashes 一致；搜尋 counts／最終 RNG 亦核對 | [trace 契約](../docs/NATIVE_TRACE_CONTRACT_2026-11-30_ZH.md) · [raw／重播](native_trace_2026-11-30/README_ZH.md) |
 
-完整 gate／output 支援範圍見 [active native 支援分母](native_time_2026-12-08/support.json)：新增 6q precompile-only 來源後為 10 份，frontend 5／10、完整 native ideal/readout 3／10；它不取代歷史其他 adapter 或 42-source intake 的分母。T／feedback 等未完成完整 physical 支援的來源保留拒絕原因。
+完整 gate／output 支援範圍見 [active native 支援分母](native_time_2026-12-08/support.json)：新增 6q precompile-only 來源後為 10 份，frontend 5／10、完整 native ideal/readout 3／10；它不取代歷史其他 adapter 或 42-source intake 的分母。T／一般feedback等未完成完整physical支援的來源保留拒絕原因；新增terminal-Pauli extension另列1／10，完整classical latency未定，不改寫此舊profile。
 
 ## 原 SCMR 搜尋成果：保留成功，也分清方法
 

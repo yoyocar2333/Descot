@@ -1,0 +1,61 @@
+{
+  "calibration_seconds": 0,
+  "classical_hardware_latency": null,
+  "compile_stage_sum_members": [
+    "complete_frontend",
+    "state_on_source_route",
+    "native_lowering",
+    "original_z_graph_lowering",
+    "original_z_physical_compile",
+    "hybrid_event_binding"
+  ],
+  "decode_seconds": 0,
+  "monte_carlo_seconds": 0,
+  "native": {
+    "front_state_seconds": 0.00010680999980650085,
+    "routing_wall_seconds": 0.0009041600001182815,
+    "scorer_inclusive_seconds": 0.0,
+    "search_other_seconds": 0.0007973500003117806
+  },
+  "original": {
+    "calibration_seconds": 0,
+    "decode_seconds": 0,
+    "monte_carlo_seconds": 0,
+    "physical_compile_seconds": 0,
+    "routing_wall_seconds": 0.0007140939999317197,
+    "scorer_inclusive_seconds": 0.0,
+    "search_other_seconds": 0.0007140939999317197
+  },
+  "patch_off": {
+    "calibration_seconds": 0,
+    "decode_seconds": 0,
+    "monte_carlo_seconds": 0,
+    "physical_compile_seconds": 0,
+    "routing_wall_seconds": 0.0006809139999859326,
+    "scorer_inclusive_seconds": 0.0,
+    "search_other_seconds": 0.0006809139999859326
+  },
+  "scope": "Serial warm-import measured wall seconds excluding qualification, I/O, controls and the X validation compile; shared host, not equal-CPU scheduler comparison.",
+  "stages": {
+    "complete_frontend": 0.0038382019999971817,
+    "component_x_generators": 109.4307211769999,
+    "component_x_graph_lowering": 0.01727692099984779,
+    "component_x_physical_compile": 19.901824208000107,
+    "component_x_structural_scan": 2.6910266279999178,
+    "component_x_timeline": 0.04049176300009094,
+    "existing_default_hash_route": 0.003336988000000929,
+    "full_source_32_effects": 0.013947394000069835,
+    "hybrid_event_binding": 8.191300003090873e-05,
+    "native_lowering": 0.0015869569999722444,
+    "original_source_route": 0.0008684360000188462,
+    "original_z_generators": 104.11322692999988,
+    "original_z_graph_lowering": 0.01907342200001949,
+    "original_z_joint_distribution": 1.7540805660000842,
+    "original_z_physical_compile": 23.172129205000147,
+    "original_z_structural_scan": 2.6280236239999795,
+    "original_z_timeline": 0.04493952100006027,
+    "patch_off_source_route": 0.0008245499998338346,
+    "state_on_source_route": 0.0018694409998261108,
+    "warm_original_source_compile_stage_sum_seconds": 23.198579139999993
+  }
+}

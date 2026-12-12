@@ -1,0 +1,61 @@
+{
+  "plan_sha256": "e1300b0947f3f61eb7cccab3ce8ec69d501d46515d8598e3dbd01580df331c7f",
+  "protocol_sha256": "fc739afa1a3aa333e30ffdb02357ad114a36f973149bff50ee7e405b702a304c",
+  "qualification_cases": [
+    {
+      "id": "original_z",
+      "input_bases": "zzzzz",
+      "output_bases": "zzzzz",
+      "targets": [
+        {
+          "flow": "ZIIIIZIIII",
+          "id": "Z0"
+        },
+        {
+          "flow": "IZIIIIZIII",
+          "id": "Z1"
+        },
+        {
+          "flow": "IIZIIIIZII",
+          "id": "Z2"
+        },
+        {
+          "flow": "IIIZIZZIZI",
+          "id": "Z3"
+        },
+        {
+          "flow": "IIIIZIZZIZ",
+          "id": "Z4"
+        }
+      ]
+    },
+    {
+      "id": "component_x",
+      "input_bases": "xxxxx",
+      "output_bases": "xxxxx",
+      "targets": [
+        {
+          "flow": "XIIIIXIIXI",
+          "id": "X0"
+        },
+        {
+          "flow": "IXIIIIXIXX",
+          "id": "X1"
+        },
+        {
+          "flow": "IIXIIIIXIX",
+          "id": "X2"
+        },
+        {
+          "flow": "IIIXIIIIXI",
+          "id": "X3"
+        },
+        {
+          "flow": "IIIIXIIIIX",
+          "id": "X4"
+        }
+      ]
+    }
+  ],
+  "routes_sha256": "53cb448d3d1669a05f4d4a5825df71be585c77c4bce9bce1203e07885a1e864c"
+}

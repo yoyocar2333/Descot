@@ -1,0 +1,355 @@
+{
+  "architecture": {
+    "alg_qubits": [
+      0,
+      45,
+      90,
+      135,
+      180
+    ],
+    "height": 14,
+    "magic_states": [],
+    "width": 14
+  },
+  "mapping": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      45
+    ],
+    [
+      2,
+      90
+    ],
+    [
+      3,
+      135
+    ],
+    [
+      4,
+      180
+    ]
+  ],
+  "program": {
+    "all_unitaries_clifford": true,
+    "classical_bits": 5,
+    "dag_depth_unit": "One original logical instruction, including retained barriers and measurements; not routing steps, QEC cycles, or physical TICKs.",
+    "dag_fronts": [
+      {
+        "cx_ids": [],
+        "cx_pairs": [],
+        "operation_ids": [
+          0
+        ]
+      },
+      {
+        "cx_ids": [],
+        "cx_pairs": [],
+        "operation_ids": [
+          1
+        ]
+      },
+      {
+        "cx_ids": [
+          2
+        ],
+        "cx_pairs": [
+          [
+            0,
+            3
+          ]
+        ],
+        "operation_ids": [
+          2
+        ]
+      },
+      {
+        "cx_ids": [
+          3
+        ],
+        "cx_pairs": [
+          [
+            1,
+            3
+          ]
+        ],
+        "operation_ids": [
+          3,
+          8
+        ]
+      },
+      {
+        "cx_ids": [
+          4
+        ],
+        "cx_pairs": [
+          [
+            1,
+            4
+          ]
+        ],
+        "operation_ids": [
+          4,
+          6
+        ]
+      },
+      {
+        "cx_ids": [
+          5
+        ],
+        "cx_pairs": [
+          [
+            2,
+            4
+          ]
+        ],
+        "operation_ids": [
+          5,
+          9
+        ]
+      },
+      {
+        "cx_ids": [],
+        "cx_pairs": [],
+        "operation_ids": [
+          7,
+          10
+        ]
+      }
+    ],
+    "dynamic_or_opaque_names": [],
+    "expanded_custom_gates": [],
+    "front_metric_scope": "Ready-CX count in the recorded ASAP instruction fronts; not the maximum over all delayed schedules. Incomparable CX pairs separately capture other legal choices.",
+    "full_physical_profile_supported": false,
+    "incomparable_cx_pairs": [],
+    "logical_qubits": 5,
+    "max_ready_cx": 1,
+    "model": "Pinned author SCMR abstraction: CX/T/TDG occupy one routed step; local Clifford/readout retained as zero-duration logical events. No physical gate timing/noise claims.",
+    "name": "quantum_component",
+    "non_clifford_operation_names": [],
+    "operation_counts": {
+      "barrier": 1,
+      "cx": 4,
+      "measure": 5,
+      "x": 1
+    },
+    "operations": [
+      {
+        "clbits": [],
+        "id": 0,
+        "name": "x",
+        "params": [],
+        "predecessors": [],
+        "qubits": [
+          0
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 1,
+        "name": "barrier",
+        "params": [],
+        "predecessors": [
+          0
+        ],
+        "qubits": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 2,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          1
+        ],
+        "qubits": [
+          0,
+          3
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 3,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          1,
+          2
+        ],
+        "qubits": [
+          1,
+          3
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 4,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          3
+        ],
+        "qubits": [
+          1,
+          4
+        ]
+      },
+      {
+        "clbits": [],
+        "id": 5,
+        "name": "cx",
+        "params": [],
+        "predecessors": [
+          1,
+          4
+        ],
+        "qubits": [
+          2,
+          4
+        ]
+      },
+      {
+        "clbits": [
+          3
+        ],
+        "id": 6,
+        "name": "measure",
+        "params": [],
+        "predecessors": [
+          3
+        ],
+        "qubits": [
+          3
+        ]
+      },
+      {
+        "clbits": [
+          4
+        ],
+        "id": 7,
+        "name": "measure",
+        "params": [],
+        "predecessors": [
+          5
+        ],
+        "qubits": [
+          4
+        ]
+      },
+      {
+        "clbits": [
+          0
+        ],
+        "id": 8,
+        "name": "measure",
+        "params": [],
+        "predecessors": [
+          2
+        ],
+        "qubits": [
+          0
+        ]
+      },
+      {
+        "clbits": [
+          1
+        ],
+        "id": 9,
+        "name": "measure",
+        "params": [],
+        "predecessors": [
+          4
+        ],
+        "qubits": [
+          1
+        ]
+      },
+      {
+        "clbits": [
+          2
+        ],
+        "id": 10,
+        "name": "measure",
+        "params": [],
+        "predecessors": [
+          5
+        ],
+        "qubits": [
+          2
+        ]
+      }
+    ],
+    "physical_rejection_reasons": [
+      "Current homogeneous-basis CNOT profile does not preserve these original operations: barrier, x"
+    ],
+    "routed_active_qubits": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "routed_source_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "routing_gates": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "routing_operations": [
+      "cx",
+      "cx",
+      "cx",
+      "cx"
+    ],
+    "semantics_policy": "All original operations and classical dependencies retained; custom definitions expanded without deleting gates. No CNOT-only projection is called a full benchmark.",
+    "source_sha256": "7f3ab923c59d21f0ffb5f60b9578b7fc6319225c19658b8792ad35303fdd6fc1",
+    "strict_instruction_depth": 7,
+    "terminal_readout": [
+      {
+        "classical_bit": 3,
+        "qubit": 3
+      },
+      {
+        "classical_bit": 4,
+        "qubit": 4
+      },
+      {
+        "classical_bit": 0,
+        "qubit": 0
+      },
+      {
+        "classical_bit": 1,
+        "qubit": 1
+      },
+      {
+        "classical_bit": 2,
+        "qubit": 2
+      }
+    ]
+  }
+}

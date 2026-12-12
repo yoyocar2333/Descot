@@ -1,0 +1,76 @@
+{
+  "baseline_flow_calls": 1,
+  "deterministic_correlation_rank": 5,
+  "false_accept_bound": "Stim signed baseline2^-256 per call; exact F2 input/output probes",
+  "final_logical_probes": 5,
+  "input_sign_combinations": 32,
+  "new_shots": 0,
+  "original_readout_bits": 5,
+  "relations": [
+    {
+      "input": "+Z____",
+      "physical_output": "+Z____",
+      "source_output": "-Z____"
+    },
+    {
+      "input": "+_Z_Z_",
+      "physical_output": "+Z__Z_",
+      "source_output": "+Z__Z_"
+    },
+    {
+      "input": "+_Z___",
+      "physical_output": "+_Z___",
+      "source_output": "+_Z___"
+    },
+    {
+      "input": "+__Z_Z",
+      "physical_output": "+_Z__Z",
+      "source_output": "+_Z__Z"
+    },
+    {
+      "input": "+__Z__",
+      "physical_output": "+__Z__",
+      "source_output": "+__Z__"
+    }
+  ],
+  "scope": "Full source generator/phase/position qualification. Correlation rank is not number of original output bits.",
+  "targets": [
+    {
+      "flow": "ZIIIIZIIII",
+      "id": "Z0",
+      "observable_combination": [
+        0
+      ]
+    },
+    {
+      "flow": "IZIIIIZIII",
+      "id": "Z1",
+      "observable_combination": [
+        2
+      ]
+    },
+    {
+      "flow": "IIZIIIIZII",
+      "id": "Z2",
+      "observable_combination": [
+        4
+      ]
+    },
+    {
+      "flow": "IIIZIZZIZI",
+      "id": "Z3",
+      "observable_combination": [
+        1,
+        2
+      ]
+    },
+    {
+      "flow": "IIIIZIZZIZ",
+      "id": "Z4",
+      "observable_combination": [
+        3,
+        4
+      ]
+    }
+  ]
+}

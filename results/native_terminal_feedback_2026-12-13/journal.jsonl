@@ -1,0 +1,38 @@
+{"utc": "2026-12-12T18:50:17.716581+00:00", "stage": "complete_frontend", "status": "start"}
+{"utc": "2026-12-12T18:50:17.722875+00:00", "stage": "complete_frontend", "status": "complete", "elapsed_seconds": 0.0038382019999971817}
+{"utc": "2026-12-12T18:50:17.723920+00:00", "stage": "full_source_32_effects", "status": "start"}
+{"utc": "2026-12-12T18:50:17.738836+00:00", "stage": "full_source_32_effects", "status": "complete", "elapsed_seconds": 0.013947394000069835}
+{"utc": "2026-12-12T18:50:17.747376+00:00", "stage": "existing_default_hash_route", "status": "start"}
+{"utc": "2026-12-12T18:50:17.751943+00:00", "stage": "existing_default_hash_route", "status": "complete", "elapsed_seconds": 0.003336988000000929}
+{"utc": "2026-12-12T18:50:17.753173+00:00", "stage": "original_source_route", "status": "start"}
+{"utc": "2026-12-12T18:50:17.754937+00:00", "stage": "original_source_route", "status": "complete", "elapsed_seconds": 0.0008684360000188462}
+{"utc": "2026-12-12T18:50:17.755985+00:00", "stage": "patch_off_source_route", "status": "start"}
+{"utc": "2026-12-12T18:50:17.757756+00:00", "stage": "patch_off_source_route", "status": "complete", "elapsed_seconds": 0.0008245499998338346}
+{"utc": "2026-12-12T18:50:17.758882+00:00", "stage": "state_on_source_route", "status": "start"}
+{"utc": "2026-12-12T18:50:17.761725+00:00", "stage": "state_on_source_route", "status": "complete", "elapsed_seconds": 0.0018694409998261108}
+{"utc": "2026-12-12T18:50:17.763277+00:00", "stage": "native_lowering", "status": "start"}
+{"utc": "2026-12-12T18:50:17.765923+00:00", "stage": "native_lowering", "status": "complete", "elapsed_seconds": 0.0015869569999722444}
+{"utc": "2026-12-12T18:50:17.767788+00:00", "stage": "original_z_graph_lowering", "status": "start"}
+{"utc": "2026-12-12T18:50:17.787907+00:00", "stage": "original_z_graph_lowering", "status": "complete", "elapsed_seconds": 0.01907342200001949}
+{"utc": "2026-12-12T18:50:17.791336+00:00", "stage": "original_z_physical_compile", "status": "start"}
+{"utc": "2026-12-12T18:50:40.965350+00:00", "stage": "original_z_physical_compile", "status": "complete", "elapsed_seconds": 23.172129205000147}
+{"utc": "2026-12-12T18:50:40.976075+00:00", "stage": "original_z_timeline", "status": "start"}
+{"utc": "2026-12-12T18:50:41.022251+00:00", "stage": "original_z_timeline", "status": "complete", "elapsed_seconds": 0.04493952100006027}
+{"utc": "2026-12-12T18:50:41.027303+00:00", "stage": "original_z_generators", "status": "start"}
+{"utc": "2026-12-12T18:52:25.141619+00:00", "stage": "original_z_generators", "status": "complete", "elapsed_seconds": 104.11322692999988}
+{"utc": "2026-12-12T18:52:25.144608+00:00", "stage": "original_z_joint_distribution", "status": "start"}
+{"utc": "2026-12-12T18:52:26.899845+00:00", "stage": "original_z_joint_distribution", "status": "complete", "elapsed_seconds": 1.7540805660000842}
+{"utc": "2026-12-12T18:52:26.901830+00:00", "stage": "hybrid_event_binding", "status": "start"}
+{"utc": "2026-12-12T18:52:26.903194+00:00", "stage": "hybrid_event_binding", "status": "complete", "elapsed_seconds": 8.191300003090873e-05}
+{"utc": "2026-12-12T18:52:26.904926+00:00", "stage": "original_z_structural_scan", "status": "start"}
+{"utc": "2026-12-12T18:52:29.534013+00:00", "stage": "original_z_structural_scan", "status": "complete", "elapsed_seconds": 2.6280236239999795}
+{"utc": "2026-12-12T18:52:31.002461+00:00", "stage": "component_x_graph_lowering", "status": "start"}
+{"utc": "2026-12-12T18:52:31.020868+00:00", "stage": "component_x_graph_lowering", "status": "complete", "elapsed_seconds": 0.01727692099984779}
+{"utc": "2026-12-12T18:52:31.024185+00:00", "stage": "component_x_physical_compile", "status": "start"}
+{"utc": "2026-12-12T18:52:50.927260+00:00", "stage": "component_x_physical_compile", "status": "complete", "elapsed_seconds": 19.901824208000107}
+{"utc": "2026-12-12T18:52:50.940143+00:00", "stage": "component_x_timeline", "status": "start"}
+{"utc": "2026-12-12T18:52:50.981872+00:00", "stage": "component_x_timeline", "status": "complete", "elapsed_seconds": 0.04049176300009094}
+{"utc": "2026-12-12T18:52:50.987883+00:00", "stage": "component_x_generators", "status": "start"}
+{"utc": "2026-12-12T18:54:40.420416+00:00", "stage": "component_x_generators", "status": "complete", "elapsed_seconds": 109.4307211769999}
+{"utc": "2026-12-12T18:54:40.422501+00:00", "stage": "component_x_structural_scan", "status": "start"}
+{"utc": "2026-12-12T18:54:43.114734+00:00", "stage": "component_x_structural_scan", "status": "complete", "elapsed_seconds": 2.6910266279999178}

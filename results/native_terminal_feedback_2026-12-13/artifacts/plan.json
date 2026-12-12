@@ -1,0 +1,218 @@
+{
+  "layers": [
+    {
+      "kind": "virtual_or_readout",
+      "native_slot": null,
+      "operation_ids": [
+        0
+      ],
+      "orientation_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientation_before": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "virtual_or_readout",
+      "native_slot": null,
+      "operation_ids": [
+        1
+      ],
+      "orientation_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientation_before": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cx",
+      "native_slot": 0,
+      "operation_ids": [
+        2
+      ],
+      "orientation_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientation_before": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "virtual_or_readout",
+      "native_slot": null,
+      "operation_ids": [
+        8
+      ],
+      "orientation_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientation_before": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cx",
+      "native_slot": 1,
+      "operation_ids": [
+        3
+      ],
+      "orientation_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientation_before": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "virtual_or_readout",
+      "native_slot": null,
+      "operation_ids": [
+        6
+      ],
+      "orientation_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientation_before": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cx",
+      "native_slot": 2,
+      "operation_ids": [
+        4
+      ],
+      "orientation_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientation_before": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "virtual_or_readout",
+      "native_slot": null,
+      "operation_ids": [
+        9
+      ],
+      "orientation_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientation_before": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cx",
+      "native_slot": 3,
+      "operation_ids": [
+        5
+      ],
+      "orientation_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientation_before": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "virtual_or_readout",
+      "native_slot": null,
+      "operation_ids": [
+        7,
+        10
+      ],
+      "orientation_after": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orientation_before": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "mode": "native_orientation_exact_xy_v1",
+  "scope": "Actual original Dijkstra XY paths; first-turn temporal lift. No canonical reroute or serial fallback.",
+  "spacing": 3
+}

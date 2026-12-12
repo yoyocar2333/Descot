@@ -1,0 +1,85 @@
+
+==================================== ERRORS ====================================
+_ ERROR collecting results/native_graphstate_stopped_v1_2026-12-07/artifacts/runtime/tests/test_native_graphstate.py _
+import file mismatch:
+imported module 'test_native_graphstate' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_graphstate_2026-12-07/artifacts/runtime/tests/test_native_graphstate.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_graphstate_stopped_v1_2026-12-07/artifacts/runtime/tests/test_native_graphstate.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting results/native_identity_move_2026-12-03_attempt2/runtime/tests/test_native_fault_distance.py _
+import file mismatch:
+imported module 'test_native_fault_distance' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_identity_move_2026-12-03_attempt1/runtime/tests/test_native_fault_distance.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_identity_move_2026-12-03_attempt2/runtime/tests/test_native_fault_distance.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_ ERROR collecting results/native_identity_move_2026-12-03_attempt2/runtime/tests/test_native_identity_move.py _
+import file mismatch:
+imported module 'test_native_identity_move' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_identity_move_2026-12-03_attempt1/runtime/tests/test_native_identity_move.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_identity_move_2026-12-03_attempt2/runtime/tests/test_native_identity_move.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+____________ ERROR collecting tests/test_circls_partial_control.py _____________
+import file mismatch:
+imported module 'test_circls_partial_control' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/circls_partial_bv_2026-11-28_preflight_units/frozen_source/test_circls_partial_control.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/tests/test_circls_partial_control.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+______________ ERROR collecting tests/test_common_ppm_contract.py ______________
+import file mismatch:
+imported module 'test_common_ppm_contract' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/common_ppm_bv_2026-11-29/source/tests/test_common_ppm_contract.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/tests/test_common_ppm_contract.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_____________ ERROR collecting tests/test_native_fault_distance.py _____________
+import file mismatch:
+imported module 'test_native_fault_distance' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_identity_move_2026-12-03_attempt1/runtime/tests/test_native_fault_distance.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/tests/test_native_fault_distance.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_______________ ERROR collecting tests/test_native_graphstate.py _______________
+import file mismatch:
+imported module 'test_native_graphstate' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_graphstate_2026-12-07/artifacts/runtime/tests/test_native_graphstate.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/tests/test_native_graphstate.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_____________ ERROR collecting tests/test_native_identity_move.py ______________
+import file mismatch:
+imported module 'test_native_identity_move' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_identity_move_2026-12-03_attempt1/runtime/tests/test_native_identity_move.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/tests/test_native_identity_move.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+______________ ERROR collecting tests/test_native_moving_front.py ______________
+import file mismatch:
+imported module 'test_native_moving_front' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_moving_front_2026-12-04_attempt1/runtime/tests/test_native_moving_front.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/tests/test_native_moving_front.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+_________ ERROR collecting tests/test_native_reorientation_compact.py __________
+import file mismatch:
+imported module 'test_native_reorientation_compact' has this __file__ attribute:
+  /workspace/scratch/d6aede0507f0/Descot/results/native_reorientation_compact_2026-12-05_attempt1/runtime/tests/test_native_reorientation_compact.py
+which is not the same as the test file we want to collect:
+  /workspace/scratch/d6aede0507f0/Descot/tests/test_native_reorientation_compact.py
+HINT: remove __pycache__ / .pyc files and/or use a unique basename for your test file modules
+=========================== short test summary info ============================
+ERROR results/native_graphstate_stopped_v1_2026-12-07/artifacts/runtime/tests/test_native_graphstate.py
+ERROR results/native_identity_move_2026-12-03_attempt2/runtime/tests/test_native_fault_distance.py
+ERROR results/native_identity_move_2026-12-03_attempt2/runtime/tests/test_native_identity_move.py
+ERROR tests/test_circls_partial_control.py
+ERROR tests/test_common_ppm_contract.py
+ERROR tests/test_native_fault_distance.py
+ERROR tests/test_native_graphstate.py
+ERROR tests/test_native_identity_move.py
+ERROR tests/test_native_moving_front.py
+ERROR tests/test_native_reorientation_compact.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 10 errors during collection !!!!!!!!!!!!!!!!!!!
+10 errors in 1.85s

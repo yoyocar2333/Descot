@@ -12,6 +12,8 @@
 
 ## 目前做到哪裡
 
+- **完整終端回授已接通**：`qec_sm_n5`全部14事件／3個條件式X／5輸出，以完整32個POVM effects驗證controller等價，原生量子component為272 TICK，declared-basis d3；完整hybrid時間待classical latency。[實測、原碼差異與重播](results/native_terminal_feedback_2026-12-13/README_ZH.md)
+
 - **完整原碼供應前推與比較**：`3_17_13`全部36操作／16wires，已把當前資源clone與原生後續路由接入事前評分。相同shadow預算三控制為120／122／124 TA steps；局部群完成52→48，卻延後critical CX與供應，停止此局部目標。完整原碼／state隔離／事件圖驗證保留。[集中結果與原碼差異](results/native_ready_group_2026-12-12/README_ZH.md)
 - **完整 S† 公開來源**：沿用原生搜尋與助教成本表，完整 `error_correctiond3_n5` 的119操作／5輸出，Compact／SquareSparse皆96 time steps；精確邏輯與完整輸出重播通過，已達模型下界，停止此例調參。[結果與只讀重播](results/ta_complete_2026-12-09/README_ZH.md)
 - **助教指定成本模式**：已直接接入原生 DASCOT，完整 `qec_en_n5` 為 **33 time steps／compile 0.008977 s**；保留全部 30 操作／5 輸出，含 magic-state 準備與運送。這是指定 tile 模型；[成本、原碼差異與重播](results/ta_cost_2026-12-09/README_ZH.md)集中在同一入口。
