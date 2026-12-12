@@ -1,0 +1,8 @@
+{
+  "status": "postrun_reader_only_failure",
+  "reason": "Canonical reserialization after JSON load sorts original integer factory IDs as strings. Raw current criticality timeline bytes are exactly equal to prior timeline bytes.",
+  "failed_line": "assert binary(timeline)==(PRIOR/'timeline.json').read_bytes()",
+  "repair": "Compare preserved raw timeline bytes directly in reader_v2. All frozen compiler/protocol/code and six completed comparisons remain unchanged.",
+  "additional_compiler_runs": 0,
+  "new_shots": 0
+}

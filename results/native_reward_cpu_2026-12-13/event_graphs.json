@@ -1,0 +1,7272 @@
+{
+  "criticality": {
+    "event_graph": {
+      "all_declared_data_lifetimes": 6,
+      "all_source_operations": 56,
+      "critical_edges": [
+        {
+          "from": "s2",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s3"
+        },
+        {
+          "from": "s3",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s4"
+        },
+        {
+          "from": "s4",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s6"
+        },
+        {
+          "from": "s6",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s7"
+        },
+        {
+          "from": "s7",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s8"
+        },
+        {
+          "from": "s8",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s9"
+        },
+        {
+          "from": "s9",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p22"
+        },
+        {
+          "factory": 53,
+          "from": "p22",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s10"
+        },
+        {
+          "from": "s10",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s11"
+        },
+        {
+          "from": "s11",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p42"
+        },
+        {
+          "factory": 53,
+          "from": "p42",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s12"
+        },
+        {
+          "from": "s12",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p62"
+        },
+        {
+          "factory": 53,
+          "from": "p62",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s14"
+        },
+        {
+          "from": "s14",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p86"
+        },
+        {
+          "factory": 53,
+          "from": "p86",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "source_dependency",
+          "lag": 7,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s23"
+        },
+        {
+          "from": "s23",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s25"
+        },
+        {
+          "from": "s25",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s26"
+        },
+        {
+          "from": "s26",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s27"
+        },
+        {
+          "from": "s27",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p134"
+        },
+        {
+          "factory": 53,
+          "from": "p134",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s29"
+        },
+        {
+          "from": "s29",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p154"
+        },
+        {
+          "factory": 53,
+          "from": "p154",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s31"
+        },
+        {
+          "from": "s31",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p174"
+        },
+        {
+          "factory": 53,
+          "from": "p174",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s33"
+        },
+        {
+          "from": "s33",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p203"
+        },
+        {
+          "factory": 1,
+          "from": "p203",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s40"
+        },
+        {
+          "from": "s40",
+          "kind": "source_dependency",
+          "lag": 7,
+          "to": "s41"
+        },
+        {
+          "from": "s41",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s42"
+        },
+        {
+          "from": "s42",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s45"
+        },
+        {
+          "from": "s45",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s46"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s55"
+        }
+      ],
+      "edge_relaxations": {
+        "source_spans": 62,
+        "with_fixed_lease_order": 138,
+        "with_magic_supply": 66,
+        "with_observed_demand": 138
+      },
+      "edges": [
+        {
+          "from": "s0",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s3"
+        },
+        {
+          "from": "s1",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s3"
+        },
+        {
+          "from": "s2",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s3"
+        },
+        {
+          "from": "s3",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s4"
+        },
+        {
+          "from": "s3",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s5"
+        },
+        {
+          "from": "s4",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s6"
+        },
+        {
+          "from": "s5",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s6"
+        },
+        {
+          "from": "s3",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s7"
+        },
+        {
+          "from": "s6",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s7"
+        },
+        {
+          "from": "s7",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s8"
+        },
+        {
+          "from": "s7",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s9"
+        },
+        {
+          "from": "s8",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s9"
+        },
+        {
+          "from": "s9",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s10"
+        },
+        {
+          "from": "s7",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s11"
+        },
+        {
+          "from": "s10",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s11"
+        },
+        {
+          "from": "s11",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s12"
+        },
+        {
+          "from": "s9",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s13"
+        },
+        {
+          "from": "s12",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s14"
+        },
+        {
+          "from": "s11",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s15"
+        },
+        {
+          "from": "s14",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s15"
+        },
+        {
+          "from": "s13",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s16"
+        },
+        {
+          "from": "s15",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s17"
+        },
+        {
+          "from": "s17",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s18"
+        },
+        {
+          "from": "s15",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s19"
+        },
+        {
+          "from": "s16",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s19"
+        },
+        {
+          "from": "s19",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s20"
+        },
+        {
+          "from": "s19",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s21"
+        },
+        {
+          "from": "s20",
+          "kind": "source_dependency",
+          "lag": 5,
+          "to": "s22"
+        },
+        {
+          "from": "s21",
+          "kind": "source_dependency",
+          "lag": 7,
+          "to": "s22"
+        },
+        {
+          "from": "s18",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s23"
+        },
+        {
+          "from": "s22",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s23"
+        },
+        {
+          "from": "s23",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s24"
+        },
+        {
+          "from": "s23",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s25"
+        },
+        {
+          "from": "s23",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s26"
+        },
+        {
+          "from": "s24",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s26"
+        },
+        {
+          "from": "s25",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s26"
+        },
+        {
+          "from": "s26",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s27"
+        },
+        {
+          "from": "s26",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s28"
+        },
+        {
+          "from": "s27",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s29"
+        },
+        {
+          "from": "s26",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s30"
+        },
+        {
+          "from": "s29",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s31"
+        },
+        {
+          "from": "s28",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s32"
+        },
+        {
+          "from": "s31",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s33"
+        },
+        {
+          "from": "s30",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s34"
+        },
+        {
+          "from": "s33",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s34"
+        },
+        {
+          "from": "s32",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s35"
+        },
+        {
+          "from": "s34",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s36"
+        },
+        {
+          "from": "s36",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s37"
+        },
+        {
+          "from": "s34",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s38"
+        },
+        {
+          "from": "s35",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s39"
+        },
+        {
+          "from": "s38",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s40"
+        },
+        {
+          "from": "s39",
+          "kind": "source_dependency",
+          "lag": 9,
+          "to": "s41"
+        },
+        {
+          "from": "s40",
+          "kind": "source_dependency",
+          "lag": 7,
+          "to": "s41"
+        },
+        {
+          "from": "s37",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s42"
+        },
+        {
+          "from": "s41",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s42"
+        },
+        {
+          "from": "s42",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s43"
+        },
+        {
+          "from": "s42",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s44"
+        },
+        {
+          "from": "s42",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s45"
+        },
+        {
+          "from": "s3",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s46"
+        },
+        {
+          "from": "s4",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s46"
+        },
+        {
+          "from": "s6",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s46"
+        },
+        {
+          "from": "s43",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s46"
+        },
+        {
+          "from": "s44",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s46"
+        },
+        {
+          "from": "s45",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s46"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s47"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s48"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s49"
+        },
+        {
+          "from": "s47",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s50"
+        },
+        {
+          "from": "s48",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s51"
+        },
+        {
+          "from": "s49",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s52"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s53"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s54"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s55"
+        },
+        {
+          "from": "s9",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p22"
+        },
+        {
+          "from": "s11",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p42"
+        },
+        {
+          "from": "s13",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p62"
+        },
+        {
+          "from": "s13",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p63"
+        },
+        {
+          "from": "s15",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p86"
+        },
+        {
+          "from": "s15",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p90"
+        },
+        {
+          "from": "s19",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p90"
+        },
+        {
+          "from": "s15",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p91"
+        },
+        {
+          "from": "s19",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p91"
+        },
+        {
+          "from": "s28",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p134"
+        },
+        {
+          "from": "s30",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p154"
+        },
+        {
+          "from": "s32",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p174"
+        },
+        {
+          "from": "s32",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p175"
+        },
+        {
+          "from": "s34",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p198"
+        },
+        {
+          "from": "s34",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p202"
+        },
+        {
+          "from": "s38",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p202"
+        },
+        {
+          "from": "s34",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p203"
+        },
+        {
+          "from": "s38",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p203"
+        },
+        {
+          "factory": 1,
+          "from": "p91",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s20"
+        },
+        {
+          "factory": 1,
+          "from": "p203",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s40"
+        },
+        {
+          "factory": 53,
+          "from": "p22",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s10"
+        },
+        {
+          "factory": 53,
+          "from": "p42",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s12"
+        },
+        {
+          "factory": 53,
+          "from": "p62",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s14"
+        },
+        {
+          "factory": 53,
+          "from": "p86",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s21"
+        },
+        {
+          "factory": 53,
+          "from": "p134",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s29"
+        },
+        {
+          "factory": 53,
+          "from": "p154",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s31"
+        },
+        {
+          "factory": 53,
+          "from": "p174",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s33"
+        },
+        {
+          "factory": 53,
+          "from": "p198",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s39"
+        },
+        {
+          "factory": 71,
+          "from": "p90",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s17"
+        },
+        {
+          "factory": 71,
+          "from": "p202",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s36"
+        },
+        {
+          "factory": 27,
+          "from": "p63",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s16"
+        },
+        {
+          "factory": 27,
+          "from": "p175",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s35"
+        },
+        {
+          "from": "p91",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 1,
+          "to": "s20"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 1,
+          "to": "p203"
+        },
+        {
+          "from": "p203",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 1,
+          "to": "s40"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 5,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 2,
+          "to": "s40"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 5,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 10,
+          "to": "s40"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 5,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 11,
+          "to": "s40"
+        },
+        {
+          "from": "s19",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 19,
+          "to": "s20"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 5,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 19,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 19,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 19,
+          "to": "s40"
+        },
+        {
+          "from": "s40",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 19,
+          "to": "s41"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s19"
+        },
+        {
+          "from": "s19",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s20"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 5,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s39"
+        },
+        {
+          "from": "s39",
+          "kind": "fixed_lease_order",
+          "lag": 9,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s41"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 21,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 21,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 21,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 21,
+          "to": "s39"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 22,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 22,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 22,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 22,
+          "to": "s39"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 23,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 23,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 23,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 23,
+          "to": "s39"
+        },
+        {
+          "from": "p63",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 27,
+          "to": "s16"
+        },
+        {
+          "from": "s16",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 27,
+          "to": "p175"
+        },
+        {
+          "from": "p175",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 27,
+          "to": "s35"
+        },
+        {
+          "from": "s16",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s19"
+        },
+        {
+          "from": "s19",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s35"
+        },
+        {
+          "from": "s35",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s40"
+        },
+        {
+          "from": "s40",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s41"
+        },
+        {
+          "from": "s19",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 29,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 29,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 29,
+          "to": "s41"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 32,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 32,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 32,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 32,
+          "to": "s39"
+        },
+        {
+          "from": "s16",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 37,
+          "to": "s35"
+        },
+        {
+          "from": "s35",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 37,
+          "to": "s40"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s16"
+        },
+        {
+          "from": "s16",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s19"
+        },
+        {
+          "from": "s19",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s35"
+        },
+        {
+          "from": "s35",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s40"
+        },
+        {
+          "from": "s40",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s41"
+        },
+        {
+          "from": "s4",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 39,
+          "to": "s9"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 39,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 39,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 39,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 39,
+          "to": "s32"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 41,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 41,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 41,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 41,
+          "to": "s39"
+        },
+        {
+          "from": "s4",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 48,
+          "to": "s9"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 48,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 48,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 48,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 48,
+          "to": "s32"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 49,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 49,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 49,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 49,
+          "to": "s32"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s11"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s39"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s11"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s39"
+        },
+        {
+          "from": "s10",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s12"
+        },
+        {
+          "from": "s12",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s14"
+        },
+        {
+          "from": "s14",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s29"
+        },
+        {
+          "from": "s29",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s31"
+        },
+        {
+          "from": "s31",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s33"
+        },
+        {
+          "from": "s33",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s39"
+        },
+        {
+          "from": "p22",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s10"
+        },
+        {
+          "from": "s10",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p42"
+        },
+        {
+          "from": "p42",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s12"
+        },
+        {
+          "from": "s12",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p62"
+        },
+        {
+          "from": "p62",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s14"
+        },
+        {
+          "from": "s14",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p86"
+        },
+        {
+          "from": "p86",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p134"
+        },
+        {
+          "from": "p134",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s29"
+        },
+        {
+          "from": "s29",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p154"
+        },
+        {
+          "from": "p154",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s31"
+        },
+        {
+          "from": "s31",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p174"
+        },
+        {
+          "from": "p174",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s33"
+        },
+        {
+          "from": "s33",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p198"
+        },
+        {
+          "from": "p198",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s39"
+        },
+        {
+          "from": "s4",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 56,
+          "to": "s6"
+        },
+        {
+          "from": "s4",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 57,
+          "to": "s6"
+        },
+        {
+          "from": "s6",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s9"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s10"
+        },
+        {
+          "from": "s10",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s11"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s12"
+        },
+        {
+          "from": "s12",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s14"
+        },
+        {
+          "from": "s14",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s17"
+        },
+        {
+          "from": "s17",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s29"
+        },
+        {
+          "from": "s29",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s31"
+        },
+        {
+          "from": "s31",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s33"
+        },
+        {
+          "from": "s33",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s36"
+        },
+        {
+          "from": "s10",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s12"
+        },
+        {
+          "from": "s12",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s14"
+        },
+        {
+          "from": "s14",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s17"
+        },
+        {
+          "from": "s17",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s29"
+        },
+        {
+          "from": "s29",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s31"
+        },
+        {
+          "from": "s31",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s33"
+        },
+        {
+          "from": "s33",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s36"
+        },
+        {
+          "from": "s17",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 70,
+          "to": "s36"
+        },
+        {
+          "from": "p90",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 71,
+          "to": "s17"
+        },
+        {
+          "from": "s17",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 71,
+          "to": "p202"
+        },
+        {
+          "from": "p202",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 71,
+          "to": "s36"
+        }
+      ],
+      "full_source_readouts": 6,
+      "makespan": 138,
+      "nodes": {
+        "p134": {
+          "action": "prepare_magic",
+          "actual_start": 72,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:72",
+          "qubits": []
+        },
+        "p154": {
+          "action": "prepare_magic",
+          "actual_start": 87,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:87",
+          "qubits": []
+        },
+        "p174": {
+          "action": "prepare_magic",
+          "actual_start": 102,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:102",
+          "qubits": []
+        },
+        "p175": {
+          "action": "prepare_magic",
+          "actual_start": 102,
+          "duration": 10,
+          "factory": 27,
+          "kind": "prepare",
+          "owner": "factory:27:102",
+          "qubits": []
+        },
+        "p198": {
+          "action": "prepare_magic",
+          "actual_start": 117,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:117",
+          "qubits": []
+        },
+        "p202": {
+          "action": "prepare_magic",
+          "actual_start": 119,
+          "duration": 10,
+          "factory": 71,
+          "kind": "prepare",
+          "owner": "factory:71:119",
+          "qubits": []
+        },
+        "p203": {
+          "action": "prepare_magic",
+          "actual_start": 119,
+          "duration": 10,
+          "factory": 1,
+          "kind": "prepare",
+          "owner": "factory:1:119",
+          "qubits": []
+        },
+        "p22": {
+          "action": "prepare_magic",
+          "actual_start": 6,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:6",
+          "qubits": []
+        },
+        "p42": {
+          "action": "prepare_magic",
+          "actual_start": 21,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:21",
+          "qubits": []
+        },
+        "p62": {
+          "action": "prepare_magic",
+          "actual_start": 36,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:36",
+          "qubits": []
+        },
+        "p63": {
+          "action": "prepare_magic",
+          "actual_start": 36,
+          "duration": 10,
+          "factory": 27,
+          "kind": "prepare",
+          "owner": "factory:27:36",
+          "qubits": []
+        },
+        "p86": {
+          "action": "prepare_magic",
+          "actual_start": 51,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:51",
+          "qubits": []
+        },
+        "p90": {
+          "action": "prepare_magic",
+          "actual_start": 53,
+          "duration": 10,
+          "factory": 71,
+          "kind": "prepare",
+          "owner": "factory:71:53",
+          "qubits": []
+        },
+        "p91": {
+          "action": "prepare_magic",
+          "actual_start": 53,
+          "duration": 10,
+          "factory": 1,
+          "kind": "prepare",
+          "owner": "factory:1:53",
+          "qubits": []
+        },
+        "s0": {
+          "action": "h",
+          "actual_start": 0,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:0",
+          "qubits": [
+            0
+          ],
+          "source_id": 0
+        },
+        "s1": {
+          "action": "h",
+          "actual_start": 0,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:1",
+          "qubits": [
+            1
+          ],
+          "source_id": 1
+        },
+        "s10": {
+          "action": "tdg",
+          "actual_start": 16,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:10",
+          "qubits": [
+            3
+          ],
+          "source_id": 10
+        },
+        "s11": {
+          "action": "cx",
+          "actual_start": 19,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:11",
+          "qubits": [
+            0,
+            3
+          ],
+          "source_id": 11
+        },
+        "s12": {
+          "action": "t",
+          "actual_start": 31,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:12",
+          "qubits": [
+            3
+          ],
+          "source_id": 12
+        },
+        "s13": {
+          "action": "cx",
+          "actual_start": 34,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:13",
+          "qubits": [
+            1,
+            3
+          ],
+          "source_id": 13
+        },
+        "s14": {
+          "action": "tdg",
+          "actual_start": 46,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:14",
+          "qubits": [
+            3
+          ],
+          "source_id": 14
+        },
+        "s15": {
+          "action": "cx",
+          "actual_start": 49,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:15",
+          "qubits": [
+            0,
+            3
+          ],
+          "source_id": 15
+        },
+        "s16": {
+          "action": "t",
+          "actual_start": 46,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:16",
+          "qubits": [
+            1
+          ],
+          "source_id": 16
+        },
+        "s17": {
+          "action": "t",
+          "actual_start": 63,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:17",
+          "qubits": [
+            3
+          ],
+          "source_id": 17
+        },
+        "s18": {
+          "action": "h",
+          "actual_start": 66,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:18",
+          "qubits": [
+            3
+          ],
+          "source_id": 18
+        },
+        "s19": {
+          "action": "cx",
+          "actual_start": 51,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:19",
+          "qubits": [
+            0,
+            1
+          ],
+          "source_id": 19
+        },
+        "s2": {
+          "action": "h",
+          "actual_start": 0,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:2",
+          "qubits": [
+            2
+          ],
+          "source_id": 2
+        },
+        "s20": {
+          "action": "t",
+          "actual_start": 63,
+          "duration": 5,
+          "kind": "source",
+          "owner": "source:20",
+          "qubits": [
+            0
+          ],
+          "source_id": 20
+        },
+        "s21": {
+          "action": "tdg",
+          "actual_start": 61,
+          "duration": 7,
+          "kind": "source",
+          "owner": "source:21",
+          "qubits": [
+            1
+          ],
+          "source_id": 21
+        },
+        "s22": {
+          "action": "cx",
+          "actual_start": 68,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:22",
+          "qubits": [
+            0,
+            1
+          ],
+          "source_id": 22
+        },
+        "s23": {
+          "action": "barrier",
+          "actual_start": 70,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:23",
+          "qubits": [
+            0,
+            1,
+            3
+          ],
+          "source_id": 23
+        },
+        "s24": {
+          "action": "x",
+          "actual_start": 70,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:24",
+          "qubits": [
+            0
+          ],
+          "source_id": 24
+        },
+        "s25": {
+          "action": "x",
+          "actual_start": 70,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:25",
+          "qubits": [
+            1
+          ],
+          "source_id": 25
+        },
+        "s26": {
+          "action": "barrier",
+          "actual_start": 70,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:26",
+          "qubits": [
+            0,
+            1,
+            3
+          ],
+          "source_id": 26
+        },
+        "s27": {
+          "action": "h",
+          "actual_start": 70,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:27",
+          "qubits": [
+            3
+          ],
+          "source_id": 27
+        },
+        "s28": {
+          "action": "cx",
+          "actual_start": 70,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:28",
+          "qubits": [
+            1,
+            3
+          ],
+          "source_id": 28
+        },
+        "s29": {
+          "action": "tdg",
+          "actual_start": 82,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:29",
+          "qubits": [
+            3
+          ],
+          "source_id": 29
+        },
+        "s3": {
+          "action": "barrier",
+          "actual_start": 0,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:3",
+          "qubits": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source_id": 3
+        },
+        "s30": {
+          "action": "cx",
+          "actual_start": 85,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:30",
+          "qubits": [
+            0,
+            3
+          ],
+          "source_id": 30
+        },
+        "s31": {
+          "action": "t",
+          "actual_start": 97,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:31",
+          "qubits": [
+            3
+          ],
+          "source_id": 31
+        },
+        "s32": {
+          "action": "cx",
+          "actual_start": 100,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:32",
+          "qubits": [
+            1,
+            3
+          ],
+          "source_id": 32
+        },
+        "s33": {
+          "action": "tdg",
+          "actual_start": 112,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:33",
+          "qubits": [
+            3
+          ],
+          "source_id": 33
+        },
+        "s34": {
+          "action": "cx",
+          "actual_start": 115,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:34",
+          "qubits": [
+            0,
+            3
+          ],
+          "source_id": 34
+        },
+        "s35": {
+          "action": "t",
+          "actual_start": 112,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:35",
+          "qubits": [
+            1
+          ],
+          "source_id": 35
+        },
+        "s36": {
+          "action": "t",
+          "actual_start": 129,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:36",
+          "qubits": [
+            3
+          ],
+          "source_id": 36
+        },
+        "s37": {
+          "action": "h",
+          "actual_start": 132,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:37",
+          "qubits": [
+            3
+          ],
+          "source_id": 37
+        },
+        "s38": {
+          "action": "cx",
+          "actual_start": 117,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:38",
+          "qubits": [
+            0,
+            1
+          ],
+          "source_id": 38
+        },
+        "s39": {
+          "action": "t",
+          "actual_start": 127,
+          "duration": 9,
+          "kind": "source",
+          "owner": "source:39",
+          "qubits": [
+            0
+          ],
+          "source_id": 39
+        },
+        "s4": {
+          "action": "cx",
+          "actual_start": 0,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:4",
+          "qubits": [
+            2,
+            4
+          ],
+          "source_id": 4
+        },
+        "s40": {
+          "action": "tdg",
+          "actual_start": 129,
+          "duration": 7,
+          "kind": "source",
+          "owner": "source:40",
+          "qubits": [
+            1
+          ],
+          "source_id": 40
+        },
+        "s41": {
+          "action": "cx",
+          "actual_start": 136,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:41",
+          "qubits": [
+            0,
+            1
+          ],
+          "source_id": 41
+        },
+        "s42": {
+          "action": "barrier",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:42",
+          "qubits": [
+            0,
+            1,
+            3
+          ],
+          "source_id": 42
+        },
+        "s43": {
+          "action": "x",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:43",
+          "qubits": [
+            0
+          ],
+          "source_id": 43
+        },
+        "s44": {
+          "action": "x",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:44",
+          "qubits": [
+            1
+          ],
+          "source_id": 44
+        },
+        "s45": {
+          "action": "x",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:45",
+          "qubits": [
+            3
+          ],
+          "source_id": 45
+        },
+        "s46": {
+          "action": "barrier",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:46",
+          "qubits": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source_id": 46
+        },
+        "s47": {
+          "action": "h",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:47",
+          "qubits": [
+            0
+          ],
+          "source_id": 47
+        },
+        "s48": {
+          "action": "h",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:48",
+          "qubits": [
+            1
+          ],
+          "source_id": 48
+        },
+        "s49": {
+          "action": "h",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:49",
+          "qubits": [
+            2
+          ],
+          "source_id": 49
+        },
+        "s5": {
+          "action": "x",
+          "actual_start": 0,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:5",
+          "qubits": [
+            3
+          ],
+          "source_id": 5
+        },
+        "s50": {
+          "action": "measure",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:50",
+          "qubits": [
+            0
+          ],
+          "source_id": 50
+        },
+        "s51": {
+          "action": "measure",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:51",
+          "qubits": [
+            1
+          ],
+          "source_id": 51
+        },
+        "s52": {
+          "action": "measure",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:52",
+          "qubits": [
+            2
+          ],
+          "source_id": 52
+        },
+        "s53": {
+          "action": "measure",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:53",
+          "qubits": [
+            3
+          ],
+          "source_id": 53
+        },
+        "s54": {
+          "action": "measure",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:54",
+          "qubits": [
+            4
+          ],
+          "source_id": 54
+        },
+        "s55": {
+          "action": "measure",
+          "actual_start": 138,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:55",
+          "qubits": [
+            5
+          ],
+          "source_id": 55
+        },
+        "s6": {
+          "action": "cx",
+          "actual_start": 2,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:6",
+          "qubits": [
+            2,
+            3
+          ],
+          "source_id": 6
+        },
+        "s7": {
+          "action": "barrier",
+          "actual_start": 4,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:7",
+          "qubits": [
+            0,
+            1,
+            3
+          ],
+          "source_id": 7
+        },
+        "s8": {
+          "action": "h",
+          "actual_start": 4,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:8",
+          "qubits": [
+            3
+          ],
+          "source_id": 8
+        },
+        "s9": {
+          "action": "cx",
+          "actual_start": 4,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:9",
+          "qubits": [
+            1,
+            3
+          ],
+          "source_id": 9
+        }
+      },
+      "scope": "Ex-post certificate of observed native plan and demand policy. Not a pre-search scorer, causal intervention, physical circuit or universally valid scheduling lower bound.",
+      "starts": {
+        "p134": 72,
+        "p154": 87,
+        "p174": 102,
+        "p175": 102,
+        "p198": 117,
+        "p202": 119,
+        "p203": 119,
+        "p22": 6,
+        "p42": 21,
+        "p62": 36,
+        "p63": 36,
+        "p86": 51,
+        "p90": 53,
+        "p91": 53,
+        "s0": 0,
+        "s1": 0,
+        "s10": 16,
+        "s11": 19,
+        "s12": 31,
+        "s13": 34,
+        "s14": 46,
+        "s15": 49,
+        "s16": 46,
+        "s17": 63,
+        "s18": 66,
+        "s19": 51,
+        "s2": 0,
+        "s20": 63,
+        "s21": 61,
+        "s22": 68,
+        "s23": 70,
+        "s24": 70,
+        "s25": 70,
+        "s26": 70,
+        "s27": 70,
+        "s28": 70,
+        "s29": 82,
+        "s3": 0,
+        "s30": 85,
+        "s31": 97,
+        "s32": 100,
+        "s33": 112,
+        "s34": 115,
+        "s35": 112,
+        "s36": 129,
+        "s37": 132,
+        "s38": 117,
+        "s39": 127,
+        "s4": 0,
+        "s40": 129,
+        "s41": 136,
+        "s42": 138,
+        "s43": 138,
+        "s44": 138,
+        "s45": 138,
+        "s46": 138,
+        "s47": 138,
+        "s48": 138,
+        "s49": 138,
+        "s5": 0,
+        "s50": 138,
+        "s51": 138,
+        "s52": 138,
+        "s53": 138,
+        "s54": 138,
+        "s55": 138,
+        "s6": 2,
+        "s7": 4,
+        "s8": 4,
+        "s9": 4
+      },
+      "terminal_duration": 0,
+      "terminal_node": "s55",
+      "topological_order": [
+        "s0",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "p22",
+        "s10",
+        "s11",
+        "p42",
+        "s12",
+        "s13",
+        "p62",
+        "p63",
+        "s14",
+        "s15",
+        "p86",
+        "s16",
+        "s19",
+        "p90",
+        "p91",
+        "s17",
+        "s18",
+        "s20",
+        "s21",
+        "s22",
+        "s23",
+        "s24",
+        "s25",
+        "s26",
+        "s27",
+        "s28",
+        "p134",
+        "s29",
+        "s30",
+        "p154",
+        "s31",
+        "s32",
+        "p174",
+        "p175",
+        "s33",
+        "s34",
+        "p198",
+        "s35",
+        "s38",
+        "p202",
+        "p203",
+        "s36",
+        "s37",
+        "s39",
+        "s40",
+        "s41",
+        "s42",
+        "s43",
+        "s44",
+        "s45",
+        "s46",
+        "s47",
+        "s48",
+        "s49",
+        "s50",
+        "s51",
+        "s52",
+        "s53",
+        "s54",
+        "s55"
+      ],
+      "unexplained_start_gaps": {
+        "p134": 0,
+        "p154": 0,
+        "p174": 0,
+        "p175": 0,
+        "p198": 0,
+        "p202": 0,
+        "p203": 0,
+        "p22": 0,
+        "p42": 0,
+        "p62": 0,
+        "p63": 0,
+        "p86": 0,
+        "p90": 0,
+        "p91": 0,
+        "s0": 0,
+        "s1": 0,
+        "s10": 0,
+        "s11": 0,
+        "s12": 0,
+        "s13": 0,
+        "s14": 0,
+        "s15": 0,
+        "s16": 0,
+        "s17": 0,
+        "s18": 0,
+        "s19": 0,
+        "s2": 0,
+        "s20": 0,
+        "s21": 0,
+        "s22": 0,
+        "s23": 0,
+        "s24": 0,
+        "s25": 0,
+        "s26": 0,
+        "s27": 0,
+        "s28": 0,
+        "s29": 0,
+        "s3": 0,
+        "s30": 0,
+        "s31": 0,
+        "s32": 0,
+        "s33": 0,
+        "s34": 0,
+        "s35": 0,
+        "s36": 0,
+        "s37": 0,
+        "s38": 0,
+        "s39": 0,
+        "s4": 0,
+        "s40": 0,
+        "s41": 0,
+        "s42": 0,
+        "s43": 0,
+        "s44": 0,
+        "s45": 0,
+        "s46": 0,
+        "s47": 0,
+        "s48": 0,
+        "s49": 0,
+        "s5": 0,
+        "s50": 0,
+        "s51": 0,
+        "s52": 0,
+        "s53": 0,
+        "s54": 0,
+        "s55": 0,
+        "s6": 0,
+        "s7": 0,
+        "s8": 0,
+        "s9": 0
+      }
+    },
+    "supply_trace": [
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 16,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:6",
+        "readiness_source_parents": [
+          9
+        ],
+        "ready_t_native_ids": [
+          3
+        ],
+        "start": 6,
+        "triggering_routed_id": 3,
+        "triggering_source_id": 10
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 31,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:21",
+        "readiness_source_parents": [
+          11
+        ],
+        "ready_t_native_ids": [
+          5
+        ],
+        "start": 21,
+        "triggering_routed_id": 5,
+        "triggering_source_id": 12
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 46,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:36",
+        "readiness_source_parents": [
+          13
+        ],
+        "ready_t_native_ids": [
+          7,
+          9
+        ],
+        "start": 36,
+        "triggering_routed_id": 7,
+        "triggering_source_id": 14
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 46,
+        "factory": 27,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:27:36",
+        "readiness_source_parents": [
+          13
+        ],
+        "ready_t_native_ids": [
+          7,
+          9
+        ],
+        "start": 36,
+        "triggering_routed_id": 9,
+        "triggering_source_id": 16
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 61,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:51",
+        "readiness_source_parents": [
+          15
+        ],
+        "ready_t_native_ids": [
+          10
+        ],
+        "start": 51,
+        "triggering_routed_id": 10,
+        "triggering_source_id": 17
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 63,
+        "factory": 71,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 1,
+        "owner": "factory:71:53",
+        "readiness_source_parents": [
+          15,
+          19
+        ],
+        "ready_t_native_ids": [
+          10,
+          12,
+          13
+        ],
+        "start": 53,
+        "triggering_routed_id": 10,
+        "triggering_source_id": 17
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 63,
+        "factory": 1,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 1,
+        "owner": "factory:1:53",
+        "readiness_source_parents": [
+          15,
+          19
+        ],
+        "ready_t_native_ids": [
+          10,
+          12,
+          13
+        ],
+        "start": 53,
+        "triggering_routed_id": 12,
+        "triggering_source_id": 20
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 82,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:72",
+        "readiness_source_parents": [
+          28
+        ],
+        "ready_t_native_ids": [
+          16
+        ],
+        "start": 72,
+        "triggering_routed_id": 16,
+        "triggering_source_id": 29
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 97,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:87",
+        "readiness_source_parents": [
+          30
+        ],
+        "ready_t_native_ids": [
+          18
+        ],
+        "start": 87,
+        "triggering_routed_id": 18,
+        "triggering_source_id": 31
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 112,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:102",
+        "readiness_source_parents": [
+          32
+        ],
+        "ready_t_native_ids": [
+          20,
+          22
+        ],
+        "start": 102,
+        "triggering_routed_id": 20,
+        "triggering_source_id": 33
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 112,
+        "factory": 27,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:27:102",
+        "readiness_source_parents": [
+          32
+        ],
+        "ready_t_native_ids": [
+          20,
+          22
+        ],
+        "start": 102,
+        "triggering_routed_id": 22,
+        "triggering_source_id": 35
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 127,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:117",
+        "readiness_source_parents": [
+          34
+        ],
+        "ready_t_native_ids": [
+          23
+        ],
+        "start": 117,
+        "triggering_routed_id": 23,
+        "triggering_source_id": 36
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 129,
+        "factory": 71,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 1,
+        "owner": "factory:71:119",
+        "readiness_source_parents": [
+          34,
+          38
+        ],
+        "ready_t_native_ids": [
+          23,
+          25,
+          26
+        ],
+        "start": 119,
+        "triggering_routed_id": 23,
+        "triggering_source_id": 36
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 129,
+        "factory": 1,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 1,
+        "owner": "factory:1:119",
+        "readiness_source_parents": [
+          34,
+          38
+        ],
+        "ready_t_native_ids": [
+          23,
+          25,
+          26
+        ],
+        "start": 119,
+        "triggering_routed_id": 25,
+        "triggering_source_id": 39
+      }
+    ]
+  },
+  "gates_routed": {
+    "event_graph": {
+      "all_declared_data_lifetimes": 6,
+      "all_source_operations": 56,
+      "critical_edges": [
+        {
+          "from": "s2",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s3"
+        },
+        {
+          "from": "s3",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s4"
+        },
+        {
+          "from": "s4",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s6"
+        },
+        {
+          "from": "s6",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s7"
+        },
+        {
+          "from": "s7",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s8"
+        },
+        {
+          "from": "s8",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s9"
+        },
+        {
+          "from": "s9",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p22"
+        },
+        {
+          "factory": 53,
+          "from": "p22",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s10"
+        },
+        {
+          "from": "s10",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s11"
+        },
+        {
+          "from": "s11",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p42"
+        },
+        {
+          "factory": 53,
+          "from": "p42",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s12"
+        },
+        {
+          "from": "s12",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p62"
+        },
+        {
+          "factory": 53,
+          "from": "p62",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s14"
+        },
+        {
+          "from": "s14",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p86"
+        },
+        {
+          "factory": 53,
+          "from": "p86",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "source_dependency",
+          "lag": 7,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s23"
+        },
+        {
+          "from": "s23",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s25"
+        },
+        {
+          "from": "s25",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s26"
+        },
+        {
+          "from": "s26",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s27"
+        },
+        {
+          "from": "s27",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p134"
+        },
+        {
+          "factory": 53,
+          "from": "p134",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s29"
+        },
+        {
+          "from": "s29",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p154"
+        },
+        {
+          "factory": 53,
+          "from": "p154",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s31"
+        },
+        {
+          "from": "s31",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p174"
+        },
+        {
+          "factory": 53,
+          "from": "p174",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s33"
+        },
+        {
+          "from": "s33",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p202"
+        },
+        {
+          "factory": 71,
+          "from": "p202",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s39"
+        },
+        {
+          "from": "s39",
+          "kind": "source_dependency",
+          "lag": 11,
+          "to": "s41"
+        },
+        {
+          "from": "s41",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s42"
+        },
+        {
+          "from": "s42",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s45"
+        },
+        {
+          "from": "s45",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s46"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s55"
+        }
+      ],
+      "edge_relaxations": {
+        "source_spans": 64,
+        "with_fixed_lease_order": 142,
+        "with_magic_supply": 68,
+        "with_observed_demand": 142
+      },
+      "edges": [
+        {
+          "from": "s0",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s3"
+        },
+        {
+          "from": "s1",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s3"
+        },
+        {
+          "from": "s2",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s3"
+        },
+        {
+          "from": "s3",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s4"
+        },
+        {
+          "from": "s3",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s5"
+        },
+        {
+          "from": "s4",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s6"
+        },
+        {
+          "from": "s5",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s6"
+        },
+        {
+          "from": "s3",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s7"
+        },
+        {
+          "from": "s6",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s7"
+        },
+        {
+          "from": "s7",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s8"
+        },
+        {
+          "from": "s7",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s9"
+        },
+        {
+          "from": "s8",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s9"
+        },
+        {
+          "from": "s9",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s10"
+        },
+        {
+          "from": "s7",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s11"
+        },
+        {
+          "from": "s10",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s11"
+        },
+        {
+          "from": "s11",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s12"
+        },
+        {
+          "from": "s9",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s13"
+        },
+        {
+          "from": "s12",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s14"
+        },
+        {
+          "from": "s11",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s15"
+        },
+        {
+          "from": "s14",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s15"
+        },
+        {
+          "from": "s13",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s16"
+        },
+        {
+          "from": "s15",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s17"
+        },
+        {
+          "from": "s17",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s18"
+        },
+        {
+          "from": "s15",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s19"
+        },
+        {
+          "from": "s16",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s19"
+        },
+        {
+          "from": "s19",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s20"
+        },
+        {
+          "from": "s19",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s21"
+        },
+        {
+          "from": "s20",
+          "kind": "source_dependency",
+          "lag": 5,
+          "to": "s22"
+        },
+        {
+          "from": "s21",
+          "kind": "source_dependency",
+          "lag": 7,
+          "to": "s22"
+        },
+        {
+          "from": "s18",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s23"
+        },
+        {
+          "from": "s22",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s23"
+        },
+        {
+          "from": "s23",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s24"
+        },
+        {
+          "from": "s23",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s25"
+        },
+        {
+          "from": "s23",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s26"
+        },
+        {
+          "from": "s24",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s26"
+        },
+        {
+          "from": "s25",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s26"
+        },
+        {
+          "from": "s26",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s27"
+        },
+        {
+          "from": "s26",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s28"
+        },
+        {
+          "from": "s27",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s29"
+        },
+        {
+          "from": "s26",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s30"
+        },
+        {
+          "from": "s29",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s31"
+        },
+        {
+          "from": "s28",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s32"
+        },
+        {
+          "from": "s31",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s33"
+        },
+        {
+          "from": "s30",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s34"
+        },
+        {
+          "from": "s33",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s34"
+        },
+        {
+          "from": "s32",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s35"
+        },
+        {
+          "from": "s34",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s36"
+        },
+        {
+          "from": "s36",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s37"
+        },
+        {
+          "from": "s34",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s38"
+        },
+        {
+          "from": "s35",
+          "kind": "source_dependency",
+          "lag": 3,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s39"
+        },
+        {
+          "from": "s38",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s40"
+        },
+        {
+          "from": "s39",
+          "kind": "source_dependency",
+          "lag": 11,
+          "to": "s41"
+        },
+        {
+          "from": "s40",
+          "kind": "source_dependency",
+          "lag": 7,
+          "to": "s41"
+        },
+        {
+          "from": "s37",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s42"
+        },
+        {
+          "from": "s41",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s42"
+        },
+        {
+          "from": "s42",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s43"
+        },
+        {
+          "from": "s42",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s44"
+        },
+        {
+          "from": "s42",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s45"
+        },
+        {
+          "from": "s3",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s46"
+        },
+        {
+          "from": "s4",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s46"
+        },
+        {
+          "from": "s6",
+          "kind": "source_dependency",
+          "lag": 2,
+          "to": "s46"
+        },
+        {
+          "from": "s43",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s46"
+        },
+        {
+          "from": "s44",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s46"
+        },
+        {
+          "from": "s45",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s46"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s47"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s48"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s49"
+        },
+        {
+          "from": "s47",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s50"
+        },
+        {
+          "from": "s48",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s51"
+        },
+        {
+          "from": "s49",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s52"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s53"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s54"
+        },
+        {
+          "from": "s46",
+          "kind": "source_dependency",
+          "lag": 0,
+          "to": "s55"
+        },
+        {
+          "from": "s9",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p22"
+        },
+        {
+          "from": "s11",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p42"
+        },
+        {
+          "from": "s13",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p62"
+        },
+        {
+          "from": "s13",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p63"
+        },
+        {
+          "from": "s15",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p86"
+        },
+        {
+          "from": "s15",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p90"
+        },
+        {
+          "from": "s19",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p90"
+        },
+        {
+          "from": "s15",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p91"
+        },
+        {
+          "from": "s19",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p91"
+        },
+        {
+          "from": "s28",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p134"
+        },
+        {
+          "from": "s30",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p154"
+        },
+        {
+          "from": "s32",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p174"
+        },
+        {
+          "from": "s32",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p175"
+        },
+        {
+          "from": "s34",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p198"
+        },
+        {
+          "from": "s34",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p202"
+        },
+        {
+          "from": "s38",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p202"
+        },
+        {
+          "from": "s34",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p203"
+        },
+        {
+          "from": "s38",
+          "kind": "observed_demand_readiness",
+          "lag": 2,
+          "scope": "Captured inventory/ready-count policy branch, NOT a physical dependency",
+          "to": "p203"
+        },
+        {
+          "factory": 1,
+          "from": "p91",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s20"
+        },
+        {
+          "factory": 1,
+          "from": "p203",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s40"
+        },
+        {
+          "factory": 53,
+          "from": "p22",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s10"
+        },
+        {
+          "factory": 53,
+          "from": "p42",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s12"
+        },
+        {
+          "factory": 53,
+          "from": "p62",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s14"
+        },
+        {
+          "factory": 53,
+          "from": "p86",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s21"
+        },
+        {
+          "factory": 53,
+          "from": "p134",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s29"
+        },
+        {
+          "factory": 53,
+          "from": "p154",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s31"
+        },
+        {
+          "factory": 53,
+          "from": "p174",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s33"
+        },
+        {
+          "factory": 53,
+          "from": "p198",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s36"
+        },
+        {
+          "factory": 71,
+          "from": "p90",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s17"
+        },
+        {
+          "factory": 71,
+          "from": "p202",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s39"
+        },
+        {
+          "factory": 27,
+          "from": "p63",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s16"
+        },
+        {
+          "factory": 27,
+          "from": "p175",
+          "kind": "magic_supply",
+          "lag": 10,
+          "to": "s35"
+        },
+        {
+          "from": "p91",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 1,
+          "to": "s20"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 1,
+          "to": "p203"
+        },
+        {
+          "from": "p203",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 1,
+          "to": "s40"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 5,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 2,
+          "to": "s40"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 5,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 10,
+          "to": "s40"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 5,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 11,
+          "to": "s40"
+        },
+        {
+          "from": "s19",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 19,
+          "to": "s20"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 5,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 19,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 19,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 19,
+          "to": "s40"
+        },
+        {
+          "from": "s40",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 19,
+          "to": "s41"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s19"
+        },
+        {
+          "from": "s19",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s20"
+        },
+        {
+          "from": "s20",
+          "kind": "fixed_lease_order",
+          "lag": 5,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s39"
+        },
+        {
+          "from": "s39",
+          "kind": "fixed_lease_order",
+          "lag": 11,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 20,
+          "to": "s41"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 21,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 21,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 21,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 21,
+          "to": "s39"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 22,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 22,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 22,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 22,
+          "to": "s39"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 23,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 23,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 23,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 23,
+          "to": "s39"
+        },
+        {
+          "from": "p63",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 27,
+          "to": "s16"
+        },
+        {
+          "from": "s16",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 27,
+          "to": "p175"
+        },
+        {
+          "from": "p175",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 27,
+          "to": "s35"
+        },
+        {
+          "from": "s16",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s19"
+        },
+        {
+          "from": "s19",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s35"
+        },
+        {
+          "from": "s35",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s40"
+        },
+        {
+          "from": "s40",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 28,
+          "to": "s41"
+        },
+        {
+          "from": "s19",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 29,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 29,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 29,
+          "to": "s41"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 32,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 32,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 32,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 32,
+          "to": "s39"
+        },
+        {
+          "from": "s16",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 37,
+          "to": "s35"
+        },
+        {
+          "from": "s35",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 37,
+          "to": "s40"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s16"
+        },
+        {
+          "from": "s16",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s19"
+        },
+        {
+          "from": "s19",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s22"
+        },
+        {
+          "from": "s22",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s35"
+        },
+        {
+          "from": "s35",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s38"
+        },
+        {
+          "from": "s38",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s40"
+        },
+        {
+          "from": "s40",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 38,
+          "to": "s41"
+        },
+        {
+          "from": "s4",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 39,
+          "to": "s9"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 39,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 39,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 39,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 39,
+          "to": "s32"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 41,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 41,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 41,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 41,
+          "to": "s39"
+        },
+        {
+          "from": "s4",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 48,
+          "to": "s9"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 48,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 48,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 48,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 48,
+          "to": "s32"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 49,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 49,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 49,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 49,
+          "to": "s32"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s11"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 50,
+          "to": "s39"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s11"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 51,
+          "to": "s34"
+        },
+        {
+          "from": "s10",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s12"
+        },
+        {
+          "from": "s12",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s14"
+        },
+        {
+          "from": "s14",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 7,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s29"
+        },
+        {
+          "from": "s29",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s31"
+        },
+        {
+          "from": "s31",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s33"
+        },
+        {
+          "from": "s33",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 52,
+          "to": "s36"
+        },
+        {
+          "from": "p22",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s10"
+        },
+        {
+          "from": "s10",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p42"
+        },
+        {
+          "from": "p42",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s12"
+        },
+        {
+          "from": "s12",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p62"
+        },
+        {
+          "from": "p62",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s14"
+        },
+        {
+          "from": "s14",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p86"
+        },
+        {
+          "from": "p86",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s21"
+        },
+        {
+          "from": "s21",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p134"
+        },
+        {
+          "from": "p134",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s29"
+        },
+        {
+          "from": "s29",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p154"
+        },
+        {
+          "from": "p154",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s31"
+        },
+        {
+          "from": "s31",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p174"
+        },
+        {
+          "from": "p174",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s33"
+        },
+        {
+          "from": "s33",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "p198"
+        },
+        {
+          "from": "p198",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 53,
+          "to": "s36"
+        },
+        {
+          "from": "s4",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 56,
+          "to": "s6"
+        },
+        {
+          "from": "s4",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 57,
+          "to": "s6"
+        },
+        {
+          "from": "s6",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 59,
+          "to": "s39"
+        },
+        {
+          "from": "s6",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s9"
+        },
+        {
+          "from": "s9",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s10"
+        },
+        {
+          "from": "s10",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s11"
+        },
+        {
+          "from": "s11",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s12"
+        },
+        {
+          "from": "s12",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s13"
+        },
+        {
+          "from": "s13",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s14"
+        },
+        {
+          "from": "s14",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s15"
+        },
+        {
+          "from": "s15",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s17"
+        },
+        {
+          "from": "s17",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s28"
+        },
+        {
+          "from": "s28",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s29"
+        },
+        {
+          "from": "s29",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s30"
+        },
+        {
+          "from": "s30",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s31"
+        },
+        {
+          "from": "s31",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s32"
+        },
+        {
+          "from": "s32",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s33"
+        },
+        {
+          "from": "s33",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s34"
+        },
+        {
+          "from": "s34",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 60,
+          "to": "s36"
+        },
+        {
+          "from": "s10",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s12"
+        },
+        {
+          "from": "s12",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s14"
+        },
+        {
+          "from": "s14",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s17"
+        },
+        {
+          "from": "s17",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s29"
+        },
+        {
+          "from": "s29",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s31"
+        },
+        {
+          "from": "s31",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s33"
+        },
+        {
+          "from": "s33",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 61,
+          "to": "s36"
+        },
+        {
+          "from": "s6",
+          "kind": "fixed_lease_order",
+          "lag": 2,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 68,
+          "to": "s39"
+        },
+        {
+          "from": "s17",
+          "kind": "fixed_lease_order",
+          "lag": 3,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 70,
+          "to": "s39"
+        },
+        {
+          "from": "p90",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 71,
+          "to": "s17"
+        },
+        {
+          "from": "s17",
+          "kind": "fixed_lease_order",
+          "lag": 1,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 71,
+          "to": "p202"
+        },
+        {
+          "from": "p202",
+          "kind": "fixed_lease_order",
+          "lag": 10,
+          "scope": "Observed path/lease order only, not globally mandatory",
+          "tile": 71,
+          "to": "s39"
+        }
+      ],
+      "full_source_readouts": 6,
+      "makespan": 142,
+      "nodes": {
+        "p134": {
+          "action": "prepare_magic",
+          "actual_start": 72,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:72",
+          "qubits": []
+        },
+        "p154": {
+          "action": "prepare_magic",
+          "actual_start": 87,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:87",
+          "qubits": []
+        },
+        "p174": {
+          "action": "prepare_magic",
+          "actual_start": 102,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:102",
+          "qubits": []
+        },
+        "p175": {
+          "action": "prepare_magic",
+          "actual_start": 102,
+          "duration": 10,
+          "factory": 27,
+          "kind": "prepare",
+          "owner": "factory:27:102",
+          "qubits": []
+        },
+        "p198": {
+          "action": "prepare_magic",
+          "actual_start": 117,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:117",
+          "qubits": []
+        },
+        "p202": {
+          "action": "prepare_magic",
+          "actual_start": 119,
+          "duration": 10,
+          "factory": 71,
+          "kind": "prepare",
+          "owner": "factory:71:119",
+          "qubits": []
+        },
+        "p203": {
+          "action": "prepare_magic",
+          "actual_start": 119,
+          "duration": 10,
+          "factory": 1,
+          "kind": "prepare",
+          "owner": "factory:1:119",
+          "qubits": []
+        },
+        "p22": {
+          "action": "prepare_magic",
+          "actual_start": 6,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:6",
+          "qubits": []
+        },
+        "p42": {
+          "action": "prepare_magic",
+          "actual_start": 21,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:21",
+          "qubits": []
+        },
+        "p62": {
+          "action": "prepare_magic",
+          "actual_start": 36,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:36",
+          "qubits": []
+        },
+        "p63": {
+          "action": "prepare_magic",
+          "actual_start": 36,
+          "duration": 10,
+          "factory": 27,
+          "kind": "prepare",
+          "owner": "factory:27:36",
+          "qubits": []
+        },
+        "p86": {
+          "action": "prepare_magic",
+          "actual_start": 51,
+          "duration": 10,
+          "factory": 53,
+          "kind": "prepare",
+          "owner": "factory:53:51",
+          "qubits": []
+        },
+        "p90": {
+          "action": "prepare_magic",
+          "actual_start": 53,
+          "duration": 10,
+          "factory": 71,
+          "kind": "prepare",
+          "owner": "factory:71:53",
+          "qubits": []
+        },
+        "p91": {
+          "action": "prepare_magic",
+          "actual_start": 53,
+          "duration": 10,
+          "factory": 1,
+          "kind": "prepare",
+          "owner": "factory:1:53",
+          "qubits": []
+        },
+        "s0": {
+          "action": "h",
+          "actual_start": 0,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:0",
+          "qubits": [
+            0
+          ],
+          "source_id": 0
+        },
+        "s1": {
+          "action": "h",
+          "actual_start": 0,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:1",
+          "qubits": [
+            1
+          ],
+          "source_id": 1
+        },
+        "s10": {
+          "action": "tdg",
+          "actual_start": 16,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:10",
+          "qubits": [
+            3
+          ],
+          "source_id": 10
+        },
+        "s11": {
+          "action": "cx",
+          "actual_start": 19,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:11",
+          "qubits": [
+            0,
+            3
+          ],
+          "source_id": 11
+        },
+        "s12": {
+          "action": "t",
+          "actual_start": 31,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:12",
+          "qubits": [
+            3
+          ],
+          "source_id": 12
+        },
+        "s13": {
+          "action": "cx",
+          "actual_start": 34,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:13",
+          "qubits": [
+            1,
+            3
+          ],
+          "source_id": 13
+        },
+        "s14": {
+          "action": "tdg",
+          "actual_start": 46,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:14",
+          "qubits": [
+            3
+          ],
+          "source_id": 14
+        },
+        "s15": {
+          "action": "cx",
+          "actual_start": 49,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:15",
+          "qubits": [
+            0,
+            3
+          ],
+          "source_id": 15
+        },
+        "s16": {
+          "action": "t",
+          "actual_start": 46,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:16",
+          "qubits": [
+            1
+          ],
+          "source_id": 16
+        },
+        "s17": {
+          "action": "t",
+          "actual_start": 63,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:17",
+          "qubits": [
+            3
+          ],
+          "source_id": 17
+        },
+        "s18": {
+          "action": "h",
+          "actual_start": 66,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:18",
+          "qubits": [
+            3
+          ],
+          "source_id": 18
+        },
+        "s19": {
+          "action": "cx",
+          "actual_start": 51,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:19",
+          "qubits": [
+            0,
+            1
+          ],
+          "source_id": 19
+        },
+        "s2": {
+          "action": "h",
+          "actual_start": 0,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:2",
+          "qubits": [
+            2
+          ],
+          "source_id": 2
+        },
+        "s20": {
+          "action": "t",
+          "actual_start": 63,
+          "duration": 5,
+          "kind": "source",
+          "owner": "source:20",
+          "qubits": [
+            0
+          ],
+          "source_id": 20
+        },
+        "s21": {
+          "action": "tdg",
+          "actual_start": 61,
+          "duration": 7,
+          "kind": "source",
+          "owner": "source:21",
+          "qubits": [
+            1
+          ],
+          "source_id": 21
+        },
+        "s22": {
+          "action": "cx",
+          "actual_start": 68,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:22",
+          "qubits": [
+            0,
+            1
+          ],
+          "source_id": 22
+        },
+        "s23": {
+          "action": "barrier",
+          "actual_start": 70,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:23",
+          "qubits": [
+            0,
+            1,
+            3
+          ],
+          "source_id": 23
+        },
+        "s24": {
+          "action": "x",
+          "actual_start": 70,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:24",
+          "qubits": [
+            0
+          ],
+          "source_id": 24
+        },
+        "s25": {
+          "action": "x",
+          "actual_start": 70,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:25",
+          "qubits": [
+            1
+          ],
+          "source_id": 25
+        },
+        "s26": {
+          "action": "barrier",
+          "actual_start": 70,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:26",
+          "qubits": [
+            0,
+            1,
+            3
+          ],
+          "source_id": 26
+        },
+        "s27": {
+          "action": "h",
+          "actual_start": 70,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:27",
+          "qubits": [
+            3
+          ],
+          "source_id": 27
+        },
+        "s28": {
+          "action": "cx",
+          "actual_start": 70,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:28",
+          "qubits": [
+            1,
+            3
+          ],
+          "source_id": 28
+        },
+        "s29": {
+          "action": "tdg",
+          "actual_start": 82,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:29",
+          "qubits": [
+            3
+          ],
+          "source_id": 29
+        },
+        "s3": {
+          "action": "barrier",
+          "actual_start": 0,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:3",
+          "qubits": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source_id": 3
+        },
+        "s30": {
+          "action": "cx",
+          "actual_start": 85,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:30",
+          "qubits": [
+            0,
+            3
+          ],
+          "source_id": 30
+        },
+        "s31": {
+          "action": "t",
+          "actual_start": 97,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:31",
+          "qubits": [
+            3
+          ],
+          "source_id": 31
+        },
+        "s32": {
+          "action": "cx",
+          "actual_start": 100,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:32",
+          "qubits": [
+            1,
+            3
+          ],
+          "source_id": 32
+        },
+        "s33": {
+          "action": "tdg",
+          "actual_start": 112,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:33",
+          "qubits": [
+            3
+          ],
+          "source_id": 33
+        },
+        "s34": {
+          "action": "cx",
+          "actual_start": 115,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:34",
+          "qubits": [
+            0,
+            3
+          ],
+          "source_id": 34
+        },
+        "s35": {
+          "action": "t",
+          "actual_start": 112,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:35",
+          "qubits": [
+            1
+          ],
+          "source_id": 35
+        },
+        "s36": {
+          "action": "t",
+          "actual_start": 127,
+          "duration": 3,
+          "kind": "source",
+          "owner": "source:36",
+          "qubits": [
+            3
+          ],
+          "source_id": 36
+        },
+        "s37": {
+          "action": "h",
+          "actual_start": 130,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:37",
+          "qubits": [
+            3
+          ],
+          "source_id": 37
+        },
+        "s38": {
+          "action": "cx",
+          "actual_start": 117,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:38",
+          "qubits": [
+            0,
+            1
+          ],
+          "source_id": 38
+        },
+        "s39": {
+          "action": "t",
+          "actual_start": 129,
+          "duration": 11,
+          "kind": "source",
+          "owner": "source:39",
+          "qubits": [
+            0
+          ],
+          "source_id": 39
+        },
+        "s4": {
+          "action": "cx",
+          "actual_start": 0,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:4",
+          "qubits": [
+            2,
+            4
+          ],
+          "source_id": 4
+        },
+        "s40": {
+          "action": "tdg",
+          "actual_start": 129,
+          "duration": 7,
+          "kind": "source",
+          "owner": "source:40",
+          "qubits": [
+            1
+          ],
+          "source_id": 40
+        },
+        "s41": {
+          "action": "cx",
+          "actual_start": 140,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:41",
+          "qubits": [
+            0,
+            1
+          ],
+          "source_id": 41
+        },
+        "s42": {
+          "action": "barrier",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:42",
+          "qubits": [
+            0,
+            1,
+            3
+          ],
+          "source_id": 42
+        },
+        "s43": {
+          "action": "x",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:43",
+          "qubits": [
+            0
+          ],
+          "source_id": 43
+        },
+        "s44": {
+          "action": "x",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:44",
+          "qubits": [
+            1
+          ],
+          "source_id": 44
+        },
+        "s45": {
+          "action": "x",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:45",
+          "qubits": [
+            3
+          ],
+          "source_id": 45
+        },
+        "s46": {
+          "action": "barrier",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:46",
+          "qubits": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source_id": 46
+        },
+        "s47": {
+          "action": "h",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:47",
+          "qubits": [
+            0
+          ],
+          "source_id": 47
+        },
+        "s48": {
+          "action": "h",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:48",
+          "qubits": [
+            1
+          ],
+          "source_id": 48
+        },
+        "s49": {
+          "action": "h",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:49",
+          "qubits": [
+            2
+          ],
+          "source_id": 49
+        },
+        "s5": {
+          "action": "x",
+          "actual_start": 0,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:5",
+          "qubits": [
+            3
+          ],
+          "source_id": 5
+        },
+        "s50": {
+          "action": "measure",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:50",
+          "qubits": [
+            0
+          ],
+          "source_id": 50
+        },
+        "s51": {
+          "action": "measure",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:51",
+          "qubits": [
+            1
+          ],
+          "source_id": 51
+        },
+        "s52": {
+          "action": "measure",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:52",
+          "qubits": [
+            2
+          ],
+          "source_id": 52
+        },
+        "s53": {
+          "action": "measure",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:53",
+          "qubits": [
+            3
+          ],
+          "source_id": 53
+        },
+        "s54": {
+          "action": "measure",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:54",
+          "qubits": [
+            4
+          ],
+          "source_id": 54
+        },
+        "s55": {
+          "action": "measure",
+          "actual_start": 142,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:55",
+          "qubits": [
+            5
+          ],
+          "source_id": 55
+        },
+        "s6": {
+          "action": "cx",
+          "actual_start": 2,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:6",
+          "qubits": [
+            2,
+            3
+          ],
+          "source_id": 6
+        },
+        "s7": {
+          "action": "barrier",
+          "actual_start": 4,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:7",
+          "qubits": [
+            0,
+            1,
+            3
+          ],
+          "source_id": 7
+        },
+        "s8": {
+          "action": "h",
+          "actual_start": 4,
+          "duration": 0,
+          "kind": "source",
+          "owner": "source:8",
+          "qubits": [
+            3
+          ],
+          "source_id": 8
+        },
+        "s9": {
+          "action": "cx",
+          "actual_start": 4,
+          "duration": 2,
+          "kind": "source",
+          "owner": "source:9",
+          "qubits": [
+            1,
+            3
+          ],
+          "source_id": 9
+        }
+      },
+      "scope": "Ex-post certificate of observed native plan and demand policy. Not a pre-search scorer, causal intervention, physical circuit or universally valid scheduling lower bound.",
+      "starts": {
+        "p134": 72,
+        "p154": 87,
+        "p174": 102,
+        "p175": 102,
+        "p198": 117,
+        "p202": 119,
+        "p203": 119,
+        "p22": 6,
+        "p42": 21,
+        "p62": 36,
+        "p63": 36,
+        "p86": 51,
+        "p90": 53,
+        "p91": 53,
+        "s0": 0,
+        "s1": 0,
+        "s10": 16,
+        "s11": 19,
+        "s12": 31,
+        "s13": 34,
+        "s14": 46,
+        "s15": 49,
+        "s16": 46,
+        "s17": 63,
+        "s18": 66,
+        "s19": 51,
+        "s2": 0,
+        "s20": 63,
+        "s21": 61,
+        "s22": 68,
+        "s23": 70,
+        "s24": 70,
+        "s25": 70,
+        "s26": 70,
+        "s27": 70,
+        "s28": 70,
+        "s29": 82,
+        "s3": 0,
+        "s30": 85,
+        "s31": 97,
+        "s32": 100,
+        "s33": 112,
+        "s34": 115,
+        "s35": 112,
+        "s36": 127,
+        "s37": 130,
+        "s38": 117,
+        "s39": 129,
+        "s4": 0,
+        "s40": 129,
+        "s41": 140,
+        "s42": 142,
+        "s43": 142,
+        "s44": 142,
+        "s45": 142,
+        "s46": 142,
+        "s47": 142,
+        "s48": 142,
+        "s49": 142,
+        "s5": 0,
+        "s50": 142,
+        "s51": 142,
+        "s52": 142,
+        "s53": 142,
+        "s54": 142,
+        "s55": 142,
+        "s6": 2,
+        "s7": 4,
+        "s8": 4,
+        "s9": 4
+      },
+      "terminal_duration": 0,
+      "terminal_node": "s55",
+      "topological_order": [
+        "s0",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "p22",
+        "s10",
+        "s11",
+        "p42",
+        "s12",
+        "s13",
+        "p62",
+        "p63",
+        "s14",
+        "s15",
+        "p86",
+        "s16",
+        "s19",
+        "p90",
+        "p91",
+        "s17",
+        "s18",
+        "s20",
+        "s21",
+        "s22",
+        "s23",
+        "s24",
+        "s25",
+        "s26",
+        "s27",
+        "s28",
+        "p134",
+        "s29",
+        "s30",
+        "p154",
+        "s31",
+        "s32",
+        "p174",
+        "p175",
+        "s33",
+        "s34",
+        "p198",
+        "s35",
+        "s36",
+        "s37",
+        "s38",
+        "p202",
+        "p203",
+        "s39",
+        "s40",
+        "s41",
+        "s42",
+        "s43",
+        "s44",
+        "s45",
+        "s46",
+        "s47",
+        "s48",
+        "s49",
+        "s50",
+        "s51",
+        "s52",
+        "s53",
+        "s54",
+        "s55"
+      ],
+      "unexplained_start_gaps": {
+        "p134": 0,
+        "p154": 0,
+        "p174": 0,
+        "p175": 0,
+        "p198": 0,
+        "p202": 0,
+        "p203": 0,
+        "p22": 0,
+        "p42": 0,
+        "p62": 0,
+        "p63": 0,
+        "p86": 0,
+        "p90": 0,
+        "p91": 0,
+        "s0": 0,
+        "s1": 0,
+        "s10": 0,
+        "s11": 0,
+        "s12": 0,
+        "s13": 0,
+        "s14": 0,
+        "s15": 0,
+        "s16": 0,
+        "s17": 0,
+        "s18": 0,
+        "s19": 0,
+        "s2": 0,
+        "s20": 0,
+        "s21": 0,
+        "s22": 0,
+        "s23": 0,
+        "s24": 0,
+        "s25": 0,
+        "s26": 0,
+        "s27": 0,
+        "s28": 0,
+        "s29": 0,
+        "s3": 0,
+        "s30": 0,
+        "s31": 0,
+        "s32": 0,
+        "s33": 0,
+        "s34": 0,
+        "s35": 0,
+        "s36": 0,
+        "s37": 0,
+        "s38": 0,
+        "s39": 0,
+        "s4": 0,
+        "s40": 0,
+        "s41": 0,
+        "s42": 0,
+        "s43": 0,
+        "s44": 0,
+        "s45": 0,
+        "s46": 0,
+        "s47": 0,
+        "s48": 0,
+        "s49": 0,
+        "s5": 0,
+        "s50": 0,
+        "s51": 0,
+        "s52": 0,
+        "s53": 0,
+        "s54": 0,
+        "s55": 0,
+        "s6": 0,
+        "s7": 0,
+        "s8": 0,
+        "s9": 0
+      }
+    },
+    "supply_trace": [
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 16,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:6",
+        "readiness_source_parents": [
+          9
+        ],
+        "ready_t_native_ids": [
+          3
+        ],
+        "start": 6,
+        "triggering_routed_id": 3,
+        "triggering_source_id": 10
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 31,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:21",
+        "readiness_source_parents": [
+          11
+        ],
+        "ready_t_native_ids": [
+          5
+        ],
+        "start": 21,
+        "triggering_routed_id": 5,
+        "triggering_source_id": 12
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 46,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:36",
+        "readiness_source_parents": [
+          13
+        ],
+        "ready_t_native_ids": [
+          7,
+          9
+        ],
+        "start": 36,
+        "triggering_routed_id": 7,
+        "triggering_source_id": 14
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 46,
+        "factory": 27,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:27:36",
+        "readiness_source_parents": [
+          13
+        ],
+        "ready_t_native_ids": [
+          7,
+          9
+        ],
+        "start": 36,
+        "triggering_routed_id": 9,
+        "triggering_source_id": 16
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 61,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:51",
+        "readiness_source_parents": [
+          15
+        ],
+        "ready_t_native_ids": [
+          10
+        ],
+        "start": 51,
+        "triggering_routed_id": 10,
+        "triggering_source_id": 17
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 63,
+        "factory": 71,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 1,
+        "owner": "factory:71:53",
+        "readiness_source_parents": [
+          15,
+          19
+        ],
+        "ready_t_native_ids": [
+          10,
+          12,
+          13
+        ],
+        "start": 53,
+        "triggering_routed_id": 10,
+        "triggering_source_id": 17
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 63,
+        "factory": 1,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 1,
+        "owner": "factory:1:53",
+        "readiness_source_parents": [
+          15,
+          19
+        ],
+        "ready_t_native_ids": [
+          10,
+          12,
+          13
+        ],
+        "start": 53,
+        "triggering_routed_id": 12,
+        "triggering_source_id": 20
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 82,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:72",
+        "readiness_source_parents": [
+          28
+        ],
+        "ready_t_native_ids": [
+          16
+        ],
+        "start": 72,
+        "triggering_routed_id": 16,
+        "triggering_source_id": 29
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 97,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:87",
+        "readiness_source_parents": [
+          30
+        ],
+        "ready_t_native_ids": [
+          18
+        ],
+        "start": 87,
+        "triggering_routed_id": 18,
+        "triggering_source_id": 31
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 112,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:102",
+        "readiness_source_parents": [
+          32
+        ],
+        "ready_t_native_ids": [
+          20,
+          22
+        ],
+        "start": 102,
+        "triggering_routed_id": 20,
+        "triggering_source_id": 33
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 112,
+        "factory": 27,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:27:102",
+        "readiness_source_parents": [
+          32
+        ],
+        "ready_t_native_ids": [
+          20,
+          22
+        ],
+        "start": 102,
+        "triggering_routed_id": 22,
+        "triggering_source_id": 35
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 127,
+        "factory": 53,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          53,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 0,
+        "owner": "factory:53:117",
+        "readiness_source_parents": [
+          34
+        ],
+        "ready_t_native_ids": [
+          23
+        ],
+        "start": 117,
+        "triggering_routed_id": 23,
+        "triggering_source_id": 36
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 129,
+        "factory": 71,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          71,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 1,
+        "owner": "factory:71:119",
+        "readiness_source_parents": [
+          34,
+          38
+        ],
+        "ready_t_native_ids": [
+          23,
+          25,
+          26
+        ],
+        "start": 119,
+        "triggering_routed_id": 23,
+        "triggering_source_id": 36
+      },
+      {
+        "chosen_manhattan_distance": 3,
+        "end": 129,
+        "factory": 1,
+        "free_factories": [
+          1,
+          3,
+          5,
+          7,
+          17,
+          35,
+          79,
+          77,
+          75,
+          73,
+          9,
+          27,
+          45,
+          63
+        ],
+        "inventory_before_this_demand": 1,
+        "owner": "factory:1:119",
+        "readiness_source_parents": [
+          34,
+          38
+        ],
+        "ready_t_native_ids": [
+          23,
+          25,
+          26
+        ],
+        "start": 119,
+        "triggering_routed_id": 25,
+        "triggering_source_id": 39
+      }
+    ]
+  }
+}

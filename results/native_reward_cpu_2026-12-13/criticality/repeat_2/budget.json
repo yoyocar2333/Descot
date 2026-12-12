@@ -1,0 +1,19 @@
+{
+  "acceptance": "Complete outputs require final process_time<=limit. Interrupted overrun is retained,never accepted.",
+  "accepted": true,
+  "checkpoint_calls": {
+    "best_realizable_set_found:after": 24,
+    "best_realizable_set_found:before": 24,
+    "clock_commit:after": 138,
+    "clock_commit:before": 138,
+    "route_gate:after": 252,
+    "route_gate:before": 252,
+    "try_order:after": 44,
+    "try_order:before": 44
+  },
+  "consumed_cpu_seconds": 0.02512802199999986,
+  "limit_cpu_seconds": 1.0,
+  "scope": "Warm frontend+native search+model+ledger CPU; imports,setup,I/O,controls and independent qualification excluded",
+  "timer": "ITIMER_PROF/SIGPROF",
+  "wall_seconds": 0.028298698000071454
+}

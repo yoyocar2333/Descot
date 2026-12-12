@@ -12,6 +12,8 @@
 
 ## 目前做到哪裡
 
+- **原生reward與CPU上限對照**：同一完整Simon、每compile相同1CPU秒接受上限，原criticality138步／gate-count142步，三次wall median0.028972／0.028189s；完整來源／pool／事件圖重播通過。保留原criticality的4步優勢，沒有改稱新方法或physical收益。[原碼差異、完整證據與最新reader](results/native_reward_cpu_2026-12-13/README_ZH.md)
+
 - **完整CCX來源已接通**：Simon保留24原操作／6輸出，標準分解為56事件後沿用原生DASCOT與助教模型，實測138 TA steps／compile0.025684s；64×64完整邏輯與事件／資源重播通過。兩處有真實不同gate候選，尚未比較縮時；physical T門檻保留。[原碼差異、raw與重播](results/ta_ccx_2026-12-13/README_ZH.md)
 
 - **完整終端回授已接通**：`qec_sm_n5`全部14事件／3個條件式X／5輸出，以完整32個POVM effects驗證controller等價，原生量子component為272 TICK，declared-basis d3；完整hybrid時間待classical latency。[實測、原碼差異與重播](results/native_terminal_feedback_2026-12-13/README_ZH.md)

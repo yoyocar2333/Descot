@@ -1,0 +1,326 @@
+{
+  "code_sha256": "30a0fe591d03b8406ae9e1e3d5a0feb198b1f464078064dac628c04de0f960e8",
+  "common_state_first_divergence": {
+    "candidates": [
+      {
+        "criticality": 1,
+        "gates_routed": 1,
+        "step": [
+          [
+            23,
+            [
+              3
+            ],
+            [
+              61,
+              52,
+              53
+            ]
+          ]
+        ]
+      },
+      {
+        "criticality": 2,
+        "gates_routed": 1,
+        "step": [
+          [
+            25,
+            [
+              0
+            ],
+            [
+              21,
+              22,
+              23,
+              32,
+              41,
+              50,
+              51,
+              52,
+              53
+            ]
+          ]
+        ]
+      },
+      {
+        "criticality": 2,
+        "gates_routed": 1,
+        "step": [
+          [
+            26,
+            [
+              1
+            ],
+            [
+              39,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53
+            ]
+          ]
+        ]
+      }
+    ],
+    "criticality_selected": [
+      [
+        25,
+        [
+          0
+        ],
+        [
+          21,
+          22,
+          23,
+          32,
+          41,
+          50,
+          51,
+          52,
+          53
+        ]
+      ]
+    ],
+    "front": 21,
+    "gate_count_selected": [
+      [
+        23,
+        [
+          3
+        ],
+        [
+          61,
+          52,
+          53
+        ]
+      ]
+    ],
+    "pool_sha256": "d93c8c5e1dcb19b2f8a00100b9059bdd15289f326c2221c91c31a5f519595427",
+    "state_sha256": "74b3b8474fd27727eefdaff107ea057549b44c1603182bd8ab65093c058fd164",
+    "time_step": 127
+  },
+  "input_summary_sha256": "a49a11d69e6b73d5304c387f8fd1e33d54d0f0b50dfbf421f5d36a0ebb126e06",
+  "methods": {
+    "criticality": {
+      "action_counts": {
+        "barrier": 6,
+        "commit": 138,
+        "cx": 14,
+        "h": 10,
+        "initialize": 6,
+        "measure": 6,
+        "move": 44,
+        "prepare_magic": 14,
+        "release": 6,
+        "t": 8,
+        "tdg": 6,
+        "x": 6
+      },
+      "allocated_union_tile_steps": 3408,
+      "bend_policy": "Include data contacts and recorded path;geometric diagnostic only,not data patch rotation or added duration",
+      "complete_cnot_contact_bends": 42,
+      "complete_magic_contact_bends": 32,
+      "data_patch_steps": 828,
+      "focus_source_events": {
+        "36": {
+          "action": "t",
+          "native_path": [
+            61,
+            70,
+            71
+          ],
+          "native_path_length": 3,
+          "primitive_end": 132,
+          "primitive_start": 131,
+          "qubits": [
+            3
+          ],
+          "source_end": 132,
+          "source_launch_including_transport": 129
+        },
+        "39": {
+          "action": "t",
+          "native_path": [
+            21,
+            22,
+            23,
+            32,
+            41,
+            50,
+            51,
+            52,
+            53
+          ],
+          "native_path_length": 9,
+          "primitive_end": 136,
+          "primitive_start": 135,
+          "qubits": [
+            0
+          ],
+          "source_end": 136,
+          "source_launch_including_transport": 127
+        },
+        "40": {
+          "action": "tdg",
+          "native_path": [
+            37,
+            28,
+            19,
+            10,
+            11,
+            2,
+            1
+          ],
+          "native_path_length": 7,
+          "primitive_end": 136,
+          "primitive_start": 135,
+          "qubits": [
+            1
+          ],
+          "source_end": 136,
+          "source_launch_including_transport": 129
+        },
+        "41": {
+          "action": "cx",
+          "native_path": [
+            19,
+            28,
+            29
+          ],
+          "native_path_length": 3,
+          "primitive_end": 138,
+          "primitive_start": 136,
+          "qubits": [
+            0,
+            1
+          ],
+          "source_end": 138,
+          "source_launch_including_transport": 136
+        }
+      },
+      "protected_idle_patch_steps": 714,
+      "reserved_lease_tile_steps": 640,
+      "time_step": 138,
+      "timeline_sha256": "1f3fe5e952b681e29fb389d7cd651ee6e2e49046d01c010b7e325a6dc76ec1de"
+    },
+    "gates_routed": {
+      "action_counts": {
+        "barrier": 6,
+        "commit": 142,
+        "cx": 14,
+        "h": 10,
+        "initialize": 6,
+        "measure": 6,
+        "move": 46,
+        "prepare_magic": 14,
+        "release": 6,
+        "t": 8,
+        "tdg": 6,
+        "x": 6
+      },
+      "allocated_union_tile_steps": 3534,
+      "bend_policy": "Include data contacts and recorded path;geometric diagnostic only,not data patch rotation or added duration",
+      "complete_cnot_contact_bends": 42,
+      "complete_magic_contact_bends": 32,
+      "data_patch_steps": 852,
+      "focus_source_events": {
+        "36": {
+          "action": "t",
+          "native_path": [
+            61,
+            52,
+            53
+          ],
+          "native_path_length": 3,
+          "primitive_end": 130,
+          "primitive_start": 129,
+          "qubits": [
+            3
+          ],
+          "source_end": 130,
+          "source_launch_including_transport": 127
+        },
+        "39": {
+          "action": "t",
+          "native_path": [
+            21,
+            22,
+            23,
+            32,
+            41,
+            50,
+            59,
+            68,
+            69,
+            70,
+            71
+          ],
+          "native_path_length": 11,
+          "primitive_end": 140,
+          "primitive_start": 139,
+          "qubits": [
+            0
+          ],
+          "source_end": 140,
+          "source_launch_including_transport": 129
+        },
+        "40": {
+          "action": "tdg",
+          "native_path": [
+            37,
+            28,
+            19,
+            10,
+            11,
+            2,
+            1
+          ],
+          "native_path_length": 7,
+          "primitive_end": 136,
+          "primitive_start": 135,
+          "qubits": [
+            1
+          ],
+          "source_end": 136,
+          "source_launch_including_transport": 129
+        },
+        "41": {
+          "action": "cx",
+          "native_path": [
+            19,
+            28,
+            29
+          ],
+          "native_path_length": 3,
+          "primitive_end": 142,
+          "primitive_start": 140,
+          "qubits": [
+            0,
+            1
+          ],
+          "source_end": 142,
+          "source_launch_including_transport": 140
+        }
+      },
+      "protected_idle_patch_steps": 736,
+      "reserved_lease_tile_steps": 680,
+      "time_step": 142,
+      "timeline_sha256": "e5afb0bec200fb1bf51010421507d5418730d6a6a2a7b6ff047cb240d7ea00b9"
+    }
+  },
+  "mu": 0,
+  "new_candidate_paths_generated": 0,
+  "new_routes_during_this_reader": 0,
+  "research_execution_accounting": {
+    "completed_TA_compiles": 6,
+    "new_mapping_calls": 0,
+    "new_physical_compiles": 0,
+    "new_shots": 0,
+    "stopped_v1_unit_controls": 2,
+    "successful_design_routes": 8,
+    "total_new_routes": 10
+  },
+  "scope": "Post-hoc observed full-policy contrast,not isolated single-decision counterfactual or optimization oracle"
+}

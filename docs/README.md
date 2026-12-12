@@ -2,6 +2,8 @@
 
 [回首頁](../README.md) · [結果總覽](../results/README.md)
 
+**最新原生控制與CPU契約：**[criticality138／gates_routed142](../results/native_reward_cpu_2026-12-13/README_ZH.md)直接用原reward_name、原driver／enumeration-SA／path與固定TA backend，新增process-CPU接受上限與完整pool記錄；相同1CPU秒上限不等於相同CPU實耗。只讀重播請用該批reader_v2，凍結舊reader與停止raw保留。
+
 **最新完整CCX增量：**[Simon24→56事件／6輸出](../results/ta_ccx_2026-12-13/README_ZH.md)直接重用原生mapping／driver／enumeration-SA／path與凍結TA compiler；新增標準CCX frontend與完整複數operator／macro依賴驗證，不改reward。實測138 TA steps，完整時間／資源圖可重播；physical T未升格。
 
 **最新完整回授增量：**[終端Pauli controller與完整來源](../results/native_terminal_feedback_2026-12-13/README_ZH.md)保留qec_sm全部14事件／3guards／5輸出，32個POVM effects零誤差；量子component沿用原生driver／兩個既有patch／path bridge，沒有新reward。新增程式與raw集中一個結果目錄，原碼diff、272TICK與完整時間未知的界線都在同一入口。

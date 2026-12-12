@@ -1,0 +1,11 @@
+{
+  "status": "stopped_before_TA_comparisons",
+  "reason": "Direct comparison of in-memory tuple routes with JSON list routes. Serialized paths/hash/RNG/counts match exactly.",
+  "failed_line": "assert previous[key]==r[key]",
+  "new_routes": 2,
+  "new_TA_compiles": 0,
+  "new_mapping_calls": 0,
+  "new_physical_compiles": 0,
+  "new_shots": 0,
+  "repair": "Normalize both values through JSON before comparing;preserve source/layout/mapping/reward/seed/CPU limit. Fresh identical pinned worktree v2."
+}

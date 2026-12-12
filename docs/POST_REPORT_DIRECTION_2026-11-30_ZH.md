@@ -1,5 +1,7 @@
 # 11/30報告後方向：原生DASCOT與可驗證的容錯時間成本
 
+**12/13原生reward／CPU後續：**[完整Simon同CPU上限控制](../results/native_reward_cpu_2026-12-13/README_ZH.md)直接比較原criticality與原gates_routed，原driver／enumeration-SA／path／資源不改，每compile固定1CPU秒接受上限與final process_time檢查，非相同CPU實耗。三次各138／142 TA步，wall med0.028972／0.028189s；原native完整bytes重現舊無CPU cap基準。22共同state的rawpool一致，time127先做q3短path卻使criticalq0多等2步且transport多2步，finalCX晚4；兩者bend42／32皆同，不支持此pair的L-turn權重。完整source／六outputs／resource graph通過，493tests、0newshots、μ0。兩次實作修復raw及全部凍結結果保留，最新reader_v2不重跑方法；必要其餘原方法／physicalT／held-out gate仍待完成。
+
 **12/13 CCX後續增量：**[完整Simon24→56事件與原生TA時間](../results/ta_ccx_2026-12-13/README_ZH.md)新增標準CCX宏展開，保留2CCX的全部T/T†、6wires（含q5spectator）／6outputs，沿用原mapping／driver／兩個既有TA patches。138 TA steps／compile0.025684197s；完整64×64source作用、64joint output effects與原macro DAG通過，事後observed-demand DAG精確重建138、所有starts無gap。6多tuple池中只有2處不同gate subsets，不把排列當競爭或36界差當收益；不啟用新selector。舊TA2/7保留，exactCCX extension1/7，完整TA聯集3/7；physical3/10與T未升格。0newshots、μ0，held-out sealed。
 
 **12/13增量：**[完整終端Pauli回授／原生編碼component](../results/native_terminal_feedback_2026-12-13/README_ZH.md)保留qec_sm原11→14事件／3guards／5outputs，完整32個POVM effects涵蓋任意輸入；原生量子component 4slots／12block-z／272TICK，兩個Z/X基底各declared-basis d3。編譯23.198579s按階段分帳；classical latency未知，完整hybrid makespan保持null。這是已知Pauli frame的完整來源支援，不是新scorer／縮時收益，舊physical3/10、TA2/7不改寫。停止局部selector規則、全部舊結果及held-out gate保留，下一步仍是必要完整protocol／controller timing與原定公平公開比較。0newshots、μ0。
