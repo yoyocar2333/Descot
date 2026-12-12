@@ -1,0 +1,83 @@
+{
+  "complete_TA_union": 3,
+  "denominator": 7,
+  "exact_CCX_extension": 1,
+  "mu": 0,
+  "new_shots": 0,
+  "old_native_physical": "3/10 unchanged",
+  "physical_T_supported": false,
+  "prior_literal_TA": 2,
+  "records": [
+    {
+      "complete_TA_union_qualified": false,
+      "exact_CCX_extension_qualified": false,
+      "path": "benchmarks/public_2026-11-02/qasmbench/qec_sm_n5.qasm",
+      "physical_T_support_promoted": false,
+      "prior_literal_TA_qualified": false,
+      "source_preserved": true,
+      "source_sha256": "dcf8d069188a5cf96a04aaaed23ff6f78e3663523c429609676e066a90332598",
+      "status": "not_newly_executed_qualification_pending"
+    },
+    {
+      "complete_TA_union_qualified": true,
+      "exact_CCX_extension_qualified": false,
+      "path": "benchmarks/public_2026-11-02/qasmbench/qec_en_n5.qasm",
+      "physical_T_support_promoted": false,
+      "prior_literal_TA_qualified": true,
+      "source_preserved": true,
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "status": "previous_qualification_retained"
+    },
+    {
+      "complete_TA_union_qualified": false,
+      "exact_CCX_extension_qualified": false,
+      "path": "benchmarks/public_2026-11-02/qasmbench/cat_state_n4.qasm",
+      "physical_T_support_promoted": false,
+      "prior_literal_TA_qualified": false,
+      "source_preserved": true,
+      "source_sha256": "caa882935bb73087db2edbee2aa77133965bdda3aec9687166f9e96b9a2ef8ff",
+      "status": "not_newly_executed_qualification_pending"
+    },
+    {
+      "complete_TA_union_qualified": true,
+      "exact_CCX_extension_qualified": false,
+      "path": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+      "physical_T_support_promoted": false,
+      "prior_literal_TA_qualified": true,
+      "source_preserved": true,
+      "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+      "status": "previous_qualification_retained"
+    },
+    {
+      "complete_TA_union_qualified": false,
+      "exact_CCX_extension_qualified": false,
+      "path": "benchmarks/public_2026-11-02/qasmbench/hs4_n4.qasm",
+      "physical_T_support_promoted": false,
+      "prior_literal_TA_qualified": false,
+      "source_preserved": true,
+      "source_sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+      "status": "not_newly_executed_qualification_pending"
+    },
+    {
+      "complete_TA_union_qualified": false,
+      "exact_CCX_extension_qualified": false,
+      "path": "benchmarks/public_2026-11-02/qasmbench/bell_n4.qasm",
+      "physical_T_support_promoted": false,
+      "prior_literal_TA_qualified": false,
+      "source_preserved": true,
+      "source_sha256": "1f3a1115385d87f6a444189776e521d6bba1d300f96454e85cb58bb3e297bf81",
+      "status": "not_newly_executed_qualification_pending"
+    },
+    {
+      "complete_TA_union_qualified": true,
+      "exact_CCX_extension_qualified": true,
+      "path": "benchmarks/public_2026-11-02/qasmbench/simon_n6.qasm",
+      "physical_T_support_promoted": false,
+      "prior_literal_TA_qualified": false,
+      "source_preserved": true,
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "status": "complete_24source_to56model_events_6outputs"
+    }
+  ],
+  "terminal_Pauli_physical_extension": "1/10 separate with unknown classical latency"
+}

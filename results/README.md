@@ -8,6 +8,7 @@
 
 | 要看什麼 | 已有成果／判定 | 詳細入口 |
 |---|---|---|
+| 完整CCX公開來源：Simon | 24原操作→56事件／6outputs，138 TA steps／compile0.025684s；完整64×64operator與64joint effects、原macro DAG／全部lifetime通過。6個多tuple pool中只有2處真正gate choices；觀察需求政策event-DAG精確138，未作縮時比較，physical T不升格 | [實作、原碼diff、raw與重播](ta_ccx_2026-12-13/README_ZH.md) · [支援分母](ta_ccx_2026-12-13/support.json) |
 | 完整終端Pauli回授：qec_sm | 保留14事件／3條件式X／5輸出，32完整POVM effects等價；兩個編碼基底各272TICK／d3，原來源warm compile23.198579s。量子component＋controller合成完整來源；classical latency未知，完整hybrid makespan為null；舊physical3/10不改寫 | [原碼差異、raw與只讀重播](native_terminal_feedback_2026-12-13/README_ZH.md) · [分母](native_terminal_feedback_2026-12-13/support.json) |
 | 完整原作者含T來源／事前供應前推 | 36操作／16wires；native／舊bound／ready群三控制120／122／124 TA步，含相同shadow前推compile0.127757／0.117699／0.123165s。局部群52→48卻使critical CX／供應更晚，停止局部目標；54前推prefix／全部資源與完整unitary重播，physical T不升格 | [最新實測、原碼差異與raw](native_ready_group_2026-12-12/README_ZH.md) · [事件圖](ta_event_graph_2026-12-11/README_ZH.md) · [舊pool與計時](native_time_pool_2026-12-10/README_ZH.md) |
 | 助教成本表的完整公開 S† 來源 | 119原操作／5輸出，原Compact與SquareSparse皆96 TA time steps＝模型DAG下界；10個signed generators／32個joint輸出機率精確一致，並行保留。採納S†完整來源支持，停止此來源調參 | [實測、raw與只讀重播](ta_complete_2026-12-09/README_ZH.md) |

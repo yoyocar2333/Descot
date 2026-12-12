@@ -1,5 +1,7 @@
 # 11/30報告後方向：原生DASCOT與可驗證的容錯時間成本
 
+**12/13 CCX後續增量：**[完整Simon24→56事件與原生TA時間](../results/ta_ccx_2026-12-13/README_ZH.md)新增標準CCX宏展開，保留2CCX的全部T/T†、6wires（含q5spectator）／6outputs，沿用原mapping／driver／兩個既有TA patches。138 TA steps／compile0.025684197s；完整64×64source作用、64joint output effects與原macro DAG通過，事後observed-demand DAG精確重建138、所有starts無gap。6多tuple池中只有2處不同gate subsets，不把排列當競爭或36界差當收益；不啟用新selector。舊TA2/7保留，exactCCX extension1/7，完整TA聯集3/7；physical3/10與T未升格。0newshots、μ0，held-out sealed。
+
 **12/13增量：**[完整終端Pauli回授／原生編碼component](../results/native_terminal_feedback_2026-12-13/README_ZH.md)保留qec_sm原11→14事件／3guards／5outputs，完整32個POVM effects涵蓋任意輸入；原生量子component 4slots／12block-z／272TICK，兩個Z/X基底各declared-basis d3。編譯23.198579s按階段分帳；classical latency未知，完整hybrid makespan保持null。這是已知Pauli frame的完整來源支援，不是新scorer／縮時收益，舊physical3/10、TA2/7不改寫。停止局部selector規則、全部舊結果及held-out gate保留，下一步仍是必要完整protocol／controller timing與原定公平公開比較。0newshots、μ0。
 
 日期：2026-11-30（Asia/Taipei）。本次報告已結束。以下依使用者最新轉述的教授、助教回饋調整後續研究；舊簡報、同學修改、完整來源與全部凍結結果保留，不自動重做簡報。

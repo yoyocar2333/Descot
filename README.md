@@ -12,6 +12,8 @@
 
 ## 目前做到哪裡
 
+- **完整CCX來源已接通**：Simon保留24原操作／6輸出，標準分解為56事件後沿用原生DASCOT與助教模型，實測138 TA steps／compile0.025684s；64×64完整邏輯與事件／資源重播通過。兩處有真實不同gate候選，尚未比較縮時；physical T門檻保留。[原碼差異、raw與重播](results/ta_ccx_2026-12-13/README_ZH.md)
+
 - **完整終端回授已接通**：`qec_sm_n5`全部14事件／3個條件式X／5輸出，以完整32個POVM effects驗證controller等價，原生量子component為272 TICK，declared-basis d3；完整hybrid時間待classical latency。[實測、原碼差異與重播](results/native_terminal_feedback_2026-12-13/README_ZH.md)
 
 - **完整原碼供應前推與比較**：`3_17_13`全部36操作／16wires，已把當前資源clone與原生後續路由接入事前評分。相同shadow預算三控制為120／122／124 TA steps；局部群完成52→48，卻延後critical CX與供應，停止此局部目標。完整原碼／state隔離／事件圖驗證保留。[集中結果與原碼差異](results/native_ready_group_2026-12-12/README_ZH.md)

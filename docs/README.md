@@ -2,6 +2,8 @@
 
 [回首頁](../README.md) · [結果總覽](../results/README.md)
 
+**最新完整CCX增量：**[Simon24→56事件／6輸出](../results/ta_ccx_2026-12-13/README_ZH.md)直接重用原生mapping／driver／enumeration-SA／path與凍結TA compiler；新增標準CCX frontend與完整複數operator／macro依賴驗證，不改reward。實測138 TA steps，完整時間／資源圖可重播；physical T未升格。
+
 **最新完整回授增量：**[終端Pauli controller與完整來源](../results/native_terminal_feedback_2026-12-13/README_ZH.md)保留qec_sm全部14事件／3guards／5輸出，32個POVM effects零誤差；量子component沿用原生driver／兩個既有patch／path bridge，沒有新reward。新增程式與raw集中一個結果目錄，原碼diff、272TICK與完整時間未知的界線都在同一入口。
 
 **最新事前原生前推增量：**[完整16-wire、三控制120／122／124步與停止判定](../results/native_ready_group_2026-12-12/README_ZH.md)從當前state複製cold供應／pending／XZ與租用，前推原native policy以預測ready群完成，決策不讀未來raw。局部完成較早仍延後critical CX；採納前推／成本帳，停止此目標。原native／舊bound控制完整timeline逐byte重現，沒有改預設scheduler。[先前完整事件圖](../results/ta_event_graph_2026-12-11/README_ZH.md)與[原碼hook差異](../results/native_time_pool_2026-12-10/README_ZH.md)仍在原路徑。
