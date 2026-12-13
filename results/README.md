@@ -8,6 +8,7 @@
 
 | 要看什麼 | 已有成果／判定 | 詳細入口 |
 |---|---|---|
+| 讓 CNOT 與製備重疊 | 完整 Simon 同路徑 138 → 122 TA 步，編譯中位數 31.441 → 29.652 ms。單一開發來源，雙向重建全部起點 | [時間圖、程式與重播](native_supply_overlap_2026-12-14/README_ZH.md) · [實測](native_supply_overlap_2026-12-14/summary.json) |
 | 原生reward／CPU接受上限：Simon | 同一完整來源與1CPU秒上限；原criticality138／gate-count142 TA步，3次wall median0.028972／0.028189s；每mode44orders／252pathcalls。22共同state pool一致，後續全域pool可分歧；原方法優勢4步，非本組新scheduler收益 | [實作、原碼差異與reader_v2](native_reward_cpu_2026-12-13/README_ZH.md) · [完整比較](native_reward_cpu_2026-12-13/summary.json) |
 | 完整CCX公開來源：Simon | 24原操作→56事件／6outputs，138 TA steps／compile0.025684s；完整64×64operator與64joint effects、原macro DAG／全部lifetime通過。6個多tuple pool中只有2處真正gate choices；觀察需求政策event-DAG精確138，未作縮時比較，physical T不升格 | [實作、原碼diff、raw與重播](ta_ccx_2026-12-13/README_ZH.md) · [支援分母](ta_ccx_2026-12-13/support.json) |
 | 完整終端Pauli回授：qec_sm | 保留14事件／3條件式X／5輸出，32完整POVM effects等價；兩個編碼基底各272TICK／d3，原來源warm compile23.198579s。量子component＋controller合成完整來源；classical latency未知，完整hybrid makespan為null；舊physical3/10不改寫 | [原碼差異、raw與只讀重播](native_terminal_feedback_2026-12-13/README_ZH.md) · [分母](native_terminal_feedback_2026-12-13/support.json) |

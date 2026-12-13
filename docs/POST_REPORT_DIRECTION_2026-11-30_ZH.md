@@ -1,5 +1,7 @@
 # 11/30報告後方向：原生DASCOT與可驗證的容錯時間成本
 
+**12/14　[完整 Simon 的工廠啟動時機](updates/2026-12-14-native-supply-overlap.md)**。固定 native criticality、版圖、候選及路徑，在唯一直接 CNOT 前驅開始時製備，138 → 122 TA 步。保留為開發候選。下一步在其他完整開發來源核對適用條件、共用工廠衝突與原基準，實體供應及校正時間另驗。
+
 **12/13原生reward／CPU後續：**[完整Simon同CPU上限控制](../results/native_reward_cpu_2026-12-13/README_ZH.md)直接比較原criticality與原gates_routed，原driver／enumeration-SA／path／資源不改，每compile固定1CPU秒接受上限與final process_time檢查，非相同CPU實耗。三次各138／142 TA步，wall med0.028972／0.028189s；原native完整bytes重現舊無CPU cap基準。22共同state的rawpool一致，time127先做q3短path卻使criticalq0多等2步且transport多2步，finalCX晚4；兩者bend42／32皆同，不支持此pair的L-turn權重。完整source／六outputs／resource graph通過，493tests、0newshots、μ0。兩次實作修復raw及全部凍結結果保留，最新reader_v2不重跑方法；必要其餘原方法／physicalT／held-out gate仍待完成。
 
 **12/13 CCX後續增量：**[完整Simon24→56事件與原生TA時間](../results/ta_ccx_2026-12-13/README_ZH.md)新增標準CCX宏展開，保留2CCX的全部T/T†、6wires（含q5spectator）／6outputs，沿用原mapping／driver／兩個既有TA patches。138 TA steps／compile0.025684197s；完整64×64source作用、64joint output effects與原macro DAG通過，事後observed-demand DAG精確重建138、所有starts無gap。6多tuple池中只有2處不同gate subsets，不把排列當競爭或36界差當收益；不啟用新selector。舊TA2/7保留，exactCCX extension1/7，完整TA聯集3/7；physical3/10與T未升格。0newshots、μ0，held-out sealed。

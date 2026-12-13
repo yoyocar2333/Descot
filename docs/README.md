@@ -2,6 +2,8 @@
 
 [回首頁](../README.md) · [結果總覽](../results/README.md)
 
+**12/14 的改動在 [SupplyClock.launch](../results/native_supply_overlap_2026-12-14/overlap.py#L45-L55)**。保留原生選路與評分，讓工廠提早開始製備。完整 Simon 的助教模型時間由 138 降到 122 步。[時間圖、原碼與驗證](../results/native_supply_overlap_2026-12-14/README_ZH.md)
+
 **最新原生控制與CPU契約：**[criticality138／gates_routed142](../results/native_reward_cpu_2026-12-13/README_ZH.md)直接用原reward_name、原driver／enumeration-SA／path與固定TA backend，新增process-CPU接受上限與完整pool記錄；相同1CPU秒上限不等於相同CPU實耗。只讀重播請用該批reader_v2，凍結舊reader與停止raw保留。
 
 **最新完整CCX增量：**[Simon24→56事件／6輸出](../results/ta_ccx_2026-12-13/README_ZH.md)直接重用原生mapping／driver／enumeration-SA／path與凍結TA compiler；新增標準CCX frontend與完整複數operator／macro依賴驗證，不改reward。實測138 TA steps，完整時間／資源圖可重播；physical T未升格。

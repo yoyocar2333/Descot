@@ -14,6 +14,8 @@
 
 ## 目前做到哪裡
 
+- **[完整 Simon 縮短 16 步，點開看時間圖與原碼](results/native_supply_overlap_2026-12-14/README_ZH.md)**。同版圖、同原生路徑，讓工廠在 CNOT 啟動時製備。助教模型 138 → 122 步（−11.6%），編譯時間中位數 31.441 → 29.652 ms。限一個開發來源。
+
 - **原生reward與CPU上限對照**：同一完整Simon、每compile相同1CPU秒接受上限，原criticality138步／gate-count142步，三次wall median0.028972／0.028189s；完整來源／pool／事件圖重播通過。保留原criticality的4步優勢，沒有改稱新方法或physical收益。[原碼差異、完整證據與最新reader](results/native_reward_cpu_2026-12-13/README_ZH.md)
 
 - **完整CCX來源已接通**：Simon保留24原操作／6輸出，標準分解為56事件後沿用原生DASCOT與助教模型，實測138 TA steps／compile0.025684s；64×64完整邏輯與事件／資源重播通過。兩處有真實不同gate候選，尚未比較縮時；physical T門檻保留。[原碼差異、raw與重播](results/ta_ccx_2026-12-13/README_ZH.md)
