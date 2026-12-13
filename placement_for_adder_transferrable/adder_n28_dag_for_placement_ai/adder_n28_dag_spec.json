@@ -1,0 +1,7762 @@
+{
+  "circuit_name": "adder_n28_clifford_t",
+  "num_qubits": 28,
+  "total_routable_ops": 210,
+  "gate_breakdown": {
+    "cx": 112,
+    "t_tdg": 98,
+    "s_sdg": 0,
+    "h": 0
+  },
+  "max_asap_level": 20,
+  "critical_path_weighted_depth": 35,
+  "physical_placement_rules": {
+    "board_shape": "13x11",
+    "magic_factories": [
+      [
+        0,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        12,
+        10
+      ]
+    ],
+    "checkerboard_parity": "0-anc-1 alternating orientation (O=0: Z-vert/X-horiz, O=1: Z-horiz/X-vert)",
+    "cx_boundary_rule": "Control exits via Z boundary, Target enters via X boundary. Adjacent (d=1) or d=2 same-side aligned pairs achieve zero-detour CX when O(ctrl) != O(targ) along the connecting axis.",
+    "reconfigurable_modes": [
+      "Mode A: 2x2 Compact Quad Islands (dense local 0-ancilla pairs)",
+      "Mode B: 6x5 Distributed Lattice (4-way open ports, d=2 aligned CX)",
+      "Mode C: 8x(2x1) Elastic Pairs + Yellow 1-tick Move/Return Columns (x=2,4,8,10)"
+    ]
+  },
+  "cx_weighted_edges": [
+    {
+      "q1": 9,
+      "q2": 14,
+      "total_cx": 4,
+      "q1_ctrl_to_q2_targ": 4,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 4,
+      "critical_weight_sum": 54.0,
+      "gate_ids": [
+        29,
+        131,
+        139,
+        235
+      ]
+    },
+    {
+      "q1": 1,
+      "q2": 24,
+      "total_cx": 4,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 3,
+      "pre_h_cx_count": 4,
+      "critical_weight_sum": 52.0,
+      "gate_ids": [
+        34,
+        136,
+        211,
+        240
+      ]
+    },
+    {
+      "q1": 15,
+      "q2": 20,
+      "total_cx": 3,
+      "q1_ctrl_to_q2_targ": 3,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 3,
+      "critical_weight_sum": 51.0,
+      "gate_ids": [
+        31,
+        133,
+        237
+      ]
+    },
+    {
+      "q1": 18,
+      "q2": 23,
+      "total_cx": 3,
+      "q1_ctrl_to_q2_targ": 3,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 3,
+      "critical_weight_sum": 49.0,
+      "gate_ids": [
+        32,
+        134,
+        238
+      ]
+    },
+    {
+      "q1": 6,
+      "q2": 11,
+      "total_cx": 3,
+      "q1_ctrl_to_q2_targ": 3,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 3,
+      "critical_weight_sum": 48.0,
+      "gate_ids": [
+        28,
+        130,
+        234
+      ]
+    },
+    {
+      "q1": 21,
+      "q2": 26,
+      "total_cx": 3,
+      "q1_ctrl_to_q2_targ": 3,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 3,
+      "critical_weight_sum": 48.0,
+      "gate_ids": [
+        33,
+        135,
+        239
+      ]
+    },
+    {
+      "q1": 12,
+      "q2": 17,
+      "total_cx": 3,
+      "q1_ctrl_to_q2_targ": 3,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 3,
+      "critical_weight_sum": 46.0,
+      "gate_ids": [
+        30,
+        132,
+        236
+      ]
+    },
+    {
+      "q1": 10,
+      "q2": 15,
+      "total_cx": 3,
+      "q1_ctrl_to_q2_targ": 3,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 3,
+      "critical_weight_sum": 39.0,
+      "gate_ids": [
+        63,
+        166,
+        173
+      ]
+    },
+    {
+      "q1": 0,
+      "q2": 23,
+      "total_cx": 3,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 2,
+      "pre_h_cx_count": 3,
+      "critical_weight_sum": 35.0,
+      "gate_ids": [
+        101,
+        177,
+        205
+      ]
+    },
+    {
+      "q1": 3,
+      "q2": 8,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 44.0,
+      "gate_ids": [
+        27,
+        129
+      ]
+    },
+    {
+      "q1": 0,
+      "q2": 5,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 40.0,
+      "gate_ids": [
+        26,
+        172
+      ]
+    },
+    {
+      "q1": 13,
+      "q2": 18,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 39.0,
+      "gate_ids": [
+        64,
+        167
+      ]
+    },
+    {
+      "q1": 16,
+      "q2": 21,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 39.0,
+      "gate_ids": [
+        65,
+        168
+      ]
+    },
+    {
+      "q1": 19,
+      "q2": 24,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 37.0,
+      "gate_ids": [
+        66,
+        169
+      ]
+    },
+    {
+      "q1": 22,
+      "q2": 27,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 36.0,
+      "gate_ids": [
+        67,
+        170
+      ]
+    },
+    {
+      "q1": 4,
+      "q2": 9,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 34.0,
+      "gate_ids": [
+        61,
+        164
+      ]
+    },
+    {
+      "q1": 7,
+      "q2": 12,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 34.0,
+      "gate_ids": [
+        62,
+        165
+      ]
+    },
+    {
+      "q1": 2,
+      "q2": 25,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 0,
+      "q2_ctrl_to_q1_targ": 2,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 33.0,
+      "gate_ids": [
+        68,
+        171
+      ]
+    },
+    {
+      "q1": 1,
+      "q2": 6,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 32.0,
+      "gate_ids": [
+        60,
+        207
+      ]
+    },
+    {
+      "q1": 11,
+      "q2": 16,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 29.0,
+      "gate_ids": [
+        97,
+        201
+      ]
+    },
+    {
+      "q1": 14,
+      "q2": 19,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 29.0,
+      "gate_ids": [
+        98,
+        202
+      ]
+    },
+    {
+      "q1": 17,
+      "q2": 22,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 27.0,
+      "gate_ids": [
+        99,
+        203
+      ]
+    },
+    {
+      "q1": 20,
+      "q2": 25,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 26.0,
+      "gate_ids": [
+        100,
+        204
+      ]
+    },
+    {
+      "q1": 5,
+      "q2": 10,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 25.0,
+      "gate_ids": [
+        95,
+        199
+      ]
+    },
+    {
+      "q1": 8,
+      "q2": 13,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 24.0,
+      "gate_ids": [
+        96,
+        200
+      ]
+    },
+    {
+      "q1": 3,
+      "q2": 26,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 0,
+      "q2_ctrl_to_q1_targ": 2,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 23.0,
+      "gate_ids": [
+        102,
+        206
+      ]
+    },
+    {
+      "q1": 2,
+      "q2": 7,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 2,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 19.0,
+      "gate_ids": [
+        94,
+        242
+      ]
+    },
+    {
+      "q1": 4,
+      "q2": 27,
+      "total_cx": 2,
+      "q1_ctrl_to_q2_targ": 0,
+      "q2_ctrl_to_q1_targ": 2,
+      "pre_h_cx_count": 2,
+      "critical_weight_sum": 13.0,
+      "gate_ids": [
+        137,
+        241
+      ]
+    },
+    {
+      "q1": 3,
+      "q2": 20,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 35.0,
+      "gate_ids": [
+        3
+      ]
+    },
+    {
+      "q1": 6,
+      "q2": 26,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 35.0,
+      "gate_ids": [
+        6
+      ]
+    },
+    {
+      "q1": 0,
+      "q2": 14,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 33.0,
+      "gate_ids": [
+        0
+      ]
+    },
+    {
+      "q1": 2,
+      "q2": 18,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 33.0,
+      "gate_ids": [
+        2
+      ]
+    },
+    {
+      "q1": 4,
+      "q2": 22,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 33.0,
+      "gate_ids": [
+        4
+      ]
+    },
+    {
+      "q1": 5,
+      "q2": 24,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 32.0,
+      "gate_ids": [
+        5
+      ]
+    },
+    {
+      "q1": 1,
+      "q2": 16,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 30.0,
+      "gate_ids": [
+        1
+      ]
+    },
+    {
+      "q1": 4,
+      "q2": 21,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 30.0,
+      "gate_ids": [
+        37
+      ]
+    },
+    {
+      "q1": 7,
+      "q2": 27,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 30.0,
+      "gate_ids": [
+        40
+      ]
+    },
+    {
+      "q1": 8,
+      "q2": 15,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 30.0,
+      "gate_ids": [
+        41
+      ]
+    },
+    {
+      "q1": 3,
+      "q2": 19,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 28.0,
+      "gate_ids": [
+        36
+      ]
+    },
+    {
+      "q1": 5,
+      "q2": 23,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 28.0,
+      "gate_ids": [
+        38
+      ]
+    },
+    {
+      "q1": 6,
+      "q2": 25,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 27.0,
+      "gate_ids": [
+        39
+      ]
+    },
+    {
+      "q1": 2,
+      "q2": 17,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 25.0,
+      "gate_ids": [
+        35
+      ]
+    },
+    {
+      "q1": 5,
+      "q2": 22,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 25.0,
+      "gate_ids": [
+        70
+      ]
+    },
+    {
+      "q1": 8,
+      "q2": 14,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 25.0,
+      "gate_ids": [
+        73
+      ]
+    },
+    {
+      "q1": 9,
+      "q2": 16,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 25.0,
+      "gate_ids": [
+        74
+      ]
+    },
+    {
+      "q1": 10,
+      "q2": 18,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 25.0,
+      "gate_ids": [
+        75
+      ]
+    },
+    {
+      "q1": 6,
+      "q2": 24,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 23.0,
+      "gate_ids": [
+        71
+      ]
+    },
+    {
+      "q1": 4,
+      "q2": 20,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 22.0,
+      "gate_ids": [
+        69
+      ]
+    },
+    {
+      "q1": 6,
+      "q2": 23,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 20.0,
+      "gate_ids": [
+        103
+      ]
+    },
+    {
+      "q1": 9,
+      "q2": 15,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 20.0,
+      "gate_ids": [
+        106
+      ]
+    },
+    {
+      "q1": 10,
+      "q2": 17,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 20.0,
+      "gate_ids": [
+        107
+      ]
+    },
+    {
+      "q1": 11,
+      "q2": 19,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 20.0,
+      "gate_ids": [
+        108
+      ]
+    },
+    {
+      "q1": 7,
+      "q2": 26,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 19.0,
+      "gate_ids": [
+        72
+      ]
+    },
+    {
+      "q1": 12,
+      "q2": 21,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 19.0,
+      "gate_ids": [
+        109
+      ]
+    },
+    {
+      "q1": 7,
+      "q2": 25,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 15.0,
+      "gate_ids": [
+        104
+      ]
+    },
+    {
+      "q1": 10,
+      "q2": 16,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 15.0,
+      "gate_ids": [
+        140
+      ]
+    },
+    {
+      "q1": 11,
+      "q2": 18,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 15.0,
+      "gate_ids": [
+        141
+      ]
+    },
+    {
+      "q1": 12,
+      "q2": 20,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 15.0,
+      "gate_ids": [
+        142
+      ]
+    },
+    {
+      "q1": 0,
+      "q2": 24,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 15.0,
+      "gate_ids": [
+        144
+      ]
+    },
+    {
+      "q1": 8,
+      "q2": 27,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 14.0,
+      "gate_ids": [
+        105
+      ]
+    },
+    {
+      "q1": 13,
+      "q2": 22,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 14.0,
+      "gate_ids": [
+        143
+      ]
+    },
+    {
+      "q1": 8,
+      "q2": 26,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 10.0,
+      "gate_ids": [
+        138
+      ]
+    },
+    {
+      "q1": 11,
+      "q2": 17,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 10.0,
+      "gate_ids": [
+        174
+      ]
+    },
+    {
+      "q1": 12,
+      "q2": 19,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 10.0,
+      "gate_ids": [
+        175
+      ]
+    },
+    {
+      "q1": 13,
+      "q2": 21,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 10.0,
+      "gate_ids": [
+        176
+      ]
+    },
+    {
+      "q1": 1,
+      "q2": 25,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 10.0,
+      "gate_ids": [
+        178
+      ]
+    },
+    {
+      "q1": 2,
+      "q2": 27,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 7.0,
+      "gate_ids": [
+        179
+      ]
+    },
+    {
+      "q1": 12,
+      "q2": 18,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 5.0,
+      "gate_ids": [
+        208
+      ]
+    },
+    {
+      "q1": 13,
+      "q2": 20,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 5.0,
+      "gate_ids": [
+        209
+      ]
+    },
+    {
+      "q1": 2,
+      "q2": 26,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 5.0,
+      "gate_ids": [
+        212
+      ]
+    },
+    {
+      "q1": 3,
+      "q2": 14,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 5.0,
+      "gate_ids": [
+        213
+      ]
+    },
+    {
+      "q1": 4,
+      "q2": 16,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 5.0,
+      "gate_ids": [
+        214
+      ]
+    },
+    {
+      "q1": 0,
+      "q2": 22,
+      "total_cx": 1,
+      "q1_ctrl_to_q2_targ": 1,
+      "q2_ctrl_to_q1_targ": 0,
+      "pre_h_cx_count": 1,
+      "critical_weight_sum": 3.0,
+      "gate_ids": [
+        210
+      ]
+    }
+  ],
+  "qubit_profiles": [
+    {
+      "qubit": 0,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 6,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 0,
+          "role": "CTRL_Z",
+          "partner": 14
+        },
+        {
+          "gid": 26,
+          "role": "CTRL_Z",
+          "partner": 5
+        },
+        {
+          "gid": 101,
+          "role": "TARG_X",
+          "partner": 23
+        },
+        {
+          "gid": 144,
+          "role": "CTRL_Z",
+          "partner": 24
+        },
+        {
+          "gid": 172,
+          "role": "CTRL_Z",
+          "partner": 5
+        },
+        {
+          "gid": 177,
+          "role": "CTRL_Z",
+          "partner": 23
+        },
+        {
+          "gid": 205,
+          "role": "TARG_X",
+          "partner": 23
+        },
+        {
+          "gid": 210,
+          "role": "CTRL_Z",
+          "partner": 22
+        }
+      ],
+      "cx_partners": {
+        "23": 3,
+        "5": 2,
+        "14": 1,
+        "24": 1,
+        "22": 1
+      }
+    },
+    {
+      "qubit": 1,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 5,
+      "cx_as_targ": 3,
+      "early_cx_partners": [
+        {
+          "gid": 1,
+          "role": "CTRL_Z",
+          "partner": 16
+        },
+        {
+          "gid": 34,
+          "role": "TARG_X",
+          "partner": 24
+        },
+        {
+          "gid": 60,
+          "role": "CTRL_Z",
+          "partner": 6
+        },
+        {
+          "gid": 136,
+          "role": "TARG_X",
+          "partner": 24
+        },
+        {
+          "gid": 178,
+          "role": "CTRL_Z",
+          "partner": 25
+        },
+        {
+          "gid": 207,
+          "role": "CTRL_Z",
+          "partner": 6
+        },
+        {
+          "gid": 211,
+          "role": "CTRL_Z",
+          "partner": 24
+        },
+        {
+          "gid": 240,
+          "role": "TARG_X",
+          "partner": 24
+        }
+      ],
+      "cx_partners": {
+        "24": 4,
+        "6": 2,
+        "16": 1,
+        "25": 1
+      }
+    },
+    {
+      "qubit": 2,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 6,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 2,
+          "role": "CTRL_Z",
+          "partner": 18
+        },
+        {
+          "gid": 35,
+          "role": "CTRL_Z",
+          "partner": 17
+        },
+        {
+          "gid": 68,
+          "role": "TARG_X",
+          "partner": 25
+        },
+        {
+          "gid": 94,
+          "role": "CTRL_Z",
+          "partner": 7
+        },
+        {
+          "gid": 171,
+          "role": "TARG_X",
+          "partner": 25
+        },
+        {
+          "gid": 179,
+          "role": "CTRL_Z",
+          "partner": 27
+        },
+        {
+          "gid": 212,
+          "role": "CTRL_Z",
+          "partner": 26
+        },
+        {
+          "gid": 242,
+          "role": "CTRL_Z",
+          "partner": 7
+        }
+      ],
+      "cx_partners": {
+        "25": 2,
+        "7": 2,
+        "18": 1,
+        "17": 1,
+        "27": 1,
+        "26": 1
+      }
+    },
+    {
+      "qubit": 3,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 5,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 3,
+          "role": "CTRL_Z",
+          "partner": 20
+        },
+        {
+          "gid": 27,
+          "role": "CTRL_Z",
+          "partner": 8
+        },
+        {
+          "gid": 36,
+          "role": "CTRL_Z",
+          "partner": 19
+        },
+        {
+          "gid": 102,
+          "role": "TARG_X",
+          "partner": 26
+        },
+        {
+          "gid": 129,
+          "role": "CTRL_Z",
+          "partner": 8
+        },
+        {
+          "gid": 206,
+          "role": "TARG_X",
+          "partner": 26
+        },
+        {
+          "gid": 213,
+          "role": "CTRL_Z",
+          "partner": 14
+        }
+      ],
+      "cx_partners": {
+        "8": 2,
+        "26": 2,
+        "20": 1,
+        "19": 1,
+        "14": 1
+      }
+    },
+    {
+      "qubit": 4,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 6,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 4,
+          "role": "CTRL_Z",
+          "partner": 22
+        },
+        {
+          "gid": 37,
+          "role": "CTRL_Z",
+          "partner": 21
+        },
+        {
+          "gid": 61,
+          "role": "CTRL_Z",
+          "partner": 9
+        },
+        {
+          "gid": 69,
+          "role": "CTRL_Z",
+          "partner": 20
+        },
+        {
+          "gid": 137,
+          "role": "TARG_X",
+          "partner": 27
+        },
+        {
+          "gid": 164,
+          "role": "CTRL_Z",
+          "partner": 9
+        },
+        {
+          "gid": 214,
+          "role": "CTRL_Z",
+          "partner": 16
+        },
+        {
+          "gid": 241,
+          "role": "TARG_X",
+          "partner": 27
+        }
+      ],
+      "cx_partners": {
+        "9": 2,
+        "27": 2,
+        "22": 1,
+        "21": 1,
+        "20": 1,
+        "16": 1
+      }
+    },
+    {
+      "qubit": 5,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 5,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 5,
+          "role": "CTRL_Z",
+          "partner": 24
+        },
+        {
+          "gid": 26,
+          "role": "TARG_X",
+          "partner": 0
+        },
+        {
+          "gid": 38,
+          "role": "CTRL_Z",
+          "partner": 23
+        },
+        {
+          "gid": 70,
+          "role": "CTRL_Z",
+          "partner": 22
+        },
+        {
+          "gid": 95,
+          "role": "CTRL_Z",
+          "partner": 10
+        },
+        {
+          "gid": 172,
+          "role": "TARG_X",
+          "partner": 0
+        },
+        {
+          "gid": 199,
+          "role": "CTRL_Z",
+          "partner": 10
+        }
+      ],
+      "cx_partners": {
+        "0": 2,
+        "10": 2,
+        "24": 1,
+        "23": 1,
+        "22": 1
+      }
+    },
+    {
+      "qubit": 6,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 7,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 6,
+          "role": "CTRL_Z",
+          "partner": 26
+        },
+        {
+          "gid": 28,
+          "role": "CTRL_Z",
+          "partner": 11
+        },
+        {
+          "gid": 39,
+          "role": "CTRL_Z",
+          "partner": 25
+        },
+        {
+          "gid": 60,
+          "role": "TARG_X",
+          "partner": 1
+        },
+        {
+          "gid": 71,
+          "role": "CTRL_Z",
+          "partner": 24
+        },
+        {
+          "gid": 103,
+          "role": "CTRL_Z",
+          "partner": 23
+        },
+        {
+          "gid": 130,
+          "role": "CTRL_Z",
+          "partner": 11
+        },
+        {
+          "gid": 207,
+          "role": "TARG_X",
+          "partner": 1
+        },
+        {
+          "gid": 234,
+          "role": "CTRL_Z",
+          "partner": 11
+        }
+      ],
+      "cx_partners": {
+        "11": 3,
+        "1": 2,
+        "26": 1,
+        "25": 1,
+        "24": 1,
+        "23": 1
+      }
+    },
+    {
+      "qubit": 7,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 5,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 40,
+          "role": "CTRL_Z",
+          "partner": 27
+        },
+        {
+          "gid": 62,
+          "role": "CTRL_Z",
+          "partner": 12
+        },
+        {
+          "gid": 72,
+          "role": "CTRL_Z",
+          "partner": 26
+        },
+        {
+          "gid": 94,
+          "role": "TARG_X",
+          "partner": 2
+        },
+        {
+          "gid": 104,
+          "role": "CTRL_Z",
+          "partner": 25
+        },
+        {
+          "gid": 165,
+          "role": "CTRL_Z",
+          "partner": 12
+        },
+        {
+          "gid": 242,
+          "role": "TARG_X",
+          "partner": 2
+        }
+      ],
+      "cx_partners": {
+        "12": 2,
+        "2": 2,
+        "27": 1,
+        "26": 1,
+        "25": 1
+      }
+    },
+    {
+      "qubit": 8,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 6,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 27,
+          "role": "TARG_X",
+          "partner": 3
+        },
+        {
+          "gid": 41,
+          "role": "CTRL_Z",
+          "partner": 15
+        },
+        {
+          "gid": 73,
+          "role": "CTRL_Z",
+          "partner": 14
+        },
+        {
+          "gid": 96,
+          "role": "CTRL_Z",
+          "partner": 13
+        },
+        {
+          "gid": 105,
+          "role": "CTRL_Z",
+          "partner": 27
+        },
+        {
+          "gid": 129,
+          "role": "TARG_X",
+          "partner": 3
+        },
+        {
+          "gid": 138,
+          "role": "CTRL_Z",
+          "partner": 26
+        },
+        {
+          "gid": 200,
+          "role": "CTRL_Z",
+          "partner": 13
+        }
+      ],
+      "cx_partners": {
+        "3": 2,
+        "13": 2,
+        "15": 1,
+        "14": 1,
+        "27": 1,
+        "26": 1
+      }
+    },
+    {
+      "qubit": 9,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 6,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 29,
+          "role": "CTRL_Z",
+          "partner": 14
+        },
+        {
+          "gid": 61,
+          "role": "TARG_X",
+          "partner": 4
+        },
+        {
+          "gid": 74,
+          "role": "CTRL_Z",
+          "partner": 16
+        },
+        {
+          "gid": 106,
+          "role": "CTRL_Z",
+          "partner": 15
+        },
+        {
+          "gid": 131,
+          "role": "CTRL_Z",
+          "partner": 14
+        },
+        {
+          "gid": 139,
+          "role": "CTRL_Z",
+          "partner": 14
+        },
+        {
+          "gid": 164,
+          "role": "TARG_X",
+          "partner": 4
+        },
+        {
+          "gid": 235,
+          "role": "CTRL_Z",
+          "partner": 14
+        }
+      ],
+      "cx_partners": {
+        "14": 4,
+        "4": 2,
+        "16": 1,
+        "15": 1
+      }
+    },
+    {
+      "qubit": 10,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 6,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 63,
+          "role": "CTRL_Z",
+          "partner": 15
+        },
+        {
+          "gid": 75,
+          "role": "CTRL_Z",
+          "partner": 18
+        },
+        {
+          "gid": 95,
+          "role": "TARG_X",
+          "partner": 5
+        },
+        {
+          "gid": 107,
+          "role": "CTRL_Z",
+          "partner": 17
+        },
+        {
+          "gid": 140,
+          "role": "CTRL_Z",
+          "partner": 16
+        },
+        {
+          "gid": 166,
+          "role": "CTRL_Z",
+          "partner": 15
+        },
+        {
+          "gid": 173,
+          "role": "CTRL_Z",
+          "partner": 15
+        },
+        {
+          "gid": 199,
+          "role": "TARG_X",
+          "partner": 5
+        }
+      ],
+      "cx_partners": {
+        "15": 3,
+        "5": 2,
+        "18": 1,
+        "17": 1,
+        "16": 1
+      }
+    },
+    {
+      "qubit": 11,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 5,
+      "cx_as_targ": 3,
+      "early_cx_partners": [
+        {
+          "gid": 28,
+          "role": "TARG_X",
+          "partner": 6
+        },
+        {
+          "gid": 97,
+          "role": "CTRL_Z",
+          "partner": 16
+        },
+        {
+          "gid": 108,
+          "role": "CTRL_Z",
+          "partner": 19
+        },
+        {
+          "gid": 130,
+          "role": "TARG_X",
+          "partner": 6
+        },
+        {
+          "gid": 141,
+          "role": "CTRL_Z",
+          "partner": 18
+        },
+        {
+          "gid": 174,
+          "role": "CTRL_Z",
+          "partner": 17
+        },
+        {
+          "gid": 201,
+          "role": "CTRL_Z",
+          "partner": 16
+        },
+        {
+          "gid": 234,
+          "role": "TARG_X",
+          "partner": 6
+        }
+      ],
+      "cx_partners": {
+        "6": 3,
+        "16": 2,
+        "19": 1,
+        "18": 1,
+        "17": 1
+      }
+    },
+    {
+      "qubit": 12,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 7,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 30,
+          "role": "CTRL_Z",
+          "partner": 17
+        },
+        {
+          "gid": 62,
+          "role": "TARG_X",
+          "partner": 7
+        },
+        {
+          "gid": 109,
+          "role": "CTRL_Z",
+          "partner": 21
+        },
+        {
+          "gid": 132,
+          "role": "CTRL_Z",
+          "partner": 17
+        },
+        {
+          "gid": 142,
+          "role": "CTRL_Z",
+          "partner": 20
+        },
+        {
+          "gid": 165,
+          "role": "TARG_X",
+          "partner": 7
+        },
+        {
+          "gid": 175,
+          "role": "CTRL_Z",
+          "partner": 19
+        },
+        {
+          "gid": 208,
+          "role": "CTRL_Z",
+          "partner": 18
+        },
+        {
+          "gid": 236,
+          "role": "CTRL_Z",
+          "partner": 17
+        }
+      ],
+      "cx_partners": {
+        "17": 3,
+        "7": 2,
+        "21": 1,
+        "20": 1,
+        "19": 1,
+        "18": 1
+      }
+    },
+    {
+      "qubit": 13,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 5,
+      "cx_as_targ": 2,
+      "early_cx_partners": [
+        {
+          "gid": 64,
+          "role": "CTRL_Z",
+          "partner": 18
+        },
+        {
+          "gid": 96,
+          "role": "TARG_X",
+          "partner": 8
+        },
+        {
+          "gid": 143,
+          "role": "CTRL_Z",
+          "partner": 22
+        },
+        {
+          "gid": 167,
+          "role": "CTRL_Z",
+          "partner": 18
+        },
+        {
+          "gid": 176,
+          "role": "CTRL_Z",
+          "partner": 21
+        },
+        {
+          "gid": 200,
+          "role": "TARG_X",
+          "partner": 8
+        },
+        {
+          "gid": 209,
+          "role": "CTRL_Z",
+          "partner": 20
+        }
+      ],
+      "cx_partners": {
+        "18": 2,
+        "8": 2,
+        "22": 1,
+        "21": 1,
+        "20": 1
+      }
+    },
+    {
+      "qubit": 14,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 2,
+      "cx_as_targ": 7,
+      "early_cx_partners": [
+        {
+          "gid": 0,
+          "role": "TARG_X",
+          "partner": 0
+        },
+        {
+          "gid": 29,
+          "role": "TARG_X",
+          "partner": 9
+        },
+        {
+          "gid": 73,
+          "role": "TARG_X",
+          "partner": 8
+        },
+        {
+          "gid": 98,
+          "role": "CTRL_Z",
+          "partner": 19
+        },
+        {
+          "gid": 131,
+          "role": "TARG_X",
+          "partner": 9
+        },
+        {
+          "gid": 139,
+          "role": "TARG_X",
+          "partner": 9
+        },
+        {
+          "gid": 202,
+          "role": "CTRL_Z",
+          "partner": 19
+        },
+        {
+          "gid": 213,
+          "role": "TARG_X",
+          "partner": 3
+        },
+        {
+          "gid": 235,
+          "role": "TARG_X",
+          "partner": 9
+        }
+      ],
+      "cx_partners": {
+        "9": 4,
+        "19": 2,
+        "0": 1,
+        "8": 1,
+        "3": 1
+      }
+    },
+    {
+      "qubit": 15,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 3,
+      "cx_as_targ": 5,
+      "early_cx_partners": [
+        {
+          "gid": 31,
+          "role": "CTRL_Z",
+          "partner": 20
+        },
+        {
+          "gid": 41,
+          "role": "TARG_X",
+          "partner": 8
+        },
+        {
+          "gid": 63,
+          "role": "TARG_X",
+          "partner": 10
+        },
+        {
+          "gid": 106,
+          "role": "TARG_X",
+          "partner": 9
+        },
+        {
+          "gid": 133,
+          "role": "CTRL_Z",
+          "partner": 20
+        },
+        {
+          "gid": 166,
+          "role": "TARG_X",
+          "partner": 10
+        },
+        {
+          "gid": 173,
+          "role": "TARG_X",
+          "partner": 10
+        },
+        {
+          "gid": 237,
+          "role": "CTRL_Z",
+          "partner": 20
+        }
+      ],
+      "cx_partners": {
+        "20": 3,
+        "10": 3,
+        "8": 1,
+        "9": 1
+      }
+    },
+    {
+      "qubit": 16,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 2,
+      "cx_as_targ": 6,
+      "early_cx_partners": [
+        {
+          "gid": 1,
+          "role": "TARG_X",
+          "partner": 1
+        },
+        {
+          "gid": 65,
+          "role": "CTRL_Z",
+          "partner": 21
+        },
+        {
+          "gid": 74,
+          "role": "TARG_X",
+          "partner": 9
+        },
+        {
+          "gid": 97,
+          "role": "TARG_X",
+          "partner": 11
+        },
+        {
+          "gid": 140,
+          "role": "TARG_X",
+          "partner": 10
+        },
+        {
+          "gid": 168,
+          "role": "CTRL_Z",
+          "partner": 21
+        },
+        {
+          "gid": 201,
+          "role": "TARG_X",
+          "partner": 11
+        },
+        {
+          "gid": 214,
+          "role": "TARG_X",
+          "partner": 4
+        }
+      ],
+      "cx_partners": {
+        "21": 2,
+        "11": 2,
+        "1": 1,
+        "9": 1,
+        "10": 1,
+        "4": 1
+      }
+    },
+    {
+      "qubit": 17,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 2,
+      "cx_as_targ": 6,
+      "early_cx_partners": [
+        {
+          "gid": 30,
+          "role": "TARG_X",
+          "partner": 12
+        },
+        {
+          "gid": 35,
+          "role": "TARG_X",
+          "partner": 2
+        },
+        {
+          "gid": 99,
+          "role": "CTRL_Z",
+          "partner": 22
+        },
+        {
+          "gid": 107,
+          "role": "TARG_X",
+          "partner": 10
+        },
+        {
+          "gid": 132,
+          "role": "TARG_X",
+          "partner": 12
+        },
+        {
+          "gid": 174,
+          "role": "TARG_X",
+          "partner": 11
+        },
+        {
+          "gid": 203,
+          "role": "CTRL_Z",
+          "partner": 22
+        },
+        {
+          "gid": 236,
+          "role": "TARG_X",
+          "partner": 12
+        }
+      ],
+      "cx_partners": {
+        "12": 3,
+        "22": 2,
+        "2": 1,
+        "10": 1,
+        "11": 1
+      }
+    },
+    {
+      "qubit": 18,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 3,
+      "cx_as_targ": 6,
+      "early_cx_partners": [
+        {
+          "gid": 2,
+          "role": "TARG_X",
+          "partner": 2
+        },
+        {
+          "gid": 32,
+          "role": "CTRL_Z",
+          "partner": 23
+        },
+        {
+          "gid": 64,
+          "role": "TARG_X",
+          "partner": 13
+        },
+        {
+          "gid": 75,
+          "role": "TARG_X",
+          "partner": 10
+        },
+        {
+          "gid": 134,
+          "role": "CTRL_Z",
+          "partner": 23
+        },
+        {
+          "gid": 141,
+          "role": "TARG_X",
+          "partner": 11
+        },
+        {
+          "gid": 167,
+          "role": "TARG_X",
+          "partner": 13
+        },
+        {
+          "gid": 208,
+          "role": "TARG_X",
+          "partner": 12
+        },
+        {
+          "gid": 238,
+          "role": "CTRL_Z",
+          "partner": 23
+        }
+      ],
+      "cx_partners": {
+        "23": 3,
+        "13": 2,
+        "2": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1
+      }
+    },
+    {
+      "qubit": 19,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 2,
+      "cx_as_targ": 5,
+      "early_cx_partners": [
+        {
+          "gid": 36,
+          "role": "TARG_X",
+          "partner": 3
+        },
+        {
+          "gid": 66,
+          "role": "CTRL_Z",
+          "partner": 24
+        },
+        {
+          "gid": 98,
+          "role": "TARG_X",
+          "partner": 14
+        },
+        {
+          "gid": 108,
+          "role": "TARG_X",
+          "partner": 11
+        },
+        {
+          "gid": 169,
+          "role": "CTRL_Z",
+          "partner": 24
+        },
+        {
+          "gid": 175,
+          "role": "TARG_X",
+          "partner": 12
+        },
+        {
+          "gid": 202,
+          "role": "TARG_X",
+          "partner": 14
+        }
+      ],
+      "cx_partners": {
+        "24": 2,
+        "14": 2,
+        "3": 1,
+        "11": 1,
+        "12": 1
+      }
+    },
+    {
+      "qubit": 20,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 2,
+      "cx_as_targ": 7,
+      "early_cx_partners": [
+        {
+          "gid": 3,
+          "role": "TARG_X",
+          "partner": 3
+        },
+        {
+          "gid": 31,
+          "role": "TARG_X",
+          "partner": 15
+        },
+        {
+          "gid": 69,
+          "role": "TARG_X",
+          "partner": 4
+        },
+        {
+          "gid": 100,
+          "role": "CTRL_Z",
+          "partner": 25
+        },
+        {
+          "gid": 133,
+          "role": "TARG_X",
+          "partner": 15
+        },
+        {
+          "gid": 142,
+          "role": "TARG_X",
+          "partner": 12
+        },
+        {
+          "gid": 204,
+          "role": "CTRL_Z",
+          "partner": 25
+        },
+        {
+          "gid": 209,
+          "role": "TARG_X",
+          "partner": 13
+        },
+        {
+          "gid": 237,
+          "role": "TARG_X",
+          "partner": 15
+        }
+      ],
+      "cx_partners": {
+        "15": 3,
+        "25": 2,
+        "3": 1,
+        "4": 1,
+        "12": 1,
+        "13": 1
+      }
+    },
+    {
+      "qubit": 21,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 3,
+      "cx_as_targ": 5,
+      "early_cx_partners": [
+        {
+          "gid": 33,
+          "role": "CTRL_Z",
+          "partner": 26
+        },
+        {
+          "gid": 37,
+          "role": "TARG_X",
+          "partner": 4
+        },
+        {
+          "gid": 65,
+          "role": "TARG_X",
+          "partner": 16
+        },
+        {
+          "gid": 109,
+          "role": "TARG_X",
+          "partner": 12
+        },
+        {
+          "gid": 135,
+          "role": "CTRL_Z",
+          "partner": 26
+        },
+        {
+          "gid": 168,
+          "role": "TARG_X",
+          "partner": 16
+        },
+        {
+          "gid": 176,
+          "role": "TARG_X",
+          "partner": 13
+        },
+        {
+          "gid": 239,
+          "role": "CTRL_Z",
+          "partner": 26
+        }
+      ],
+      "cx_partners": {
+        "26": 3,
+        "16": 2,
+        "4": 1,
+        "12": 1,
+        "13": 1
+      }
+    },
+    {
+      "qubit": 22,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 2,
+      "cx_as_targ": 6,
+      "early_cx_partners": [
+        {
+          "gid": 4,
+          "role": "TARG_X",
+          "partner": 4
+        },
+        {
+          "gid": 67,
+          "role": "CTRL_Z",
+          "partner": 27
+        },
+        {
+          "gid": 70,
+          "role": "TARG_X",
+          "partner": 5
+        },
+        {
+          "gid": 99,
+          "role": "TARG_X",
+          "partner": 17
+        },
+        {
+          "gid": 143,
+          "role": "TARG_X",
+          "partner": 13
+        },
+        {
+          "gid": 170,
+          "role": "CTRL_Z",
+          "partner": 27
+        },
+        {
+          "gid": 203,
+          "role": "TARG_X",
+          "partner": 17
+        },
+        {
+          "gid": 210,
+          "role": "TARG_X",
+          "partner": 0
+        }
+      ],
+      "cx_partners": {
+        "27": 2,
+        "17": 2,
+        "4": 1,
+        "5": 1,
+        "13": 1,
+        "0": 1
+      }
+    },
+    {
+      "qubit": 23,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 2,
+      "cx_as_targ": 6,
+      "early_cx_partners": [
+        {
+          "gid": 32,
+          "role": "TARG_X",
+          "partner": 18
+        },
+        {
+          "gid": 38,
+          "role": "TARG_X",
+          "partner": 5
+        },
+        {
+          "gid": 101,
+          "role": "CTRL_Z",
+          "partner": 0
+        },
+        {
+          "gid": 103,
+          "role": "TARG_X",
+          "partner": 6
+        },
+        {
+          "gid": 134,
+          "role": "TARG_X",
+          "partner": 18
+        },
+        {
+          "gid": 177,
+          "role": "TARG_X",
+          "partner": 0
+        },
+        {
+          "gid": 205,
+          "role": "CTRL_Z",
+          "partner": 0
+        },
+        {
+          "gid": 238,
+          "role": "TARG_X",
+          "partner": 18
+        }
+      ],
+      "cx_partners": {
+        "18": 3,
+        "0": 3,
+        "5": 1,
+        "6": 1
+      }
+    },
+    {
+      "qubit": 24,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 3,
+      "cx_as_targ": 6,
+      "early_cx_partners": [
+        {
+          "gid": 5,
+          "role": "TARG_X",
+          "partner": 5
+        },
+        {
+          "gid": 34,
+          "role": "CTRL_Z",
+          "partner": 1
+        },
+        {
+          "gid": 66,
+          "role": "TARG_X",
+          "partner": 19
+        },
+        {
+          "gid": 71,
+          "role": "TARG_X",
+          "partner": 6
+        },
+        {
+          "gid": 136,
+          "role": "CTRL_Z",
+          "partner": 1
+        },
+        {
+          "gid": 144,
+          "role": "TARG_X",
+          "partner": 0
+        },
+        {
+          "gid": 169,
+          "role": "TARG_X",
+          "partner": 19
+        },
+        {
+          "gid": 211,
+          "role": "TARG_X",
+          "partner": 1
+        },
+        {
+          "gid": 240,
+          "role": "CTRL_Z",
+          "partner": 1
+        }
+      ],
+      "cx_partners": {
+        "1": 4,
+        "19": 2,
+        "5": 1,
+        "6": 1,
+        "0": 1
+      }
+    },
+    {
+      "qubit": 25,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 2,
+      "cx_as_targ": 5,
+      "early_cx_partners": [
+        {
+          "gid": 39,
+          "role": "TARG_X",
+          "partner": 6
+        },
+        {
+          "gid": 68,
+          "role": "CTRL_Z",
+          "partner": 2
+        },
+        {
+          "gid": 100,
+          "role": "TARG_X",
+          "partner": 20
+        },
+        {
+          "gid": 104,
+          "role": "TARG_X",
+          "partner": 7
+        },
+        {
+          "gid": 171,
+          "role": "CTRL_Z",
+          "partner": 2
+        },
+        {
+          "gid": 178,
+          "role": "TARG_X",
+          "partner": 1
+        },
+        {
+          "gid": 204,
+          "role": "TARG_X",
+          "partner": 20
+        }
+      ],
+      "cx_partners": {
+        "2": 2,
+        "20": 2,
+        "6": 1,
+        "7": 1,
+        "1": 1
+      }
+    },
+    {
+      "qubit": 26,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 4,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 2,
+      "cx_as_targ": 7,
+      "early_cx_partners": [
+        {
+          "gid": 6,
+          "role": "TARG_X",
+          "partner": 6
+        },
+        {
+          "gid": 33,
+          "role": "TARG_X",
+          "partner": 21
+        },
+        {
+          "gid": 72,
+          "role": "TARG_X",
+          "partner": 7
+        },
+        {
+          "gid": 102,
+          "role": "CTRL_Z",
+          "partner": 3
+        },
+        {
+          "gid": 135,
+          "role": "TARG_X",
+          "partner": 21
+        },
+        {
+          "gid": 138,
+          "role": "TARG_X",
+          "partner": 8
+        },
+        {
+          "gid": 206,
+          "role": "CTRL_Z",
+          "partner": 3
+        },
+        {
+          "gid": 212,
+          "role": "TARG_X",
+          "partner": 2
+        },
+        {
+          "gid": 239,
+          "role": "TARG_X",
+          "partner": 21
+        }
+      ],
+      "cx_partners": {
+        "21": 3,
+        "3": 2,
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "2": 1
+      }
+    },
+    {
+      "qubit": 27,
+      "first_h_gid": null,
+      "first_h_level": null,
+      "t_gate_count": 3,
+      "s_gate_count": 0,
+      "h_gate_count": 0,
+      "cx_as_ctrl": 2,
+      "cx_as_targ": 5,
+      "early_cx_partners": [
+        {
+          "gid": 40,
+          "role": "TARG_X",
+          "partner": 7
+        },
+        {
+          "gid": 67,
+          "role": "TARG_X",
+          "partner": 22
+        },
+        {
+          "gid": 105,
+          "role": "TARG_X",
+          "partner": 8
+        },
+        {
+          "gid": 137,
+          "role": "CTRL_Z",
+          "partner": 4
+        },
+        {
+          "gid": 170,
+          "role": "TARG_X",
+          "partner": 22
+        },
+        {
+          "gid": 179,
+          "role": "TARG_X",
+          "partner": 2
+        },
+        {
+          "gid": 241,
+          "role": "CTRL_Z",
+          "partner": 4
+        }
+      ],
+      "cx_partners": {
+        "22": 2,
+        "4": 2,
+        "7": 1,
+        "8": 1,
+        "2": 1
+      }
+    }
+  ],
+  "all_cx_operations_in_dag_order": [
+    {
+      "gid": 0,
+      "level": 0,
+      "control_z": 0,
+      "target_x": 14,
+      "rem_depth": 33,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [],
+      "successors": [
+        8,
+        17
+      ]
+    },
+    {
+      "gid": 1,
+      "level": 0,
+      "control_z": 1,
+      "target_x": 16,
+      "rem_depth": 30,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [],
+      "successors": [
+        18,
+        34
+      ]
+    },
+    {
+      "gid": 2,
+      "level": 0,
+      "control_z": 2,
+      "target_x": 18,
+      "rem_depth": 33,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [],
+      "successors": [
+        9,
+        20
+      ]
+    },
+    {
+      "gid": 3,
+      "level": 0,
+      "control_z": 3,
+      "target_x": 20,
+      "rem_depth": 35,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [],
+      "successors": [
+        21,
+        27
+      ]
+    },
+    {
+      "gid": 4,
+      "level": 0,
+      "control_z": 4,
+      "target_x": 22,
+      "rem_depth": 33,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [],
+      "successors": [
+        10,
+        22
+      ]
+    },
+    {
+      "gid": 5,
+      "level": 0,
+      "control_z": 5,
+      "target_x": 24,
+      "rem_depth": 32,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [],
+      "successors": [
+        24,
+        26
+      ]
+    },
+    {
+      "gid": 6,
+      "level": 0,
+      "control_z": 6,
+      "target_x": 26,
+      "rem_depth": 35,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [],
+      "successors": [
+        12,
+        25
+      ]
+    },
+    {
+      "gid": 26,
+      "level": 2,
+      "control_z": 0,
+      "target_x": 5,
+      "rem_depth": 30,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        5,
+        8
+      ],
+      "successors": [
+        38,
+        93
+      ]
+    },
+    {
+      "gid": 27,
+      "level": 1,
+      "control_z": 3,
+      "target_x": 8,
+      "rem_depth": 32,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        3,
+        13
+      ],
+      "successors": [
+        36,
+        41
+      ]
+    },
+    {
+      "gid": 28,
+      "level": 2,
+      "control_z": 6,
+      "target_x": 11,
+      "rem_depth": 29,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        12
+      ],
+      "successors": [
+        39,
+        49
+      ]
+    },
+    {
+      "gid": 29,
+      "level": 2,
+      "control_z": 9,
+      "target_x": 14,
+      "rem_depth": 30,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        17
+      ],
+      "successors": [
+        47,
+        73
+      ]
+    },
+    {
+      "gid": 30,
+      "level": 1,
+      "control_z": 12,
+      "target_x": 17,
+      "rem_depth": 27,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        16
+      ],
+      "successors": [
+        35,
+        62
+      ]
+    },
+    {
+      "gid": 31,
+      "level": 2,
+      "control_z": 15,
+      "target_x": 20,
+      "rem_depth": 32,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        21
+      ],
+      "successors": [
+        41,
+        69
+      ]
+    },
+    {
+      "gid": 32,
+      "level": 2,
+      "control_z": 18,
+      "target_x": 23,
+      "rem_depth": 30,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        20
+      ],
+      "successors": [
+        38,
+        64
+      ]
+    },
+    {
+      "gid": 33,
+      "level": 2,
+      "control_z": 21,
+      "target_x": 26,
+      "rem_depth": 32,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        25
+      ],
+      "successors": [
+        37,
+        72
+      ]
+    },
+    {
+      "gid": 34,
+      "level": 2,
+      "control_z": 24,
+      "target_x": 1,
+      "rem_depth": 28,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        1,
+        24
+      ],
+      "successors": [
+        42,
+        66
+      ]
+    },
+    {
+      "gid": 35,
+      "level": 2,
+      "control_z": 2,
+      "target_x": 17,
+      "rem_depth": 25,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        9,
+        30
+      ],
+      "successors": [
+        53,
+        68
+      ]
+    },
+    {
+      "gid": 36,
+      "level": 2,
+      "control_z": 3,
+      "target_x": 19,
+      "rem_depth": 28,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        27
+      ],
+      "successors": [
+        43,
+        54
+      ]
+    },
+    {
+      "gid": 37,
+      "level": 3,
+      "control_z": 4,
+      "target_x": 21,
+      "rem_depth": 30,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        10,
+        33
+      ],
+      "successors": [
+        55,
+        61
+      ]
+    },
+    {
+      "gid": 38,
+      "level": 3,
+      "control_z": 5,
+      "target_x": 23,
+      "rem_depth": 28,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        26,
+        32
+      ],
+      "successors": [
+        45,
+        57
+      ]
+    },
+    {
+      "gid": 39,
+      "level": 3,
+      "control_z": 6,
+      "target_x": 25,
+      "rem_depth": 27,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        28
+      ],
+      "successors": [
+        58,
+        60
+      ]
+    },
+    {
+      "gid": 40,
+      "level": 0,
+      "control_z": 7,
+      "target_x": 27,
+      "rem_depth": 30,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [],
+      "successors": [
+        46,
+        59
+      ]
+    },
+    {
+      "gid": 41,
+      "level": 3,
+      "control_z": 8,
+      "target_x": 15,
+      "rem_depth": 30,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        27,
+        31
+      ],
+      "successors": [
+        51,
+        73
+      ]
+    },
+    {
+      "gid": 60,
+      "level": 4,
+      "control_z": 1,
+      "target_x": 6,
+      "rem_depth": 25,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        39,
+        42
+      ],
+      "successors": [
+        71,
+        128
+      ]
+    },
+    {
+      "gid": 61,
+      "level": 4,
+      "control_z": 4,
+      "target_x": 9,
+      "rem_depth": 27,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        37,
+        47
+      ],
+      "successors": [
+        69,
+        74
+      ]
+    },
+    {
+      "gid": 62,
+      "level": 2,
+      "control_z": 7,
+      "target_x": 12,
+      "rem_depth": 22,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        30,
+        46
+      ],
+      "successors": [
+        72,
+        83
+      ]
+    },
+    {
+      "gid": 63,
+      "level": 5,
+      "control_z": 10,
+      "target_x": 15,
+      "rem_depth": 27,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        14,
+        51
+      ],
+      "successors": [
+        75,
+        106
+      ]
+    },
+    {
+      "gid": 64,
+      "level": 3,
+      "control_z": 13,
+      "target_x": 18,
+      "rem_depth": 27,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        32,
+        50
+      ],
+      "successors": [
+        75,
+        96
+      ]
+    },
+    {
+      "gid": 65,
+      "level": 5,
+      "control_z": 16,
+      "target_x": 21,
+      "rem_depth": 27,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        18,
+        55
+      ],
+      "successors": [
+        74,
+        109
+      ]
+    },
+    {
+      "gid": 66,
+      "level": 4,
+      "control_z": 19,
+      "target_x": 24,
+      "rem_depth": 25,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        34,
+        54
+      ],
+      "successors": [
+        71,
+        98
+      ]
+    },
+    {
+      "gid": 67,
+      "level": 2,
+      "control_z": 22,
+      "target_x": 27,
+      "rem_depth": 27,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        22,
+        59
+      ],
+      "successors": [
+        70,
+        105
+      ]
+    },
+    {
+      "gid": 68,
+      "level": 5,
+      "control_z": 25,
+      "target_x": 2,
+      "rem_depth": 21,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        35,
+        58
+      ],
+      "successors": [
+        76,
+        100
+      ]
+    },
+    {
+      "gid": 69,
+      "level": 5,
+      "control_z": 4,
+      "target_x": 20,
+      "rem_depth": 22,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        31,
+        61
+      ],
+      "successors": [
+        78,
+        88
+      ]
+    },
+    {
+      "gid": 70,
+      "level": 5,
+      "control_z": 5,
+      "target_x": 22,
+      "rem_depth": 25,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        45,
+        67
+      ],
+      "successors": [
+        90,
+        95
+      ]
+    },
+    {
+      "gid": 71,
+      "level": 5,
+      "control_z": 6,
+      "target_x": 24,
+      "rem_depth": 23,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        60,
+        66
+      ],
+      "successors": [
+        79,
+        91
+      ]
+    },
+    {
+      "gid": 72,
+      "level": 3,
+      "control_z": 7,
+      "target_x": 26,
+      "rem_depth": 19,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        33,
+        62
+      ],
+      "successors": [
+        92,
+        94
+      ]
+    },
+    {
+      "gid": 73,
+      "level": 4,
+      "control_z": 8,
+      "target_x": 14,
+      "rem_depth": 25,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        29,
+        41
+      ],
+      "successors": [
+        80,
+        84
+      ]
+    },
+    {
+      "gid": 74,
+      "level": 6,
+      "control_z": 9,
+      "target_x": 16,
+      "rem_depth": 25,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        61,
+        65
+      ],
+      "successors": [
+        86,
+        106
+      ]
+    },
+    {
+      "gid": 75,
+      "level": 6,
+      "control_z": 10,
+      "target_x": 18,
+      "rem_depth": 25,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        63,
+        64
+      ],
+      "successors": [
+        82,
+        87
+      ]
+    },
+    {
+      "gid": 94,
+      "level": 7,
+      "control_z": 2,
+      "target_x": 7,
+      "rem_depth": 17,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        72,
+        76
+      ],
+      "successors": [
+        104,
+        163
+      ]
+    },
+    {
+      "gid": 95,
+      "level": 8,
+      "control_z": 5,
+      "target_x": 10,
+      "rem_depth": 22,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        70,
+        82
+      ],
+      "successors": [
+        107,
+        112
+      ]
+    },
+    {
+      "gid": 96,
+      "level": 6,
+      "control_z": 8,
+      "target_x": 13,
+      "rem_depth": 17,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        64,
+        80
+      ],
+      "successors": [
+        105,
+        117
+      ]
+    },
+    {
+      "gid": 97,
+      "level": 8,
+      "control_z": 11,
+      "target_x": 16,
+      "rem_depth": 22,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        49,
+        86
+      ],
+      "successors": [
+        108,
+        140
+      ]
+    },
+    {
+      "gid": 98,
+      "level": 6,
+      "control_z": 14,
+      "target_x": 19,
+      "rem_depth": 22,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        66,
+        84
+      ],
+      "successors": [
+        108,
+        131
+      ]
+    },
+    {
+      "gid": 99,
+      "level": 7,
+      "control_z": 17,
+      "target_x": 22,
+      "rem_depth": 22,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        53,
+        90
+      ],
+      "successors": [
+        107,
+        143
+      ]
+    },
+    {
+      "gid": 100,
+      "level": 7,
+      "control_z": 20,
+      "target_x": 25,
+      "rem_depth": 19,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        68,
+        88
+      ],
+      "successors": [
+        104,
+        133
+      ]
+    },
+    {
+      "gid": 101,
+      "level": 5,
+      "control_z": 23,
+      "target_x": 0,
+      "rem_depth": 22,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        57,
+        93
+      ],
+      "successors": [
+        103,
+        144
+      ]
+    },
+    {
+      "gid": 102,
+      "level": 5,
+      "control_z": 26,
+      "target_x": 3,
+      "rem_depth": 16,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        43,
+        92
+      ],
+      "successors": [
+        111,
+        135
+      ]
+    },
+    {
+      "gid": 103,
+      "level": 7,
+      "control_z": 6,
+      "target_x": 23,
+      "rem_depth": 20,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        79,
+        101
+      ],
+      "successors": [
+        124,
+        130
+      ]
+    },
+    {
+      "gid": 104,
+      "level": 8,
+      "control_z": 7,
+      "target_x": 25,
+      "rem_depth": 15,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        94,
+        100
+      ],
+      "successors": [
+        113,
+        125
+      ]
+    },
+    {
+      "gid": 105,
+      "level": 7,
+      "control_z": 8,
+      "target_x": 27,
+      "rem_depth": 14,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        67,
+        96
+      ],
+      "successors": [
+        127,
+        129
+      ]
+    },
+    {
+      "gid": 106,
+      "level": 7,
+      "control_z": 9,
+      "target_x": 15,
+      "rem_depth": 20,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        63,
+        74
+      ],
+      "successors": [
+        115,
+        119
+      ]
+    },
+    {
+      "gid": 107,
+      "level": 9,
+      "control_z": 10,
+      "target_x": 17,
+      "rem_depth": 20,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        95,
+        99
+      ],
+      "successors": [
+        120,
+        140
+      ]
+    },
+    {
+      "gid": 108,
+      "level": 9,
+      "control_z": 11,
+      "target_x": 19,
+      "rem_depth": 20,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        97,
+        98
+      ],
+      "successors": [
+        116,
+        121
+      ]
+    },
+    {
+      "gid": 109,
+      "level": 6,
+      "control_z": 12,
+      "target_x": 21,
+      "rem_depth": 19,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        65,
+        83
+      ],
+      "successors": [
+        123,
+        132
+      ]
+    },
+    {
+      "gid": 129,
+      "level": 8,
+      "control_z": 3,
+      "target_x": 8,
+      "rem_depth": 12,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        105,
+        111
+      ],
+      "successors": [
+        138,
+        198
+      ]
+    },
+    {
+      "gid": 130,
+      "level": 11,
+      "control_z": 6,
+      "target_x": 11,
+      "rem_depth": 17,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        103,
+        116
+      ],
+      "successors": [
+        141,
+        146
+      ]
+    },
+    {
+      "gid": 131,
+      "level": 9,
+      "control_z": 9,
+      "target_x": 14,
+      "rem_depth": 12,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        98,
+        115
+      ],
+      "successors": [
+        139
+      ]
+    },
+    {
+      "gid": 132,
+      "level": 11,
+      "control_z": 12,
+      "target_x": 17,
+      "rem_depth": 17,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        109,
+        120
+      ],
+      "successors": [
+        142,
+        174
+      ]
+    },
+    {
+      "gid": 133,
+      "level": 9,
+      "control_z": 15,
+      "target_x": 20,
+      "rem_depth": 17,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        100,
+        119
+      ],
+      "successors": [
+        142,
+        166
+      ]
+    },
+    {
+      "gid": 134,
+      "level": 9,
+      "control_z": 18,
+      "target_x": 23,
+      "rem_depth": 17,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        87,
+        124
+      ],
+      "successors": [
+        141,
+        177
+      ]
+    },
+    {
+      "gid": 135,
+      "level": 8,
+      "control_z": 21,
+      "target_x": 26,
+      "rem_depth": 14,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        102,
+        123
+      ],
+      "successors": [
+        138,
+        168
+      ]
+    },
+    {
+      "gid": 136,
+      "level": 7,
+      "control_z": 24,
+      "target_x": 1,
+      "rem_depth": 17,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        91,
+        128
+      ],
+      "successors": [
+        144,
+        178
+      ]
+    },
+    {
+      "gid": 137,
+      "level": 9,
+      "control_z": 27,
+      "target_x": 4,
+      "rem_depth": 11,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        78,
+        127
+      ],
+      "successors": [
+        145,
+        170
+      ]
+    },
+    {
+      "gid": 138,
+      "level": 9,
+      "control_z": 8,
+      "target_x": 26,
+      "rem_depth": 10,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        129,
+        135
+      ],
+      "successors": [
+        148,
+        160
+      ]
+    },
+    {
+      "gid": 139,
+      "level": 10,
+      "control_z": 9,
+      "target_x": 14,
+      "rem_depth": 10,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        131
+      ],
+      "successors": [
+        152,
+        164
+      ]
+    },
+    {
+      "gid": 140,
+      "level": 10,
+      "control_z": 10,
+      "target_x": 16,
+      "rem_depth": 15,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        97,
+        107
+      ],
+      "successors": [
+        149,
+        153
+      ]
+    },
+    {
+      "gid": 141,
+      "level": 12,
+      "control_z": 11,
+      "target_x": 18,
+      "rem_depth": 15,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        130,
+        134
+      ],
+      "successors": [
+        154,
+        174
+      ]
+    },
+    {
+      "gid": 142,
+      "level": 12,
+      "control_z": 12,
+      "target_x": 20,
+      "rem_depth": 15,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        132,
+        133
+      ],
+      "successors": [
+        150,
+        156
+      ]
+    },
+    {
+      "gid": 143,
+      "level": 8,
+      "control_z": 13,
+      "target_x": 22,
+      "rem_depth": 14,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        99,
+        117
+      ],
+      "successors": [
+        157,
+        167
+      ]
+    },
+    {
+      "gid": 144,
+      "level": 8,
+      "control_z": 0,
+      "target_x": 24,
+      "rem_depth": 15,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        101,
+        136
+      ],
+      "successors": [
+        158,
+        161
+      ]
+    },
+    {
+      "gid": 164,
+      "level": 11,
+      "control_z": 4,
+      "target_x": 9,
+      "rem_depth": 7,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        139,
+        145
+      ],
+      "successors": [
+        183,
+        214
+      ]
+    },
+    {
+      "gid": 165,
+      "level": 14,
+      "control_z": 7,
+      "target_x": 12,
+      "rem_depth": 12,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        113,
+        150
+      ],
+      "successors": [
+        175,
+        182
+      ]
+    },
+    {
+      "gid": 166,
+      "level": 12,
+      "control_z": 10,
+      "target_x": 15,
+      "rem_depth": 7,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        133,
+        149
+      ],
+      "successors": [
+        173
+      ]
+    },
+    {
+      "gid": 167,
+      "level": 14,
+      "control_z": 13,
+      "target_x": 18,
+      "rem_depth": 12,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        143,
+        154
+      ],
+      "successors": [
+        176,
+        208
+      ]
+    },
+    {
+      "gid": 168,
+      "level": 12,
+      "control_z": 16,
+      "target_x": 21,
+      "rem_depth": 12,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        135,
+        153
+      ],
+      "successors": [
+        176,
+        201
+      ]
+    },
+    {
+      "gid": 169,
+      "level": 11,
+      "control_z": 19,
+      "target_x": 24,
+      "rem_depth": 12,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        121,
+        158
+      ],
+      "successors": [
+        175,
+        211
+      ]
+    },
+    {
+      "gid": 170,
+      "level": 10,
+      "control_z": 22,
+      "target_x": 27,
+      "rem_depth": 9,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        137,
+        157
+      ],
+      "successors": [
+        179,
+        203
+      ]
+    },
+    {
+      "gid": 171,
+      "level": 10,
+      "control_z": 25,
+      "target_x": 2,
+      "rem_depth": 12,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        125,
+        163
+      ],
+      "successors": [
+        178,
+        179
+      ]
+    },
+    {
+      "gid": 172,
+      "level": 10,
+      "control_z": 0,
+      "target_x": 5,
+      "rem_depth": 10,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        112,
+        161
+      ],
+      "successors": [
+        177,
+        180
+      ]
+    },
+    {
+      "gid": 173,
+      "level": 13,
+      "control_z": 10,
+      "target_x": 15,
+      "rem_depth": 5,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        166
+      ],
+      "successors": [
+        187,
+        199
+      ]
+    },
+    {
+      "gid": 174,
+      "level": 13,
+      "control_z": 11,
+      "target_x": 17,
+      "rem_depth": 10,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        132,
+        141
+      ],
+      "successors": [
+        184,
+        188
+      ]
+    },
+    {
+      "gid": 175,
+      "level": 15,
+      "control_z": 12,
+      "target_x": 19,
+      "rem_depth": 10,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        165,
+        169
+      ],
+      "successors": [
+        190,
+        208
+      ]
+    },
+    {
+      "gid": 176,
+      "level": 15,
+      "control_z": 13,
+      "target_x": 21,
+      "rem_depth": 10,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        167,
+        168
+      ],
+      "successors": [
+        186,
+        191
+      ]
+    },
+    {
+      "gid": 177,
+      "level": 11,
+      "control_z": 0,
+      "target_x": 23,
+      "rem_depth": 8,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        134,
+        172
+      ],
+      "successors": [
+        192,
+        205
+      ]
+    },
+    {
+      "gid": 178,
+      "level": 11,
+      "control_z": 1,
+      "target_x": 25,
+      "rem_depth": 10,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        136,
+        171
+      ],
+      "successors": [
+        194,
+        197
+      ]
+    },
+    {
+      "gid": 179,
+      "level": 11,
+      "control_z": 2,
+      "target_x": 27,
+      "rem_depth": 7,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        170,
+        171
+      ],
+      "successors": [
+        195,
+        212
+      ]
+    },
+    {
+      "gid": 199,
+      "level": 14,
+      "control_z": 5,
+      "target_x": 10,
+      "rem_depth": 3,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        173,
+        180
+      ],
+      "successors": [
+        218
+      ]
+    },
+    {
+      "gid": 200,
+      "level": 17,
+      "control_z": 8,
+      "target_x": 13,
+      "rem_depth": 7,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        148,
+        186
+      ],
+      "successors": [
+        209,
+        217
+      ]
+    },
+    {
+      "gid": 201,
+      "level": 15,
+      "control_z": 11,
+      "target_x": 16,
+      "rem_depth": 7,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        168,
+        184
+      ],
+      "successors": [
+        214,
+        234
+      ]
+    },
+    {
+      "gid": 202,
+      "level": 17,
+      "control_z": 14,
+      "target_x": 19,
+      "rem_depth": 7,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        152,
+        190
+      ],
+      "successors": [
+        213
+      ]
+    },
+    {
+      "gid": 203,
+      "level": 15,
+      "control_z": 17,
+      "target_x": 22,
+      "rem_depth": 5,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        170,
+        188
+      ],
+      "successors": [
+        210,
+        236
+      ]
+    },
+    {
+      "gid": 204,
+      "level": 14,
+      "control_z": 20,
+      "target_x": 25,
+      "rem_depth": 7,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        156,
+        194
+      ],
+      "successors": [
+        209
+      ]
+    },
+    {
+      "gid": 205,
+      "level": 13,
+      "control_z": 23,
+      "target_x": 0,
+      "rem_depth": 5,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        177,
+        192
+      ],
+      "successors": [
+        210,
+        238
+      ]
+    },
+    {
+      "gid": 206,
+      "level": 11,
+      "control_z": 26,
+      "target_x": 3,
+      "rem_depth": 7,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        160,
+        198
+      ],
+      "successors": [
+        212,
+        213
+      ]
+    },
+    {
+      "gid": 207,
+      "level": 13,
+      "control_z": 1,
+      "target_x": 6,
+      "rem_depth": 7,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        146,
+        197
+      ],
+      "successors": [
+        211,
+        216
+      ]
+    },
+    {
+      "gid": 208,
+      "level": 16,
+      "control_z": 12,
+      "target_x": 18,
+      "rem_depth": 5,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        167,
+        175
+      ],
+      "successors": [
+        220,
+        224
+      ]
+    },
+    {
+      "gid": 209,
+      "level": 18,
+      "control_z": 13,
+      "target_x": 20,
+      "rem_depth": 5,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        200,
+        204
+      ],
+      "successors": [
+        225
+      ]
+    },
+    {
+      "gid": 210,
+      "level": 16,
+      "control_z": 0,
+      "target_x": 22,
+      "rem_depth": 3,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        203,
+        205
+      ],
+      "successors": [
+        226,
+        231
+      ]
+    },
+    {
+      "gid": 211,
+      "level": 14,
+      "control_z": 1,
+      "target_x": 24,
+      "rem_depth": 5,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        169,
+        207
+      ],
+      "successors": [
+        228,
+        240
+      ]
+    },
+    {
+      "gid": 212,
+      "level": 12,
+      "control_z": 2,
+      "target_x": 26,
+      "rem_depth": 5,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        179,
+        206
+      ],
+      "successors": [
+        229,
+        232
+      ]
+    },
+    {
+      "gid": 213,
+      "level": 18,
+      "control_z": 3,
+      "target_x": 14,
+      "rem_depth": 5,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        202,
+        206
+      ],
+      "successors": [
+        221
+      ]
+    },
+    {
+      "gid": 214,
+      "level": 16,
+      "control_z": 4,
+      "target_x": 16,
+      "rem_depth": 5,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        164,
+        201
+      ],
+      "successors": [
+        222,
+        233
+      ]
+    },
+    {
+      "gid": 234,
+      "level": 16,
+      "control_z": 6,
+      "target_x": 11,
+      "rem_depth": 2,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        201,
+        216
+      ],
+      "successors": []
+    },
+    {
+      "gid": 235,
+      "level": 20,
+      "control_z": 9,
+      "target_x": 14,
+      "rem_depth": 2,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        183,
+        221
+      ],
+      "successors": []
+    },
+    {
+      "gid": 236,
+      "level": 18,
+      "control_z": 12,
+      "target_x": 17,
+      "rem_depth": 2,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        203,
+        220
+      ],
+      "successors": []
+    },
+    {
+      "gid": 237,
+      "level": 20,
+      "control_z": 15,
+      "target_x": 20,
+      "rem_depth": 2,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        187,
+        225
+      ],
+      "successors": []
+    },
+    {
+      "gid": 238,
+      "level": 18,
+      "control_z": 18,
+      "target_x": 23,
+      "rem_depth": 2,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        205,
+        224
+      ],
+      "successors": []
+    },
+    {
+      "gid": 239,
+      "level": 17,
+      "control_z": 21,
+      "target_x": 26,
+      "rem_depth": 2,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        191,
+        229
+      ],
+      "successors": []
+    },
+    {
+      "gid": 240,
+      "level": 16,
+      "control_z": 24,
+      "target_x": 1,
+      "rem_depth": 2,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        211,
+        228
+      ],
+      "successors": []
+    },
+    {
+      "gid": 241,
+      "level": 18,
+      "control_z": 27,
+      "target_x": 4,
+      "rem_depth": 2,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        195,
+        233
+      ],
+      "successors": []
+    },
+    {
+      "gid": 242,
+      "level": 16,
+      "control_z": 2,
+      "target_x": 7,
+      "rem_depth": 2,
+      "is_pre_h_initial_orient": true,
+      "predecessors": [
+        182,
+        232
+      ],
+      "successors": []
+    }
+  ],
+  "full_dag_nodes": [
+    {
+      "gid": 0,
+      "op": "cx",
+      "qubits": [
+        0,
+        14
+      ],
+      "asap_level": 0,
+      "rem_depth": 33,
+      "predecessors": [],
+      "successors": [
+        8,
+        17
+      ]
+    },
+    {
+      "gid": 1,
+      "op": "cx",
+      "qubits": [
+        1,
+        16
+      ],
+      "asap_level": 0,
+      "rem_depth": 30,
+      "predecessors": [],
+      "successors": [
+        18,
+        34
+      ]
+    },
+    {
+      "gid": 2,
+      "op": "cx",
+      "qubits": [
+        2,
+        18
+      ],
+      "asap_level": 0,
+      "rem_depth": 33,
+      "predecessors": [],
+      "successors": [
+        9,
+        20
+      ]
+    },
+    {
+      "gid": 3,
+      "op": "cx",
+      "qubits": [
+        3,
+        20
+      ],
+      "asap_level": 0,
+      "rem_depth": 35,
+      "predecessors": [],
+      "successors": [
+        21,
+        27
+      ]
+    },
+    {
+      "gid": 4,
+      "op": "cx",
+      "qubits": [
+        4,
+        22
+      ],
+      "asap_level": 0,
+      "rem_depth": 33,
+      "predecessors": [],
+      "successors": [
+        10,
+        22
+      ]
+    },
+    {
+      "gid": 5,
+      "op": "cx",
+      "qubits": [
+        5,
+        24
+      ],
+      "asap_level": 0,
+      "rem_depth": 32,
+      "predecessors": [],
+      "successors": [
+        24,
+        26
+      ]
+    },
+    {
+      "gid": 6,
+      "op": "cx",
+      "qubits": [
+        6,
+        26
+      ],
+      "asap_level": 0,
+      "rem_depth": 35,
+      "predecessors": [],
+      "successors": [
+        12,
+        25
+      ]
+    },
+    {
+      "gid": 8,
+      "op": "t",
+      "qubits": [
+        0
+      ],
+      "asap_level": 1,
+      "rem_depth": 31,
+      "predecessors": [
+        0
+      ],
+      "successors": [
+        26
+      ]
+    },
+    {
+      "gid": 9,
+      "op": "t",
+      "qubits": [
+        2
+      ],
+      "asap_level": 1,
+      "rem_depth": 26,
+      "predecessors": [
+        2
+      ],
+      "successors": [
+        35
+      ]
+    },
+    {
+      "gid": 10,
+      "op": "t",
+      "qubits": [
+        4
+      ],
+      "asap_level": 1,
+      "rem_depth": 31,
+      "predecessors": [
+        4
+      ],
+      "successors": [
+        37
+      ]
+    },
+    {
+      "gid": 12,
+      "op": "t",
+      "qubits": [
+        6
+      ],
+      "asap_level": 1,
+      "rem_depth": 30,
+      "predecessors": [
+        6
+      ],
+      "successors": [
+        28
+      ]
+    },
+    {
+      "gid": 13,
+      "op": "t",
+      "qubits": [
+        8
+      ],
+      "asap_level": 0,
+      "rem_depth": 33,
+      "predecessors": [],
+      "successors": [
+        27
+      ]
+    },
+    {
+      "gid": 14,
+      "op": "t",
+      "qubits": [
+        10
+      ],
+      "asap_level": 0,
+      "rem_depth": 28,
+      "predecessors": [],
+      "successors": [
+        63
+      ]
+    },
+    {
+      "gid": 16,
+      "op": "t",
+      "qubits": [
+        12
+      ],
+      "asap_level": 0,
+      "rem_depth": 28,
+      "predecessors": [],
+      "successors": [
+        30
+      ]
+    },
+    {
+      "gid": 17,
+      "op": "t",
+      "qubits": [
+        14
+      ],
+      "asap_level": 1,
+      "rem_depth": 31,
+      "predecessors": [
+        0
+      ],
+      "successors": [
+        29
+      ]
+    },
+    {
+      "gid": 18,
+      "op": "t",
+      "qubits": [
+        16
+      ],
+      "asap_level": 1,
+      "rem_depth": 28,
+      "predecessors": [
+        1
+      ],
+      "successors": [
+        65
+      ]
+    },
+    {
+      "gid": 20,
+      "op": "t",
+      "qubits": [
+        18
+      ],
+      "asap_level": 1,
+      "rem_depth": 31,
+      "predecessors": [
+        2
+      ],
+      "successors": [
+        32
+      ]
+    },
+    {
+      "gid": 21,
+      "op": "t",
+      "qubits": [
+        20
+      ],
+      "asap_level": 1,
+      "rem_depth": 33,
+      "predecessors": [
+        3
+      ],
+      "successors": [
+        31
+      ]
+    },
+    {
+      "gid": 22,
+      "op": "t",
+      "qubits": [
+        22
+      ],
+      "asap_level": 1,
+      "rem_depth": 28,
+      "predecessors": [
+        4
+      ],
+      "successors": [
+        67
+      ]
+    },
+    {
+      "gid": 24,
+      "op": "t",
+      "qubits": [
+        24
+      ],
+      "asap_level": 1,
+      "rem_depth": 29,
+      "predecessors": [
+        5
+      ],
+      "successors": [
+        34
+      ]
+    },
+    {
+      "gid": 25,
+      "op": "t",
+      "qubits": [
+        26
+      ],
+      "asap_level": 1,
+      "rem_depth": 33,
+      "predecessors": [
+        6
+      ],
+      "successors": [
+        33
+      ]
+    },
+    {
+      "gid": 26,
+      "op": "cx",
+      "qubits": [
+        0,
+        5
+      ],
+      "asap_level": 2,
+      "rem_depth": 30,
+      "predecessors": [
+        5,
+        8
+      ],
+      "successors": [
+        38,
+        93
+      ]
+    },
+    {
+      "gid": 27,
+      "op": "cx",
+      "qubits": [
+        3,
+        8
+      ],
+      "asap_level": 1,
+      "rem_depth": 32,
+      "predecessors": [
+        3,
+        13
+      ],
+      "successors": [
+        36,
+        41
+      ]
+    },
+    {
+      "gid": 28,
+      "op": "cx",
+      "qubits": [
+        6,
+        11
+      ],
+      "asap_level": 2,
+      "rem_depth": 29,
+      "predecessors": [
+        12
+      ],
+      "successors": [
+        39,
+        49
+      ]
+    },
+    {
+      "gid": 29,
+      "op": "cx",
+      "qubits": [
+        9,
+        14
+      ],
+      "asap_level": 2,
+      "rem_depth": 30,
+      "predecessors": [
+        17
+      ],
+      "successors": [
+        47,
+        73
+      ]
+    },
+    {
+      "gid": 30,
+      "op": "cx",
+      "qubits": [
+        12,
+        17
+      ],
+      "asap_level": 1,
+      "rem_depth": 27,
+      "predecessors": [
+        16
+      ],
+      "successors": [
+        35,
+        62
+      ]
+    },
+    {
+      "gid": 31,
+      "op": "cx",
+      "qubits": [
+        15,
+        20
+      ],
+      "asap_level": 2,
+      "rem_depth": 32,
+      "predecessors": [
+        21
+      ],
+      "successors": [
+        41,
+        69
+      ]
+    },
+    {
+      "gid": 32,
+      "op": "cx",
+      "qubits": [
+        18,
+        23
+      ],
+      "asap_level": 2,
+      "rem_depth": 30,
+      "predecessors": [
+        20
+      ],
+      "successors": [
+        38,
+        64
+      ]
+    },
+    {
+      "gid": 33,
+      "op": "cx",
+      "qubits": [
+        21,
+        26
+      ],
+      "asap_level": 2,
+      "rem_depth": 32,
+      "predecessors": [
+        25
+      ],
+      "successors": [
+        37,
+        72
+      ]
+    },
+    {
+      "gid": 34,
+      "op": "cx",
+      "qubits": [
+        24,
+        1
+      ],
+      "asap_level": 2,
+      "rem_depth": 28,
+      "predecessors": [
+        1,
+        24
+      ],
+      "successors": [
+        42,
+        66
+      ]
+    },
+    {
+      "gid": 35,
+      "op": "cx",
+      "qubits": [
+        2,
+        17
+      ],
+      "asap_level": 2,
+      "rem_depth": 25,
+      "predecessors": [
+        9,
+        30
+      ],
+      "successors": [
+        53,
+        68
+      ]
+    },
+    {
+      "gid": 36,
+      "op": "cx",
+      "qubits": [
+        3,
+        19
+      ],
+      "asap_level": 2,
+      "rem_depth": 28,
+      "predecessors": [
+        27
+      ],
+      "successors": [
+        43,
+        54
+      ]
+    },
+    {
+      "gid": 37,
+      "op": "cx",
+      "qubits": [
+        4,
+        21
+      ],
+      "asap_level": 3,
+      "rem_depth": 30,
+      "predecessors": [
+        10,
+        33
+      ],
+      "successors": [
+        55,
+        61
+      ]
+    },
+    {
+      "gid": 38,
+      "op": "cx",
+      "qubits": [
+        5,
+        23
+      ],
+      "asap_level": 3,
+      "rem_depth": 28,
+      "predecessors": [
+        26,
+        32
+      ],
+      "successors": [
+        45,
+        57
+      ]
+    },
+    {
+      "gid": 39,
+      "op": "cx",
+      "qubits": [
+        6,
+        25
+      ],
+      "asap_level": 3,
+      "rem_depth": 27,
+      "predecessors": [
+        28
+      ],
+      "successors": [
+        58,
+        60
+      ]
+    },
+    {
+      "gid": 40,
+      "op": "cx",
+      "qubits": [
+        7,
+        27
+      ],
+      "asap_level": 0,
+      "rem_depth": 30,
+      "predecessors": [],
+      "successors": [
+        46,
+        59
+      ]
+    },
+    {
+      "gid": 41,
+      "op": "cx",
+      "qubits": [
+        8,
+        15
+      ],
+      "asap_level": 3,
+      "rem_depth": 30,
+      "predecessors": [
+        27,
+        31
+      ],
+      "successors": [
+        51,
+        73
+      ]
+    },
+    {
+      "gid": 42,
+      "op": "t",
+      "qubits": [
+        1
+      ],
+      "asap_level": 3,
+      "rem_depth": 26,
+      "predecessors": [
+        34
+      ],
+      "successors": [
+        60
+      ]
+    },
+    {
+      "gid": 43,
+      "op": "t",
+      "qubits": [
+        3
+      ],
+      "asap_level": 3,
+      "rem_depth": 17,
+      "predecessors": [
+        36
+      ],
+      "successors": [
+        102
+      ]
+    },
+    {
+      "gid": 45,
+      "op": "t",
+      "qubits": [
+        5
+      ],
+      "asap_level": 4,
+      "rem_depth": 26,
+      "predecessors": [
+        38
+      ],
+      "successors": [
+        70
+      ]
+    },
+    {
+      "gid": 46,
+      "op": "t",
+      "qubits": [
+        7
+      ],
+      "asap_level": 1,
+      "rem_depth": 23,
+      "predecessors": [
+        40
+      ],
+      "successors": [
+        62
+      ]
+    },
+    {
+      "gid": 47,
+      "op": "t",
+      "qubits": [
+        9
+      ],
+      "asap_level": 3,
+      "rem_depth": 28,
+      "predecessors": [
+        29
+      ],
+      "successors": [
+        61
+      ]
+    },
+    {
+      "gid": 49,
+      "op": "t",
+      "qubits": [
+        11
+      ],
+      "asap_level": 3,
+      "rem_depth": 23,
+      "predecessors": [
+        28
+      ],
+      "successors": [
+        97
+      ]
+    },
+    {
+      "gid": 50,
+      "op": "t",
+      "qubits": [
+        13
+      ],
+      "asap_level": 0,
+      "rem_depth": 28,
+      "predecessors": [],
+      "successors": [
+        64
+      ]
+    },
+    {
+      "gid": 51,
+      "op": "t",
+      "qubits": [
+        15
+      ],
+      "asap_level": 4,
+      "rem_depth": 28,
+      "predecessors": [
+        41
+      ],
+      "successors": [
+        63
+      ]
+    },
+    {
+      "gid": 53,
+      "op": "t",
+      "qubits": [
+        17
+      ],
+      "asap_level": 3,
+      "rem_depth": 23,
+      "predecessors": [
+        35
+      ],
+      "successors": [
+        99
+      ]
+    },
+    {
+      "gid": 54,
+      "op": "t",
+      "qubits": [
+        19
+      ],
+      "asap_level": 3,
+      "rem_depth": 26,
+      "predecessors": [
+        36
+      ],
+      "successors": [
+        66
+      ]
+    },
+    {
+      "gid": 55,
+      "op": "t",
+      "qubits": [
+        21
+      ],
+      "asap_level": 4,
+      "rem_depth": 28,
+      "predecessors": [
+        37
+      ],
+      "successors": [
+        65
+      ]
+    },
+    {
+      "gid": 57,
+      "op": "t",
+      "qubits": [
+        23
+      ],
+      "asap_level": 4,
+      "rem_depth": 23,
+      "predecessors": [
+        38
+      ],
+      "successors": [
+        101
+      ]
+    },
+    {
+      "gid": 58,
+      "op": "t",
+      "qubits": [
+        25
+      ],
+      "asap_level": 4,
+      "rem_depth": 22,
+      "predecessors": [
+        39
+      ],
+      "successors": [
+        68
+      ]
+    },
+    {
+      "gid": 59,
+      "op": "t",
+      "qubits": [
+        27
+      ],
+      "asap_level": 1,
+      "rem_depth": 28,
+      "predecessors": [
+        40
+      ],
+      "successors": [
+        67
+      ]
+    },
+    {
+      "gid": 60,
+      "op": "cx",
+      "qubits": [
+        1,
+        6
+      ],
+      "asap_level": 4,
+      "rem_depth": 25,
+      "predecessors": [
+        39,
+        42
+      ],
+      "successors": [
+        71,
+        128
+      ]
+    },
+    {
+      "gid": 61,
+      "op": "cx",
+      "qubits": [
+        4,
+        9
+      ],
+      "asap_level": 4,
+      "rem_depth": 27,
+      "predecessors": [
+        37,
+        47
+      ],
+      "successors": [
+        69,
+        74
+      ]
+    },
+    {
+      "gid": 62,
+      "op": "cx",
+      "qubits": [
+        7,
+        12
+      ],
+      "asap_level": 2,
+      "rem_depth": 22,
+      "predecessors": [
+        30,
+        46
+      ],
+      "successors": [
+        72,
+        83
+      ]
+    },
+    {
+      "gid": 63,
+      "op": "cx",
+      "qubits": [
+        10,
+        15
+      ],
+      "asap_level": 5,
+      "rem_depth": 27,
+      "predecessors": [
+        14,
+        51
+      ],
+      "successors": [
+        75,
+        106
+      ]
+    },
+    {
+      "gid": 64,
+      "op": "cx",
+      "qubits": [
+        13,
+        18
+      ],
+      "asap_level": 3,
+      "rem_depth": 27,
+      "predecessors": [
+        32,
+        50
+      ],
+      "successors": [
+        75,
+        96
+      ]
+    },
+    {
+      "gid": 65,
+      "op": "cx",
+      "qubits": [
+        16,
+        21
+      ],
+      "asap_level": 5,
+      "rem_depth": 27,
+      "predecessors": [
+        18,
+        55
+      ],
+      "successors": [
+        74,
+        109
+      ]
+    },
+    {
+      "gid": 66,
+      "op": "cx",
+      "qubits": [
+        19,
+        24
+      ],
+      "asap_level": 4,
+      "rem_depth": 25,
+      "predecessors": [
+        34,
+        54
+      ],
+      "successors": [
+        71,
+        98
+      ]
+    },
+    {
+      "gid": 67,
+      "op": "cx",
+      "qubits": [
+        22,
+        27
+      ],
+      "asap_level": 2,
+      "rem_depth": 27,
+      "predecessors": [
+        22,
+        59
+      ],
+      "successors": [
+        70,
+        105
+      ]
+    },
+    {
+      "gid": 68,
+      "op": "cx",
+      "qubits": [
+        25,
+        2
+      ],
+      "asap_level": 5,
+      "rem_depth": 21,
+      "predecessors": [
+        35,
+        58
+      ],
+      "successors": [
+        76,
+        100
+      ]
+    },
+    {
+      "gid": 69,
+      "op": "cx",
+      "qubits": [
+        4,
+        20
+      ],
+      "asap_level": 5,
+      "rem_depth": 22,
+      "predecessors": [
+        31,
+        61
+      ],
+      "successors": [
+        78,
+        88
+      ]
+    },
+    {
+      "gid": 70,
+      "op": "cx",
+      "qubits": [
+        5,
+        22
+      ],
+      "asap_level": 5,
+      "rem_depth": 25,
+      "predecessors": [
+        45,
+        67
+      ],
+      "successors": [
+        90,
+        95
+      ]
+    },
+    {
+      "gid": 71,
+      "op": "cx",
+      "qubits": [
+        6,
+        24
+      ],
+      "asap_level": 5,
+      "rem_depth": 23,
+      "predecessors": [
+        60,
+        66
+      ],
+      "successors": [
+        79,
+        91
+      ]
+    },
+    {
+      "gid": 72,
+      "op": "cx",
+      "qubits": [
+        7,
+        26
+      ],
+      "asap_level": 3,
+      "rem_depth": 19,
+      "predecessors": [
+        33,
+        62
+      ],
+      "successors": [
+        92,
+        94
+      ]
+    },
+    {
+      "gid": 73,
+      "op": "cx",
+      "qubits": [
+        8,
+        14
+      ],
+      "asap_level": 4,
+      "rem_depth": 25,
+      "predecessors": [
+        29,
+        41
+      ],
+      "successors": [
+        80,
+        84
+      ]
+    },
+    {
+      "gid": 74,
+      "op": "cx",
+      "qubits": [
+        9,
+        16
+      ],
+      "asap_level": 6,
+      "rem_depth": 25,
+      "predecessors": [
+        61,
+        65
+      ],
+      "successors": [
+        86,
+        106
+      ]
+    },
+    {
+      "gid": 75,
+      "op": "cx",
+      "qubits": [
+        10,
+        18
+      ],
+      "asap_level": 6,
+      "rem_depth": 25,
+      "predecessors": [
+        63,
+        64
+      ],
+      "successors": [
+        82,
+        87
+      ]
+    },
+    {
+      "gid": 76,
+      "op": "t",
+      "qubits": [
+        2
+      ],
+      "asap_level": 6,
+      "rem_depth": 18,
+      "predecessors": [
+        68
+      ],
+      "successors": [
+        94
+      ]
+    },
+    {
+      "gid": 78,
+      "op": "t",
+      "qubits": [
+        4
+      ],
+      "asap_level": 6,
+      "rem_depth": 12,
+      "predecessors": [
+        69
+      ],
+      "successors": [
+        137
+      ]
+    },
+    {
+      "gid": 79,
+      "op": "t",
+      "qubits": [
+        6
+      ],
+      "asap_level": 6,
+      "rem_depth": 21,
+      "predecessors": [
+        71
+      ],
+      "successors": [
+        103
+      ]
+    },
+    {
+      "gid": 80,
+      "op": "t",
+      "qubits": [
+        8
+      ],
+      "asap_level": 5,
+      "rem_depth": 18,
+      "predecessors": [
+        73
+      ],
+      "successors": [
+        96
+      ]
+    },
+    {
+      "gid": 82,
+      "op": "t",
+      "qubits": [
+        10
+      ],
+      "asap_level": 7,
+      "rem_depth": 23,
+      "predecessors": [
+        75
+      ],
+      "successors": [
+        95
+      ]
+    },
+    {
+      "gid": 83,
+      "op": "t",
+      "qubits": [
+        12
+      ],
+      "asap_level": 3,
+      "rem_depth": 20,
+      "predecessors": [
+        62
+      ],
+      "successors": [
+        109
+      ]
+    },
+    {
+      "gid": 84,
+      "op": "t",
+      "qubits": [
+        14
+      ],
+      "asap_level": 5,
+      "rem_depth": 23,
+      "predecessors": [
+        73
+      ],
+      "successors": [
+        98
+      ]
+    },
+    {
+      "gid": 86,
+      "op": "t",
+      "qubits": [
+        16
+      ],
+      "asap_level": 7,
+      "rem_depth": 23,
+      "predecessors": [
+        74
+      ],
+      "successors": [
+        97
+      ]
+    },
+    {
+      "gid": 87,
+      "op": "t",
+      "qubits": [
+        18
+      ],
+      "asap_level": 7,
+      "rem_depth": 18,
+      "predecessors": [
+        75
+      ],
+      "successors": [
+        134
+      ]
+    },
+    {
+      "gid": 88,
+      "op": "t",
+      "qubits": [
+        20
+      ],
+      "asap_level": 6,
+      "rem_depth": 20,
+      "predecessors": [
+        69
+      ],
+      "successors": [
+        100
+      ]
+    },
+    {
+      "gid": 90,
+      "op": "t",
+      "qubits": [
+        22
+      ],
+      "asap_level": 6,
+      "rem_depth": 23,
+      "predecessors": [
+        70
+      ],
+      "successors": [
+        99
+      ]
+    },
+    {
+      "gid": 91,
+      "op": "t",
+      "qubits": [
+        24
+      ],
+      "asap_level": 6,
+      "rem_depth": 18,
+      "predecessors": [
+        71
+      ],
+      "successors": [
+        136
+      ]
+    },
+    {
+      "gid": 92,
+      "op": "t",
+      "qubits": [
+        26
+      ],
+      "asap_level": 4,
+      "rem_depth": 17,
+      "predecessors": [
+        72
+      ],
+      "successors": [
+        102
+      ]
+    },
+    {
+      "gid": 93,
+      "op": "t",
+      "qubits": [
+        0
+      ],
+      "asap_level": 3,
+      "rem_depth": 23,
+      "predecessors": [
+        26
+      ],
+      "successors": [
+        101
+      ]
+    },
+    {
+      "gid": 94,
+      "op": "cx",
+      "qubits": [
+        2,
+        7
+      ],
+      "asap_level": 7,
+      "rem_depth": 17,
+      "predecessors": [
+        72,
+        76
+      ],
+      "successors": [
+        104,
+        163
+      ]
+    },
+    {
+      "gid": 95,
+      "op": "cx",
+      "qubits": [
+        5,
+        10
+      ],
+      "asap_level": 8,
+      "rem_depth": 22,
+      "predecessors": [
+        70,
+        82
+      ],
+      "successors": [
+        107,
+        112
+      ]
+    },
+    {
+      "gid": 96,
+      "op": "cx",
+      "qubits": [
+        8,
+        13
+      ],
+      "asap_level": 6,
+      "rem_depth": 17,
+      "predecessors": [
+        64,
+        80
+      ],
+      "successors": [
+        105,
+        117
+      ]
+    },
+    {
+      "gid": 97,
+      "op": "cx",
+      "qubits": [
+        11,
+        16
+      ],
+      "asap_level": 8,
+      "rem_depth": 22,
+      "predecessors": [
+        49,
+        86
+      ],
+      "successors": [
+        108,
+        140
+      ]
+    },
+    {
+      "gid": 98,
+      "op": "cx",
+      "qubits": [
+        14,
+        19
+      ],
+      "asap_level": 6,
+      "rem_depth": 22,
+      "predecessors": [
+        66,
+        84
+      ],
+      "successors": [
+        108,
+        131
+      ]
+    },
+    {
+      "gid": 99,
+      "op": "cx",
+      "qubits": [
+        17,
+        22
+      ],
+      "asap_level": 7,
+      "rem_depth": 22,
+      "predecessors": [
+        53,
+        90
+      ],
+      "successors": [
+        107,
+        143
+      ]
+    },
+    {
+      "gid": 100,
+      "op": "cx",
+      "qubits": [
+        20,
+        25
+      ],
+      "asap_level": 7,
+      "rem_depth": 19,
+      "predecessors": [
+        68,
+        88
+      ],
+      "successors": [
+        104,
+        133
+      ]
+    },
+    {
+      "gid": 101,
+      "op": "cx",
+      "qubits": [
+        23,
+        0
+      ],
+      "asap_level": 5,
+      "rem_depth": 22,
+      "predecessors": [
+        57,
+        93
+      ],
+      "successors": [
+        103,
+        144
+      ]
+    },
+    {
+      "gid": 102,
+      "op": "cx",
+      "qubits": [
+        26,
+        3
+      ],
+      "asap_level": 5,
+      "rem_depth": 16,
+      "predecessors": [
+        43,
+        92
+      ],
+      "successors": [
+        111,
+        135
+      ]
+    },
+    {
+      "gid": 103,
+      "op": "cx",
+      "qubits": [
+        6,
+        23
+      ],
+      "asap_level": 7,
+      "rem_depth": 20,
+      "predecessors": [
+        79,
+        101
+      ],
+      "successors": [
+        124,
+        130
+      ]
+    },
+    {
+      "gid": 104,
+      "op": "cx",
+      "qubits": [
+        7,
+        25
+      ],
+      "asap_level": 8,
+      "rem_depth": 15,
+      "predecessors": [
+        94,
+        100
+      ],
+      "successors": [
+        113,
+        125
+      ]
+    },
+    {
+      "gid": 105,
+      "op": "cx",
+      "qubits": [
+        8,
+        27
+      ],
+      "asap_level": 7,
+      "rem_depth": 14,
+      "predecessors": [
+        67,
+        96
+      ],
+      "successors": [
+        127,
+        129
+      ]
+    },
+    {
+      "gid": 106,
+      "op": "cx",
+      "qubits": [
+        9,
+        15
+      ],
+      "asap_level": 7,
+      "rem_depth": 20,
+      "predecessors": [
+        63,
+        74
+      ],
+      "successors": [
+        115,
+        119
+      ]
+    },
+    {
+      "gid": 107,
+      "op": "cx",
+      "qubits": [
+        10,
+        17
+      ],
+      "asap_level": 9,
+      "rem_depth": 20,
+      "predecessors": [
+        95,
+        99
+      ],
+      "successors": [
+        120,
+        140
+      ]
+    },
+    {
+      "gid": 108,
+      "op": "cx",
+      "qubits": [
+        11,
+        19
+      ],
+      "asap_level": 9,
+      "rem_depth": 20,
+      "predecessors": [
+        97,
+        98
+      ],
+      "successors": [
+        116,
+        121
+      ]
+    },
+    {
+      "gid": 109,
+      "op": "cx",
+      "qubits": [
+        12,
+        21
+      ],
+      "asap_level": 6,
+      "rem_depth": 19,
+      "predecessors": [
+        65,
+        83
+      ],
+      "successors": [
+        123,
+        132
+      ]
+    },
+    {
+      "gid": 111,
+      "op": "t",
+      "qubits": [
+        3
+      ],
+      "asap_level": 6,
+      "rem_depth": 13,
+      "predecessors": [
+        102
+      ],
+      "successors": [
+        129
+      ]
+    },
+    {
+      "gid": 112,
+      "op": "t",
+      "qubits": [
+        5
+      ],
+      "asap_level": 9,
+      "rem_depth": 11,
+      "predecessors": [
+        95
+      ],
+      "successors": [
+        172
+      ]
+    },
+    {
+      "gid": 113,
+      "op": "t",
+      "qubits": [
+        7
+      ],
+      "asap_level": 9,
+      "rem_depth": 13,
+      "predecessors": [
+        104
+      ],
+      "successors": [
+        165
+      ]
+    },
+    {
+      "gid": 115,
+      "op": "t",
+      "qubits": [
+        9
+      ],
+      "asap_level": 8,
+      "rem_depth": 13,
+      "predecessors": [
+        106
+      ],
+      "successors": [
+        131
+      ]
+    },
+    {
+      "gid": 116,
+      "op": "t",
+      "qubits": [
+        11
+      ],
+      "asap_level": 10,
+      "rem_depth": 18,
+      "predecessors": [
+        108
+      ],
+      "successors": [
+        130
+      ]
+    },
+    {
+      "gid": 117,
+      "op": "t",
+      "qubits": [
+        13
+      ],
+      "asap_level": 7,
+      "rem_depth": 15,
+      "predecessors": [
+        96
+      ],
+      "successors": [
+        143
+      ]
+    },
+    {
+      "gid": 119,
+      "op": "t",
+      "qubits": [
+        15
+      ],
+      "asap_level": 8,
+      "rem_depth": 18,
+      "predecessors": [
+        106
+      ],
+      "successors": [
+        133
+      ]
+    },
+    {
+      "gid": 120,
+      "op": "t",
+      "qubits": [
+        17
+      ],
+      "asap_level": 10,
+      "rem_depth": 18,
+      "predecessors": [
+        107
+      ],
+      "successors": [
+        132
+      ]
+    },
+    {
+      "gid": 121,
+      "op": "t",
+      "qubits": [
+        19
+      ],
+      "asap_level": 10,
+      "rem_depth": 13,
+      "predecessors": [
+        108
+      ],
+      "successors": [
+        169
+      ]
+    },
+    {
+      "gid": 123,
+      "op": "t",
+      "qubits": [
+        21
+      ],
+      "asap_level": 7,
+      "rem_depth": 15,
+      "predecessors": [
+        109
+      ],
+      "successors": [
+        135
+      ]
+    },
+    {
+      "gid": 124,
+      "op": "t",
+      "qubits": [
+        23
+      ],
+      "asap_level": 8,
+      "rem_depth": 18,
+      "predecessors": [
+        103
+      ],
+      "successors": [
+        134
+      ]
+    },
+    {
+      "gid": 125,
+      "op": "t",
+      "qubits": [
+        25
+      ],
+      "asap_level": 9,
+      "rem_depth": 13,
+      "predecessors": [
+        104
+      ],
+      "successors": [
+        171
+      ]
+    },
+    {
+      "gid": 127,
+      "op": "t",
+      "qubits": [
+        27
+      ],
+      "asap_level": 8,
+      "rem_depth": 12,
+      "predecessors": [
+        105
+      ],
+      "successors": [
+        137
+      ]
+    },
+    {
+      "gid": 128,
+      "op": "t",
+      "qubits": [
+        1
+      ],
+      "asap_level": 5,
+      "rem_depth": 18,
+      "predecessors": [
+        60
+      ],
+      "successors": [
+        136
+      ]
+    },
+    {
+      "gid": 129,
+      "op": "cx",
+      "qubits": [
+        3,
+        8
+      ],
+      "asap_level": 8,
+      "rem_depth": 12,
+      "predecessors": [
+        105,
+        111
+      ],
+      "successors": [
+        138,
+        198
+      ]
+    },
+    {
+      "gid": 130,
+      "op": "cx",
+      "qubits": [
+        6,
+        11
+      ],
+      "asap_level": 11,
+      "rem_depth": 17,
+      "predecessors": [
+        103,
+        116
+      ],
+      "successors": [
+        141,
+        146
+      ]
+    },
+    {
+      "gid": 131,
+      "op": "cx",
+      "qubits": [
+        9,
+        14
+      ],
+      "asap_level": 9,
+      "rem_depth": 12,
+      "predecessors": [
+        98,
+        115
+      ],
+      "successors": [
+        139
+      ]
+    },
+    {
+      "gid": 132,
+      "op": "cx",
+      "qubits": [
+        12,
+        17
+      ],
+      "asap_level": 11,
+      "rem_depth": 17,
+      "predecessors": [
+        109,
+        120
+      ],
+      "successors": [
+        142,
+        174
+      ]
+    },
+    {
+      "gid": 133,
+      "op": "cx",
+      "qubits": [
+        15,
+        20
+      ],
+      "asap_level": 9,
+      "rem_depth": 17,
+      "predecessors": [
+        100,
+        119
+      ],
+      "successors": [
+        142,
+        166
+      ]
+    },
+    {
+      "gid": 134,
+      "op": "cx",
+      "qubits": [
+        18,
+        23
+      ],
+      "asap_level": 9,
+      "rem_depth": 17,
+      "predecessors": [
+        87,
+        124
+      ],
+      "successors": [
+        141,
+        177
+      ]
+    },
+    {
+      "gid": 135,
+      "op": "cx",
+      "qubits": [
+        21,
+        26
+      ],
+      "asap_level": 8,
+      "rem_depth": 14,
+      "predecessors": [
+        102,
+        123
+      ],
+      "successors": [
+        138,
+        168
+      ]
+    },
+    {
+      "gid": 136,
+      "op": "cx",
+      "qubits": [
+        24,
+        1
+      ],
+      "asap_level": 7,
+      "rem_depth": 17,
+      "predecessors": [
+        91,
+        128
+      ],
+      "successors": [
+        144,
+        178
+      ]
+    },
+    {
+      "gid": 137,
+      "op": "cx",
+      "qubits": [
+        27,
+        4
+      ],
+      "asap_level": 9,
+      "rem_depth": 11,
+      "predecessors": [
+        78,
+        127
+      ],
+      "successors": [
+        145,
+        170
+      ]
+    },
+    {
+      "gid": 138,
+      "op": "cx",
+      "qubits": [
+        8,
+        26
+      ],
+      "asap_level": 9,
+      "rem_depth": 10,
+      "predecessors": [
+        129,
+        135
+      ],
+      "successors": [
+        148,
+        160
+      ]
+    },
+    {
+      "gid": 139,
+      "op": "cx",
+      "qubits": [
+        9,
+        14
+      ],
+      "asap_level": 10,
+      "rem_depth": 10,
+      "predecessors": [
+        131
+      ],
+      "successors": [
+        152,
+        164
+      ]
+    },
+    {
+      "gid": 140,
+      "op": "cx",
+      "qubits": [
+        10,
+        16
+      ],
+      "asap_level": 10,
+      "rem_depth": 15,
+      "predecessors": [
+        97,
+        107
+      ],
+      "successors": [
+        149,
+        153
+      ]
+    },
+    {
+      "gid": 141,
+      "op": "cx",
+      "qubits": [
+        11,
+        18
+      ],
+      "asap_level": 12,
+      "rem_depth": 15,
+      "predecessors": [
+        130,
+        134
+      ],
+      "successors": [
+        154,
+        174
+      ]
+    },
+    {
+      "gid": 142,
+      "op": "cx",
+      "qubits": [
+        12,
+        20
+      ],
+      "asap_level": 12,
+      "rem_depth": 15,
+      "predecessors": [
+        132,
+        133
+      ],
+      "successors": [
+        150,
+        156
+      ]
+    },
+    {
+      "gid": 143,
+      "op": "cx",
+      "qubits": [
+        13,
+        22
+      ],
+      "asap_level": 8,
+      "rem_depth": 14,
+      "predecessors": [
+        99,
+        117
+      ],
+      "successors": [
+        157,
+        167
+      ]
+    },
+    {
+      "gid": 144,
+      "op": "cx",
+      "qubits": [
+        0,
+        24
+      ],
+      "asap_level": 8,
+      "rem_depth": 15,
+      "predecessors": [
+        101,
+        136
+      ],
+      "successors": [
+        158,
+        161
+      ]
+    },
+    {
+      "gid": 145,
+      "op": "t",
+      "qubits": [
+        4
+      ],
+      "asap_level": 10,
+      "rem_depth": 8,
+      "predecessors": [
+        137
+      ],
+      "successors": [
+        164
+      ]
+    },
+    {
+      "gid": 146,
+      "op": "t",
+      "qubits": [
+        6
+      ],
+      "asap_level": 12,
+      "rem_depth": 8,
+      "predecessors": [
+        130
+      ],
+      "successors": [
+        207
+      ]
+    },
+    {
+      "gid": 148,
+      "op": "t",
+      "qubits": [
+        8
+      ],
+      "asap_level": 10,
+      "rem_depth": 8,
+      "predecessors": [
+        138
+      ],
+      "successors": [
+        200
+      ]
+    },
+    {
+      "gid": 149,
+      "op": "t",
+      "qubits": [
+        10
+      ],
+      "asap_level": 11,
+      "rem_depth": 8,
+      "predecessors": [
+        140
+      ],
+      "successors": [
+        166
+      ]
+    },
+    {
+      "gid": 150,
+      "op": "t",
+      "qubits": [
+        12
+      ],
+      "asap_level": 13,
+      "rem_depth": 13,
+      "predecessors": [
+        142
+      ],
+      "successors": [
+        165
+      ]
+    },
+    {
+      "gid": 152,
+      "op": "t",
+      "qubits": [
+        14
+      ],
+      "asap_level": 11,
+      "rem_depth": 8,
+      "predecessors": [
+        139
+      ],
+      "successors": [
+        202
+      ]
+    },
+    {
+      "gid": 153,
+      "op": "t",
+      "qubits": [
+        16
+      ],
+      "asap_level": 11,
+      "rem_depth": 13,
+      "predecessors": [
+        140
+      ],
+      "successors": [
+        168
+      ]
+    },
+    {
+      "gid": 154,
+      "op": "t",
+      "qubits": [
+        18
+      ],
+      "asap_level": 13,
+      "rem_depth": 13,
+      "predecessors": [
+        141
+      ],
+      "successors": [
+        167
+      ]
+    },
+    {
+      "gid": 156,
+      "op": "t",
+      "qubits": [
+        20
+      ],
+      "asap_level": 13,
+      "rem_depth": 8,
+      "predecessors": [
+        142
+      ],
+      "successors": [
+        204
+      ]
+    },
+    {
+      "gid": 157,
+      "op": "t",
+      "qubits": [
+        22
+      ],
+      "asap_level": 9,
+      "rem_depth": 10,
+      "predecessors": [
+        143
+      ],
+      "successors": [
+        170
+      ]
+    },
+    {
+      "gid": 158,
+      "op": "t",
+      "qubits": [
+        24
+      ],
+      "asap_level": 9,
+      "rem_depth": 13,
+      "predecessors": [
+        144
+      ],
+      "successors": [
+        169
+      ]
+    },
+    {
+      "gid": 160,
+      "op": "t",
+      "qubits": [
+        26
+      ],
+      "asap_level": 10,
+      "rem_depth": 8,
+      "predecessors": [
+        138
+      ],
+      "successors": [
+        206
+      ]
+    },
+    {
+      "gid": 161,
+      "op": "t",
+      "qubits": [
+        0
+      ],
+      "asap_level": 9,
+      "rem_depth": 11,
+      "predecessors": [
+        144
+      ],
+      "successors": [
+        172
+      ]
+    },
+    {
+      "gid": 163,
+      "op": "t",
+      "qubits": [
+        2
+      ],
+      "asap_level": 8,
+      "rem_depth": 13,
+      "predecessors": [
+        94
+      ],
+      "successors": [
+        171
+      ]
+    },
+    {
+      "gid": 164,
+      "op": "cx",
+      "qubits": [
+        4,
+        9
+      ],
+      "asap_level": 11,
+      "rem_depth": 7,
+      "predecessors": [
+        139,
+        145
+      ],
+      "successors": [
+        183,
+        214
+      ]
+    },
+    {
+      "gid": 165,
+      "op": "cx",
+      "qubits": [
+        7,
+        12
+      ],
+      "asap_level": 14,
+      "rem_depth": 12,
+      "predecessors": [
+        113,
+        150
+      ],
+      "successors": [
+        175,
+        182
+      ]
+    },
+    {
+      "gid": 166,
+      "op": "cx",
+      "qubits": [
+        10,
+        15
+      ],
+      "asap_level": 12,
+      "rem_depth": 7,
+      "predecessors": [
+        133,
+        149
+      ],
+      "successors": [
+        173
+      ]
+    },
+    {
+      "gid": 167,
+      "op": "cx",
+      "qubits": [
+        13,
+        18
+      ],
+      "asap_level": 14,
+      "rem_depth": 12,
+      "predecessors": [
+        143,
+        154
+      ],
+      "successors": [
+        176,
+        208
+      ]
+    },
+    {
+      "gid": 168,
+      "op": "cx",
+      "qubits": [
+        16,
+        21
+      ],
+      "asap_level": 12,
+      "rem_depth": 12,
+      "predecessors": [
+        135,
+        153
+      ],
+      "successors": [
+        176,
+        201
+      ]
+    },
+    {
+      "gid": 169,
+      "op": "cx",
+      "qubits": [
+        19,
+        24
+      ],
+      "asap_level": 11,
+      "rem_depth": 12,
+      "predecessors": [
+        121,
+        158
+      ],
+      "successors": [
+        175,
+        211
+      ]
+    },
+    {
+      "gid": 170,
+      "op": "cx",
+      "qubits": [
+        22,
+        27
+      ],
+      "asap_level": 10,
+      "rem_depth": 9,
+      "predecessors": [
+        137,
+        157
+      ],
+      "successors": [
+        179,
+        203
+      ]
+    },
+    {
+      "gid": 171,
+      "op": "cx",
+      "qubits": [
+        25,
+        2
+      ],
+      "asap_level": 10,
+      "rem_depth": 12,
+      "predecessors": [
+        125,
+        163
+      ],
+      "successors": [
+        178,
+        179
+      ]
+    },
+    {
+      "gid": 172,
+      "op": "cx",
+      "qubits": [
+        0,
+        5
+      ],
+      "asap_level": 10,
+      "rem_depth": 10,
+      "predecessors": [
+        112,
+        161
+      ],
+      "successors": [
+        177,
+        180
+      ]
+    },
+    {
+      "gid": 173,
+      "op": "cx",
+      "qubits": [
+        10,
+        15
+      ],
+      "asap_level": 13,
+      "rem_depth": 5,
+      "predecessors": [
+        166
+      ],
+      "successors": [
+        187,
+        199
+      ]
+    },
+    {
+      "gid": 174,
+      "op": "cx",
+      "qubits": [
+        11,
+        17
+      ],
+      "asap_level": 13,
+      "rem_depth": 10,
+      "predecessors": [
+        132,
+        141
+      ],
+      "successors": [
+        184,
+        188
+      ]
+    },
+    {
+      "gid": 175,
+      "op": "cx",
+      "qubits": [
+        12,
+        19
+      ],
+      "asap_level": 15,
+      "rem_depth": 10,
+      "predecessors": [
+        165,
+        169
+      ],
+      "successors": [
+        190,
+        208
+      ]
+    },
+    {
+      "gid": 176,
+      "op": "cx",
+      "qubits": [
+        13,
+        21
+      ],
+      "asap_level": 15,
+      "rem_depth": 10,
+      "predecessors": [
+        167,
+        168
+      ],
+      "successors": [
+        186,
+        191
+      ]
+    },
+    {
+      "gid": 177,
+      "op": "cx",
+      "qubits": [
+        0,
+        23
+      ],
+      "asap_level": 11,
+      "rem_depth": 8,
+      "predecessors": [
+        134,
+        172
+      ],
+      "successors": [
+        192,
+        205
+      ]
+    },
+    {
+      "gid": 178,
+      "op": "cx",
+      "qubits": [
+        1,
+        25
+      ],
+      "asap_level": 11,
+      "rem_depth": 10,
+      "predecessors": [
+        136,
+        171
+      ],
+      "successors": [
+        194,
+        197
+      ]
+    },
+    {
+      "gid": 179,
+      "op": "cx",
+      "qubits": [
+        2,
+        27
+      ],
+      "asap_level": 11,
+      "rem_depth": 7,
+      "predecessors": [
+        170,
+        171
+      ],
+      "successors": [
+        195,
+        212
+      ]
+    },
+    {
+      "gid": 180,
+      "op": "t",
+      "qubits": [
+        5
+      ],
+      "asap_level": 11,
+      "rem_depth": 4,
+      "predecessors": [
+        172
+      ],
+      "successors": [
+        199
+      ]
+    },
+    {
+      "gid": 182,
+      "op": "t",
+      "qubits": [
+        7
+      ],
+      "asap_level": 15,
+      "rem_depth": 3,
+      "predecessors": [
+        165
+      ],
+      "successors": [
+        242
+      ]
+    },
+    {
+      "gid": 183,
+      "op": "t",
+      "qubits": [
+        9
+      ],
+      "asap_level": 12,
+      "rem_depth": 3,
+      "predecessors": [
+        164
+      ],
+      "successors": [
+        235
+      ]
+    },
+    {
+      "gid": 184,
+      "op": "t",
+      "qubits": [
+        11
+      ],
+      "asap_level": 14,
+      "rem_depth": 8,
+      "predecessors": [
+        174
+      ],
+      "successors": [
+        201
+      ]
+    },
+    {
+      "gid": 186,
+      "op": "t",
+      "qubits": [
+        13
+      ],
+      "asap_level": 16,
+      "rem_depth": 8,
+      "predecessors": [
+        176
+      ],
+      "successors": [
+        200
+      ]
+    },
+    {
+      "gid": 187,
+      "op": "t",
+      "qubits": [
+        15
+      ],
+      "asap_level": 14,
+      "rem_depth": 3,
+      "predecessors": [
+        173
+      ],
+      "successors": [
+        237
+      ]
+    },
+    {
+      "gid": 188,
+      "op": "t",
+      "qubits": [
+        17
+      ],
+      "asap_level": 14,
+      "rem_depth": 6,
+      "predecessors": [
+        174
+      ],
+      "successors": [
+        203
+      ]
+    },
+    {
+      "gid": 190,
+      "op": "t",
+      "qubits": [
+        19
+      ],
+      "asap_level": 16,
+      "rem_depth": 8,
+      "predecessors": [
+        175
+      ],
+      "successors": [
+        202
+      ]
+    },
+    {
+      "gid": 191,
+      "op": "t",
+      "qubits": [
+        21
+      ],
+      "asap_level": 16,
+      "rem_depth": 3,
+      "predecessors": [
+        176
+      ],
+      "successors": [
+        239
+      ]
+    },
+    {
+      "gid": 192,
+      "op": "t",
+      "qubits": [
+        23
+      ],
+      "asap_level": 12,
+      "rem_depth": 6,
+      "predecessors": [
+        177
+      ],
+      "successors": [
+        205
+      ]
+    },
+    {
+      "gid": 194,
+      "op": "t",
+      "qubits": [
+        25
+      ],
+      "asap_level": 12,
+      "rem_depth": 8,
+      "predecessors": [
+        178
+      ],
+      "successors": [
+        204
+      ]
+    },
+    {
+      "gid": 195,
+      "op": "t",
+      "qubits": [
+        27
+      ],
+      "asap_level": 12,
+      "rem_depth": 3,
+      "predecessors": [
+        179
+      ],
+      "successors": [
+        241
+      ]
+    },
+    {
+      "gid": 197,
+      "op": "t",
+      "qubits": [
+        1
+      ],
+      "asap_level": 12,
+      "rem_depth": 8,
+      "predecessors": [
+        178
+      ],
+      "successors": [
+        207
+      ]
+    },
+    {
+      "gid": 198,
+      "op": "t",
+      "qubits": [
+        3
+      ],
+      "asap_level": 9,
+      "rem_depth": 8,
+      "predecessors": [
+        129
+      ],
+      "successors": [
+        206
+      ]
+    },
+    {
+      "gid": 199,
+      "op": "cx",
+      "qubits": [
+        5,
+        10
+      ],
+      "asap_level": 14,
+      "rem_depth": 3,
+      "predecessors": [
+        173,
+        180
+      ],
+      "successors": [
+        218
+      ]
+    },
+    {
+      "gid": 200,
+      "op": "cx",
+      "qubits": [
+        8,
+        13
+      ],
+      "asap_level": 17,
+      "rem_depth": 7,
+      "predecessors": [
+        148,
+        186
+      ],
+      "successors": [
+        209,
+        217
+      ]
+    },
+    {
+      "gid": 201,
+      "op": "cx",
+      "qubits": [
+        11,
+        16
+      ],
+      "asap_level": 15,
+      "rem_depth": 7,
+      "predecessors": [
+        168,
+        184
+      ],
+      "successors": [
+        214,
+        234
+      ]
+    },
+    {
+      "gid": 202,
+      "op": "cx",
+      "qubits": [
+        14,
+        19
+      ],
+      "asap_level": 17,
+      "rem_depth": 7,
+      "predecessors": [
+        152,
+        190
+      ],
+      "successors": [
+        213
+      ]
+    },
+    {
+      "gid": 203,
+      "op": "cx",
+      "qubits": [
+        17,
+        22
+      ],
+      "asap_level": 15,
+      "rem_depth": 5,
+      "predecessors": [
+        170,
+        188
+      ],
+      "successors": [
+        210,
+        236
+      ]
+    },
+    {
+      "gid": 204,
+      "op": "cx",
+      "qubits": [
+        20,
+        25
+      ],
+      "asap_level": 14,
+      "rem_depth": 7,
+      "predecessors": [
+        156,
+        194
+      ],
+      "successors": [
+        209
+      ]
+    },
+    {
+      "gid": 205,
+      "op": "cx",
+      "qubits": [
+        23,
+        0
+      ],
+      "asap_level": 13,
+      "rem_depth": 5,
+      "predecessors": [
+        177,
+        192
+      ],
+      "successors": [
+        210,
+        238
+      ]
+    },
+    {
+      "gid": 206,
+      "op": "cx",
+      "qubits": [
+        26,
+        3
+      ],
+      "asap_level": 11,
+      "rem_depth": 7,
+      "predecessors": [
+        160,
+        198
+      ],
+      "successors": [
+        212,
+        213
+      ]
+    },
+    {
+      "gid": 207,
+      "op": "cx",
+      "qubits": [
+        1,
+        6
+      ],
+      "asap_level": 13,
+      "rem_depth": 7,
+      "predecessors": [
+        146,
+        197
+      ],
+      "successors": [
+        211,
+        216
+      ]
+    },
+    {
+      "gid": 208,
+      "op": "cx",
+      "qubits": [
+        12,
+        18
+      ],
+      "asap_level": 16,
+      "rem_depth": 5,
+      "predecessors": [
+        167,
+        175
+      ],
+      "successors": [
+        220,
+        224
+      ]
+    },
+    {
+      "gid": 209,
+      "op": "cx",
+      "qubits": [
+        13,
+        20
+      ],
+      "asap_level": 18,
+      "rem_depth": 5,
+      "predecessors": [
+        200,
+        204
+      ],
+      "successors": [
+        225
+      ]
+    },
+    {
+      "gid": 210,
+      "op": "cx",
+      "qubits": [
+        0,
+        22
+      ],
+      "asap_level": 16,
+      "rem_depth": 3,
+      "predecessors": [
+        203,
+        205
+      ],
+      "successors": [
+        226,
+        231
+      ]
+    },
+    {
+      "gid": 211,
+      "op": "cx",
+      "qubits": [
+        1,
+        24
+      ],
+      "asap_level": 14,
+      "rem_depth": 5,
+      "predecessors": [
+        169,
+        207
+      ],
+      "successors": [
+        228,
+        240
+      ]
+    },
+    {
+      "gid": 212,
+      "op": "cx",
+      "qubits": [
+        2,
+        26
+      ],
+      "asap_level": 12,
+      "rem_depth": 5,
+      "predecessors": [
+        179,
+        206
+      ],
+      "successors": [
+        229,
+        232
+      ]
+    },
+    {
+      "gid": 213,
+      "op": "cx",
+      "qubits": [
+        3,
+        14
+      ],
+      "asap_level": 18,
+      "rem_depth": 5,
+      "predecessors": [
+        202,
+        206
+      ],
+      "successors": [
+        221
+      ]
+    },
+    {
+      "gid": 214,
+      "op": "cx",
+      "qubits": [
+        4,
+        16
+      ],
+      "asap_level": 16,
+      "rem_depth": 5,
+      "predecessors": [
+        164,
+        201
+      ],
+      "successors": [
+        222,
+        233
+      ]
+    },
+    {
+      "gid": 216,
+      "op": "t",
+      "qubits": [
+        6
+      ],
+      "asap_level": 14,
+      "rem_depth": 3,
+      "predecessors": [
+        207
+      ],
+      "successors": [
+        234
+      ]
+    },
+    {
+      "gid": 217,
+      "op": "t",
+      "qubits": [
+        8
+      ],
+      "asap_level": 18,
+      "rem_depth": 1,
+      "predecessors": [
+        200
+      ],
+      "successors": []
+    },
+    {
+      "gid": 218,
+      "op": "t",
+      "qubits": [
+        10
+      ],
+      "asap_level": 15,
+      "rem_depth": 1,
+      "predecessors": [
+        199
+      ],
+      "successors": []
+    },
+    {
+      "gid": 220,
+      "op": "t",
+      "qubits": [
+        12
+      ],
+      "asap_level": 17,
+      "rem_depth": 3,
+      "predecessors": [
+        208
+      ],
+      "successors": [
+        236
+      ]
+    },
+    {
+      "gid": 221,
+      "op": "t",
+      "qubits": [
+        14
+      ],
+      "asap_level": 19,
+      "rem_depth": 3,
+      "predecessors": [
+        213
+      ],
+      "successors": [
+        235
+      ]
+    },
+    {
+      "gid": 222,
+      "op": "t",
+      "qubits": [
+        16
+      ],
+      "asap_level": 17,
+      "rem_depth": 1,
+      "predecessors": [
+        214
+      ],
+      "successors": []
+    },
+    {
+      "gid": 224,
+      "op": "t",
+      "qubits": [
+        18
+      ],
+      "asap_level": 17,
+      "rem_depth": 3,
+      "predecessors": [
+        208
+      ],
+      "successors": [
+        238
+      ]
+    },
+    {
+      "gid": 225,
+      "op": "t",
+      "qubits": [
+        20
+      ],
+      "asap_level": 19,
+      "rem_depth": 3,
+      "predecessors": [
+        209
+      ],
+      "successors": [
+        237
+      ]
+    },
+    {
+      "gid": 226,
+      "op": "t",
+      "qubits": [
+        22
+      ],
+      "asap_level": 17,
+      "rem_depth": 1,
+      "predecessors": [
+        210
+      ],
+      "successors": []
+    },
+    {
+      "gid": 228,
+      "op": "t",
+      "qubits": [
+        24
+      ],
+      "asap_level": 15,
+      "rem_depth": 3,
+      "predecessors": [
+        211
+      ],
+      "successors": [
+        240
+      ]
+    },
+    {
+      "gid": 229,
+      "op": "t",
+      "qubits": [
+        26
+      ],
+      "asap_level": 13,
+      "rem_depth": 3,
+      "predecessors": [
+        212
+      ],
+      "successors": [
+        239
+      ]
+    },
+    {
+      "gid": 231,
+      "op": "t",
+      "qubits": [
+        0
+      ],
+      "asap_level": 17,
+      "rem_depth": 1,
+      "predecessors": [
+        210
+      ],
+      "successors": []
+    },
+    {
+      "gid": 232,
+      "op": "t",
+      "qubits": [
+        2
+      ],
+      "asap_level": 13,
+      "rem_depth": 3,
+      "predecessors": [
+        212
+      ],
+      "successors": [
+        242
+      ]
+    },
+    {
+      "gid": 233,
+      "op": "t",
+      "qubits": [
+        4
+      ],
+      "asap_level": 17,
+      "rem_depth": 3,
+      "predecessors": [
+        214
+      ],
+      "successors": [
+        241
+      ]
+    },
+    {
+      "gid": 234,
+      "op": "cx",
+      "qubits": [
+        6,
+        11
+      ],
+      "asap_level": 16,
+      "rem_depth": 2,
+      "predecessors": [
+        201,
+        216
+      ],
+      "successors": []
+    },
+    {
+      "gid": 235,
+      "op": "cx",
+      "qubits": [
+        9,
+        14
+      ],
+      "asap_level": 20,
+      "rem_depth": 2,
+      "predecessors": [
+        183,
+        221
+      ],
+      "successors": []
+    },
+    {
+      "gid": 236,
+      "op": "cx",
+      "qubits": [
+        12,
+        17
+      ],
+      "asap_level": 18,
+      "rem_depth": 2,
+      "predecessors": [
+        203,
+        220
+      ],
+      "successors": []
+    },
+    {
+      "gid": 237,
+      "op": "cx",
+      "qubits": [
+        15,
+        20
+      ],
+      "asap_level": 20,
+      "rem_depth": 2,
+      "predecessors": [
+        187,
+        225
+      ],
+      "successors": []
+    },
+    {
+      "gid": 238,
+      "op": "cx",
+      "qubits": [
+        18,
+        23
+      ],
+      "asap_level": 18,
+      "rem_depth": 2,
+      "predecessors": [
+        205,
+        224
+      ],
+      "successors": []
+    },
+    {
+      "gid": 239,
+      "op": "cx",
+      "qubits": [
+        21,
+        26
+      ],
+      "asap_level": 17,
+      "rem_depth": 2,
+      "predecessors": [
+        191,
+        229
+      ],
+      "successors": []
+    },
+    {
+      "gid": 240,
+      "op": "cx",
+      "qubits": [
+        24,
+        1
+      ],
+      "asap_level": 16,
+      "rem_depth": 2,
+      "predecessors": [
+        211,
+        228
+      ],
+      "successors": []
+    },
+    {
+      "gid": 241,
+      "op": "cx",
+      "qubits": [
+        27,
+        4
+      ],
+      "asap_level": 18,
+      "rem_depth": 2,
+      "predecessors": [
+        195,
+        233
+      ],
+      "successors": []
+    },
+    {
+      "gid": 242,
+      "op": "cx",
+      "qubits": [
+        2,
+        7
+      ],
+      "asap_level": 16,
+      "rem_depth": 2,
+      "predecessors": [
+        182,
+        232
+      ],
+      "successors": []
+    }
+  ]
+}
