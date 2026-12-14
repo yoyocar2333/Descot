@@ -1,5 +1,7 @@
 # 11/30報告後方向：原生DASCOT與可驗證的容錯時間成本
 
+**12/15　[混合前驅與通道等待](updates/2026-12-15-native-mixed-supply.md)**。原作者 3_17_13 在助教模型 120 → 115 步，qec_en 維持 33。第 49 步開始製備時，造成 9 步等待的第 57 步路線尚未選定。先驗證能否事前辨識風險，避免引用已存的未來路徑。
+
 **12/14　[完整 Simon 的工廠啟動時機](updates/2026-12-14-native-supply-overlap.md)**。固定 native criticality、版圖、候選及路徑，在唯一直接 CNOT 前驅開始時製備，138 → 122 TA 步。保留為開發候選。下一步在其他完整開發來源核對適用條件、共用工廠衝突與原基準，實體供應及校正時間另驗。
 
 **12/13原生reward／CPU後續：**[完整Simon同CPU上限控制](../results/native_reward_cpu_2026-12-13/README_ZH.md)直接比較原criticality與原gates_routed，原driver／enumeration-SA／path／資源不改，每compile固定1CPU秒接受上限與final process_time檢查，非相同CPU實耗。三次各138／142 TA步，wall med0.028972／0.028189s；原native完整bytes重現舊無CPU cap基準。22共同state的rawpool一致，time127先做q3短path卻使criticalq0多等2步且transport多2步，finalCX晚4；兩者bend42／32皆同，不支持此pair的L-turn權重。完整source／六outputs／resource graph通過，493tests、0newshots、μ0。兩次實作修復raw及全部凍結結果保留，最新reader_v2不重跑方法；必要其餘原方法／physicalT／held-out gate仍待完成。

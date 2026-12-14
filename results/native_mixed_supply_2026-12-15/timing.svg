@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="558" viewBox="0 0 1120 558">
+<title>3_17_13 第 12 步的並行與第 59 至 68 步的等待</title>
+<rect width="1120" height="558" fill="white"/>
+<g font-family="Arial, Noto Sans CJK TC, Microsoft JhengHei, sans-serif">
+<text x="35" y="38" fill="#006e65" font-size="17" font-weight="700" text-anchor="start">DASCOT   /   3_17_13    •    TA TIME STEPS</text>
+<text x="35" y="83" fill="#132e48" font-size="31" font-weight="700" text-anchor="start">同一張版圖，提前製備如何改變運送</text>
+<text x="1085" y="83" fill="#006e65" font-size="30" font-weight="700" text-anchor="end">全電路  120 → 115 步</text>
+<path d="M35 109 H1085 M666 130 V481 M35 498 H1085" stroke="#ccd7de"/>
+<text x="35" y="151" fill="#006e65" font-size="23" font-weight="700" text-anchor="start">第 12 步，三條運送可以同時啟動</text>
+<text x="35" y="183" fill="#132e48" font-size="17" font-weight="400" text-anchor="start">色帶包含運送及 T 操作，橫軸為助教模型步數。</text>
+<path d="M155 222 V432" stroke="#dfe7ea"/>
+<text x="155" y="212" fill="#132e48" font-size="16" font-weight="400" text-anchor="middle">12</text>
+<path d="M235 222 V432" stroke="#dfe7ea"/>
+<text x="235" y="212" fill="#132e48" font-size="16" font-weight="400" text-anchor="middle">14</text>
+<path d="M275 222 V432" stroke="#dfe7ea"/>
+<text x="275" y="212" fill="#132e48" font-size="16" font-weight="400" text-anchor="middle">15</text>
+<path d="M355 222 V432" stroke="#dfe7ea"/>
+<text x="355" y="212" fill="#132e48" font-size="16" font-weight="400" text-anchor="middle">17</text>
+<path d="M435 222 V432" stroke="#dfe7ea"/>
+<text x="435" y="212" fill="#132e48" font-size="16" font-weight="400" text-anchor="middle">19</text>
+<path d="M515 222 V432" stroke="#dfe7ea"/>
+<text x="515" y="212" fill="#132e48" font-size="16" font-weight="400" text-anchor="middle">21</text>
+<path d="M595 222 V432" stroke="#dfe7ea"/>
+<text x="595" y="212" fill="#132e48" font-size="16" font-weight="400" text-anchor="middle">23</text>
+<text x="35" y="277" fill="#2f5a86" font-size="19" font-weight="700" text-anchor="start">按需</text>
+<text x="137" y="246" fill="#132e48" font-size="17" font-weight="400" text-anchor="end">q1</text>
+<rect x="155" y="226" width="440" height="27" fill="#2f5a86" rx="4"/>
+<text x="375" y="246" fill="white" font-size="16" font-weight="700" text-anchor="middle">12 → 23</text>
+<text x="137" y="279" fill="#132e48" font-size="17" font-weight="400" text-anchor="end">q2</text>
+<rect x="235" y="259" width="360" height="27" fill="#2f5a86" rx="4"/>
+<text x="415" y="279" fill="white" font-size="16" font-weight="700" text-anchor="middle">14 → 23</text>
+<text x="137" y="312" fill="#132e48" font-size="17" font-weight="400" text-anchor="end">q0</text>
+<rect x="235" y="292" width="200" height="27" fill="#2f5a86" rx="4"/>
+<text x="335" y="312" fill="white" font-size="16" font-weight="700" text-anchor="middle">14 → 19</text>
+<text x="35" y="390" fill="#006e65" font-size="19" font-weight="700" text-anchor="start">提早</text>
+<text x="137" y="359" fill="#132e48" font-size="17" font-weight="400" text-anchor="end">q1</text>
+<rect x="155" y="339" width="120" height="27" fill="#006e65" rx="4"/>
+<text x="215" y="359" fill="white" font-size="16" font-weight="700" text-anchor="middle">12 → 15</text>
+<text x="137" y="392" fill="#132e48" font-size="17" font-weight="400" text-anchor="end">q2</text>
+<rect x="155" y="372" width="120" height="27" fill="#006e65" rx="4"/>
+<text x="215" y="392" fill="white" font-size="16" font-weight="700" text-anchor="middle">12 → 15</text>
+<text x="137" y="425" fill="#132e48" font-size="17" font-weight="400" text-anchor="end">q0</text>
+<rect x="155" y="405" width="200" height="27" fill="#006e65" rx="4"/>
+<text x="255" y="425" fill="white" font-size="16" font-weight="700" text-anchor="middle">12 → 17</text>
+<text x="35" y="469" fill="#132e48" font-size="18" font-weight="700" text-anchor="start">相依於 q1、q2 的下一個 CNOT 從第 23 步提前到第 15 步。</text>
+<text x="698" y="151" fill="#a43d1b" font-size="23" font-weight="700" text-anchor="start">第 59 步，製備完成卻送不出去</text>
+<text x="698" y="183" fill="#132e48" font-size="17" font-weight="400" text-anchor="start">11×11 版圖左上角，數字為格位編號。</text>
+<rect x="736" y="208" width="71" height="45" fill="#e9eff3" rx="4"/>
+<text x="771" y="238" fill="#132e48" font-size="21" font-weight="700" text-anchor="middle">0</text>
+<rect x="813" y="208" width="71" height="45" fill="#006e65" rx="4"/>
+<text x="848" y="238" fill="white" font-size="21" font-weight="700" text-anchor="middle">1</text>
+<rect x="890" y="208" width="71" height="45" fill="#a43d1b" rx="4"/>
+<text x="925" y="238" fill="white" font-size="21" font-weight="700" text-anchor="middle">2</text>
+<rect x="967" y="208" width="71" height="45" fill="#536779" rx="4"/>
+<text x="1002" y="238" fill="white" font-size="21" font-weight="700" text-anchor="middle">3</text>
+<rect x="736" y="259" width="71" height="45" fill="#536779" rx="4"/>
+<text x="771" y="289" fill="white" font-size="21" font-weight="700" text-anchor="middle">11</text>
+<rect x="813" y="259" width="71" height="45" fill="#e9eff3" rx="4"/>
+<text x="848" y="289" fill="#132e48" font-size="21" font-weight="700" text-anchor="middle">12</text>
+<rect x="890" y="259" width="71" height="45" fill="#a43d1b" rx="4"/>
+<text x="925" y="289" fill="white" font-size="21" font-weight="700" text-anchor="middle">13</text>
+<rect x="967" y="259" width="71" height="45" fill="#a43d1b" rx="4"/>
+<text x="1002" y="289" fill="white" font-size="21" font-weight="700" text-anchor="middle">14</text>
+<rect x="736" y="310" width="71" height="45" fill="#e9eff3" rx="4"/>
+<text x="771" y="340" fill="#132e48" font-size="21" font-weight="700" text-anchor="middle">22</text>
+<rect x="813" y="310" width="71" height="45" fill="#e9eff3" rx="4"/>
+<text x="848" y="340" fill="#132e48" font-size="21" font-weight="700" text-anchor="middle">23</text>
+<rect x="890" y="310" width="71" height="45" fill="#536779" rx="4"/>
+<text x="925" y="340" fill="white" font-size="21" font-weight="700" text-anchor="middle">24</text>
+<rect x="967" y="310" width="71" height="45" fill="#a43d1b" rx="4"/>
+<text x="1002" y="340" fill="white" font-size="21" font-weight="700" text-anchor="middle">25</text>
+<rect x="700" y="375" width="14" height="14" fill="#006e65" rx="4"/>
+<text x="721" y="388" fill="#132e48" font-size="16" font-weight="400" text-anchor="start">庫存</text>
+<rect x="795" y="375" width="14" height="14" fill="#a43d1b" rx="4"/>
+<text x="816" y="388" fill="#132e48" font-size="16" font-weight="400" text-anchor="start">保留通道</text>
+<rect x="926" y="375" width="14" height="14" fill="#536779" rx="4"/>
+<text x="947" y="388" fill="#132e48" font-size="16" font-weight="400" text-anchor="start">其他專用格</text>
+<text x="698" y="428" fill="#132e48" font-size="17" font-weight="400" text-anchor="start">工廠 1 左邊是死角，右邊的格 2 仍在使用。</text>
+<text x="698" y="462" fill="#a43d1b" font-size="18" font-weight="700" text-anchor="start">第 68 步通道才釋放，庫存等待 9 步。</text>
+<text x="35" y="535" fill="#132e48" font-size="19" font-weight="700" text-anchor="start">兩組均製備 14 份，每份 10 步。供應時機改變了可用工廠、並行選項與路徑，總收益須看完整事件圖。</text>
+</g></svg>

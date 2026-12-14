@@ -1,5 +1,9 @@
 # Research continuity
 
+## Mixed CX and H parent supply (2026-12-15)
+
+Read `results/native_mixed_supply_2026-12-15/README_ZH.md`. Use reader.py then connectivity.py, preserving validate.py and the frozen 947e162 compiler. The post-run adapter restores numeric JSON key order for 16-wire replay. No timed reruns. Sole CX triggers, zero-duration H only counts after completion. Original 3_17_13 TA 120 to 115, QEC encoder 33 tie, fixed resources, seed and 1 CPU-second acceptance ceiling. Early supply changes the paths and global trial pool. Site 1 held 9 steps due to a later route. At preparation time 49 the blocking route at 57 was still unknown. Check prospective observability before proposing any exit-aware policy. No oracle, new cap, excluded parallel plans, seed rescue or physical T claims. Prior stops, held-out isolation and mu=0 remain.
+
 ## Native magic supply timing (2026-12-14)
 
 Read `results/native_supply_overlap_2026-12-14/README_ZH.md`. Freeze 0447ce9 then six compiles of ONE seen complete Simon. Same native criticality, ordered trials, paths, layout and one CPU-second acceptance limit. TA demand 138 vs concurrent preparation 122, median wall 31.441 vs 29.652 ms. Supply may start at launch of the sole direct CX parent of unconditional T/TDG. Keep all other dependencies, resource leases and cold supply costs. Only this assumption changes. No physical T, CPU speedup, novelty or unseen-family claim. Keep original baseline and previous STOP results. Next check full-source applicability and shared-factory contention on other development cases before widening admission. Use check.py and mechanism.py read-only. Preserve frozen files, demo and peer work. No noisy runs, mu=0.

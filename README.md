@@ -14,6 +14,8 @@
 
 ## 目前做到哪裡
 
+- **[原作者 3_17_13 縮短 4.17%，看三路並行與通道阻塞](results/native_mixed_supply_2026-12-15/README_ZH.md)**。原生搜尋配合逐閘製備，助教模型 120 → 115 步，編譯中位數 38.212 → 37.689 ms。完整 qec_en 對照維持 33 步。
+
 - **[完整 Simon 縮短 16 步，點開看時間圖與原碼](results/native_supply_overlap_2026-12-14/README_ZH.md)**。同版圖、同原生路徑，讓工廠在 CNOT 啟動時製備。助教模型 138 → 122 步（−11.6%），編譯時間中位數 31.441 → 29.652 ms。限一個開發來源。
 
 - **原生reward與CPU上限對照**：同一完整Simon、每compile相同1CPU秒接受上限，原criticality138步／gate-count142步，三次wall median0.028972／0.028189s；完整來源／pool／事件圖重播通過。保留原criticality的4步優勢，沒有改稱新方法或physical收益。[原碼差異、完整證據與最新reader](results/native_reward_cpu_2026-12-13/README_ZH.md)

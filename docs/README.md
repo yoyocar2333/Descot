@@ -2,6 +2,8 @@
 
 [回首頁](../README.md) · [結果總覽](../results/README.md)
 
+**[12/15 逐閘檢查 T 前驅](../results/native_mixed_supply_2026-12-15/mixed.py#L33-L61)**。沿用原生搜尋及原製備規則，接通混合 H、CX 前驅。原作者電路 120 → 115 步，完整 qec_en 33 步持平。[從庫存和格位重播兩組結果](../results/native_mixed_supply_2026-12-15/README_ZH.md)
+
 **12/14 的改動在 [SupplyClock.launch](../results/native_supply_overlap_2026-12-14/overlap.py#L45-L55)**。保留原生選路與評分，讓工廠提早開始製備。完整 Simon 的助教模型時間由 138 降到 122 步。[時間圖、原碼與驗證](../results/native_supply_overlap_2026-12-14/README_ZH.md)
 
 **最新原生控制與CPU契約：**[criticality138／gates_routed142](../results/native_reward_cpu_2026-12-13/README_ZH.md)直接用原reward_name、原driver／enumeration-SA／path與固定TA backend，新增process-CPU接受上限與完整pool記錄；相同1CPU秒上限不等於相同CPU實耗。只讀重播請用該批reader_v2，凍結舊reader與停止raw保留。
