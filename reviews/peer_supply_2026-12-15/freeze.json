@@ -1,0 +1,1902 @@
+{
+  "base": "b23733304d32fe01001a81324e8cd4677eed842b",
+  "grid": [
+    [
+      10,
+      100,
+      1
+    ],
+    [
+      10,
+      85,
+      32
+    ],
+    [
+      2,
+      40,
+      32
+    ],
+    [
+      3,
+      60,
+      32
+    ]
+  ],
+  "inherited": {
+    "cases": {
+      "3_17_13": {
+        "T_by_parent": {
+          "cx": [
+            4,
+            5,
+            10,
+            12,
+            13,
+            14,
+            21,
+            26,
+            28,
+            29,
+            30
+          ],
+          "h": [
+            6,
+            20,
+            22
+          ]
+        },
+        "data": 16,
+        "full_case_sha256": "d6763f704941e7057c6cb489b0238f8eb555209c7cd2f7c46d7bae4bbca6c6d2",
+        "old_admission": "reject",
+        "operations": 36,
+        "revision": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+        "schedule_sha256": "8d023e577722004ad086155730eb437a2e3e48863fd474f2527296a1b899a91e",
+        "sites": 20,
+        "source": "benchmarks/original_route_2026-11-30/3_17_13.qasm",
+        "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+        "uncapped_timeline_sha256": "d461111875f763847e33b646c800c42b862be1b27a34786db3c5c47cdc798c3c"
+      },
+      "qec_en_n5": {
+        "T_by_parent": {
+          "cx": [],
+          "h": [
+            1
+          ]
+        },
+        "data": 5,
+        "full_case_sha256": "85b0f8586e504c64ffc97535fa33838eb1c040e12a93b5e5683d51e69ff03e26",
+        "old_admission": "reject",
+        "operations": 30,
+        "revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac",
+        "schedule_sha256": "4b84068dda646baf8c19c05a4b652abbb48085d5e5469ac6961034824d94b9d0",
+        "sites": 16,
+        "source": "benchmarks/public_2026-11-02/qasmbench/qec_en_n5.qasm",
+        "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+        "uncapped_timeline_sha256": "5fc42883c2ff1522bb3b928baf769a416cf74815434648a31c83121442dc0c10"
+      }
+    },
+    "cpu_limit_seconds": 1.0,
+    "environment": {
+      "packages": {
+        "asttokens": "3.0.2",
+        "comm": "0.2.3",
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "dill": "0.4.1",
+        "executing": "2.3.0",
+        "fonttools": "4.68.0",
+        "iniconfig": "2.3.1",
+        "ipython": "9.18.0",
+        "ipython-pygments-lexers": "1.1.1",
+        "ipywidgets": "8.1.9",
+        "jedi": "0.20.1",
+        "jupyterlab-widgets": "3.0.17",
+        "kiwisolver": "1.5.1",
+        "lark": "1.3.1",
+        "markdown-it-py": "4.2.0",
+        "matplotlib": "3.11.2",
+        "matplotlib-inline": "0.2.2",
+        "mdurl": "0.1.2",
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "packaging": "26.3",
+        "parso": "0.8.7",
+        "pexpect": "4.9.0",
+        "pillow": "13.0.0",
+        "platformdirs": "4.14.0",
+        "pluggy": "1.7.0",
+        "prompt-toolkit": "3.0.53",
+        "psutil": "7.2.2",
+        "ptyprocess": "0.7.0",
+        "pure-eval": "0.2.4",
+        "pycollada": "0.9.3",
+        "pygments": "2.21.0",
+        "pymatching": "2.4.0",
+        "pyparsing": "3.3.3",
+        "pyperclip": "1.11.0",
+        "pytest": "9.2.0",
+        "python-dateutil": "3.0.0",
+        "python-sat": "1.9.dev15",
+        "pyzx": "0.10.7",
+        "qiskit": "2.5.2",
+        "rich": "15.0.0",
+        "rustworkx": "0.18.1",
+        "scipy": "1.18.1",
+        "semver": "3.1.0",
+        "sinter": "1.16.0",
+        "six": "1.17.0",
+        "stack-data": "0.6.3",
+        "stevedore": "5.9.1",
+        "stim": "1.16.0",
+        "svg-py": "1.10.0",
+        "tqdm": "4.70.1",
+        "tqecd": "0.2.1",
+        "traitlets": "5.16.1",
+        "typing-extensions": "4.16.0",
+        "tzdata": "2026.6",
+        "wcwidth": "0.9.4",
+        "widgetsnbextension": "4.0.16"
+      },
+      "python": "3.12.16",
+      "tqec": "50fa2210597632a79bd266b56a5fb8d9b00747bb"
+    },
+    "max_steps": 10000,
+    "native_parameters": {
+      "cooling_rate": 0.1,
+      "initial_order": "random",
+      "order_fraction": 1,
+      "take_first_ms": false,
+      "temperature": 10,
+      "termination_temp": 0.1,
+      "wall_timeout_seconds": 300
+    },
+    "native_revision": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+    "patched_router_sha256": "c2fca255445776c47631cd7edd9ceea3464b4b5c15296c0b61ff4ac802155af1",
+    "seed": 1
+  },
+  "inputs": {
+    "results/native_mixed_supply_2026-12-15/connectivity.py": "e1d772a38de4c18d527e61823bba9caba59ecf3b4200ec8db6f2b7b306c65f3f",
+    "results/native_mixed_supply_2026-12-15/protocol.json": "2ba6cd69122509e6ccb79096eb747bc8e97526b0b646924d412f32a84904e4d7",
+    "results/native_mixed_supply_2026-12-15/reader.py": "41f785cb12589c0974148176e0578e3097eb1d5747502b4d4b862a8852340981",
+    "reviews/peer_supply_2026-12-15/joint.py": "b1542b2423dba23fc6c594d95c1efedeff0ff9d39f4933b1f943c53a7afc5c45"
+  },
+  "jobs": [
+    [
+      "3_17_13",
+      10,
+      100,
+      0,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      100,
+      0,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      0,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      0,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      1,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      1,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      2,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      2,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      3,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      3,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      4,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      4,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      5,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      5,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      6,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      6,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      7,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      7,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      8,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      8,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      9,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      9,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      10,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      10,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      11,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      11,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      12,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      12,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      13,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      13,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      14,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      14,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      15,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      15,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      16,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      16,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      17,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      17,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      18,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      18,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      19,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      19,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      20,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      20,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      21,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      21,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      22,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      22,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      23,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      23,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      24,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      24,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      25,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      25,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      26,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      26,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      27,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      27,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      28,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      28,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      29,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      29,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      30,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      30,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      31,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      10,
+      85,
+      31,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      0,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      0,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      1,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      1,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      2,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      2,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      3,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      3,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      4,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      4,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      5,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      5,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      6,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      6,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      7,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      7,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      8,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      8,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      9,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      9,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      10,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      10,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      11,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      11,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      12,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      12,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      13,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      13,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      14,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      14,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      15,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      15,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      16,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      16,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      17,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      17,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      18,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      18,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      19,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      19,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      20,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      20,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      21,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      21,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      22,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      22,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      23,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      23,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      24,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      24,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      25,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      25,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      26,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      26,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      27,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      27,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      28,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      28,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      29,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      29,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      30,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      30,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      31,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      2,
+      40,
+      31,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      0,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      0,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      1,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      1,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      2,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      2,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      3,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      3,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      4,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      4,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      5,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      5,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      6,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      6,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      7,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      7,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      8,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      8,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      9,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      9,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      10,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      10,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      11,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      11,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      12,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      12,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      13,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      13,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      14,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      14,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      15,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      15,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      16,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      16,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      17,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      17,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      18,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      18,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      19,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      19,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      20,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      20,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      21,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      21,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      22,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      22,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      23,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      23,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      24,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      24,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      25,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      25,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      26,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      26,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      27,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      27,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      28,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      28,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      29,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      29,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      30,
+      "demand"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      30,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      31,
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      3,
+      60,
+      31,
+      "demand"
+    ],
+    [
+      "qec_en_n5",
+      10,
+      100,
+      0,
+      "demand"
+    ],
+    [
+      "qec_en_n5",
+      10,
+      100,
+      0,
+      "overlap"
+    ]
+  ],
+  "metric": "Full makespan paired W/T/L per tape, mean and nearest-rank p95 by mode. Warm wall median. No tuning.",
+  "profiles": [
+    {
+      "L_max": null,
+      "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+      "correction": "Ideal |A>, X conjugation for dagger, X readout, conditional S or Sdg and Z before successor, zero extra delay assumed",
+      "costs": {
+        "barrier": 0,
+        "commit": 1,
+        "cx": 2,
+        "h": 0,
+        "id": 0,
+        "initialize": 0,
+        "measure": 0,
+        "move": 1,
+        "prepare_magic": 10,
+        "release": 0,
+        "rotate": 3,
+        "s": 1,
+        "sdg": 1,
+        "t": 1,
+        "tdg": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+      "h": "Swap X/Z boundary state immediately; not identity rotation",
+      "id": "joint-v1-10-100-demand",
+      "initial_orientation": "Z vertical, X horizontal",
+      "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+      "length_penalty": 0,
+      "ls_tau": null,
+      "magic_supply": "demand, cold single port, sticky retry at 100%, one state per site",
+      "mu": 0,
+      "nanoseconds": null,
+      "physical_qualified": false,
+      "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+      "qec_rounds": null,
+      "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+      "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+      "stim_ticks": null,
+      "t_transport": "Single joint ZZ check with horizontal factory Z output and vertical or flipped data Z",
+      "template_blocks_z": null,
+      "transport_reservation": "One step, entire path with data and factory. No transfer.",
+      "units": "abstract joint steps"
+    },
+    {
+      "L_max": null,
+      "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+      "correction": "Ideal |A>, X conjugation for dagger, X readout, conditional S or Sdg and Z before successor, zero extra delay assumed",
+      "costs": {
+        "barrier": 0,
+        "commit": 1,
+        "cx": 2,
+        "h": 0,
+        "id": 0,
+        "initialize": 0,
+        "measure": 0,
+        "move": 1,
+        "prepare_magic": 10,
+        "release": 0,
+        "rotate": 3,
+        "s": 1,
+        "sdg": 1,
+        "t": 1,
+        "tdg": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+      "h": "Swap X/Z boundary state immediately; not identity rotation",
+      "id": "joint-v1-10-100-overlap",
+      "initial_orientation": "Z vertical, X horizontal",
+      "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+      "length_penalty": 0,
+      "ls_tau": null,
+      "magic_supply": "overlap, cold single port, sticky retry at 100%, one state per site",
+      "mu": 0,
+      "nanoseconds": null,
+      "physical_qualified": false,
+      "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+      "qec_rounds": null,
+      "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+      "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+      "stim_ticks": null,
+      "t_transport": "Single joint ZZ check with horizontal factory Z output and vertical or flipped data Z",
+      "template_blocks_z": null,
+      "transport_reservation": "One step, entire path with data and factory. No transfer.",
+      "units": "abstract joint steps"
+    },
+    {
+      "L_max": null,
+      "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+      "correction": "Ideal |A>, X conjugation for dagger, X readout, conditional S or Sdg and Z before successor, zero extra delay assumed",
+      "costs": {
+        "barrier": 0,
+        "commit": 1,
+        "cx": 2,
+        "h": 0,
+        "id": 0,
+        "initialize": 0,
+        "measure": 0,
+        "move": 1,
+        "prepare_magic": 10,
+        "release": 0,
+        "rotate": 3,
+        "s": 1,
+        "sdg": 1,
+        "t": 1,
+        "tdg": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+      "h": "Swap X/Z boundary state immediately; not identity rotation",
+      "id": "joint-v1-10-85-demand",
+      "initial_orientation": "Z vertical, X horizontal",
+      "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+      "length_penalty": 0,
+      "ls_tau": null,
+      "magic_supply": "demand, cold single port, sticky retry at 85%, one state per site",
+      "mu": 0,
+      "nanoseconds": null,
+      "physical_qualified": false,
+      "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+      "qec_rounds": null,
+      "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+      "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+      "stim_ticks": null,
+      "t_transport": "Single joint ZZ check with horizontal factory Z output and vertical or flipped data Z",
+      "template_blocks_z": null,
+      "transport_reservation": "One step, entire path with data and factory. No transfer.",
+      "units": "abstract joint steps"
+    },
+    {
+      "L_max": null,
+      "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+      "correction": "Ideal |A>, X conjugation for dagger, X readout, conditional S or Sdg and Z before successor, zero extra delay assumed",
+      "costs": {
+        "barrier": 0,
+        "commit": 1,
+        "cx": 2,
+        "h": 0,
+        "id": 0,
+        "initialize": 0,
+        "measure": 0,
+        "move": 1,
+        "prepare_magic": 10,
+        "release": 0,
+        "rotate": 3,
+        "s": 1,
+        "sdg": 1,
+        "t": 1,
+        "tdg": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+      "h": "Swap X/Z boundary state immediately; not identity rotation",
+      "id": "joint-v1-10-85-overlap",
+      "initial_orientation": "Z vertical, X horizontal",
+      "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+      "length_penalty": 0,
+      "ls_tau": null,
+      "magic_supply": "overlap, cold single port, sticky retry at 85%, one state per site",
+      "mu": 0,
+      "nanoseconds": null,
+      "physical_qualified": false,
+      "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+      "qec_rounds": null,
+      "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+      "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+      "stim_ticks": null,
+      "t_transport": "Single joint ZZ check with horizontal factory Z output and vertical or flipped data Z",
+      "template_blocks_z": null,
+      "transport_reservation": "One step, entire path with data and factory. No transfer.",
+      "units": "abstract joint steps"
+    },
+    {
+      "L_max": null,
+      "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+      "correction": "Ideal |A>, X conjugation for dagger, X readout, conditional S or Sdg and Z before successor, zero extra delay assumed",
+      "costs": {
+        "barrier": 0,
+        "commit": 1,
+        "cx": 2,
+        "h": 0,
+        "id": 0,
+        "initialize": 0,
+        "measure": 0,
+        "move": 1,
+        "prepare_magic": 2,
+        "release": 0,
+        "rotate": 3,
+        "s": 1,
+        "sdg": 1,
+        "t": 1,
+        "tdg": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+      "h": "Swap X/Z boundary state immediately; not identity rotation",
+      "id": "joint-v1-2-40-demand",
+      "initial_orientation": "Z vertical, X horizontal",
+      "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+      "length_penalty": 0,
+      "ls_tau": null,
+      "magic_supply": "demand, cold single port, sticky retry at 40%, one state per site",
+      "mu": 0,
+      "nanoseconds": null,
+      "physical_qualified": false,
+      "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+      "qec_rounds": null,
+      "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+      "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+      "stim_ticks": null,
+      "t_transport": "Single joint ZZ check with horizontal factory Z output and vertical or flipped data Z",
+      "template_blocks_z": null,
+      "transport_reservation": "One step, entire path with data and factory. No transfer.",
+      "units": "abstract joint steps"
+    },
+    {
+      "L_max": null,
+      "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+      "correction": "Ideal |A>, X conjugation for dagger, X readout, conditional S or Sdg and Z before successor, zero extra delay assumed",
+      "costs": {
+        "barrier": 0,
+        "commit": 1,
+        "cx": 2,
+        "h": 0,
+        "id": 0,
+        "initialize": 0,
+        "measure": 0,
+        "move": 1,
+        "prepare_magic": 2,
+        "release": 0,
+        "rotate": 3,
+        "s": 1,
+        "sdg": 1,
+        "t": 1,
+        "tdg": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+      "h": "Swap X/Z boundary state immediately; not identity rotation",
+      "id": "joint-v1-2-40-overlap",
+      "initial_orientation": "Z vertical, X horizontal",
+      "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+      "length_penalty": 0,
+      "ls_tau": null,
+      "magic_supply": "overlap, cold single port, sticky retry at 40%, one state per site",
+      "mu": 0,
+      "nanoseconds": null,
+      "physical_qualified": false,
+      "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+      "qec_rounds": null,
+      "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+      "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+      "stim_ticks": null,
+      "t_transport": "Single joint ZZ check with horizontal factory Z output and vertical or flipped data Z",
+      "template_blocks_z": null,
+      "transport_reservation": "One step, entire path with data and factory. No transfer.",
+      "units": "abstract joint steps"
+    },
+    {
+      "L_max": null,
+      "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+      "correction": "Ideal |A>, X conjugation for dagger, X readout, conditional S or Sdg and Z before successor, zero extra delay assumed",
+      "costs": {
+        "barrier": 0,
+        "commit": 1,
+        "cx": 2,
+        "h": 0,
+        "id": 0,
+        "initialize": 0,
+        "measure": 0,
+        "move": 1,
+        "prepare_magic": 3,
+        "release": 0,
+        "rotate": 3,
+        "s": 1,
+        "sdg": 1,
+        "t": 1,
+        "tdg": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+      "h": "Swap X/Z boundary state immediately; not identity rotation",
+      "id": "joint-v1-3-60-demand",
+      "initial_orientation": "Z vertical, X horizontal",
+      "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+      "length_penalty": 0,
+      "ls_tau": null,
+      "magic_supply": "demand, cold single port, sticky retry at 60%, one state per site",
+      "mu": 0,
+      "nanoseconds": null,
+      "physical_qualified": false,
+      "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+      "qec_rounds": null,
+      "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+      "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+      "stim_ticks": null,
+      "t_transport": "Single joint ZZ check with horizontal factory Z output and vertical or flipped data Z",
+      "template_blocks_z": null,
+      "transport_reservation": "One step, entire path with data and factory. No transfer.",
+      "units": "abstract joint steps"
+    },
+    {
+      "L_max": null,
+      "commit": "Advance the common clock by one; not an extra surcharge after action duration",
+      "correction": "Ideal |A>, X conjugation for dagger, X readout, conditional S or Sdg and Z before successor, zero extra delay assumed",
+      "costs": {
+        "barrier": 0,
+        "commit": 1,
+        "cx": 2,
+        "h": 0,
+        "id": 0,
+        "initialize": 0,
+        "measure": 0,
+        "move": 1,
+        "prepare_magic": 3,
+        "release": 0,
+        "rotate": 3,
+        "s": 1,
+        "sdg": 1,
+        "t": 1,
+        "tdg": 1,
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "cx": "Native path from control Z to target X, at least one empty intermediate tile; entire path and both data patches reserved for 2 steps",
+      "h": "Swap X/Z boundary state immediately; not identity rotation",
+      "id": "joint-v1-3-60-overlap",
+      "initial_orientation": "Z vertical, X horizontal",
+      "initialization_readout": "Zero in this abstract model, with all quantum/classical DAG predecessors retained; terminal measurement only; feedback rejected",
+      "length_penalty": 0,
+      "ls_tau": null,
+      "magic_supply": "overlap, cold single port, sticky retry at 60%, one state per site",
+      "mu": 0,
+      "nanoseconds": null,
+      "physical_qualified": false,
+      "policy": "Original native criticality/enumeration/SA; ASAP local actions, demand factories, optional minimum-rotation feasibility recovery only when no original route can run; data movement is an explicit API, not an automatic optimizer",
+      "qec_rounds": null,
+      "rotate": "Identity operation; swaps X/Z state at end, reserves data and one empty adjacent helper for all 3 steps",
+      "s": "Reserve one empty Z-neighbor and data patch for 1 step",
+      "stim_ticks": null,
+      "t_transport": "Single joint ZZ check with horizontal factory Z output and vertical or flipped data Z",
+      "template_blocks_z": null,
+      "transport_reservation": "One step, entire path with data and factory. No transfer.",
+      "units": "abstract joint steps"
+    }
+  ],
+  "scope": "Seen development. Same mapping, no caps on paths. No physical or noisy runs.",
+  "stop": "One serial run per job, no rescue. Stop on first error, retain partial log, no partial scores."
+}
