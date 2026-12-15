@@ -1,5 +1,9 @@
 # Research continuity
 
+## Full public adder (2026-12-16)
+
+Read [the 28-wire source and event graph](results/public_adder_2026-12-16/README_ZH.md). Replay verify_public.py. Use run_fixed.py for new outputs, preserving frontend_stop and both native placements. Joint only, no default promotion. Separate the public 28 measurements from the teammate's different no-readout adder. Initial checker wins one of four settings (864 to 848), ties three. CX-triggered preparation saves 86–102 model steps on one development source. At 365 the deterministic supply conflict was visible but the original trial pool had one choice. No outlet or bend penalty. Next qualify conditional correction/controller timing before physical claims. Preserve prior STOP, no new shots, mu=0.
+
 ## Joint measurement and retry review (2026-12-15)
 
 Read [the peer model review](reviews/peer_supply_2026-12-15/README_ZH.md). Joint is an isolated sensitivity model with ideal ready resource, horizontal factory Z, full one-step corridor, instantaneous correction, cold independent per-port attempts and no foresight. Keep TA v1 per-hop and no-cap records intact. Do not optimize around the old nine-step hold without protocol evidence. Prioritize physical endpoints, conditional corrections and calibrated supply before promotion. No exact d, Stim TICK or speedup inference. Frozen raw is read via audit.py. No noisy runs, mu=0.
