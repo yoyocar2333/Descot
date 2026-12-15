@@ -1,5 +1,7 @@
 # 程式導覽與原碼差異
 
+[T 聯合量測與工廠重試](../reviews/peer_supply_2026-12-15/README_ZH.md) · [Joint 程式](../reviews/peer_supply_2026-12-15/joint.py)。隔離檢驗同步走廊與機率供應，保留逐格版本。
+
 [回首頁](../README.md) · [結果總覽](../results/README.md)
 
 **[12/15 逐閘檢查 T 前驅](../results/native_mixed_supply_2026-12-15/mixed.py#L33-L61)**。沿用原生搜尋及原製備規則，接通混合 H、CX 前驅。原作者電路 120 → 115 步，完整 qec_en 33 步持平。[從庫存和格位重播兩組結果](../results/native_mixed_supply_2026-12-15/README_ZH.md)

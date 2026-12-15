@@ -1,5 +1,9 @@
 # Research continuity
 
+## Joint measurement and retry review (2026-12-15)
+
+Read [the peer model review](reviews/peer_supply_2026-12-15/README_ZH.md). Joint is an isolated sensitivity model with ideal ready resource, horizontal factory Z, full one-step corridor, instantaneous correction, cold independent per-port attempts and no foresight. Keep TA v1 per-hop and no-cap records intact. Do not optimize around the old nine-step hold without protocol evidence. Prioritize physical endpoints, conditional corrections and calibrated supply before promotion. No exact d, Stim TICK or speedup inference. Frozen raw is read via audit.py. No noisy runs, mu=0.
+
 ## Mixed CX and H parent supply (2026-12-15)
 
 Read `results/native_mixed_supply_2026-12-15/README_ZH.md`. Use reader.py then connectivity.py, preserving validate.py and the frozen 947e162 compiler. The post-run adapter restores numeric JSON key order for 16-wire replay. No timed reruns. Sole CX triggers, zero-duration H only counts after completion. Original 3_17_13 TA 120 to 115, QEC encoder 33 tie, fixed resources, seed and 1 CPU-second acceptance ceiling. Early supply changes the paths and global trial pool. Site 1 held 9 steps due to a later route. At preparation time 49 the blocking route at 57 was still unknown. Check prospective observability before proposing any exit-aware policy. No oracle, new cap, excluded parallel plans, seed rescue or physical T claims. Prior stops, held-out isolation and mu=0 remain.

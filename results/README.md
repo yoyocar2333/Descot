@@ -8,6 +8,7 @@
 
 | 要看什麼 | 已有成果／判定 | 詳細入口 |
 |---|---|---|
+| 同學提案審查與完整電路重排 | 同步量測、固定供應 96 → 84 模型步。三組隨機供應各 32 對，保留失利案例 | [資料、程式與方法判定](../reviews/peer_supply_2026-12-15/README_ZH.md) |
 | 混合 H、CX 前驅與工廠競爭 | 原作者 3_17_13 的 TA 時間 120 → 115 步，qec_en 33 步持平。供應時機影響可行路徑 | [圖解與 reader.py 重播](native_mixed_supply_2026-12-15/README_ZH.md) · [實測](native_mixed_supply_2026-12-15/summary.json) |
 | 讓 CNOT 與製備重疊 | 完整 Simon 同路徑 138 → 122 TA 步，編譯中位數 31.441 → 29.652 ms。單一開發來源，雙向重建全部起點 | [時間圖、程式與重播](native_supply_overlap_2026-12-14/README_ZH.md) · [實測](native_supply_overlap_2026-12-14/summary.json) |
 | 原生reward／CPU接受上限：Simon | 同一完整來源與1CPU秒上限；原criticality138／gate-count142 TA步，3次wall median0.028972／0.028189s；每mode44orders／252pathcalls。22共同state pool一致，後續全域pool可分歧；原方法優勢4步，非本組新scheduler收益 | [實作、原碼差異與reader_v2](native_reward_cpu_2026-12-13/README_ZH.md) · [完整比較](native_reward_cpu_2026-12-13/summary.json) |
