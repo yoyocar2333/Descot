@@ -1,0 +1,99 @@
+{
+  "stim_version": "1.16.0",
+  "pymatching_version": "2.4.0",
+  "baseline_rotated_memory_d3": {
+    "distance": 3,
+    "rounds": 8,
+    "graphlike_distance": 3,
+    "distance_preserved": true,
+    "shots": 10000,
+    "logical_error_rate": 0.0014
+  },
+  "gradual_rotations": [
+    {
+      "mode": "sequential",
+      "distance": 3,
+      "total_rounds": 8,
+      "num_detectors": 137,
+      "graphlike_distance": 3,
+      "distance_preserved": true,
+      "shots": 10000,
+      "logical_error_rate": 0.0003,
+      "status": "PASS"
+    },
+    {
+      "mode": "balanced",
+      "distance": 3,
+      "total_rounds": 4,
+      "num_detectors": 142,
+      "graphlike_distance": 3,
+      "distance_preserved": true,
+      "shots": 10000,
+      "logical_error_rate": 0.0002,
+      "status": "PASS"
+    },
+    {
+      "mode": "sequential",
+      "distance": 5,
+      "total_rounds": 22,
+      "num_detectors": 566,
+      "graphlike_distance": 5,
+      "distance_preserved": true,
+      "shots": 10000,
+      "logical_error_rate": 0.0,
+      "status": "PASS"
+    },
+    {
+      "mode": "balanced",
+      "distance": 5,
+      "total_rounds": 12,
+      "num_detectors": 430,
+      "graphlike_distance": 5,
+      "distance_preserved": true,
+      "shots": 10000,
+      "logical_error_rate": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "cnot_constructions": [
+    {
+      "construction": "2beat_1x1_ancilla_cnot",
+      "logical_bell_entanglement_ok": true,
+      "requires_d_round_merge_verification": true,
+      "status": "VERIFIED_LOGICAL_FLOW",
+      "note": "Logical CNOT stabilizer flow verified in Stim TableauSimulator."
+    },
+    {
+      "construction": "1beat_2x2_bell_ancilla_cnot",
+      "logical_bell_entanglement_ok": true,
+      "requires_d_round_merge_verification": true,
+      "status": "VERIFIED_LOGICAL_FLOW",
+      "note": "Logical CNOT stabilizer flow verified in Stim TableauSimulator."
+    },
+    {
+      "construction": "1beat_2x2_plus_other_anc_cnot",
+      "logical_bell_entanglement_ok": true,
+      "requires_d_round_merge_verification": true,
+      "status": "CONDITIONAL_NEEDS_D_ROUND_FT_CHECK",
+      "note": "Pure 2x2 Bell-ancilla 1-beat CNOT preserves stabilizer flow; adding 1x1 other_anc creates an extra boundary junction that must be held d rounds if weight-2 boundary errors can bridge it."
+    }
+  ],
+  "cnot_1beat_surface_code_d3": {
+    "distance": 3,
+    "rounds": 3,
+    "graphlike_distance": 3,
+    "distance_preserved": true,
+    "shots": 10000,
+    "logical_error_rate": 0.0001,
+    "status": "PASS"
+  },
+  "cnot_1beat_plus_other_anc_d3": {
+    "distance": 3,
+    "rounds": 3,
+    "graphlike_distance": 6,
+    "distance_preserved": true,
+    "shots": 10000,
+    "logical_error_rate": 0.0,
+    "status": "PASS"
+  }
+}

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CircLS L-Turn 轉角穩定子建構規則（Sec. 5.1 & 5.2 / Fig. 7 & 8）</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --border: #334155;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --x-red: #ef4444;
+    --z-blue: #3b82f6;
+    --teal: #14b8a6;
+    --gold: #f59e0b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 20px;
+    line-height: 1.5;
+  }
+  .container { max-width: 1280px; margin: 0 auto; }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 18px;
+  }
+  h1 { font-size: 1.35rem; font-weight: 700; }
+  .subtitle { font-size: 0.88rem; color: var(--muted); }
+  .legend {
+    display: flex;
+    gap: 14px;
+    font-size: 0.85rem;
+    background: var(--panel);
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: middle; }
+  .grid-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 980px) { .grid-layout { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  button {
+    background: #334155;
+    color: var(--text);
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.84rem;
+    font-weight: 600;
+  }
+  button:hover { background: #475569; }
+  button.active { background: var(--teal); border-color: var(--teal); color: #042f2e; }
+  canvas {
+    width: 100%;
+    height: auto;
+    background: #0b1120;
+    border-radius: 8px;
+    border: 1px solid #1e293b;
+    display: block;
+  }
+  .banner {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: rgba(20, 184, 166, 0.1);
+    border-left: 4px solid var(--teal);
+    font-size: 0.88rem;
+  }
+  .rule-box {
+    background: #0f172a;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+    font-size: 0.86rem;
+  }
+  .rule-box h3 { color: #5eead4; font-size: 0.94rem; margin-bottom: 6px; }
+  .rule-box ul { padding-left: 18px; }
+  .rule-box li { margin-bottom: 6px; color: #cbd5e1; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.84rem;
+    margin-top: 6px;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 6px 8px;
+    text-align: center;
+  }
+  th { background: #0f172a; color: #5eead4; }
+  code { background: #1e293b; padding: 1px 5px; border-radius: 4px; color: #7dd3fc; }
+  .cut-badge {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: rgba(245, 158, 11, 0.2);
+    color: #fbbf24;
+    font-weight: 700;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div>
+      <h1>CircLS L-Turn 轉角穩定子建構規則（arXiv:2608.23819v2）</h1>
+      <div class="subtitle">Section 5.1 (Four Seam Cases) &amp; Section 5.2 (Bent Ancilla Path: Concave 1/2 + Convex 1/2 Cut) | 對照 <code>multi_patch_coupler.py</code></div>
+    </div>
+    <div class="legend">
+      <span><span class="dot" style="background:var(--x-red)"></span>X-stabilizer / X-邊界 (紅)</span>
+      <span><span class="dot" style="background:var(--z-blue)"></span>Z-stabilizer / Z-邊界 (藍)</span>
+      <span><span class="dot" style="background:var(--gold)"></span>Convex 1 切除 / Concave 1 w3</span>
+    </div>
+  </header>
+
+  <div class="grid-layout">
+    <div class="card">
+      <div class="controls">
+        <button id="s0" class="active" onclick="setStep(0)">Step 1: Data Patches</button>
+        <button id="s1" onclick="setStep(1)">Step 2: Ancilla Path Body</button>
+        <button id="s2" onclick="setStep(2)">Step 3: Edges + Concave/Convex</button>
+        <button id="toggleCut" class="active" onclick="toggleCutRule()">✓ 啟用 Convex 1 切角</button>
+      </div>
+      <canvas id="c" width="640" height="500"></canvas>
+      <div class="banner" id="desc"></div>
+    </div>
+
+    <div class="card">
+      <div class="rule-box">
+        <h3>CircLS Section 5.2：L-Turn 轉角不掉碼距的 5 條本地規則</h3>
+        <ul>
+          <li><strong>1. Data patches：</strong>保留原有穩定子，僅移除與 ancilla path 相接那一側的 weight-2 邊界穩定子。</li>
+          <li><strong>2. Ancilla path body：</strong>轉彎路徑內部填滿棋盤格 weight-4 穩定子。</li>
+          <li><strong>3. Ancilla path edges（交替間隔）：</strong>沿外邊界以「放一個、跳一個」方式放置 weight-2 穩定子（與已放置穩定子<strong>不可共用 data qubit foot</strong>）。</li>
+          <li><strong>4. Concave inward corner（內凹角 270°）：</strong>
+            <br>• <code>Concave 1</code>：若內凹角距離相鄰邊界穩定子 <strong>2 gaps</strong>，必須補一顆 <strong>weight-3 穩定子</strong>。
+            <br>• <code>Concave 2</code>：若距離 <strong>1 gap</strong>（已共用 foot），則不補。</li>
+          <li><strong>5. Convex outer corner（外凸角 90°）：</strong>
+            <br>• <code>Convex 2</code>：若距離相鄰邊界穩定子 <strong>2 gaps</strong>，維持原 weight-4 與角點 data qubit。
+            <br>• <code>Convex 1</code>：若距離 <strong>1 gap</strong>（角點 weight-4 與邊界穩定子共用 foot），<span class="cut-badge">切除該角點 data qubit</span>，並將該角 weight-4 穩定子原地縮減為 <strong>weight-3</strong>！（否則會留下懸空角點造成 <code>d → d-1</code> 掉碼距）。</li>
+        </ul>
+      </div>
+
+      <div class="rule-box">
+        <h3>CircLS Section 5.1：接縫 4 種情況（Table 1 / Fig. 7）</h3>
+        <p style="color:#94a3b8; margin-bottom:6px;">當 Patch 與轉彎走廊的量測基底（X/Z）或邊界位置（Shape）不同時，接縫處必須對應替換：</p>
+        <table>
+          <thead>
+            <tr><th>Patch vs 走廊基底</th><th>Shape 位置</th><th>接縫建構</th><th>說明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>相同 (Same)</td><td>相同 (Same)</td><td><code>Pure seam</code></td><td>標準純 X 或純 Z 縫合</td></tr>
+            <tr><td>不同 (Different)</td><td>相同 (Same)</td><td><code>Mixed seam</code></td><td>交錯 XZ 混合穩定子牆（<code>X̄₁Z̄₂</code>）</td></tr>
+            <tr><td>相同 (Same)</td><td>不同 (Different)</td><td><code>Stretched pure</code></td><td>移位延展接縫（含 weight-3/5 過渡）</td></tr>
+            <tr><td>不同 (Different)</td><td>不同 (Different)</td><td><code>Stretched mixed</code></td><td>移位 + XZ 混合接縫</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+let step = 2;
+let enableCut = true;
+
+const descs = [
+  "<strong>Step 1 — Data Patches：</strong>左右兩顆 d=3 Data Patch 保留所有內部 weight-4 與外側 weight-2；僅移除面向 L 型 Ancilla Path 接縫那一側的 weight-2 邊界穩定子。",
+  "<strong>Step 2 — Ancilla Path Body：</strong>L 型轉彎走廊內部（含轉角交界處）填滿棋盤格交替的 weight-4 X/Z 穩定子。",
+  "<strong>Step 3 — Edges, Concave &amp; Convex Corners：</strong>沿外邊界交替放置 weight-2；在 270° 內凹角依間距套用 <code>Concave 1 (w3)</code> / <code>Concave 2 (skip)</code>；在 90° 外凸角若符合 <code>Convex 1 (1 gap)</code>，必須切除黃色標記的角點 data qubit 並將該格 weight-4 降為 weight-3！"
+];
+
+function setStep(s) {
+  step = s;
+  ['s0', 's1', 's2'].forEach((id, i) => document.getElementById(id).classList.toggle('active', i === s));
+  document.getElementById('desc').innerHTML = descs[s];
+  draw();
+}
+
+function toggleCutRule() {
+  enableCut = !enableCut;
+  const btn = document.getElementById('toggleCut');
+  btn.textContent = enableCut ? '✓ 啟用 Convex 1 切角' : '✗ 未切角（會掉碼距 d=2）';
+  btn.classList.toggle('active', enableCut);
+  draw();
+}
+
+function draw() {
+  const canvas = document.getElementById('c');
+  const ctx = canvas.getContext('2d');
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Draw an L-shaped bent corridor (d=3):
+  // Left patch: cols 0..2, rows 3..5
+  // Bent corridor: (3..5, 3..5) [bottom-mid] -> (0..2, 3..5) [top-mid] -> (0..2, 6..8) [top-right]
+  // Right patch: cols 9..11, rows 0..2
+  const pad = 42;
+  const cell = 44;
+  const N_R = 6, N_C = 12;
+
+  function activeTile(tr, tc) {
+    if (tr === 1 && tc === 0) return 'patch'; // Left data
+    if (tr === 1 && tc === 1) return 'bus';   // Bottom-mid bus
+    if (tr === 0 && tc === 1) return 'bus';   // Top-mid bend bus
+    if (tr === 0 && tc === 2) return 'bus';   // Top-right bus
+    if (tr === 0 && tc === 3) return 'patch'; // Right data
+    return null;
+  }
+
+  function inActive(r, c) {
+    if (r < 0 || r >= N_R || c < 0 || c >= N_C) return false;
+    if (enableCut && step === 2 && r === 0 && c === 3) return false; // Convex 1 cut at (0,3)!
+    return activeTile(Math.floor(r / 3), Math.floor(c / 3)) !== null;
+  }
+
+  // Draw tile backgrounds
+  for (let tr = 0; tr < 2; tr++) {
+    for (let tc = 0; tc < 4; tc++) {
+      const kind = activeTile(tr, tc);
+      if (!kind) continue;
+      ctx.fillStyle = kind === 'patch' ? 'rgba(59, 130, 246, 0.08)' : 'rgba(20, 184, 166, 0.08)';
+      ctx.fillRect(pad + tc * 3 * cell, pad + tr * 3 * cell, 3 * cell, 3 * cell);
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.25)';
+      ctx.strokeRect(pad + tc * 3 * cell, pad + tr * 3 * cell, 3 * cell, 3 * cell);
+    }
+  }
+
+  // Draw plaquettes
+  for (let r = -1; r < N_R; r++) {
+    for (let c = -1; c < N_C; c++) {
+      const corners = [[r, c], [r, c + 1], [r + 1, c], [r + 1, c + 1]];
+      const act = corners.filter(([rr, cc]) => inActive(rr, cc));
+      const isZ = ((r + c) % 2 === 0);
+      const color = isZ ? 'rgba(59, 130, 246, 0.42)' : 'rgba(239, 68, 68, 0.42)';
+
+      if (act.length === 4) {
+        const allPatch = act.every(([rr, cc]) => activeTile(Math.floor(rr / 3), Math.floor(cc / 3)) === 'patch');
+        if (step >= 1 || allPatch) {
+          ctx.fillStyle = color;
+          ctx.fillRect(pad + (c + 0.5) * cell, pad + (r + 0.5) * cell, cell, cell);
+        }
+      } else if (act.length === 3 && r === 0 && c === 3 && enableCut && step === 2) {
+        // Convex 1 reduced w4 -> w3!
+        ctx.fillStyle = 'rgba(245, 158, 11, 0.45)';
+        ctx.beginPath();
+        ctx.moveTo(pad + (c + 1.5) * cell, pad + (r + 0.5) * cell);
+        ctx.lineTo(pad + (c + 1.5) * cell, pad + (r + 1.5) * cell);
+        ctx.lineTo(pad + (c + 0.5) * cell, pad + (r + 1.5) * cell);
+        ctx.closePath();
+        ctx.fill();
+      } else if (act.length === 3 && r === 2 && c === 5 && step === 2) {
+        // Concave 1 weight-3 at (r=2..3, c=5..6)
+        ctx.fillStyle = 'rgba(245, 158, 11, 0.45)';
+        ctx.beginPath();
+        ctx.moveTo(pad + (c + 0.5) * cell, pad + (r + 0.5) * cell);
+        ctx.lineTo(pad + (c + 1.5) * cell, pad + (r + 0.5) * cell);
+        ctx.lineTo(pad + (c + 0.5) * cell, pad + (r + 1.5) * cell);
+        ctx.closePath();
+        ctx.fill();
+      } else if (act.length === 2 && step === 2) {
+        // Sample alternating boundary weight-2 semicircles along top/bottom
+        const [[r1, c1], [r2, c2]] = act;
+        if (r1 === r2 && ((r === -1 && c % 2 === 1) || (r === 2 && c >= 6 && c % 2 === 0) || (r === 5 && c % 2 === 0))) {
+          ctx.fillStyle = color;
+          ctx.beginPath();
+          const mx = pad + (c + 1.0) * cell;
+          const my = pad + (r1 + 0.5) * cell;
+          ctx.arc(mx, my, cell * 0.42, r < r1 ? Math.PI : 0, r < r1 ? 0 : Math.PI);
+          ctx.fill();
+        }
+      }
+    }
+  }
+
+  // Draw data qubits
+  for (let r = 0; r < N_R; r++) {
+    for (let c = 0; c < N_C; c++) {
+      if (activeTile(Math.floor(r / 3), Math.floor(c / 3)) === null) continue;
+      const cx = pad + (c + 0.5) * cell;
+      const cy = pad + (r + 0.5) * cell;
+      if (r === 0 && c === 3 && step === 2) {
+        ctx.strokeStyle = '#fbbf24';
+        ctx.lineWidth = 2.5;
+        if (enableCut) {
+          ctx.beginPath();
+          ctx.moveTo(cx - 7, cy - 7); ctx.lineTo(cx + 7, cy + 7);
+          ctx.moveTo(cx + 7, cy - 7); ctx.lineTo(cx - 7, cy + 7);
+          ctx.stroke();
+          continue;
+        }
+      }
+      ctx.fillStyle = '#f8fafc';
+      ctx.beginPath();
+      ctx.arc(cx, cy, 5.5, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  // Annotations
+  ctx.font = 'bold 13px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillStyle = '#93c5fd';
+  ctx.fillText('Data Patch 1', pad + 1.5 * cell, pad + 6.35 * cell);
+  ctx.fillText('Data Patch 2', pad + 10.5 * cell, pad + 3.4 * cell);
+
+  if (step === 2) {
+    ctx.fillStyle = '#fbbf24';
+    ctx.fillText(enableCut ? 'Convex 1: 切除角點 (w4→w3)' : '未切角 → 殘留 weight-2 錯誤鏈!', pad + 3.5 * cell, pad - 14);
+    ctx.fillText('Concave 1: 補 w3', pad + 6.5 * cell, pad + 3.4 * cell);
+  }
+}
+
+setStep(2);
+</script>
+</body>
+</html>

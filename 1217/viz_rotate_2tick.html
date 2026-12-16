@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>ROTATE_2_tick 漸進旋轉穩定子流與門排程驗證動畫</title>
+<style>
+  body { font-family: "Segoe UI", system-ui, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 20px; }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  h1 { font-size: 20px; margin: 0 0 6px; color: #38bdf8; }
+  .sub { font-size: 13px; color: #94a3b8; margin-bottom: 14px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; background: #1e293b; padding: 12px 14px; border-radius: 10px; margin-bottom: 14px; border: 1px solid #334155; }
+  button, select { background: #334155; color: #f8fafc; border: 1px solid #475569; border-radius: 6px; padding: 6px 12px; cursor: pointer; font-size: 13px; }
+  button:hover { background: #475569; }
+  button.primary { background: #0284c7; border-color: #38bdf8; }
+  .grid-area { display: grid; grid-template-columns: 1fr 380px; gap: 16px; }
+  .card { background: #1e293b; border-radius: 10px; padding: 14px; border: 1px solid #334155; }
+  svg { width: 100%; height: auto; background: #0b1120; border-radius: 8px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+  .pass { background: #065f46; color: #6ee7b7; }
+  .legend { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 14px; font-size: 12px; margin-top: 12px; color: #cbd5e1; }
+  .legend-item { display: flex; align-items: center; }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; flex-shrink: 0; }
+  .circle-dot { border-radius: 50%; border: 2px solid; background: #0f172a; width: 10px; height: 10px; }
+  .info-row { margin: 8px 0; font-size: 13px; line-height: 1.55; }
+  .boundary-box { background: #0f172a; border: 1px solid #334155; border-radius: 6px; padding: 8px 10px; margin: 10px 0; font-size: 12.5px; }
+  .boundary-box div { margin: 3px 0; }
+  code { background: #0f172a; padding: 2px 5px; border-radius: 4px; color: #7dd3fc; font-family: Consolas, monospace; }
+  .tag-x { color: #f87171; font-weight: bold; }
+  .tag-z { color: #60a5fa; font-weight: bold; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>ROTATE_2_tick 漸進旋轉（Gradual Patch Rotation）穩定子流與門排程動畫</h1>
+  <div class="sub">對照 Orozco-Ruiz & Crawford (2026) 繪圖規範：Red = X-type ｜ Blue = Z-type ｜ Purple = Logical Corners (1–4) ｜ Green = Z_L Observable</div>
+
+  <div class="toolbar">
+    <label>碼距 d：
+      <select id="selD">
+        <option value="3">d = 3</option>
+        <option value="5" selected>d = 5</option>
+      </select>
+    </label>
+    <label>旋轉模式：
+      <select id="selMode">
+        <option value="sequential">Sequential (單側空位, 2d+2 輪)</option>
+        <option value="balanced" selected>Balanced (雙側空位, d+3 輪)</option>
+      </select>
+    </label>
+    <label>顯示視角：
+      <select id="selView">
+        <option value="stabilizer" selected>Stabilizer & Boundary (Fig. 6/7)</option>
+        <option value="schedule">6-Layer Gate Schedule & Dividing Path (Fig. 11)</option>
+      </select>
+    </label>
+    <button id="btnPrev">◀ 上一步</button>
+    <button id="btnPlay" class="primary">▶ 播放動畫</button>
+    <button id="btnNext">下一步 ▶</button>
+    <button id="btnReset">重置</button>
+    <span id="stepLabel" style="margin-left:auto;font-weight:600;color:#38bdf8;">Step 1</span>
+  </div>
+
+  <div class="grid-area">
+    <div class="card">
+      <svg id="canvas" viewBox="0 0 600 600"></svg>
+      <div class="legend" id="legendBox"></div>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0;color:#f8fafc;">階段詳情 & 邊界結構</h3>
+      <div id="stageDesc" class="info-row"></div>
+      <div id="boundaryInfo" class="boundary-box"></div>
+      <hr style="border-color:#334155;">
+      <h4 style="margin:6px 0;color:#cbd5e1;">Stim  circuit-level 驗證</h4>
+      <div id="stimStats" class="info-row"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+// 論文 Table I 協定輪數與 Stim 實測數據
+const STIM_DATA = {
+  "3_sequential": { protoRounds: 8,  stimRounds: 8,  dets: 137, gdist: 3, ler: "0.0003", status: "PASS", maxQubits: "3×5 = 15" },
+  "3_balanced":   { protoRounds: 6,  stimRounds: 6,  dets: 142, gdist: 3, ler: "0.0002", status: "PASS", maxQubits: "3×5 = 15" },
+  "5_sequential": { protoRounds: 12, stimRounds: 22, dets: 566, gdist: 5, ler: "0.0000", status: "PASS", maxQubits: "5×9 = 45" },
+  "5_balanced":   { protoRounds: 8,  stimRounds: 12, dets: 430, gdist: 5, ler: "0.0000", status: "PASS", maxQubits: "5×9 = 45" }
+};
+
+function buildStages(d, mode) {
+  const n = (d - 1) / 2;
+  const st = [];
+
+  if (mode === "sequential") {
+    // (a) Initial
+    st.push({
+      r0: 0, r1: d - 1, c1: [0, 0], c2: [0, d - 1], c3: [d - 1, d - 1], c4: [d - 1, 0],
+      tb: "Z", rounds: 0, isBoundaryStep: true,
+      nextResetRows: [d, d + 1], nextMeasRows: [],
+      arrows: [{ from: [d - 1, d - 1], to: [d + 1, d - 1] }],
+      title: "(a) Initial Undeformed Patch",
+      desc: "初始未變形補丁（不計入協定輪數）：上下為 Z-edge（藍），左右為 X-edge（紅）。邏輯角點 1–4 位於幾何四角。下方兩列準備以 Z 基底重置（藍色外圈）。"
+    });
+
+    // (b) Step (i) Growth
+    st.push({
+      r0: 0, r1: d + 1, c1: [0, 0], c2: [0, d - 1], c3: [d + 1, d - 1], c4: [d - 1, 0],
+      tb: "Z", rounds: 2, isBoundaryStep: false,
+      nextResetRows: n > 1 ? [d + 2, d + 3] : [], nextMeasRows: [],
+      arrows: [
+        { from: [0, d - 1], to: [2, d - 1] },
+        ...(n > 1 ? [{ from: [d + 1, d - 1], to: [d + 3, d - 1] }] : [])
+      ],
+      title: "(b) Step (i) Growth (+2 rows)",
+      desc: "向下擴增 2 列（Z 基底初始化）。Corner 4 留在原位，使其下方左邊界產生 Z-type 區段；Corner 3 隨下邊界下移。測量 2 rounds。"
+    });
+
+    // (c)-(d) Step (ii) Descent of Corner 2
+    for (let k = 1; k <= n; k++) {
+      const r1 = (d - 1) + 2 + 2 * Math.min(k, n - 1);
+      const isLast = (k === n);
+      st.push({
+        r0: 0, r1, c1: [0, 0], c2: [2 * k, d - 1], c3: [r1, d - 1], c4: [d - 1, 0],
+        tb: "Z", rounds: 2, isBoundaryStep: false,
+        nextResetRows: (!isLast && k < n - 1) ? [r1 + 1, r1 + 2] : [],
+        nextMeasRows: [],
+        arrows: isLast
+          ? [{ from: [0, 0], to: [0, d - 1] }, { from: [r1, d - 1], to: [r1, 0] }]
+          : [{ from: [2 * k, d - 1], to: [2 * (k + 1), d - 1] }, ...(k < n - 1 ? [{ from: [r1, d - 1], to: [r1 + 2, d - 1] }] : [])],
+        title: `(${String.fromCharCode(98 + k)}) Step (ii) Corner 2 下降 (k=${k}/${n})`,
+        desc: isLast
+          ? "Corner 2 抵達右邊界中點（與 Corner 4 同高），補丁達最大高度 2d-1 列。下一步將進行上下邊界類型互換。"
+          : "Corner 2 沿右邊界下降 2 列，延伸右上 Z-type 區段；下邊界同步下移 2 列（始終領先 C2 一步以維持碼距 d）。"
+      });
+    }
+
+    // (e) Step (iii) Boundary Exchange
+    st.push({
+      r0: 0, r1: 2 * d - 2, c1: [0, d - 1], c2: [2 * n, d - 1], c3: [2 * d - 2, 0], c4: [d - 1, 0],
+      tb: "X", rounds: 2, isBoundaryStep: false,
+      nextResetRows: [], nextMeasRows: [],
+      arrows: [{ from: [d - 1, 0], to: [d - 3, 0] }],
+      title: `(${String.fromCharCode(99 + n)}) Step (iii) Boundary Exchange`,
+      desc: "固定支撐下，上下邊界的 weight-2 Z-checks 替換為相鄰棋盤格的 X-checks（藍→紅）。Corner 1 移至右上，Corner 3 移至左下。"
+    });
+
+    // (f)-(g) Step (iv) Ascent of Corner 4
+    for (let k = 1; k <= n; k++) {
+      const r1 = (2 * d - 2) - 2 * Math.max(0, k - 1);
+      const isLast = (k === n);
+      const nextR1 = isLast ? d - 1 : r1 - 2;
+      st.push({
+        r0: 0, r1, c1: [0, d - 1], c2: [2 * n, d - 1], c3: [r1, 0], c4: [(d - 1) - 2 * k, 0],
+        tb: "X", rounds: 2, isBoundaryStep: false,
+        nextResetRows: [],
+        nextMeasRows: [nextR1 + 1, nextR1 + 2],
+        arrows: isLast
+          ? [{ from: [r1, 0], to: [d - 1, 0] }]
+          : [{ from: [(d - 1) - 2 * k, 0], to: [(d - 1) - 2 * (k + 1), 0] }, { from: [r1, 0], to: [nextR1, 0] }],
+        title: `(${String.fromCharCode(99 + n + k)}) Step (iv) Corner 4 上升 (k=${k}/${n})`,
+        desc: isLast
+          ? "Corner 4 抵達左上角，左邊界全轉為 Z-type。下方剩餘 2 列即將以 X 基底測量（MX）移除（紅色外圈）。"
+          : "Corner 4 沿左邊界上升 2 列，延伸左下 Z-type 區段；下緣滯後一步以 X 基底測量（MX）收縮 2 列。"
+      });
+    }
+
+    // (h) Step (v) Final Patch
+    st.push({
+      r0: 0, r1: d - 1, c1: [0, d - 1], c2: [d - 1, d - 1], c3: [d - 1, 0], c4: [0, 0],
+      tb: "X", rounds: 0, isBoundaryStep: true,
+      nextResetRows: [], nextMeasRows: [],
+      arrows: [],
+      title: `(${String.fromCharCode(100 + 2 * n)}) Step (v) Rotated Final Patch`,
+      desc: "完成 90° 順時針旋轉並回到原始支撐！上下為 X-edge（紅），左右為 Z-edge（藍），四個邏輯角點皆順時針推進一格。"
+    });
+
+  } else {
+    // Balanced Rotation (Fig. 7)
+    const half = Math.ceil(n / 2);
+    st.push({
+      r0: 0, r1: d - 1, c1: [0, 0], c2: [0, d - 1], c3: [d - 1, d - 1], c4: [d - 1, 0],
+      tb: "Z", rounds: 0, isBoundaryStep: true,
+      nextResetRows: [-2, -1, d, d + 1], nextMeasRows: [],
+      arrows: [{ from: [0, 0], to: [-2, 0] }, { from: [d - 1, d - 1], to: [d + 1, d - 1] }],
+      title: "(a) Initial Undeformed Patch",
+      desc: "初始未變形補丁（不計入協定輪數）：上下 Z-edge（藍），左右 X-edge（紅）。上下兩側各有雙側空位，下一步同時以 Z 基底重置各 2 列。"
+    });
+
+    st.push({
+      r0: -2, r1: d + 1, c1: [-2, 0], c2: [0, d - 1], c3: [d + 1, d - 1], c4: [d - 1, 0],
+      tb: "Z", rounds: 2, isBoundaryStep: false,
+      nextResetRows: half > 1 ? [-4, -3, d + 2, d + 3] : [], nextMeasRows: [],
+      arrows: [
+        { from: [0, d - 1], to: [2, d - 1] },
+        { from: [d - 1, 0], to: [d - 3, 0] },
+        ...(half > 1 ? [{ from: [-2, 0], to: [-4, 0] }, { from: [d + 1, d - 1], to: [d + 3, d - 1] }] : [])
+      ],
+      title: "(b) Step (i) 雙側對稱成長 (+2/+2)",
+      desc: "上下兩端同時擴增 2 列。Corner 2 與 Corner 4 暫留原位，於左右兩側各自切出 Z-type 區段；C1 與 C3 隨上下邊界向外移動。測量 2 rounds。"
+    });
+
+    for (let k = 1; k <= half; k++) {
+      const r0 = -2 * Math.min(k + 1, half);
+      const r1 = (d - 1) + 2 * Math.min(k + 1, half);
+      const isLast = (k === half);
+      st.push({
+        r0, r1, c1: [r0, 0], c2: [2 * k, d - 1], c3: [r1, d - 1], c4: [(d - 1) - 2 * k, 0],
+        tb: "Z", rounds: 2, isBoundaryStep: false,
+        nextResetRows: (!isLast && k + 1 < half) ? [r0 - 2, r0 - 1, r1 + 1, r1 + 2] : [],
+        nextMeasRows: [],
+        arrows: isLast
+          ? [{ from: [r0, 0], to: [r0, d - 1] }, { from: [r1, d - 1], to: [r1, 0] }]
+          : [{ from: [2 * k, d - 1], to: [2 * (k + 1), d - 1] }, { from: [(d - 1) - 2 * k, 0], to: [(d - 1) - 2 * (k + 1), 0] }],
+        title: `(${String.fromCharCode(98 + k)}) Step (ii) 雙角對稱推進 (k=${k}/${half})`,
+        desc: isLast
+          ? "Corner 2 下降與 Corner 4 上升於中線會合（偶數 n 同高，奇數 n 交錯 2 列）。下一步進行上下邊界類型互換。"
+          : "Corner 2 下降同時 Corner 4 上升，雙向並行推進使所需輪數減半。"
+      });
+    }
+
+    const r0e = -2 * half, r1e = (d - 1) + 2 * half;
+    const afterExchangeR0 = (n % 2 === 1) ? r0e + 2 : r0e;
+    const afterExchangeR1 = (n % 2 === 1) ? r1e - 2 : r1e;
+    st.push({
+      r0: afterExchangeR0, r1: afterExchangeR1,
+      c1: [afterExchangeR0, d - 1], c2: [2 * half, d - 1], c3: [afterExchangeR1, 0], c4: [(d - 1) - 2 * half, 0],
+      tb: "X", rounds: 2, isBoundaryStep: false,
+      nextResetRows: [],
+      nextMeasRows: (half === n) ? [afterExchangeR0, afterExchangeR0 + 1, afterExchangeR1 - 1, afterExchangeR1] : [],
+      arrows: [
+        { from: [2 * half, d - 1], to: [2 * (half + 1), d - 1] },
+        { from: [(d - 1) - 2 * half, 0], to: [(d - 1) - 2 * (half + 1), 0] }
+      ],
+      title: `(${String.fromCharCode(99 + half)}) Step (iii) Boundary Exchange`,
+      desc: "上下邊界互換為 X-type（藍→紅），Corner 1 與 Corner 3 橫向對調至對側。雙角準備繼續完成後半段位移。"
+    });
+
+    for (let k = half + 1; k <= n; k++) {
+      const sh = Math.max(0, k - half - 1);
+      const curR0 = afterExchangeR0 + 2 * sh;
+      const curR1 = afterExchangeR1 - 2 * sh;
+      const isLast = (k === n);
+      st.push({
+        r0: curR0, r1: curR1,
+        c1: [curR0, d - 1], c2: [2 * k, d - 1], c3: [curR1, 0], c4: [(d - 1) - 2 * k, 0],
+        tb: "X", rounds: 2, isBoundaryStep: false,
+        nextResetRows: [],
+        nextMeasRows: [curR0, curR0 + 1, curR1 - 1, curR1],
+        arrows: isLast
+          ? [{ from: [curR0, d - 1], to: [0, d - 1] }, { from: [curR1, 0], to: [d - 1, 0] }]
+          : [{ from: [2 * k, d - 1], to: [2 * (k + 1), d - 1] }, { from: [(d - 1) - 2 * k, 0], to: [(d - 1) - 2 * (k + 1), 0] }],
+        title: `(${String.fromCharCode(99 + k)}) Step (iv) 雙角完成與滯後收縮`,
+        desc: "雙角抵達終點；上下邊界滯後 1 步，即將把最外側各 2 列以 X 基底測量（MX）移除（紅色外圈），維持碼距 d。"
+      });
+    }
+
+    st.push({
+      r0: 0, r1: d - 1, c1: [0, d - 1], c2: [d - 1, d - 1], c3: [d - 1, 0], c4: [0, 0],
+      tb: "X", rounds: 0, isBoundaryStep: true,
+      nextResetRows: [], nextMeasRows: [],
+      arrows: [],
+      title: `(${String.fromCharCode(100 + n)}) Step (v) Rotated Final Patch`,
+      desc: "雙側收縮完成並回到原始支撐！90° 旋轉完成，僅耗時 d+3 輪，時空體積降至傳統作法的 1/4。"
+    });
+  }
+  return st;
+}
+
+let d = 5, mode = "balanced", viewMode = "stabilizer", stages = buildStages(d, mode), idx = 0, timer = null;
+
+function updateLegend() {
+  const box = document.getElementById("legendBox");
+  if (viewMode === "stabilizer") {
+    box.innerHTML = `
+      <div class="legend-item"><span class="dot" style="background:#ef4444;"></span>X-stabilizer / X-boundary (Red, 論文規範)</div>
+      <div class="legend-item"><span class="dot" style="background:#3b82f6;"></span>Z-stabilizer / Z-boundary (Blue, 論文規範)</div>
+      <div class="legend-item"><span class="dot" style="background:#22c55e;"></span>Z_L 邏輯算符追蹤（連接左右/上下 Z 邊界）</div>
+      <div class="legend-item"><span class="dot" style="background:#c084fc;"></span>Logical Corners (1–4) 與下一步移動箭頭</div>
+      <div class="legend-item"><span class="dot circle-dot" style="border-color:#3b82f6;"></span>下步 Z 基底重置新增資料位元 (Reset |0⟩)</div>
+      <div class="legend-item"><span class="dot circle-dot" style="border-color:#ef4444;"></span>下步 X 基底測量移除資料位元 (Measure MX)</div>
+    `;
+  } else {
+    box.innerHTML = `
+      <div class="legend-item"><span class="dot" style="background:#f59e0b;"></span>Base Orange Diagonal Order (Layers 1–4)</div>
+      <div class="legend-item"><span class="dot" style="background:#14b8a6;"></span>Base Teal Diagonal Order (Layers 3–6)</div>
+      <div class="legend-item"><span class="dot" style="background:#6366f1;"></span>Dividing Path 上特殊排程（消除 Long Hook）</div>
+      <div class="legend-item"><span class="dot" style="background:#f8fafc;"></span>Dividing Path（C4→C2 分界線，上下 X/Z 順序互換）</div>
+    `;
+  }
+}
+
+function drawSemiCircle(svg, cx, cy, r, dir, color) {
+  // dir: "top", "bottom", "left", "right"
+  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  let dAttr = "";
+  if (dir === "top")    dAttr = `M ${cx - r} ${cy} A ${r} ${r * 0.65} 0 0 1 ${cx + r} ${cy} Z`;
+  if (dir === "bottom") dAttr = `M ${cx - r} ${cy} A ${r} ${r * 0.65} 0 0 0 ${cx + r} ${cy} Z`;
+  if (dir === "left")   dAttr = `M ${cx} ${cy - r} A ${r * 0.65} ${r} 0 0 0 ${cx} ${cy + r} Z`;
+  if (dir === "right")  dAttr = `M ${cx} ${cy - r} A ${r * 0.65} ${r} 0 0 1 ${cx} ${cy + r} Z`;
+  path.setAttribute("d", dAttr);
+  path.setAttribute("fill", color);
+  path.setAttribute("opacity", "0.85");
+  svg.appendChild(path);
+}
+
+function drawArrow(svg, x1, y1, x2, y2, color = "#c084fc") {
+  const dx = x2 - x1, dy = y2 - y1;
+  const len = Math.hypot(dx, dy);
+  if (len < 1) return;
+  const ux = dx / len, uy = dy / len;
+  const sx = x1 + ux * 11, sy = y1 + uy * 11;
+  const ex = x2 - ux * 11, ey = y2 - uy * 11;
+
+  const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+  line.setAttribute("x1", sx); line.setAttribute("y1", sy);
+  line.setAttribute("x2", ex); line.setAttribute("y2", ey);
+  line.setAttribute("stroke", color); line.setAttribute("stroke-width", "2.2");
+  svg.appendChild(line);
+
+  const head = document.createElementNS("http://www.w3.org/2000/svg", "polygon");
+  const px = -uy, py = ux;
+  const p1 = `${ex},${ey}`;
+  const p2 = `${ex - ux * 7 + px * 4},${ey - uy * 7 + py * 4}`;
+  const p3 = `${ex - ux * 7 - px * 4},${ey - uy * 7 - py * 4}`;
+  head.setAttribute("points", `${p1} ${p2} ${p3}`);
+  head.setAttribute("fill", color);
+  svg.appendChild(head);
+}
+
+// 計算 Dividing Path 在某一 column 的 row 座標 (Fig. 11)
+function getDividingPathRow(col, c4Row, c2Row, d) {
+  const diff = c2Row - c4Row; // >0 表示向右下降，<0 表示向右上升，=0 表示水平
+  const absDiff = Math.abs(diff);
+  if (absDiff === 0) return c4Row;
+  // 水平段起自較低角點（row 值較大者），斜段以 45 度連向較高角點
+  if (diff < 0) {
+    // C4 較低，C2 較高：先水平向右，再往右上 45 度到 (c2Row, d-1)
+    const diagStartCol = (d - 1) - absDiff;
+    if (col <= diagStartCol) return c4Row;
+    return c4Row - (col - diagStartCol);
+  } else {
+    // C4 較高，C2 較低：先往右下 45 度，再水平到 (c2Row, d-1)
+    if (col <= absDiff) return c4Row + col;
+    return c2Row;
+  }
+}
+
+function render() {
+  updateLegend();
+  const svg = document.getElementById("canvas");
+  svg.innerHTML = "";
+  const s = stages[idx];
+  const rMin = -(d - 1), rMax = 2 * d - 2;
+  const rows = rMax - rMin + 1;
+  const cell = Math.min(44, Math.floor(470 / rows));
+  const ox = 290 - ((d - 1) * cell) / 2;
+  const oy = 65 - rMin * cell;
+
+  const RED_X = "#ef4444";   // 論文規範：Red = X-type
+  const BLUE_Z = "#3b82f6";  // 論文規範：Blue = Z-type
+
+  // 1. 繪製 Weight-2 Boundary Stabilizers (半圓弧，對照 Fig. 2, 6, 7)
+  // 上下邊界 weight-2 checks
+  for (let c = 0; c < d - 1; c++) {
+    const cx = ox + (c + 0.5) * cell;
+    // 上邊界 (r = s.r0): 該格下方 bulk plaquette 類型為 ((s.r0 + c) % 2 === 0 ? X : Z)
+    // 為了與下方棋盤格交替，上邊界半圓必須與下方 plaquette 相反！
+    const topBulkIsX = (((s.r0 + c) % 2 + 2) % 2 === 0);
+    const topNeedsCheck = (s.tb === "Z" && topBulkIsX) || (s.tb === "X" && !topBulkIsX);
+    if (topNeedsCheck) {
+      drawSemiCircle(svg, cx, oy + s.r0 * cell, cell * 0.48, "top", s.tb === "X" ? RED_X : BLUE_Z);
+    }
+    // 下邊界 (r = s.r1): 上方 plaquette 為 row = s.r1 - 1
+    const botBulkIsX = ((((s.r1 - 1) + c) % 2 + 2) % 2 === 0);
+    const botNeedsCheck = (s.tb === "Z" && botBulkIsX) || (s.tb === "X" && !botBulkIsX);
+    if (botNeedsCheck) {
+      drawSemiCircle(svg, cx, oy + s.r1 * cell, cell * 0.48, "bottom", s.tb === "X" ? RED_X : BLUE_Z);
+    }
+  }
+  // 左右邊界 weight-2 checks
+  for (let r = s.r0; r < s.r1; r++) {
+    const cy = oy + (r + 0.5) * cell;
+    // 左邊界 (c = 0): 上方 < c4 為 X-type，下方 >= c4 為 Z-type
+    const leftSegType = (r < s.c4[0]) ? "X" : "Z";
+    const leftBulkIsX = (((r + 0) % 2 + 2) % 2 === 0);
+    if ((leftSegType === "X" && !leftBulkIsX) || (leftSegType === "Z" && leftBulkIsX)) {
+      drawSemiCircle(svg, ox, cy, cell * 0.48, "left", leftSegType === "X" ? RED_X : BLUE_Z);
+    }
+    // 右邊界 (c = d - 1): 上方 < c2 為 Z-type，下方 >= c2 為 X-type
+    const rightSegType = (r < s.c2[0]) ? "Z" : "X";
+    const rightBulkIsX = (((r + (d - 2)) % 2 + 2) % 2 === 0);
+    if ((rightSegType === "X" && !rightBulkIsX) || (rightSegType === "Z" && rightBulkIsX)) {
+      drawSemiCircle(svg, ox + (d - 1) * cell, cy, cell * 0.48, "right", rightSegType === "X" ? RED_X : BLUE_Z);
+    }
+  }
+
+  // 2. 繪製 Bulk Plaquettes (4-body stabilizers 或 6-layer Gate Schedule)
+  for (let r = s.r0; r < s.r1; r++) {
+    for (let c = 0; c < d - 1; c++) {
+      const cx = ox + c * cell, cy = oy + r * cell;
+      // 論文 Fig. 2(a): undeformed patch 左上第一格 (r=0, c=0) 為 X-type (Red)
+      const isX = (((r + c) % 2 + 2) % 2 === 0);
+      const rect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+      rect.setAttribute("x", cx); rect.setAttribute("y", cy);
+      rect.setAttribute("width", cell); rect.setAttribute("height", cell);
+
+      if (viewMode === "stabilizer" || s.isBoundaryStep) {
+        rect.setAttribute("fill", isX ? "rgba(239,68,68,0.55)" : "rgba(59,130,246,0.55)");
+      } else {
+        // Schedule 視角 (Fig. 11)
+        const pathRowMid = getDividingPathRow(c + 0.5, s.c4[0], s.c2[0], d);
+        const onDiag = (s.c4[0] !== s.c2[0]) && Math.abs((r + 0.5) - pathRowMid) < 0.45;
+        const belowPath = (r + 0.5) > pathRowMid;
+        let fillCol = "#334155";
+        if (onDiag) {
+          fillCol = "rgba(99, 102, 241, 0.65)"; // Indigo: diagonal piece
+        } else if (belowPath) {
+          fillCol = isX ? "rgba(245, 158, 11, 0.55)" : "rgba(20, 184, 166, 0.55)"; // X=Orange, Z=Teal
+        } else {
+          fillCol = isX ? "rgba(20, 184, 166, 0.55)" : "rgba(245, 158, 11, 0.55)"; // 上方互換！
+        }
+        rect.setAttribute("fill", fillCol);
+      }
+      rect.setAttribute("stroke", "#1e293b");
+      rect.setAttribute("stroke-width", "1");
+      svg.appendChild(rect);
+
+      // 若為 Schedule 視角，畫出門順序對角線示意
+      if (viewMode === "schedule" && !s.isBoundaryStep) {
+        const pathRowMid = getDividingPathRow(c + 0.5, s.c4[0], s.c2[0], d);
+        const belowPath = (r + 0.5) > pathRowMid;
+        const diagLine = document.createElementNS("http://www.w3.org/2000/svg", "line");
+        const pad = cell * 0.22;
+        if ((isX && belowPath) || (!isX && !belowPath)) {
+          // NW -> SE
+          diagLine.setAttribute("x1", cx + pad); diagLine.setAttribute("y1", cy + pad);
+          diagLine.setAttribute("x2", cx + cell - pad); diagLine.setAttribute("y2", cy + cell - pad);
+        } else {
+          // NE -> SW
+          diagLine.setAttribute("x1", cx + cell - pad); diagLine.setAttribute("y1", cy + pad);
+          diagLine.setAttribute("x2", cx + pad); diagLine.setAttribute("y2", cy + cell - pad);
+        }
+        diagLine.setAttribute("stroke", "#f8fafc");
+        diagLine.setAttribute("stroke-width", "1.6");
+        diagLine.setAttribute("opacity", "0.75");
+        svg.appendChild(diagLine);
+      }
+    }
+  }
+
+  // 3. 繪製明確邊界線 (Red = X-boundary, Blue = Z-boundary)
+  function drawEdge(x1, y1, x2, y2, type) {
+    const ln = document.createElementNS("http://www.w3.org/2000/svg", "line");
+    ln.setAttribute("x1", x1); ln.setAttribute("y1", y1);
+    ln.setAttribute("x2", x2); ln.setAttribute("y2", y2);
+    ln.setAttribute("stroke", type === "X" ? RED_X : BLUE_Z);
+    ln.setAttribute("stroke-width", "4.5");
+    ln.setAttribute("stroke-linecap", "round");
+    svg.appendChild(ln);
+  }
+  const xL = ox, xR = ox + (d - 1) * cell;
+  const yT = oy + s.r0 * cell, yB = oy + s.r1 * cell;
+  drawEdge(xL, yT, xR, yT, s.tb);
+  drawEdge(xL, yB, xR, yB, s.tb);
+
+  const yC4 = oy + s.c4[0] * cell, yC2 = oy + s.c2[0] * cell;
+  if (s.c4[0] > s.r0) drawEdge(xL, yT, xL, yC4, "X");
+  if (s.c4[0] < s.r1) drawEdge(xL, yC4, xL, yB, "Z");
+  if (s.c2[0] > s.r0) drawEdge(xR, yT, xR, yC2, "Z");
+  if (s.c2[0] < s.r1) drawEdge(xR, yC2, xR, yB, "X");
+
+  // 4. 繪製 Dividing Path (Schedule 模式) 或 Z_L Logical Observable (Stabilizer 模式)
+  if (viewMode === "schedule" && !s.isBoundaryStep) {
+    let pts = "";
+    for (let c = 0; c < d; c++) {
+      const pr = getDividingPathRow(c, s.c4[0], s.c2[0], d);
+      pts += `${ox + c * cell},${oy + pr * cell} `;
+    }
+    const poly = document.createElementNS("http://www.w3.org/2000/svg", "polyline");
+    poly.setAttribute("points", pts.trim());
+    poly.setAttribute("fill", "none");
+    poly.setAttribute("stroke", "#f8fafc");
+    poly.setAttribute("stroke-width", "3");
+    poly.setAttribute("stroke-dasharray", "5 4");
+    svg.appendChild(poly);
+  } else {
+    // Z_L Logical Operator Flow (綠色虛線：連接兩個 Z-boundary，顏色為 Blue)
+    const zl = document.createElementNS("http://www.w3.org/2000/svg", "polyline");
+    if (s.tb === "Z") {
+      // 上下為 Z-boundary，沿左側連接上下兩端
+      zl.setAttribute("points", `${xL},${yT} ${xL},${yB}`);
+    } else {
+      // 上下為 X-boundary，連接左側下半 Z-boundary 與右側上半 Z-boundary
+      const midR = Math.min(s.c4[0], s.c2[0]);
+      zl.setAttribute("points", `${xL},${oy + midR * cell} ${xR},${oy + midR * cell}`);
+    }
+    zl.setAttribute("fill", "none");
+    zl.setAttribute("stroke", "#22c55e");
+    zl.setAttribute("stroke-width", "4");
+    zl.setAttribute("stroke-dasharray", "6 4");
+    svg.appendChild(zl);
+  }
+
+  // 5. 繪製 Data Qubits 與 Reset(|0⟩) / Measure(MX) 標記 (對照 Fig. 6/7)
+  for (let r = rMin; r <= rMax; r++) {
+    for (let c = 0; c < d; c++) {
+      const inPatch = r >= s.r0 && r <= s.r1;
+      const isNextReset = s.nextResetRows.includes(r);
+      const isNextMeas = s.nextMeasRows.includes(r);
+      const cx = ox + c * cell, cy = oy + r * cell;
+
+      if (isNextReset || isNextMeas) {
+        const halo = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        halo.setAttribute("cx", cx); halo.setAttribute("cy", cy);
+        halo.setAttribute("r", 7.5);
+        halo.setAttribute("fill", isNextReset ? "rgba(59,130,246,0.35)" : "rgba(239,68,68,0.35)");
+        halo.setAttribute("stroke", isNextReset ? BLUE_Z : RED_X);
+        halo.setAttribute("stroke-width", "1.8");
+        svg.appendChild(halo);
+      }
+
+      const dot = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+      dot.setAttribute("cx", cx); dot.setAttribute("cy", cy);
+      dot.setAttribute("r", inPatch ? 4.8 : (isNextReset || isNextMeas ? 4 : 2.5));
+      dot.setAttribute("fill", inPatch ? "#f8fafc" : (isNextReset || isNextMeas ? "#e2e8f0" : "#334155"));
+      svg.appendChild(dot);
+    }
+  }
+
+  // 6. 繪製下一步移動箭頭 (紫色箭頭)
+  s.arrows.forEach(ar => {
+    drawArrow(svg, ox + ar.from[1] * cell, oy + ar.from[0] * cell, ox + ar.to[1] * cell, oy + ar.to[0] * cell);
+  });
+
+  // 7. 繪製全部 4 個 Logical Corners (1–4)
+  const corners = [
+    { pos: s.c1, lbl: "1", dx: s.c1[1] === 0 ? -18 : 14, dy: -8 },
+    { pos: s.c2, lbl: "2", dx: 15, dy: 4 },
+    { pos: s.c3, lbl: "3", dx: s.c3[1] === 0 ? -18 : 14, dy: 14 },
+    { pos: s.c4, lbl: "4", dx: -20, dy: 4 }
+  ];
+  corners.forEach(({ pos, lbl, dx, dy }) => {
+    const px = ox + pos[1] * cell, py = oy + pos[0] * cell;
+    const g = document.createElementNS("http://www.w3.org/2000/svg", "polygon");
+    g.setAttribute("points", `${px},${py-8.5} ${px+8.5},${py} ${px},${py+8.5} ${px-8.5},${py}`);
+    g.setAttribute("fill", "#a855f7"); g.setAttribute("stroke", "#f8fafc"); g.setAttribute("stroke-width", "1.5");
+    svg.appendChild(g);
+
+    const tx = document.createElementNS("http://www.w3.org/2000/svg", "text");
+    tx.setAttribute("x", px + dx); tx.setAttribute("y", py + dy);
+    tx.setAttribute("fill", "#e9d5ff"); tx.setAttribute("font-size", "13"); tx.setAttribute("font-weight", "bold");
+    tx.textContent = lbl;
+    svg.appendChild(tx);
+  });
+
+  // 8. 繪製右上角時鐘標記 (論文 Fig. 6/7 中的 rounds indicator)
+  const clockText = document.createElementNS("http://www.w3.org/2000/svg", "text");
+  clockText.setAttribute("x", 465); clockText.setAttribute("y", 36);
+  clockText.setAttribute("fill", s.rounds > 0 ? "#38bdf8" : "#64748b");
+  clockText.setAttribute("font-size", "14"); clockText.setAttribute("font-weight", "bold");
+  clockText.textContent = s.rounds > 0 ? `⏱ 測量 ${s.rounds} rounds` : "⏱ 0 rounds (端點)";
+  svg.appendChild(clockText);
+
+  // 更新右側文字與四條邊界完整解析
+  document.getElementById("stepLabel").textContent = `Step ${idx + 1} / ${stages.length}`;
+  document.getElementById("stageDesc").innerHTML = `<b>${s.title}</b><br><span style="color:#cbd5e1;">${s.desc}</span>`;
+
+  const topTypeHtml = s.tb === "X" ? `<span class="tag-x">X-type (紅)</span>` : `<span class="tag-z">Z-type (藍)</span>`;
+  const leftUpperLen = s.c4[0] - s.r0;
+  const leftLowerLen = s.r1 - s.c4[0];
+  const rightUpperLen = s.c2[0] - s.r0;
+  const rightLowerLen = s.r1 - s.c2[0];
+
+  document.getElementById("boundaryInfo").innerHTML = `
+    <div style="font-weight:bold;color:#38bdf8;margin-bottom:4px;">四條邊界即時拓撲狀態（支撐列 [${s.r0}..${s.r1}]）：</div>
+    <div>• <b>上邊界 (C1–C2/C4)：</b>${topTypeHtml}（長度 ${d - 1} 格）</div>
+    <div>• <b>下邊界 (C3–C4/C2)：</b>${topTypeHtml}（長度 ${d - 1} 格）</div>
+    <div>• <b>左邊界分段 (C4 列=${s.c4[0]})：</b>上段 <span class="tag-x">X (${leftUpperLen})</span> ｜ 下段 <span class="tag-z">Z (${leftLowerLen})</span></div>
+    <div>• <b>右邊界分段 (C2 列=${s.c2[0]})：</b>上段 <span class="tag-z">Z (${rightUpperLen})</span> ｜ 下段 <span class="tag-x">X (${rightLowerLen})</span></div>
+  `;
+
+  const st = STIM_DATA[`${d}_${mode}`];
+  document.getElementById("stimStats").innerHTML = `
+    <div>狀態：<span class="badge pass">${st.status}</span>（最大佔用資料位元：<code>${st.maxQubits}</code>）</div>
+    <div style="margin-top:6px;">• 旋轉協定輪數 (Table I)：<code>${st.protoRounds} rounds</code></div>
+    <div>• Stim 完整電路總輪數（含前後記憶）：<code>${st.stimRounds} rounds</code></div>
+    <div>• Stim Detectors：<code>${st.dets}</code> ｜ Graphlike Distance：<code>${st.gdist}</code></div>
+    <div>• PyMatching 10k shots LER：<code>${st.ler}</code></div>
+  `;
+}
+
+document.getElementById("selD").onchange = (e) => { d = +e.target.value; stages = buildStages(d, mode); idx = 0; render(); };
+document.getElementById("selMode").onchange = (e) => { mode = e.target.value; stages = buildStages(d, mode); idx = 0; render(); };
+document.getElementById("selView").onchange = (e) => { viewMode = e.target.value; render(); };
+document.getElementById("btnPrev").onclick = () => { idx = (idx - 1 + stages.length) % stages.length; render(); };
+document.getElementById("btnNext").onclick = () => { idx = (idx + 1) % stages.length; render(); };
+document.getElementById("btnReset").onclick = () => { clearInterval(timer); timer = null; document.getElementById("btnPlay").textContent = "▶ 播放動畫"; idx = 0; render(); };
+document.getElementById("btnPlay").onclick = () => {
+  if (timer) { clearInterval(timer); timer = null; document.getElementById("btnPlay").textContent = "▶ 播放動畫"; }
+  else { document.getElementById("btnPlay").textContent = "⏸ 暫停"; timer = setInterval(() => { idx = (idx + 1) % stages.length; render(); }, 1400); }
+};
+render();
+</script>
+</body>
+</html>

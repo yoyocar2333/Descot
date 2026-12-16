@@ -1,0 +1,4751 @@
+[
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2,
+      "candidates": 2,
+      "cpu_seconds": 0.00025729998014867306
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2,
+      "candidates": 2,
+      "cpu_seconds": 0.00022339995484799147
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 3,
+      "candidates": 2,
+      "cpu_seconds": 0.00041660002898424864
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 3,
+      "candidates": 2,
+      "cpu_seconds": 0.00037480000173673034
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2,
+      "candidates": 4,
+      "cpu_seconds": 0.00020249997032806277
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=40",
+    "ticks": 40,
+    "completed_ops": 0,
+    "total_ops": 1,
+    "search_cost": {
+      "nodes": 81,
+      "candidates": 81,
+      "cpu_seconds": 0.005159399996045977
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 13,
+      "candidates": 4,
+      "cpu_seconds": 0.0007533999742008746
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 13,
+      "candidates": 4,
+      "cpu_seconds": 0.0028522000066004694
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2,
+      "candidates": 12,
+      "cpu_seconds": 0.0009477999992668629
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 1,
+    "volume": {
+      "total": 24,
+      "V_operation": 2,
+      "V_workspace": 2,
+      "V_routing": 20,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 96,
+      "candidates": 96,
+      "cpu_seconds": 0.006257299974095076
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 1,
+    "volume": {
+      "total": 24,
+      "V_operation": 2,
+      "V_workspace": 2,
+      "V_routing": 20,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 1049,
+      "candidates": 96,
+      "cpu_seconds": 0.0359168000286445
+    }
+  },
+  {
+    "circuit": "Circuit_A_Rot_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        3,
+        1
+      ]
+    },
+    "init_ori": {
+      "0": "H",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 1,
+    "volume": {
+      "total": 24,
+      "V_operation": 2,
+      "V_workspace": 2,
+      "V_routing": 20,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 1049,
+      "candidates": 96,
+      "cpu_seconds": 0.04719949996797368
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 8,
+      "V_workspace": 4,
+      "V_routing": 4,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 3,
+      "candidates": 5,
+      "cpu_seconds": 0.00019099999917671084
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 24,
+      "V_operation": 8,
+      "V_workspace": 4,
+      "V_routing": 4,
+      "V_waiting": 8
+    },
+    "peak_workspace": 1,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 8,
+      "candidates": 8,
+      "cpu_seconds": 0.00048320001224055886
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 8,
+      "V_workspace": 4,
+      "V_routing": 4,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 19,
+      "candidates": 5,
+      "cpu_seconds": 0.000983899983111769
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 8,
+      "V_workspace": 4,
+      "V_routing": 4,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 17,
+      "candidates": 5,
+      "cpu_seconds": 0.0008480999968014657
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 8,
+      "V_workspace": 4,
+      "V_routing": 4,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 3,
+      "candidates": 11,
+      "cpu_seconds": 0.00033579999580979347
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=40",
+    "ticks": 40,
+    "completed_ops": 1,
+    "total_ops": 2,
+    "search_cost": {
+      "nodes": 91,
+      "candidates": 91,
+      "cpu_seconds": 0.010973600030411035
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 8,
+      "V_workspace": 4,
+      "V_routing": 4,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 99,
+      "candidates": 11,
+      "cpu_seconds": 0.007245400047395378
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 8,
+      "V_workspace": 4,
+      "V_routing": 4,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 73,
+      "candidates": 11,
+      "cpu_seconds": 0.004793200001586229
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 8,
+      "V_workspace": 4,
+      "V_routing": 4,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 3,
+      "candidates": 25,
+      "cpu_seconds": 0.0006656000041402876
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 82,
+      "V_operation": 8,
+      "V_workspace": 6,
+      "V_routing": 60,
+      "V_waiting": 8
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 324,
+      "candidates": 324,
+      "cpu_seconds": 0.01658799999859184
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 38,
+      "V_operation": 8,
+      "V_workspace": 6,
+      "V_routing": 24,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2973,
+      "candidates": 122,
+      "cpu_seconds": 0.2108379999990575
+    }
+  },
+  {
+    "circuit": "Circuit_B_CNOT_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        1
+      ],
+      "1": [
+        1,
+        3
+      ],
+      "2": [
+        3,
+        1
+      ],
+      "3": [
+        3,
+        3
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "V",
+      "2": "H",
+      "3": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 38,
+      "V_operation": 8,
+      "V_workspace": 6,
+      "V_routing": 24,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2259,
+      "candidates": 122,
+      "cpu_seconds": 0.1461544000194408
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2,
+      "candidates": 2,
+      "cpu_seconds": 0.00016610004240646958
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2,
+      "candidates": 2,
+      "cpu_seconds": 0.00019509997218847275
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 3,
+      "candidates": 2,
+      "cpu_seconds": 0.00021249998826533556
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 3,
+      "candidates": 2,
+      "cpu_seconds": 0.00022159999934956431
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2,
+      "candidates": 4,
+      "cpu_seconds": 0.00018149998504668474
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=40",
+    "ticks": 40,
+    "completed_ops": 1,
+    "total_ops": 2,
+    "search_cost": {
+      "nodes": 81,
+      "candidates": 81,
+      "cpu_seconds": 0.005667000019457191
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 13,
+      "candidates": 4,
+      "cpu_seconds": 0.0034141999785788357
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 13,
+      "candidates": 4,
+      "cpu_seconds": 0.000831299985293299
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 2,
+    "volume": {
+      "total": 16,
+      "V_operation": 4,
+      "V_workspace": 6,
+      "V_routing": 6,
+      "V_waiting": 0
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2,
+      "candidates": 12,
+      "cpu_seconds": 0.00020819995552301407
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 1,
+    "volume": {
+      "total": 24,
+      "V_operation": 2,
+      "V_workspace": 2,
+      "V_routing": 20,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 96,
+      "candidates": 96,
+      "cpu_seconds": 0.006462100020144135
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 1,
+    "volume": {
+      "total": 24,
+      "V_operation": 2,
+      "V_workspace": 2,
+      "V_routing": 20,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 1071,
+      "candidates": 96,
+      "cpu_seconds": 0.04521000001113862
+    }
+  },
+  {
+    "circuit": "Circuit_C_Rot_Move_CNOT",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H"
+    },
+    "status": "PASS",
+    "ticks": 1,
+    "volume": {
+      "total": 24,
+      "V_operation": 2,
+      "V_workspace": 2,
+      "V_routing": 20,
+      "V_waiting": 0
+    },
+    "peak_workspace": 2,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 1071,
+      "candidates": 96,
+      "cpu_seconds": 0.03521800000453368
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 28,
+      "V_operation": 8,
+      "V_workspace": 8,
+      "V_routing": 8,
+      "V_waiting": 4
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 4,
+      "candidates": 4,
+      "cpu_seconds": 0.00025669997557997704
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 28,
+      "V_operation": 8,
+      "V_workspace": 8,
+      "V_routing": 8,
+      "V_waiting": 4
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 4,
+      "candidates": 4,
+      "cpu_seconds": 0.0003483000327832997
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 28,
+      "V_operation": 8,
+      "V_workspace": 8,
+      "V_routing": 8,
+      "V_waiting": 4
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 8,
+      "candidates": 4,
+      "cpu_seconds": 0.0006234000320546329
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 28,
+      "V_operation": 8,
+      "V_workspace": 8,
+      "V_routing": 8,
+      "V_waiting": 4
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 8,
+      "candidates": 4,
+      "cpu_seconds": 0.0006147000240162015
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 28,
+      "V_operation": 8,
+      "V_workspace": 8,
+      "V_routing": 8,
+      "V_waiting": 4
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 4,
+      "candidates": 8,
+      "cpu_seconds": 0.00030620000325143337
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=40",
+    "ticks": 40,
+    "completed_ops": 0,
+    "total_ops": 2,
+    "search_cost": {
+      "nodes": 81,
+      "candidates": 81,
+      "cpu_seconds": 0.005815000040456653
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=40",
+    "ticks": 40,
+    "completed_ops": 0,
+    "total_ops": 2,
+    "search_cost": {
+      "nodes": 365,
+      "candidates": 81,
+      "cpu_seconds": 0.027125999971758574
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=40",
+    "ticks": 40,
+    "completed_ops": 0,
+    "total_ops": 2,
+    "search_cost": {
+      "nodes": 365,
+      "candidates": 81,
+      "cpu_seconds": 0.026230800023768097
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 28,
+      "V_operation": 8,
+      "V_workspace": 8,
+      "V_routing": 8,
+      "V_waiting": 4
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 4,
+      "candidates": 23,
+      "cpu_seconds": 0.00035340001340955496
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode1_OneStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 76,
+      "V_operation": 8,
+      "V_workspace": 14,
+      "V_routing": 50,
+      "V_waiting": 4
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 185,
+      "candidates": 185,
+      "cpu_seconds": 0.010450500005390495
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 76,
+      "V_operation": 8,
+      "V_workspace": 14,
+      "V_routing": 50,
+      "V_waiting": 4
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2089,
+      "candidates": 185,
+      "cpu_seconds": 0.0866268000099808
+    }
+  },
+  {
+    "circuit": "Circuit_D_CNOT_Move",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "placement": {
+      "0": [
+        1,
+        2
+      ],
+      "1": [
+        3,
+        2
+      ],
+      "2": [
+        1,
+        4
+      ]
+    },
+    "init_ori": {
+      "0": "V",
+      "1": "H",
+      "2": "H"
+    },
+    "status": "PASS",
+    "ticks": 4,
+    "volume": {
+      "total": 76,
+      "V_operation": 8,
+      "V_workspace": 14,
+      "V_routing": 50,
+      "V_waiting": 4
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 2089,
+      "candidates": 185,
+      "cpu_seconds": 0.07491689996095374
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.004501499992329627
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.015881599974818528
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.01679690001765266
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.004897600039839745
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.13562850002199411
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.10176460002548993
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.007351499982178211
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 27,
+    "volume": {
+      "total": 744,
+      "V_operation": 54,
+      "V_workspace": 165,
+      "V_routing": 417,
+      "V_waiting": 108
+    },
+    "peak_workspace": 11,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10559,
+      "candidates": 1026,
+      "cpu_seconds": 0.7958034999901429
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 27,
+    "volume": {
+      "total": 744,
+      "V_operation": 54,
+      "V_workspace": 165,
+      "V_routing": 417,
+      "V_waiting": 108
+    },
+    "peak_workspace": 11,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10559,
+      "candidates": 1026,
+      "cpu_seconds": 0.7987350000184961
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.004579300002660602
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.013659999996889383
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.013979200040921569
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.004833599959965795
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.167699400044512
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.12451360002160072
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.00914310000371188
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 27,
+    "volume": {
+      "total": 744,
+      "V_operation": 54,
+      "V_workspace": 165,
+      "V_routing": 417,
+      "V_waiting": 108
+    },
+    "peak_workspace": 11,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10559,
+      "candidates": 1026,
+      "cpu_seconds": 0.977805599977728
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 27,
+    "volume": {
+      "total": 744,
+      "V_operation": 54,
+      "V_workspace": 165,
+      "V_routing": 417,
+      "V_waiting": 108
+    },
+    "peak_workspace": 11,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10559,
+      "candidates": 1026,
+      "cpu_seconds": 0.9209676000173204
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.004567299969494343
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.01655090000713244
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.016293600026983768
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.005926300014834851
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.10349950002273545
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.11407340003643185
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.005876799987163395
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 752,
+      "V_operation": 56,
+      "V_workspace": 166,
+      "V_routing": 418,
+      "V_waiting": 112
+    },
+    "peak_workspace": 9,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10568,
+      "candidates": 1027,
+      "cpu_seconds": 0.8480603000498377
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 752,
+      "V_operation": 56,
+      "V_workspace": 166,
+      "V_routing": 418,
+      "V_waiting": 112
+    },
+    "peak_workspace": 9,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10568,
+      "candidates": 1027,
+      "cpu_seconds": 0.8260667999857105
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.00497069995617494
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.01582820003386587
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.018172500014770776
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.005463499983306974
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.10164840001380071
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.10291070002131164
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.0054435000056400895
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 752,
+      "V_operation": 56,
+      "V_workspace": 166,
+      "V_routing": 418,
+      "V_waiting": 112
+    },
+    "peak_workspace": 9,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10579,
+      "candidates": 1027,
+      "cpu_seconds": 0.8159518000320531
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 752,
+      "V_operation": 56,
+      "V_workspace": 166,
+      "V_routing": 418,
+      "V_waiting": 112
+    },
+    "peak_workspace": 9,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10579,
+      "candidates": 1027,
+      "cpu_seconds": 0.8317261000047438
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.004944699991028756
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.014538799994625151
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.01620130002265796
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.005322400014847517
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.1112289999728091
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.10345120000420138
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 440,
+      "V_operation": 56,
+      "V_workspace": 136,
+      "V_routing": 136,
+      "V_waiting": 112
+    },
+    "peak_workspace": 7,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.005409899982623756
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 752,
+      "V_operation": 56,
+      "V_workspace": 166,
+      "V_routing": 418,
+      "V_waiting": 112
+    },
+    "peak_workspace": 9,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10568,
+      "candidates": 1027,
+      "cpu_seconds": 0.9674033000483178
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Image_Exact_Placement",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 752,
+      "V_operation": 56,
+      "V_workspace": 166,
+      "V_routing": 418,
+      "V_waiting": 112
+    },
+    "peak_workspace": 9,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10568,
+      "candidates": 1027,
+      "cpu_seconds": 0.974411700037308
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.004934299970045686
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.017569400020875037
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.0204031000030227
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.0077265999861992896
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.11417259997688234
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.10666430002311245
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.004435300012119114
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 26,
+    "volume": {
+      "total": 604,
+      "V_operation": 52,
+      "V_workspace": 98,
+      "V_routing": 350,
+      "V_waiting": 104
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10728,
+      "candidates": 1034,
+      "cpu_seconds": 0.8134361000265926
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 26,
+    "volume": {
+      "total": 604,
+      "V_operation": 52,
+      "V_workspace": 98,
+      "V_routing": 350,
+      "V_waiting": 104
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10728,
+      "candidates": 1034,
+      "cpu_seconds": 1.0114138000062667
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.0035100000095553696
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.013531700009480119
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.014007199963089079
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.004137600015383214
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.11373520002234727
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.10645289998501539
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.004253399965818971
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 26,
+    "volume": {
+      "total": 604,
+      "V_operation": 52,
+      "V_workspace": 98,
+      "V_routing": 350,
+      "V_waiting": 104
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10728,
+      "candidates": 1034,
+      "cpu_seconds": 0.8121940999990329
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 26,
+    "volume": {
+      "total": 604,
+      "V_operation": 52,
+      "V_workspace": 98,
+      "V_routing": 350,
+      "V_waiting": 104
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10728,
+      "candidates": 1034,
+      "cpu_seconds": 0.8114854000159539
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.003672200022265315
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.012076899991370738
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.012179700017441064
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.006642599997576326
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.1355938999913633
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.1264448000001721
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 328,
+      "V_operation": 56,
+      "V_workspace": 80,
+      "V_routing": 80,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.008092199976090342
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 27,
+    "volume": {
+      "total": 614,
+      "V_operation": 54,
+      "V_workspace": 100,
+      "V_routing": 352,
+      "V_waiting": 108
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10753,
+      "candidates": 1035,
+      "cpu_seconds": 1.2289620999945328
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 27,
+    "volume": {
+      "total": 614,
+      "V_operation": 54,
+      "V_workspace": 100,
+      "V_routing": 352,
+      "V_waiting": 108
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10753,
+      "candidates": 1035,
+      "cpu_seconds": 1.234447100025136
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 304,
+      "V_operation": 56,
+      "V_workspace": 68,
+      "V_routing": 68,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.008929900010116398
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 304,
+      "V_operation": 56,
+      "V_workspace": 68,
+      "V_routing": 68,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.013721299997996539
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 304,
+      "V_operation": 56,
+      "V_workspace": 68,
+      "V_routing": 68,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.01855689997319132
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 304,
+      "V_operation": 56,
+      "V_workspace": 68,
+      "V_routing": 68,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.006673399999272078
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.1279159999685362
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.14948189997812733
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 304,
+      "V_operation": 56,
+      "V_workspace": 68,
+      "V_routing": 68,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.00915629998780787
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 616,
+      "V_operation": 56,
+      "V_workspace": 98,
+      "V_routing": 350,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10767,
+      "candidates": 1036,
+      "cpu_seconds": 1.1359440999804065
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 616,
+      "V_operation": 56,
+      "V_workspace": 98,
+      "V_routing": 350,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10767,
+      "candidates": 1036,
+      "cpu_seconds": 1.274658799986355
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 304,
+      "V_operation": 56,
+      "V_workspace": 68,
+      "V_routing": 68,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.0036120000295341015
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 304,
+      "V_operation": 56,
+      "V_workspace": 68,
+      "V_routing": 68,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.011486500035971403
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 304,
+      "V_operation": 56,
+      "V_workspace": 68,
+      "V_routing": 68,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.01098469999851659
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 304,
+      "V_operation": 56,
+      "V_workspace": 68,
+      "V_routing": 68,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.0049931000103242695
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.11301989998901263
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.10825329995714128
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 304,
+      "V_operation": 56,
+      "V_workspace": 68,
+      "V_routing": 68,
+      "V_waiting": 112
+    },
+    "peak_workspace": 3,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.005456100043375045
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 26,
+    "volume": {
+      "total": 580,
+      "V_operation": 52,
+      "V_workspace": 86,
+      "V_routing": 338,
+      "V_waiting": 104
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10724,
+      "candidates": 1034,
+      "cpu_seconds": 0.8285160000086762
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Compact_2x3_Cluster",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 26,
+    "volume": {
+      "total": 580,
+      "V_operation": 52,
+      "V_workspace": 86,
+      "V_routing": 338,
+      "V_waiting": 104
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10724,
+      "candidates": 1034,
+      "cpu_seconds": 0.8207108000060543
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 384,
+      "V_operation": 56,
+      "V_workspace": 108,
+      "V_routing": 108,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.004458000010345131
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 384,
+      "V_operation": 56,
+      "V_workspace": 108,
+      "V_routing": 108,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.013007299974560738
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 384,
+      "V_operation": 56,
+      "V_workspace": 108,
+      "V_routing": 108,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.015462399984244257
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 24,
+    "volume": {
+      "total": 336,
+      "V_operation": 48,
+      "V_workspace": 96,
+      "V_routing": 96,
+      "V_waiting": 96
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 24,
+      "candidates": 52,
+      "cpu_seconds": 0.005774799967184663
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.1417180999997072
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.13234990002820268
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 24,
+    "volume": {
+      "total": 336,
+      "V_operation": 48,
+      "V_workspace": 96,
+      "V_routing": 96,
+      "V_waiting": 96
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 24,
+      "candidates": 122,
+      "cpu_seconds": 0.0053601000108756125
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 640,
+      "V_operation": 56,
+      "V_workspace": 110,
+      "V_routing": 362,
+      "V_waiting": 112
+    },
+    "peak_workspace": 6,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10818,
+      "candidates": 1036,
+      "cpu_seconds": 0.8541624000063166
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Image_XZ_Mixed",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 640,
+      "V_operation": 56,
+      "V_workspace": 110,
+      "V_routing": 362,
+      "V_waiting": 112
+    },
+    "peak_workspace": 6,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10818,
+      "candidates": 1036,
+      "cpu_seconds": 1.0043653000029735
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.004410100053064525
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.013265200017485768
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.012476400006562471
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 24,
+    "volume": {
+      "total": 328,
+      "V_operation": 48,
+      "V_workspace": 92,
+      "V_routing": 92,
+      "V_waiting": 96
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 24,
+      "candidates": 52,
+      "cpu_seconds": 0.005098299996461719
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.1433750999858603
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.14319329999852926
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 24,
+    "volume": {
+      "total": 328,
+      "V_operation": 48,
+      "V_workspace": 92,
+      "V_routing": 92,
+      "V_waiting": 96
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 24,
+      "candidates": 122,
+      "cpu_seconds": 0.00480779999634251
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 640,
+      "V_operation": 56,
+      "V_workspace": 110,
+      "V_routing": 362,
+      "V_waiting": 112
+    },
+    "peak_workspace": 6,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10818,
+      "candidates": 1036,
+      "cpu_seconds": 0.9292547000222839
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_H",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 640,
+      "V_operation": 56,
+      "V_workspace": 110,
+      "V_routing": 362,
+      "V_waiting": 112
+    },
+    "peak_workspace": 6,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10818,
+      "candidates": 1036,
+      "cpu_seconds": 0.8240280000027269
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.004331300035119057
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.011897799966391176
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.012971799995284528
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 24,
+    "volume": {
+      "total": 328,
+      "V_operation": 48,
+      "V_workspace": 92,
+      "V_routing": 92,
+      "V_waiting": 96
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 24,
+      "candidates": 52,
+      "cpu_seconds": 0.005181299988180399
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.13877249998040497
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.13523519999580458
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 24,
+    "volume": {
+      "total": 328,
+      "V_operation": 48,
+      "V_workspace": 92,
+      "V_routing": 92,
+      "V_waiting": 96
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 24,
+      "candidates": 122,
+      "cpu_seconds": 0.005055400019045919
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 664,
+      "V_operation": 56,
+      "V_workspace": 122,
+      "V_routing": 374,
+      "V_waiting": 112
+    },
+    "peak_workspace": 6,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10818,
+      "candidates": 1036,
+      "cpu_seconds": 0.8249371999991126
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Uniform_V",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 664,
+      "V_operation": 56,
+      "V_workspace": 122,
+      "V_routing": 374,
+      "V_waiting": 112
+    },
+    "peak_workspace": 6,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10818,
+      "candidates": 1036,
+      "cpu_seconds": 0.8500954000046477
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.003823600010946393
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.01294309995137155
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.011941300006583333
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 56,
+      "cpu_seconds": 0.004826499964110553
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.1278277999954298
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.136503099987749
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 376,
+      "V_operation": 56,
+      "V_workspace": 104,
+      "V_routing": 104,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 126,
+      "cpu_seconds": 0.005030500004068017
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 656,
+      "V_operation": 56,
+      "V_workspace": 118,
+      "V_routing": 370,
+      "V_waiting": 112
+    },
+    "peak_workspace": 6,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10818,
+      "candidates": 1036,
+      "cpu_seconds": 0.8120825000223704
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "Alternating_HV",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 656,
+      "V_operation": 56,
+      "V_workspace": 118,
+      "V_routing": 370,
+      "V_waiting": 112
+    },
+    "peak_workspace": 6,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10818,
+      "candidates": 1036,
+      "cpu_seconds": 0.7942310000071302
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 384,
+      "V_operation": 56,
+      "V_workspace": 108,
+      "V_routing": 108,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 28,
+      "candidates": 28,
+      "cpu_seconds": 0.004511499952059239
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 384,
+      "V_operation": 56,
+      "V_workspace": 108,
+      "V_routing": 108,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.01235230005113408
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "Static_Base",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 384,
+      "V_operation": 56,
+      "V_workspace": 108,
+      "V_routing": 108,
+      "V_waiting": 112
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 68,
+      "candidates": 28,
+      "cpu_seconds": 0.012632599973585457
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 24,
+    "volume": {
+      "total": 336,
+      "V_operation": 48,
+      "V_workspace": 96,
+      "V_routing": 96,
+      "V_waiting": 96
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 24,
+      "candidates": 52,
+      "cpu_seconds": 0.004536399967037141
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode2_TwoStep",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.12188420002348721
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot",
+    "scheduler": "Mode3_TwoTick",
+    "status": "FAIL_TIMEOUT",
+    "reason": "Exceeded max_ticks=80",
+    "ticks": 80,
+    "completed_ops": 5,
+    "total_ops": 36,
+    "search_cost": {
+      "nodes": 725,
+      "candidates": 161,
+      "cpu_seconds": 0.1236048000282608
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode0_Greedy",
+    "status": "PASS",
+    "ticks": 24,
+    "volume": {
+      "total": 336,
+      "V_operation": 48,
+      "V_workspace": 96,
+      "V_routing": 96,
+      "V_waiting": 96
+    },
+    "peak_workspace": 5,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 24,
+      "candidates": 122,
+      "cpu_seconds": 0.004918099963106215
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode2_TwoStep",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 672,
+      "V_operation": 56,
+      "V_workspace": 126,
+      "V_routing": 378,
+      "V_waiting": 112
+    },
+    "peak_workspace": 6,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10818,
+      "candidates": 1036,
+      "cpu_seconds": 0.7961322000483051
+    }
+  },
+  {
+    "circuit": "Circuit_E_simon_n6",
+    "placement_name": "Diagonal_Spread",
+    "xz_init_name": "EdgeAware_Simon",
+    "feature_set": "1T_CX_2T_Rot_FreeMove",
+    "scheduler": "Mode3_TwoTick",
+    "status": "PASS",
+    "ticks": 28,
+    "volume": {
+      "total": 672,
+      "V_operation": 56,
+      "V_workspace": 126,
+      "V_routing": 378,
+      "V_waiting": 112
+    },
+    "peak_workspace": 6,
+    "boundary_check": "PASS",
+    "search_cost": {
+      "nodes": 10818,
+      "candidates": 1036,
+      "cpu_seconds": 0.8039164000074379
+    }
+  }
+]

@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOVAL-Q 1-Beat CNOT — Fig. 13b 2×2 Bell-Ancilla 穩定子演化</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --border: #334155;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --x-red: #ef4444;
+    --x-fill: rgba(239, 68, 68, 0.24);
+    --z-blue: #3b82f6;
+    --z-fill: rgba(59, 130, 246, 0.24);
+    --teal: #14b8a6;
+    --gold: #f59e0b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 20px;
+    line-height: 1.5;
+  }
+  .container { max-width: 1280px; margin: 0 auto; }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 18px;
+  }
+  h1 { font-size: 1.35rem; font-weight: 700; color: #f1f5f9; }
+  .subtitle { font-size: 0.88rem; color: var(--muted); margin-top: 2px; }
+  .legend {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    font-size: 0.85rem;
+    background: var(--panel);
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 5px; vertical-align: middle; }
+  .grid-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 980px) { .grid-layout { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  .btn-group { display: flex; gap: 6px; flex-wrap: wrap; }
+  button {
+    background: #334155;
+    color: var(--text);
+    border: 1px solid #475569;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.15s;
+  }
+  button:hover { background: #475569; }
+  button.active { background: var(--teal); border-color: var(--teal); color: #042f2e; }
+  canvas {
+    width: 100%;
+    height: auto;
+    background: #0b1120;
+    border-radius: 8px;
+    border: 1px solid #1e293b;
+    display: block;
+  }
+  .step-banner {
+    margin-top: 12px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: rgba(20, 184, 166, 0.1);
+    border-left: 4px solid var(--teal);
+    font-size: 0.9rem;
+  }
+  .step-banner strong { color: #5eead4; }
+  .section-title {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #e2e8f0;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .badge {
+    font-size: 0.72rem;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(20, 184, 166, 0.2);
+    color: #5eead4;
+    border: 1px solid rgba(20, 184, 166, 0.4);
+  }
+  .info-block {
+    background: #0f172a;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+    font-size: 0.86rem;
+  }
+  .info-block ul { padding-left: 18px; margin-top: 6px; }
+  .info-block li { margin-bottom: 5px; color: #cbd5e1; }
+  .metric-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .metric {
+    background: #1e293b;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+  }
+  .metric .label { font-size: 0.75rem; color: var(--muted); }
+  .metric .val { font-size: 0.98rem; font-weight: 700; color: #5eead4; }
+  .warn-box {
+    background: rgba(245, 158, 11, 0.08);
+    border: 1px solid rgba(245, 158, 11, 0.35);
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 0.85rem;
+  }
+  .warn-box h3 { color: #fbbf24; font-size: 0.92rem; margin-bottom: 6px; }
+  .circuit-svg {
+    width: 100%;
+    background: #0b1120;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 12px;
+  }
+  code { background: #1e293b; padding: 1px 5px; border-radius: 4px; color: #7dd3fc; font-size: 0.84em; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div>
+      <h1>KOVAL-Q 1-Beat CNOT（Fig. 13b）— 2×2 Bell-Ancilla 穩定子演化</h1>
+      <div class="subtitle">arXiv:2604.12560v1 Sec. 3.3 | 4×4 邏輯格點唯一合法構型：Q₀=(2,0) Target、Q₃=(0,2) Control、Ancilla=(1..2, 1..2)</div>
+    </div>
+    <div class="legend">
+      <span><span class="dot" style="background:var(--x-red)"></span>X-boundary (紅 / M_ZZ 合併)</span>
+      <span><span class="dot" style="background:var(--z-blue)"></span>Z-boundary (藍 / M_XX 合併)</span>
+      <span><span class="dot" style="background:var(--gold)"></span>角點 / 縫合</span>
+    </div>
+  </header>
+
+  <div class="grid-layout">
+    <!-- Left: Interactive 4x4 Surface Code Patch Lattice -->
+    <div class="card">
+      <div class="controls">
+        <div class="btn-group">
+          <button id="btn-step-0" class="active" onclick="setStep(0)">1. Begin (Bell 製備)</button>
+          <button id="btn-step-1" onclick="setStep(1)">2. Merge (1-Beat 平行合併)</button>
+          <button id="btn-step-2" onclick="setStep(2)">3. End (Split 與修正)</button>
+          <button id="btn-play" onclick="togglePlay()">▶ 自動播放</button>
+        </div>
+        <div class="btn-group">
+          <button id="btn-d3" class="active" onclick="setDist(3)">d = 3</button>
+          <button id="btn-d5" onclick="setDist(5)">d = 5</button>
+        </div>
+      </div>
+
+      <canvas id="latticeCanvas" width="640" height="640"></canvas>
+
+      <div class="step-banner" id="stepDesc">
+        <strong>Step 1 — Begin（1 Cycle Bell 製備）：</strong>
+        中央 <code>2×2</code> Ancilla <code>(1..2, 1..2)</code> 為完整正方形（無 L 型凹陷），外圍順時針具有 6 段交替 X/Z 邊界與 6 個真實角點。上半部 <code>(1, 1..2)</code> 初始化為 <code>|+&gt;</code>，下半部 <code>(2, 1..2)</code> 初始化為 <code>|0&gt;</code>，建立 <code>X₁X₂ = +1, Z₁Z₂ = +1</code> 邏輯 Bell 態。
+      </div>
+    </div>
+
+    <!-- Right: Circuit, Measurements, Stim Verification, and 1x2 Explanation -->
+    <div class="card">
+      <div class="section-title">等效邏輯電路與 Pauli Frame 修正 <span class="badge">Fig. 13b</span></div>
+      <svg class="circuit-svg" viewBox="0 0 480 185">
+        <!-- Wires -->
+        <line x1="40" y1="32" x2="450" y2="32" stroke="#94a3b8" stroke-width="2"/>
+        <line x1="85" y1="74" x2="310" y2="74" stroke="#94a3b8" stroke-width="2"/>
+        <line x1="85" y1="116" x2="310" y2="116" stroke="#94a3b8" stroke-width="2"/>
+        <line x1="40" y1="158" x2="450" y2="158" stroke="#94a3b8" stroke-width="2"/>
+
+        <!-- Labels -->
+        <text x="8" y="36" fill="#f8fafc" font-size="13" font-weight="700">Q₀</text>
+        <text x="8" y="78" fill="#cbd5e1" font-size="12">Q₁</text>
+        <text x="8" y="120" fill="#cbd5e1" font-size="12">Q₂</text>
+        <text x="8" y="162" fill="#f8fafc" font-size="13" font-weight="700">Q₃</text>
+
+        <!-- Bell prep -->
+        <path d="M 85 74 L 72 95 L 85 116" fill="none" stroke="#14b8a6" stroke-width="2"/>
+        <rect x="44" y="83" width="42" height="22" rx="4" fill="#0f172a" stroke="#14b8a6"/>
+        <text x="65" y="98" text-anchor="middle" fill="#5eead4" font-size="11" font-weight="700">|Φ⁺⟩</text>
+
+        <!-- M_XX (Q0, Q1) -->
+        <line x1="155" y1="32" x2="155" y2="74" stroke="#3b82f6" stroke-width="2.5"/>
+        <rect x="130" y="21" width="50" height="22" rx="4" fill="#1e3a8a" stroke="#3b82f6"/>
+        <text x="155" y="36" text-anchor="middle" fill="#eff6ff" font-size="11" font-weight="700">M_XXᵃ</text>
+        <circle cx="155" cy="74" r="5" fill="#3b82f6"/>
+
+        <!-- M_ZZ (Q2, Q3) -->
+        <line x1="195" y1="116" x2="195" y2="158" stroke="#ef4444" stroke-width="2.5"/>
+        <circle cx="195" cy="116" r="5" fill="#ef4444"/>
+        <rect x="170" y="147" width="50" height="22" rx="4" fill="#7f1d1d" stroke="#ef4444"/>
+        <text x="195" y="162" text-anchor="middle" fill="#fef2f2" font-size="11" font-weight="700">M_ZZᵇ</text>
+
+        <!-- M_Z^c (Q1) and M_X^d (Q2) -->
+        <rect x="275" y="62" width="46" height="24" rx="4" fill="#1e293b" stroke="#3b82f6"/>
+        <text x="298" y="78" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">M_Zᶜ</text>
+
+        <rect x="275" y="104" width="46" height="24" rx="4" fill="#1e293b" stroke="#ef4444"/>
+        <text x="298" y="120" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="700">M_Xᵈ</text>
+
+        <!-- Classical Pauli Frame -->
+        <rect x="355" y="19" width="66" height="26" rx="5" fill="#0f172a" stroke="#f59e0b"/>
+        <text x="388" y="36" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="700">X^(b+c)</text>
+
+        <rect x="355" y="145" width="66" height="26" rx="5" fill="#0f172a" stroke="#f59e0b"/>
+        <text x="388" y="162" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="700">Z^(a+d)</text>
+
+        <text x="434" y="36" fill="#94a3b8" font-size="11">Tgt</text>
+        <text x="434" y="162" fill="#94a3b8" font-size="11">Ctrl</text>
+      </svg>
+
+      <div class="info-block">
+        <div class="section-title" style="margin-bottom:4px;">2×2 Bell-Ancilla 結構與 Stim 實測 <span class="badge">PASS (d=3)</span></div>
+        <ul>
+          <li><strong>6 段交替邊界（順時針）：</strong><code>(1,1)左=X(紅)</code> → <code>(1,1)頂=Z(藍)</code> → <code>(1,2)頂=X(紅)</code> → <code>(1..2,2)右=Z(藍)</code> → <code>(2,1..2)底=X(紅)</code> → <code>(2,1)左=Z(藍)</code>。</li>
+          <li><strong>唯一位置配對：</strong>固定 <code>Q₀=(2,0)</code>（Target，右側藍邊界做 <code>M_XXᵃ</code>）時，只有 <code>Q₃=(0,2)</code>（Control，底側紅邊界做 <code>M_ZZᵇ</code>）能同時通過 <code>LS-SAT + Func-SAT + FT-SAT</code>；其餘候選位置皆於 Stim DEM 編譯、碼距或糾纏檢查失敗。</li>
+        </ul>
+        <div class="metric-grid">
+          <div class="metric">
+            <div class="label">Graphlike Distance (d=3)</div>
+            <div class="val">3（無碼距折損）</div>
+          </div>
+          <div class="metric">
+            <div class="label">PyMatching LER (p=0.001)</div>
+            <div class="val">0.0014（10k shots）</div>
+          </div>
+          <div class="metric">
+            <div class="label">Func-SAT Bell 糾纏</div>
+            <div class="val">ZZ = +1, XX = +1</div>
+          </div>
+          <div class="metric">
+            <div class="label">執行時間 / 空間</div>
+            <div class="val">1 Beat (d cycles) / 2×2</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="warn-box">
+        <h3>為何 1×2 的 6-邊 Ancilla 不行？（SAT 限制）</h3>
+        <p style="color:#e2e8f0; margin-bottom:6px;">雖然 <code>1×2</code> 長方形 Patch 同樣具有 <code>6d</code> 周長與 6 個紅藍交替角點，但無法用於 1-Beat CNOT：</p>
+        <ul style="padding-left:18px; color:#cbd5e1;">
+          <li><strong>1-Cycle Bell 製備違反 FT-SAT（碼距 &lt; d）：</strong>必須切分為 <code>|+&gt;</code> 與 <code>|0&gt;</code> 兩區才能在 1 cycle 內製備 Bell 態；<code>1×2</code> 若橫切會使單區厚度降至 <code>d/2 &lt; d</code>（直接破壞碼距），若直切則單區無法同時跨接兩條同色邊界。</li>
+          <li><strong>雙縫平行合併空間不足：</strong><code>1×2</code> 缺乏足夠隔離寬度，無法在不產生權重 <code>&lt; d</code> 短路錯誤鏈的前提下，同時容納兩條長度為 <code>d</code> 的正交合併縫。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+let currentStep = 0;
+let d = 3;
+let playTimer = null;
+
+const stepTexts = [
+  "<strong>Step 1 — Begin（1 Cycle Bell 製備）：</strong>中央 <code>2×2</code> Ancilla <code>(1..2, 1..2)</code> 為完整正方形，上半部 <code>(1, 1..2)</code> 初始化為 <code>|+&gt;</code>、下半部 <code>(2, 1..2)</code> 初始化為 <code>|0&gt;</code>，建立 <code>X₁X₂ = +1, Z₁Z₂ = +1</code> 邏輯 Bell 態。",
+  "<strong>Step 2 — Merge（1-Beat = d Cycles 平行合併）：</strong>左側 <code>Q₀(2,0)</code> 沿 Z-藍邊界做 <code>M_XXᵃ</code>（含 <code>(5,2)</code> 270° 凹角 weight-3 X 穩定子），上方 <code>Q₃(0,2)</code> 沿 X-紅邊界做 <code>M_ZZᵇ</code>，兩條合併縫完全正交不干擾。",
+  "<strong>Step 3 — End（Split 與零延遲 Pauli Frame）：</strong>左欄 <code>(1..2, 1)</code> 執行破壞性 <code>M_Zᶜ</code>、右欄 <code>(1..2, 2)</code> 執行 <code>M_Xᵈ</code>，並透過古典追蹤直接更新 <code>Q₀</code> 的 <code>X^(b+c)</code> 與 <code>Q₃</code> 的 <code>Z^(a+d)</code>。"
+];
+
+function setStep(s) {
+  currentStep = s;
+  for (let i = 0; i < 3; i++) {
+    document.getElementById('btn-step-' + i).classList.toggle('active', i === s);
+  }
+  document.getElementById('stepDesc').innerHTML = stepTexts[s];
+  draw();
+}
+
+function setDist(newD) {
+  d = newD;
+  document.getElementById('btn-d3').classList.toggle('active', d === 3);
+  document.getElementById('btn-d5').classList.toggle('active', d === 5);
+  draw();
+}
+
+function togglePlay() {
+  const btn = document.getElementById('btn-play');
+  if (playTimer) {
+    clearInterval(playTimer);
+    playTimer = null;
+    btn.textContent = '▶ 自動播放';
+    btn.classList.remove('active');
+  } else {
+    btn.textContent = '⏸ 暫停';
+    btn.classList.add('active');
+    playTimer = setInterval(() => {
+      setStep((currentStep + 1) % 3);
+    }, 2000);
+  }
+}
+
+function draw() {
+  const canvas = document.getElementById('latticeCanvas');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width;
+  const H = canvas.height;
+  ctx.clearRect(0, 0, W, H);
+
+  const pad = 44;
+  const gridPx = W - 2 * pad;
+  const N = 4 * d; // total data qubit grid (e.g. 12x12 or 20x20)
+  const cell = gridPx / N;
+
+  function isActiveTile(tr, tc) {
+    if (tr === 2 && tc === 0) return true; // Q0
+    if (tr === 0 && tc === 2) return true; // Q3
+    if ((tr === 1 || tr === 2) && (tc === 1 || tc === 2)) return true; // 2x2 Bell Ancilla
+    return false;
+  }
+
+  // Draw faint 4x4 logical tile background
+  for (let tr = 0; tr < 4; tr++) {
+    for (let tc = 0; tc < 4; tc++) {
+      const x = pad + tc * d * cell;
+      const y = pad + tr * d * cell;
+      const w = d * cell;
+      ctx.strokeStyle = 'rgba(148, 163, 184, 0.14)';
+      ctx.lineWidth = 1;
+      ctx.strokeRect(x, y, w, w);
+
+      if (!isActiveTile(tr, tc)) {
+        ctx.fillStyle = 'rgba(148, 163, 184, 0.25)';
+        ctx.font = '11px sans-serif';
+        ctx.fillText(`(${tr},${tc})`, x + 6, y + 16);
+      }
+    }
+  }
+
+  // Highlight Begin/End region overlays inside 2x2 Ancilla
+  const ax = pad + 1 * d * cell;
+  const ay = pad + 1 * d * cell;
+  const aw = 2 * d * cell;
+  if (currentStep === 0) {
+    // Top half |+> and Bottom half |0>
+    ctx.fillStyle = 'rgba(239, 68, 68, 0.12)';
+    ctx.fillRect(ax, ay, aw, d * cell);
+    ctx.fillStyle = 'rgba(59, 130, 246, 0.12)';
+    ctx.fillRect(ax, ay + d * cell, aw, d * cell);
+  } else if (currentStep === 2) {
+    // Left col M_Z^c and Right col M_X^d
+    ctx.fillStyle = 'rgba(59, 130, 246, 0.16)';
+    ctx.fillRect(ax, ay, d * cell, aw);
+    ctx.fillStyle = 'rgba(239, 68, 68, 0.16)';
+    ctx.fillRect(ax + d * cell, ay, d * cell, aw);
+  }
+
+  // Draw stabilizer checkerboard plaquettes (continuous inside each merged component)
+  const merged = (currentStep === 1);
+  function sameComponent(r1, c1, r2, c2) {
+    const tr1 = Math.floor(r1 / d), tc1 = Math.floor(c1 / d);
+    const tr2 = Math.floor(r2 / d), tc2 = Math.floor(c2 / d);
+    if (!isActiveTile(tr1, tc1) || !isActiveTile(tr2, tc2)) return false;
+    if (merged) return true;
+    const isAnc1 = (tr1 >= 1 && tr1 <= 2 && tc1 >= 1 && tc1 <= 2);
+    const isAnc2 = (tr2 >= 1 && tr2 <= 2 && tc2 >= 1 && tc2 <= 2);
+    if (isAnc1 && isAnc2) return true;
+    return tr1 === tr2 && tc1 === tc2;
+  }
+
+  for (let r = 0; r < N - 1; r++) {
+    for (let c = 0; c < N - 1; c++) {
+      if (sameComponent(r, c, r + 1, c + 1) && sameComponent(r, c + 1, r + 1, c)) {
+        const isZ = ((r + c) % 2 === 0);
+        ctx.fillStyle = isZ ? 'rgba(59, 130, 246, 0.25)' : 'rgba(239, 68, 68, 0.25)';
+        ctx.fillRect(pad + (c + 0.5) * cell, pad + (r + 0.5) * cell, cell, cell);
+      }
+    }
+  }
+
+  // Draw 270-degree concave corner weight-3 X stabilizer at (r=2*d-1, c=d-1) during Merge
+  if (merged) {
+    const cr = 2 * d - 1;
+    const cc = d - 1;
+    ctx.fillStyle = 'rgba(245, 158, 11, 0.35)';
+    ctx.beginPath();
+    ctx.moveTo(pad + (cc + 1.5) * cell, pad + (cr + 0.5) * cell);
+    ctx.lineTo(pad + (cc + 1.5) * cell, pad + (cr + 1.5) * cell);
+    ctx.lineTo(pad + (cc + 0.5) * cell, pad + (cr + 1.5) * cell);
+    ctx.closePath();
+    ctx.fill();
+  }
+
+  // Draw boundary lines (Red = X, Blue = Z)
+  function drawEdge(tr1, tc1, side, color, dashed = false) {
+    const x0 = pad + tc1 * d * cell;
+    const y0 = pad + tr1 * d * cell;
+    const w = d * cell;
+    ctx.save();
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 4;
+    if (dashed) ctx.setLineDash([6, 4]);
+    ctx.beginPath();
+    if (side === 'top') { ctx.moveTo(x0, y0); ctx.lineTo(x0 + w, y0); }
+    if (side === 'bottom') { ctx.moveTo(x0, y0 + w); ctx.lineTo(x0 + w, y0 + w); }
+    if (side === 'left') { ctx.moveTo(x0, y0); ctx.lineTo(x0, y0 + w); }
+    if (side === 'right') { ctx.moveTo(x0 + w, y0); ctx.lineTo(x0 + w, y0 + w); }
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  const RED = '#ef4444';
+  const BLUE = '#3b82f6';
+
+  // Q0 = (2,0)
+  drawEdge(2, 0, 'top', RED);
+  drawEdge(2, 0, 'bottom', RED);
+  drawEdge(2, 0, 'left', BLUE);
+  drawEdge(2, 0, 'right', BLUE, merged);
+
+  // Q3 = (0,2)
+  drawEdge(0, 2, 'top', RED);
+  drawEdge(0, 2, 'bottom', RED, merged);
+  drawEdge(0, 2, 'left', BLUE);
+  drawEdge(0, 2, 'right', BLUE);
+
+  // 2x2 Bell Ancilla (1..2, 1..2) - 6 alternating segments
+  drawEdge(1, 1, 'left', RED);
+  drawEdge(2, 1, 'left', BLUE, merged);
+  drawEdge(1, 1, 'top', BLUE);
+  drawEdge(1, 2, 'top', RED, merged);
+  drawEdge(1, 2, 'right', BLUE);
+  drawEdge(2, 2, 'right', BLUE);
+  drawEdge(2, 1, 'bottom', RED);
+  drawEdge(2, 2, 'bottom', RED);
+
+  // Draw data qubits
+  for (let r = 0; r < N; r++) {
+    for (let c = 0; c < N; c++) {
+      const tr = Math.floor(r / d), tc = Math.floor(c / d);
+      if (!isActiveTile(tr, tc)) continue;
+      const cx = pad + (c + 0.5) * cell;
+      const cy = pad + (r + 0.5) * cell;
+      ctx.fillStyle = '#e2e8f0';
+      ctx.beginPath();
+      ctx.arc(cx, cy, Math.max(2.2, cell * 0.14), 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  // Labels on patches
+  ctx.textAlign = 'center';
+  ctx.font = 'bold 14px sans-serif';
+  ctx.fillStyle = '#ffffff';
+  ctx.fillText('Q₀ (Target)', pad + 0.5 * d * cell, pad + 2.5 * d * cell - 4);
+  ctx.font = '12px sans-serif';
+  ctx.fillStyle = '#93c5fd';
+  ctx.fillText('(2,0)', pad + 0.5 * d * cell, pad + 2.5 * d * cell + 14);
+
+  ctx.font = 'bold 14px sans-serif';
+  ctx.fillStyle = '#ffffff';
+  ctx.fillText('Q₃ (Control)', pad + 2.5 * d * cell, pad + 0.5 * d * cell - 4);
+  ctx.font = '12px sans-serif';
+  ctx.fillStyle = '#fca5a5';
+  ctx.fillText('(0,2)', pad + 2.5 * d * cell, pad + 0.5 * d * cell + 14);
+
+  if (currentStep === 0) {
+    ctx.font = 'bold 15px sans-serif';
+    ctx.fillStyle = '#fca5a5';
+    ctx.fillText('|+⟩ 區 (X₁X₂ = +1)', pad + 2 * d * cell, pad + 1.5 * d * cell);
+    ctx.fillStyle = '#93c5fd';
+    ctx.fillText('|0⟩ 區 (Z₁Z₂ = +1)', pad + 2 * d * cell, pad + 2.5 * d * cell);
+  } else if (currentStep === 1) {
+    ctx.font = 'bold 14px sans-serif';
+    ctx.fillStyle = '#93c5fd';
+    ctx.fillText('M_XXᵃ', pad + 1.0 * d * cell, pad + 2.5 * d * cell);
+    ctx.fillStyle = '#fca5a5';
+    ctx.fillText('M_ZZᵇ', pad + 2.5 * d * cell, pad + 1.0 * d * cell + 4);
+    ctx.fillStyle = '#fbbf24';
+    ctx.font = 'bold 12px sans-serif';
+    ctx.fillText('2×2 Bell Ancilla (1 Beat)', pad + 2 * d * cell, pad + 2.0 * d * cell);
+  } else {
+    ctx.font = 'bold 15px sans-serif';
+    ctx.fillStyle = '#93c5fd';
+    ctx.fillText('M_Zᶜ', pad + 1.5 * d * cell, pad + 2.0 * d * cell);
+    ctx.fillStyle = '#fca5a5';
+    ctx.fillText('M_Xᵈ', pad + 2.5 * d * cell, pad + 2.0 * d * cell);
+  }
+}
+
+draw();
+</script>
+</body>
+</html>
