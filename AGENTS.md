@@ -1,5 +1,9 @@
 # Research continuity
 
+## Public adder conditional corrections (2026-12-17)
+
+Read [the corrected event timeline](results/adder_correction_2026-12-17/README_ZH.md) and run verify_correction.py read-only. Keep the 12/16 instantaneous Joint control and earlier TA models. Each T now waits for internal ZZ/X and a padded conditional S/Sdg slot on a free Z neighbor before a zero-step Z correction. Within this development source at zero extra latency, CX launch vs demand saves 64–84 model steps. Orientation ties. The one helper conflict has a local alternative only. Keep delay 1/2 as sensitivity, no physical conversion. Next validate on another complete seen T source and qualify actual supply/controller resources. No tuning on this case, no DEM, mu=0.
+
 ## Full public adder (2026-12-16)
 
 Read [the 28-wire source and event graph](results/public_adder_2026-12-16/README_ZH.md). Replay verify_public.py. Use run_fixed.py for new outputs, preserving frontend_stop and both native placements. Joint only, no default promotion. Separate the public 28 measurements from the teammate's different no-readout adder. Initial checker wins one of four settings (864 to 848), ties three. CX-triggered preparation saves 86–102 model steps on one development source. At 365 the deterministic supply conflict was visible but the original trial pool had one choice. No outlet or bend penalty. Next qualify conditional correction/controller timing before physical claims. Preserve prior STOP, no new shots, mu=0.

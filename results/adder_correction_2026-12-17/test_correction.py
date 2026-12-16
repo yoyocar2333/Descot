@@ -70,3 +70,85 @@ def test_instrument_and_freeze():
     p = c.plan()
     assert len({tuple(j) for j in p['jobs']})==24
     assert c.binary(p)==(c.HERE/'freeze.json').read_bytes()
+
+
+def archived(job):
+    import lzma
+    import json
+    with lzma.open(c.HERE/'raw.jsonl.xz','rt') as stream:
+        next(stream)
+        return next(item['row'] for item in map(json.loads,stream) if item['job']==job)
+
+
+@pytest.fixture(scope='module')
+def delayed():
+    return archived([1,'grid','uniform','demand'])
+
+
+@pytest.mark.parametrize('fault,msg',[
+    ('lag','feedback before results'),('phase','conditional S'),('readout','Z correction'),
+    ('axis','helper footprint'),('idle','protected idle'),('wire','source released'),
+    ('lease','duplicate lease'),('budget','CPU')])
+def test_reject_corruption(parent,delayed,fault,msg):
+    from copy import deepcopy
+    import verify_correction as check
+    prog,spans,pl,_,_ = parent
+    r = deepcopy(delayed)
+    t = r['timeline']
+    ev = {x['owner']:x for x in t['events']}
+    if fault=='lag':
+        ev['source:18']['results_at'] -= 1
+    if fault=='phase':
+        ev['correction:18']['guard'][1] = 0
+    if fault=='readout':
+        ev['frame:18']['guard'][0] = 'zz:18'
+    if fault=='axis':
+        ev['correction:18']['helper'] = ev['source:18']['magic_factory']
+    if fault=='idle':
+        t['data_lifetimes'][0]['protected_idle_steps'].remove(ev['source:18']['end'])
+    if fault=='wire':
+        t['complete_source_events'][18]['end'] -= 1
+    if fault=='lease':
+        t['reservations'].append(t['reservations'][0])
+    if fault=='budget':
+        r['budget']['accepted'] = False
+    with pytest.raises(ValueError,match=msg):
+        check.validate(r,[1,'grid','uniform','demand'],dict(pl['grid'],program=prog),spans,None)
+
+
+def test_independent_graph_rejects_skipped_delay(parent,delayed):
+    import verify_correction as check
+    with pytest.raises(ValueError,match='graph mismatch'):
+        check.graph(delayed['timeline'],parent[0],delayed['supply'],0)
+
+
+def test_only_helper_contention_and_local_alternative(parent):
+    """Explanatory only. Do not replace any frozen candidate or claim a new makespan."""
+    r = archived([0,'grid','checker','overlap'])
+    t = r['timeline']
+    ev = {x['owner']:x for x in t['events']}
+    assert [ev['correction:'+str(i)]['helper'] for i in (349,350)]==[67,67]
+    assert [ev['correction:'+str(i)]['start'] for i in (349,350)]==[491,492]
+    assert ev['source:351']['start']==493 and ev['source:351']['action']=='h'
+    pl = parent[2]['grid']
+    arch,pos = pl['architecture'],dict(pl['mapping'])
+    ori = c.a.orientation(pl['mapping'],13,'checker')
+    for x in t['events']:
+        if x['action']=='h' and x['start']<=491:
+            ori[parent[0]['operations'][x['source_id']]['qubits'][0]] ^= 1
+    busy = set(pos.values())|set(arch['magic_states'])
+    for lease in t['reservations']:
+        if lease['start']<=491<lease['end'] and lease['owner']!='correction:349':
+            busy.update(lease['tiles'])
+    assert ev['correction:349']['qubits']==[21] and ev['correction:350']['qubits']==[9]
+    available = {q:set(c.v.previous.grid.adjacent(pos[q],13,ori[q]==0))-busy for q in (21,9)}
+    assert available=={21:{67,69},9:{67}}
+
+
+def test_all_results_preserved():
+    summary = c.m.read(c.HERE/'summary.json')
+    assert [x['job'] for x in summary['jobs']]==c.m.read(c.HERE/'freeze.json')['jobs']
+    assert len(summary['contrasts'])==24
+    assert sum(r['helper_wait'] for r in summary['jobs'])==1
+    assert all(r['graph']['makespan']==r['time_step'] and
+               r['idle_all_padded']-r['idle_all_active']==168 for r in summary['jobs'])
