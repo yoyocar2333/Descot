@@ -1,0 +1,167 @@
+﻿=== [144 組完整測試: 四極端角落留空 + 第三橫排滿員 + 2x2 開/關對比] ===
+
+==================== Topo0_0Zone1x1 | M2=OFF | 開放FM要點=[(2, 5), (10, 5)] | ['Pure-1x2(不允許2x2)'] ====================
+  [001/144] M2=OFF | L=1 | G=ON | C=OFF | T=OFF | S=OFF | Sum=364t -> Tp=1:53t Tp=2:56t Tp=3:55t Tp=4:59t Tp=5:65t Tp=6:76t
+  [002/144] M2=OFF | L=1 | G=ON | C=OFF | T=OFF | S=ON  | Sum=357t -> Tp=1:53t Tp=2:52t Tp=3:53t Tp=4:59t Tp=5:64t Tp=6:76t
+  [003/144] M2=OFF | L=1 | G=ON | C=OFF | T=ON  | S=OFF | Sum=367t -> Tp=1:57t Tp=2:54t Tp=3:58t Tp=4:58t Tp=5:65t Tp=6:75t
+  [004/144] M2=OFF | L=1 | G=ON | C=OFF | T=ON  | S=ON  | Sum=356t -> Tp=1:53t Tp=2:54t Tp=3:56t Tp=4:56t Tp=5:62t Tp=6:75t
+  [005/144] M2=OFF | L=1 | G=ON | C=ON  | T=OFF | S=OFF | Sum=363t -> Tp=1:54t Tp=2:56t Tp=3:54t Tp=4:59t Tp=5:64t Tp=6:76t
+  [006/144] M2=OFF | L=1 | G=ON | C=ON  | T=OFF | S=ON  | Sum=360t -> Tp=1:53t Tp=2:55t Tp=3:53t Tp=4:59t Tp=5:64t Tp=6:76t
+  [007/144] M2=OFF | L=1 | G=ON | C=ON  | T=ON  | S=OFF | Sum=366t -> Tp=1:57t Tp=2:54t Tp=3:55t Tp=4:60t Tp=5:65t Tp=6:75t
+  [008/144] M2=OFF | L=1 | G=ON | C=ON  | T=ON  | S=ON  | Sum=358t -> Tp=1:54t Tp=2:54t Tp=3:55t Tp=4:58t Tp=5:62t Tp=6:75t
+  [009/144] M2=OFF | L=2 | G=ON | C=OFF | T=OFF | S=OFF | Sum=369t -> Tp=1:55t Tp=2:56t Tp=3:58t Tp=4:60t Tp=5:65t Tp=6:75t
+  [010/144] M2=OFF | L=2 | G=ON | C=OFF | T=OFF | S=ON  | Sum=365t -> Tp=1:54t Tp=2:54t Tp=3:57t Tp=4:61t Tp=5:63t Tp=6:76t
+  [011/144] M2=OFF | L=2 | G=ON | C=OFF | T=ON  | S=OFF | Sum=369t -> Tp=1:57t Tp=2:57t Tp=3:55t Tp=4:59t Tp=5:66t Tp=6:75t
+  [012/144] M2=OFF | L=2 | G=ON | C=OFF | T=ON  | S=ON  | Sum=364t -> Tp=1:58t Tp=2:56t Tp=3:54t Tp=4:57t Tp=5:64t Tp=6:75t
+  [013/144] M2=OFF | L=2 | G=ON | C=ON  | T=OFF | S=OFF | Sum=376t -> Tp=1:56t Tp=2:57t Tp=3:60t Tp=4:63t Tp=5:65t Tp=6:75t
+  [014/144] M2=OFF | L=2 | G=ON | C=ON  | T=OFF | S=ON  | Sum=361t -> Tp=1:54t Tp=2:53t Tp=3:56t Tp=4:59t Tp=5:63t Tp=6:76t
+  [015/144] M2=OFF | L=2 | G=ON | C=ON  | T=ON  | S=OFF | Sum=370t -> Tp=1:58t Tp=2:58t Tp=3:54t Tp=4:59t Tp=5:66t Tp=6:75t
+  [016/144] M2=OFF | L=2 | G=ON | C=ON  | T=ON  | S=ON  | Sum=363t -> Tp=1:57t Tp=2:55t Tp=3:55t Tp=4:57t Tp=5:64t Tp=6:75t
+  [017/144] M2=OFF | L=3 | G=ON | C=OFF | T=OFF | S=OFF | Sum=368t -> Tp=1:54t Tp=2:56t Tp=3:58t Tp=4:59t Tp=5:65t Tp=6:76t
+  [018/144] M2=OFF | L=3 | G=ON | C=OFF | T=OFF | S=ON  | Sum=366t -> Tp=1:54t Tp=2:55t Tp=3:59t Tp=4:59t Tp=5:64t Tp=6:75t
+  [019/144] M2=OFF | L=3 | G=ON | C=OFF | T=ON  | S=OFF | Sum=379t -> Tp=1:60t Tp=2:59t Tp=3:59t Tp=4:61t Tp=5:66t Tp=6:74t
+  [020/144] M2=OFF | L=3 | G=ON | C=OFF | T=ON  | S=ON  | Sum=365t -> Tp=1:56t Tp=2:57t Tp=3:54t Tp=4:60t Tp=5:64t Tp=6:74t
+  [021/144] M2=OFF | L=3 | G=ON | C=ON  | T=OFF | S=OFF | Sum=371t -> Tp=1:56t Tp=2:56t Tp=3:58t Tp=4:59t Tp=5:66t Tp=6:76t
+  [022/144] M2=OFF | L=3 | G=ON | C=ON  | T=OFF | S=ON  | Sum=366t -> Tp=1:54t Tp=2:55t Tp=3:59t Tp=4:59t Tp=5:64t Tp=6:75t
+  [023/144] M2=OFF | L=3 | G=ON | C=ON  | T=ON  | S=OFF | Sum=372t -> Tp=1:59t Tp=2:56t Tp=3:57t Tp=4:61t Tp=5:65t Tp=6:74t
+  [024/144] M2=OFF | L=3 | G=ON | C=ON  | T=ON  | S=ON  | Sum=360t -> Tp=1:54t Tp=2:55t Tp=3:54t Tp=4:60t Tp=5:63t Tp=6:74t
+
+==================== Topo0_0Zone1x1 | M2=ON  | 開放FM要點=[(2, 5), (10, 5)] | ['TL:[9, 14, 19, 24]'] ====================
+  [025/144] M2=ON  | L=1 | G=ON | C=OFF | T=OFF | S=OFF | Sum=361t -> Tp=1:53t Tp=2:53t Tp=3:57t Tp=4:58t Tp=5:65t Tp=6:75t
+  [026/144] M2=ON  | L=1 | G=ON | C=OFF | T=OFF | S=ON  | Sum=356t -> Tp=1:52t Tp=2:53t Tp=3:57t Tp=4:56t Tp=5:63t Tp=6:75t
+  [027/144] M2=ON  | L=1 | G=ON | C=OFF | T=ON  | S=OFF | Sum=365t -> Tp=1:51t Tp=2:56t Tp=3:59t Tp=4:59t Tp=5:65t Tp=6:75t
+  [028/144] M2=ON  | L=1 | G=ON | C=OFF | T=ON  | S=ON  | Sum=354t -> Tp=1:51t Tp=2:51t Tp=3:55t Tp=4:58t Tp=5:64t Tp=6:75t
+  [029/144] M2=ON  | L=1 | G=ON | C=ON  | T=OFF | S=OFF | Sum=362t -> Tp=1:53t Tp=2:53t Tp=3:57t Tp=4:59t Tp=5:65t Tp=6:75t
+  [030/144] M2=ON  | L=1 | G=ON | C=ON  | T=OFF | S=ON  | Sum=357t -> Tp=1:53t Tp=2:52t Tp=3:57t Tp=4:57t Tp=5:63t Tp=6:75t
+  [031/144] M2=ON  | L=1 | G=ON | C=ON  | T=ON  | S=OFF | Sum=365t -> Tp=1:52t Tp=2:56t Tp=3:59t Tp=4:59t Tp=5:64t Tp=6:75t
+  [032/144] M2=ON  | L=1 | G=ON | C=ON  | T=ON  | S=ON  | Sum=356t -> Tp=1:52t Tp=2:51t Tp=3:55t Tp=4:58t Tp=5:65t Tp=6:75t
+  [033/144] M2=ON  | L=2 | G=ON | C=OFF | T=OFF | S=OFF | Sum=366t -> Tp=1:55t Tp=2:55t Tp=3:57t Tp=4:59t Tp=5:64t Tp=6:76t
+  [034/144] M2=ON  | L=2 | G=ON | C=OFF | T=OFF | S=ON  | Sum=358t -> Tp=1:54t Tp=2:52t Tp=3:53t Tp=4:60t Tp=5:64t Tp=6:75t
+  [035/144] M2=ON  | L=2 | G=ON | C=OFF | T=ON  | S=OFF | Sum=368t -> Tp=1:57t Tp=2:55t Tp=3:57t Tp=4:59t Tp=5:65t Tp=6:75t
+  [036/144] M2=ON  | L=2 | G=ON | C=OFF | T=ON  | S=ON  | Sum=361t -> Tp=1:52t Tp=2:54t Tp=3:54t Tp=4:60t Tp=5:65t Tp=6:76t
+  [037/144] M2=ON  | L=2 | G=ON | C=ON  | T=OFF | S=OFF | Sum=363t -> Tp=1:55t Tp=2:55t Tp=3:55t Tp=4:59t Tp=5:64t Tp=6:75t
+  [038/144] M2=ON  | L=2 | G=ON | C=ON  | T=OFF | S=ON  | Sum=356t -> Tp=1:51t Tp=2:53t Tp=3:55t Tp=4:57t Tp=5:64t Tp=6:76t
+  [039/144] M2=ON  | L=2 | G=ON | C=ON  | T=ON  | S=OFF | Sum=369t -> Tp=1:57t Tp=2:55t Tp=3:58t Tp=4:59t Tp=5:64t Tp=6:76t
+  [040/144] M2=ON  | L=2 | G=ON | C=ON  | T=ON  | S=ON  | Sum=356t -> Tp=1:53t Tp=2:53t Tp=3:55t Tp=4:56t Tp=5:64t Tp=6:75t
+  [041/144] M2=ON  | L=3 | G=ON | C=OFF | T=OFF | S=OFF | Sum=362t -> Tp=1:51t Tp=2:56t Tp=3:57t Tp=4:58t Tp=5:64t Tp=6:76t
+  [042/144] M2=ON  | L=3 | G=ON | C=OFF | T=OFF | S=ON  | Sum=358t -> Tp=1:53t Tp=2:54t Tp=3:53t Tp=4:60t Tp=5:64t Tp=6:74t
+  [043/144] M2=ON  | L=3 | G=ON | C=OFF | T=ON  | S=OFF | Sum=364t -> Tp=1:54t Tp=2:55t Tp=3:57t Tp=4:58t Tp=5:65t Tp=6:75t
+  [044/144] M2=ON  | L=3 | G=ON | C=OFF | T=ON  | S=ON  | Sum=367t -> Tp=1:55t Tp=2:54t Tp=3:57t Tp=4:61t Tp=5:65t Tp=6:75t
+  [045/144] M2=ON  | L=3 | G=ON | C=ON  | T=OFF | S=OFF | Sum=361t -> Tp=1:51t Tp=2:56t Tp=3:57t Tp=4:57t Tp=5:64t Tp=6:76t
+  [046/144] M2=ON  | L=3 | G=ON | C=ON  | T=OFF | S=ON  | Sum=359t -> Tp=1:53t Tp=2:54t Tp=3:54t Tp=4:60t Tp=5:64t Tp=6:74t
+  [047/144] M2=ON  | L=3 | G=ON | C=ON  | T=ON  | S=OFF | Sum=363t -> Tp=1:54t Tp=2:55t Tp=3:57t Tp=4:58t Tp=5:64t Tp=6:75t
+  [048/144] M2=ON  | L=3 | G=ON | C=ON  | T=ON  | S=ON  | Sum=366t -> Tp=1:55t Tp=2:54t Tp=3:56t Tp=4:61t Tp=5:65t Tp=6:75t
+
+==================== Topo1_1Zone1x1 | M2=OFF | 開放FM要點=[(2, 5)] | ['Pure-1x2(不允許2x2)'] ====================
+  [049/144] M2=OFF | L=1 | G=ON | C=OFF | T=OFF | S=OFF | Sum=370t -> Tp=1:56t Tp=2:55t Tp=3:59t Tp=4:59t Tp=5:67t Tp=6:74t
+  [050/144] M2=OFF | L=1 | G=ON | C=OFF | T=OFF | S=ON  | Sum=368t -> Tp=1:56t Tp=2:56t Tp=3:58t Tp=4:60t Tp=5:63t Tp=6:75t
+  [051/144] M2=OFF | L=1 | G=ON | C=OFF | T=ON  | S=OFF | Sum=378t -> Tp=1:58t Tp=2:58t Tp=3:59t Tp=4:62t Tp=5:66t Tp=6:75t
+  [052/144] M2=OFF | L=1 | G=ON | C=OFF | T=ON  | S=ON  | Sum=376t -> Tp=1:55t Tp=2:58t Tp=3:58t Tp=4:63t Tp=5:67t Tp=6:75t
+  [053/144] M2=OFF | L=1 | G=ON | C=ON  | T=OFF | S=OFF | Sum=377t -> Tp=1:58t Tp=2:58t Tp=3:61t Tp=4:59t Tp=5:66t Tp=6:75t
+  [054/144] M2=OFF | L=1 | G=ON | C=ON  | T=OFF | S=ON  | Sum=375t -> Tp=1:60t Tp=2:56t Tp=3:59t Tp=4:60t Tp=5:66t Tp=6:74t
+  [055/144] M2=OFF | L=1 | G=ON | C=ON  | T=ON  | S=OFF | Sum=374t -> Tp=1:54t Tp=2:58t Tp=3:59t Tp=4:62t Tp=5:67t Tp=6:74t
+  [056/144] M2=OFF | L=1 | G=ON | C=ON  | T=ON  | S=ON  | Sum=374t -> Tp=1:56t Tp=2:61t Tp=3:58t Tp=4:60t Tp=5:65t Tp=6:74t
+  [057/144] M2=OFF | L=2 | G=ON | C=OFF | T=OFF | S=OFF | Sum=387t -> Tp=1:61t Tp=2:61t Tp=3:62t Tp=4:62t Tp=5:65t Tp=6:76t
+  [058/144] M2=OFF | L=2 | G=ON | C=OFF | T=OFF | S=ON  | Sum=378t -> Tp=1:59t Tp=2:60t Tp=3:59t Tp=4:59t Tp=5:66t Tp=6:75t
+  [059/144] M2=OFF | L=2 | G=ON | C=OFF | T=ON  | S=OFF | Sum=385t -> Tp=1:60t Tp=2:61t Tp=3:64t Tp=4:59t Tp=5:65t Tp=6:76t
+  [060/144] M2=OFF | L=2 | G=ON | C=OFF | T=ON  | S=ON  | Sum=378t -> Tp=1:58t Tp=2:59t Tp=3:61t Tp=4:60t Tp=5:65t Tp=6:75t
+  [061/144] M2=OFF | L=2 | G=ON | C=ON  | T=OFF | S=OFF | Sum=383t -> Tp=1:59t Tp=2:59t Tp=3:62t Tp=4:62t Tp=5:65t Tp=6:76t
+  [062/144] M2=OFF | L=2 | G=ON | C=ON  | T=OFF | S=ON  | Sum=379t -> Tp=1:59t Tp=2:62t Tp=3:59t Tp=4:59t Tp=5:65t Tp=6:75t
+  [063/144] M2=OFF | L=2 | G=ON | C=ON  | T=ON  | S=OFF | Sum=380t -> Tp=1:60t Tp=2:56t Tp=3:64t Tp=4:59t Tp=5:66t Tp=6:75t
+  [064/144] M2=OFF | L=2 | G=ON | C=ON  | T=ON  | S=ON  | Sum=378t -> Tp=1:58t Tp=2:58t Tp=3:61t Tp=4:60t Tp=5:65t Tp=6:76t
+  [065/144] M2=OFF | L=3 | G=ON | C=OFF | T=OFF | S=OFF | Sum=383t -> Tp=1:58t Tp=2:58t Tp=3:65t Tp=4:59t Tp=5:67t Tp=6:76t
+  [066/144] M2=OFF | L=3 | G=ON | C=OFF | T=OFF | S=ON  | Sum=375t -> Tp=1:56t Tp=2:56t Tp=3:61t Tp=4:60t Tp=5:67t Tp=6:75t
+  [067/144] M2=OFF | L=3 | G=ON | C=OFF | T=ON  | S=OFF | Sum=369t -> Tp=1:56t Tp=2:57t Tp=3:58t Tp=4:59t Tp=5:65t Tp=6:74t
+  [068/144] M2=OFF | L=3 | G=ON | C=OFF | T=ON  | S=ON  | Sum=373t -> Tp=1:56t Tp=2:56t Tp=3:61t Tp=4:60t Tp=5:65t Tp=6:75t
+  [069/144] M2=OFF | L=3 | G=ON | C=ON  | T=OFF | S=OFF | Sum=383t -> Tp=1:58t Tp=2:58t Tp=3:60t Tp=4:64t Tp=5:67t Tp=6:76t
+  [070/144] M2=OFF | L=3 | G=ON | C=ON  | T=OFF | S=ON  | Sum=373t -> Tp=1:56t Tp=2:56t Tp=3:59t Tp=4:60t Tp=5:67t Tp=6:75t
+  [071/144] M2=OFF | L=3 | G=ON | C=ON  | T=ON  | S=OFF | Sum=368t -> Tp=1:56t Tp=2:57t Tp=3:58t Tp=4:58t Tp=5:65t Tp=6:74t
+  [072/144] M2=OFF | L=3 | G=ON | C=ON  | T=ON  | S=ON  | Sum=375t -> Tp=1:56t Tp=2:56t Tp=3:60t Tp=4:61t Tp=5:67t Tp=6:75t
+
+==================== Topo1_1Zone1x1 | M2=ON  | 開放FM要點=[(2, 5)] | ['TL:[9, 14, 19, 24]'] ====================
+  [073/144] M2=ON  | L=1 | G=ON | C=OFF | T=OFF | S=OFF | Sum=371t -> Tp=1:55t Tp=2:56t Tp=3:57t Tp=4:61t Tp=5:67t Tp=6:75t
+  [074/144] M2=ON  | L=1 | G=ON | C=OFF | T=OFF | S=ON  | Sum=370t -> Tp=1:56t Tp=2:55t Tp=3:61t Tp=4:59t Tp=5:64t Tp=6:75t
+  [075/144] M2=ON  | L=1 | G=ON | C=OFF | T=ON  | S=OFF | Sum=374t -> Tp=1:56t Tp=2:60t Tp=3:58t Tp=4:59t Tp=5:67t Tp=6:74t
+  [076/144] M2=ON  | L=1 | G=ON | C=OFF | T=ON  | S=ON  | Sum=375t -> Tp=1:58t Tp=2:58t Tp=3:59t Tp=4:60t Tp=5:66t Tp=6:74t
+  [077/144] M2=ON  | L=1 | G=ON | C=ON  | T=OFF | S=OFF | Sum=371t -> Tp=1:55t Tp=2:56t Tp=3:57t Tp=4:61t Tp=5:67t Tp=6:75t
+  [078/144] M2=ON  | L=1 | G=ON | C=ON  | T=OFF | S=ON  | Sum=370t -> Tp=1:55t Tp=2:57t Tp=3:60t Tp=4:59t Tp=5:64t Tp=6:75t
+  [079/144] M2=ON  | L=1 | G=ON | C=ON  | T=ON  | S=OFF | Sum=374t -> Tp=1:56t Tp=2:60t Tp=3:58t Tp=4:59t Tp=5:67t Tp=6:74t
+  [080/144] M2=ON  | L=1 | G=ON | C=ON  | T=ON  | S=ON  | Sum=374t -> Tp=1:58t Tp=2:58t Tp=3:59t Tp=4:60t Tp=5:65t Tp=6:74t
+  [081/144] M2=ON  | L=2 | G=ON | C=OFF | T=OFF | S=OFF | Sum=370t -> Tp=1:56t Tp=2:56t Tp=3:59t Tp=4:59t Tp=5:66t Tp=6:74t
+  [082/144] M2=ON  | L=2 | G=ON | C=OFF | T=OFF | S=ON  | Sum=372t -> Tp=1:53t Tp=2:57t Tp=3:59t Tp=4:63t Tp=5:65t Tp=6:75t
+  [083/144] M2=ON  | L=2 | G=ON | C=OFF | T=ON  | S=OFF | Sum=369t -> Tp=1:55t Tp=2:55t Tp=3:57t Tp=4:60t Tp=5:66t Tp=6:76t
+  [084/144] M2=ON  | L=2 | G=ON | C=OFF | T=ON  | S=ON  | Sum=373t -> Tp=1:56t Tp=2:54t Tp=3:59t Tp=4:61t Tp=5:68t Tp=6:75t
+  [085/144] M2=ON  | L=2 | G=ON | C=ON  | T=OFF | S=OFF | Sum=370t -> Tp=1:56t Tp=2:56t Tp=3:59t Tp=4:59t Tp=5:66t Tp=6:74t
+  [086/144] M2=ON  | L=2 | G=ON | C=ON  | T=OFF | S=ON  | Sum=372t -> Tp=1:53t Tp=2:57t Tp=3:59t Tp=4:63t Tp=5:65t Tp=6:75t
+  [087/144] M2=ON  | L=2 | G=ON | C=ON  | T=ON  | S=OFF | Sum=370t -> Tp=1:56t Tp=2:55t Tp=3:57t Tp=4:60t Tp=5:66t Tp=6:76t
+  [088/144] M2=ON  | L=2 | G=ON | C=ON  | T=ON  | S=ON  | Sum=375t -> Tp=1:56t Tp=2:57t Tp=3:59t Tp=4:61t Tp=5:67t Tp=6:75t
+  [089/144] M2=ON  | L=3 | G=ON | C=OFF | T=OFF | S=OFF | Sum=370t -> Tp=1:56t Tp=2:56t Tp=3:58t Tp=4:60t Tp=5:65t Tp=6:75t
+  [090/144] M2=ON  | L=3 | G=ON | C=OFF | T=OFF | S=ON  | Sum=375t -> Tp=1:59t Tp=2:56t Tp=3:59t Tp=4:60t Tp=5:66t Tp=6:75t
+  [091/144] M2=ON  | L=3 | G=ON | C=OFF | T=ON  | S=OFF | Sum=373t -> Tp=1:58t Tp=2:58t Tp=3:59t Tp=4:60t Tp=5:64t Tp=6:74t
+  [092/144] M2=ON  | L=3 | G=ON | C=OFF | T=ON  | S=ON  | Sum=380t -> Tp=1:61t Tp=2:58t Tp=3:60t Tp=4:62t Tp=5:65t Tp=6:74t
+  [093/144] M2=ON  | L=3 | G=ON | C=ON  | T=OFF | S=OFF | Sum=370t -> Tp=1:56t Tp=2:56t Tp=3:58t Tp=4:60t Tp=5:65t Tp=6:75t
+  [094/144] M2=ON  | L=3 | G=ON | C=ON  | T=OFF | S=ON  | Sum=369t -> Tp=1:57t Tp=2:56t Tp=3:58t Tp=4:60t Tp=5:64t Tp=6:74t
+  [095/144] M2=ON  | L=3 | G=ON | C=ON  | T=ON  | S=OFF | Sum=376t -> Tp=1:58t Tp=2:58t Tp=3:59t Tp=4:60t Tp=5:67t Tp=6:74t
+  [096/144] M2=ON  | L=3 | G=ON | C=ON  | T=ON  | S=ON  | Sum=376t -> Tp=1:61t Tp=2:57t Tp=3:59t Tp=4:60t Tp=5:65t Tp=6:74t
+
+==================== Topo2_2Zone1x1 | M2=OFF | 開放FM要點=[] | ['Pure-1x2(不允許2x2)'] ====================
+  [097/144] M2=OFF | L=1 | G=ON | C=OFF | T=OFF | S=OFF | Sum=351t -> Tp=1:51t Tp=2:53t Tp=3:52t Tp=4:58t Tp=5:62t Tp=6:75t
+  [098/144] M2=OFF | L=1 | G=ON | C=OFF | T=OFF | S=ON  | Sum=351t -> Tp=1:51t Tp=2:53t Tp=3:52t Tp=4:58t Tp=5:62t Tp=6:75t
+  [099/144] M2=OFF | L=1 | G=ON | C=OFF | T=ON  | S=OFF | Sum=356t -> Tp=1:52t Tp=2:53t Tp=3:57t Tp=4:56t Tp=5:63t Tp=6:75t
+  [100/144] M2=OFF | L=1 | G=ON | C=OFF | T=ON  | S=ON  | Sum=356t -> Tp=1:52t Tp=2:53t Tp=3:57t Tp=4:56t Tp=5:63t Tp=6:75t
+  [101/144] M2=OFF | L=1 | G=ON | C=ON  | T=OFF | S=OFF | Sum=356t -> Tp=1:53t Tp=2:53t Tp=3:56t Tp=4:56t Tp=5:63t Tp=6:75t
+  [102/144] M2=OFF | L=1 | G=ON | C=ON  | T=OFF | S=ON  | Sum=356t -> Tp=1:53t Tp=2:53t Tp=3:56t Tp=4:56t Tp=5:63t Tp=6:75t
+  [103/144] M2=OFF | L=1 | G=ON | C=ON  | T=ON  | S=OFF | Sum=361t -> Tp=1:55t Tp=2:54t Tp=3:56t Tp=4:57t Tp=5:64t Tp=6:75t
+  [104/144] M2=OFF | L=1 | G=ON | C=ON  | T=ON  | S=ON  | Sum=361t -> Tp=1:55t Tp=2:54t Tp=3:56t Tp=4:57t Tp=5:64t Tp=6:75t
+  [105/144] M2=OFF | L=2 | G=ON | C=OFF | T=OFF | S=OFF | Sum=360t -> Tp=1:53t Tp=2:52t Tp=3:57t Tp=4:58t Tp=5:64t Tp=6:76t
+  [106/144] M2=OFF | L=2 | G=ON | C=OFF | T=OFF | S=ON  | Sum=360t -> Tp=1:53t Tp=2:52t Tp=3:57t Tp=4:58t Tp=5:64t Tp=6:76t
+  [107/144] M2=OFF | L=2 | G=ON | C=OFF | T=ON  | S=OFF | Sum=357t -> Tp=1:54t Tp=2:51t Tp=3:56t Tp=4:58t Tp=5:64t Tp=6:74t
+  [108/144] M2=OFF | L=2 | G=ON | C=OFF | T=ON  | S=ON  | Sum=357t -> Tp=1:54t Tp=2:51t Tp=3:56t Tp=4:58t Tp=5:64t Tp=6:74t
+  [109/144] M2=OFF | L=2 | G=ON | C=ON  | T=OFF | S=OFF | Sum=359t -> Tp=1:53t Tp=2:52t Tp=3:55t Tp=4:60t Tp=5:63t Tp=6:76t
+  [110/144] M2=OFF | L=2 | G=ON | C=ON  | T=OFF | S=ON  | Sum=359t -> Tp=1:53t Tp=2:52t Tp=3:55t Tp=4:60t Tp=5:63t Tp=6:76t
+  [111/144] M2=OFF | L=2 | G=ON | C=ON  | T=ON  | S=OFF | Sum=356t -> Tp=1:54t Tp=2:51t Tp=3:56t Tp=4:59t Tp=5:62t Tp=6:74t
+  [112/144] M2=OFF | L=2 | G=ON | C=ON  | T=ON  | S=ON  | Sum=356t -> Tp=1:54t Tp=2:51t Tp=3:56t Tp=4:59t Tp=5:62t Tp=6:74t
+  [113/144] M2=OFF | L=3 | G=ON | C=OFF | T=OFF | S=OFF | Sum=367t -> Tp=1:57t Tp=2:56t Tp=3:58t Tp=4:58t Tp=5:64t Tp=6:74t
+  [114/144] M2=OFF | L=3 | G=ON | C=OFF | T=OFF | S=ON  | Sum=367t -> Tp=1:57t Tp=2:56t Tp=3:58t Tp=4:58t Tp=5:64t Tp=6:74t
+  [115/144] M2=OFF | L=3 | G=ON | C=OFF | T=ON  | S=OFF | Sum=355t -> Tp=1:51t Tp=2:54t Tp=3:56t Tp=4:57t Tp=5:63t Tp=6:74t
+  [116/144] M2=OFF | L=3 | G=ON | C=OFF | T=ON  | S=ON  | Sum=355t -> Tp=1:51t Tp=2:54t Tp=3:56t Tp=4:57t Tp=5:63t Tp=6:74t
+  [117/144] M2=OFF | L=3 | G=ON | C=ON  | T=OFF | S=OFF | Sum=363t -> Tp=1:57t Tp=2:56t Tp=3:55t Tp=4:58t Tp=5:63t Tp=6:74t
+  [118/144] M2=OFF | L=3 | G=ON | C=ON  | T=OFF | S=ON  | Sum=363t -> Tp=1:57t Tp=2:56t Tp=3:55t Tp=4:58t Tp=5:63t Tp=6:74t
+  [119/144] M2=OFF | L=3 | G=ON | C=ON  | T=ON  | S=OFF | Sum=359t -> Tp=1:55t Tp=2:54t Tp=3:56t Tp=4:57t Tp=5:63t Tp=6:74t
+  [120/144] M2=OFF | L=3 | G=ON | C=ON  | T=ON  | S=ON  | Sum=359t -> Tp=1:55t Tp=2:54t Tp=3:56t Tp=4:57t Tp=5:63t Tp=6:74t
+
+==================== Topo2_2Zone1x1 | M2=ON  | 開放FM要點=[] | ['TL:[9, 14, 19, 24]'] ====================
+  [121/144] M2=ON  | L=1 | G=ON | C=OFF | T=OFF | S=OFF | Sum=365t -> Tp=1:55t Tp=2:57t Tp=3:56t Tp=4:57t Tp=5:65t Tp=6:75t
+  [122/144] M2=ON  | L=1 | G=ON | C=OFF | T=OFF | S=ON  | Sum=365t -> Tp=1:55t Tp=2:57t Tp=3:56t Tp=4:57t Tp=5:65t Tp=6:75t
+  [123/144] M2=ON  | L=1 | G=ON | C=OFF | T=ON  | S=OFF | Sum=360t -> Tp=1:53t Tp=2:55t Tp=3:56t Tp=4:58t Tp=5:64t Tp=6:74t
+  [124/144] M2=ON  | L=1 | G=ON | C=OFF | T=ON  | S=ON  | Sum=360t -> Tp=1:53t Tp=2:55t Tp=3:56t Tp=4:58t Tp=5:64t Tp=6:74t
+  [125/144] M2=ON  | L=1 | G=ON | C=ON  | T=OFF | S=OFF | Sum=368t -> Tp=1:55t Tp=2:57t Tp=3:56t Tp=4:59t Tp=5:65t Tp=6:76t
+  [126/144] M2=ON  | L=1 | G=ON | C=ON  | T=OFF | S=ON  | Sum=368t -> Tp=1:55t Tp=2:57t Tp=3:56t Tp=4:59t Tp=5:65t Tp=6:76t
+  [127/144] M2=ON  | L=1 | G=ON | C=ON  | T=ON  | S=OFF | Sum=366t -> Tp=1:54t Tp=2:58t Tp=3:54t Tp=4:60t Tp=5:66t Tp=6:74t
+  [128/144] M2=ON  | L=1 | G=ON | C=ON  | T=ON  | S=ON  | Sum=366t -> Tp=1:54t Tp=2:58t Tp=3:54t Tp=4:60t Tp=5:66t Tp=6:74t
+  [129/144] M2=ON  | L=2 | G=ON | C=OFF | T=OFF | S=OFF | Sum=362t -> Tp=1:56t Tp=2:53t Tp=3:57t Tp=4:57t Tp=5:64t Tp=6:75t
+  [130/144] M2=ON  | L=2 | G=ON | C=OFF | T=OFF | S=ON  | Sum=362t -> Tp=1:56t Tp=2:53t Tp=3:57t Tp=4:57t Tp=5:64t Tp=6:75t
+  [131/144] M2=ON  | L=2 | G=ON | C=OFF | T=ON  | S=OFF | Sum=361t -> Tp=1:52t Tp=2:55t Tp=3:59t Tp=4:57t Tp=5:64t Tp=6:74t
+  [132/144] M2=ON  | L=2 | G=ON | C=OFF | T=ON  | S=ON  | Sum=361t -> Tp=1:52t Tp=2:55t Tp=3:59t Tp=4:57t Tp=5:64t Tp=6:74t
+  [133/144] M2=ON  | L=2 | G=ON | C=ON  | T=OFF | S=OFF | Sum=364t -> Tp=1:56t Tp=2:55t Tp=3:57t Tp=4:57t Tp=5:64t Tp=6:75t
+  [134/144] M2=ON  | L=2 | G=ON | C=ON  | T=OFF | S=ON  | Sum=364t -> Tp=1:56t Tp=2:55t Tp=3:57t Tp=4:57t Tp=5:64t Tp=6:75t
+  [135/144] M2=ON  | L=2 | G=ON | C=ON  | T=ON  | S=OFF | Sum=360t -> Tp=1:52t Tp=2:54t Tp=3:59t Tp=4:57t Tp=5:64t Tp=6:74t
+  [136/144] M2=ON  | L=2 | G=ON | C=ON  | T=ON  | S=ON  | Sum=360t -> Tp=1:52t Tp=2:54t Tp=3:59t Tp=4:57t Tp=5:64t Tp=6:74t
+  [137/144] M2=ON  | L=3 | G=ON | C=OFF | T=OFF | S=OFF | Sum=366t -> Tp=1:55t Tp=2:57t Tp=3:57t Tp=4:58t Tp=5:65t Tp=6:74t
+  [138/144] M2=ON  | L=3 | G=ON | C=OFF | T=OFF | S=ON  | Sum=366t -> Tp=1:55t Tp=2:57t Tp=3:57t Tp=4:58t Tp=5:65t Tp=6:74t
+  [139/144] M2=ON  | L=3 | G=ON | C=OFF | T=ON  | S=OFF | Sum=361t -> Tp=1:55t Tp=2:55t Tp=3:55t Tp=4:58t Tp=5:64t Tp=6:74t
+  [140/144] M2=ON  | L=3 | G=ON | C=OFF | T=ON  | S=ON  | Sum=361t -> Tp=1:55t Tp=2:55t Tp=3:55t Tp=4:58t Tp=5:64t Tp=6:74t
+  [141/144] M2=ON  | L=3 | G=ON | C=ON  | T=OFF | S=OFF | Sum=364t -> Tp=1:55t Tp=2:56t Tp=3:56t Tp=4:59t Tp=5:64t Tp=6:74t
+  [142/144] M2=ON  | L=3 | G=ON | C=ON  | T=OFF | S=ON  | Sum=364t -> Tp=1:55t Tp=2:56t Tp=3:56t Tp=4:59t Tp=5:64t Tp=6:74t
+  [143/144] M2=ON  | L=3 | G=ON | C=ON  | T=ON  | S=OFF | Sum=363t -> Tp=1:54t Tp=2:55t Tp=3:57t Tp=4:58t Tp=5:64t Tp=6:75t
+  [144/144] M2=ON  | L=3 | G=ON | C=ON  | T=ON  | S=ON  | Sum=363t -> Tp=1:54t Tp=2:55t Tp=3:57t Tp=4:58t Tp=5:64t Tp=6:75t
+
+=== [2x2 允許 vs 不允許 ＆ Lookahead (1-, 2-, 3-) 彙總比較 (共 144 組)] ===
+  不允許 2x2 合併 (72組) | 平均總和 = 366.9t | 最佳 = 351t ([#097] Topo2_2Zone1x1 | M2=OFF | L=1 | G=ON | C=OFF | T=OFF | S=OFF)
+  允許 2x2 合併 (72組) | 平均總和 = 365.7t | 最佳 = 354t ([#028] Topo0_0Zone1x1 | M2=ON  | L=1 | G=ON | C=OFF | T=ON  | S=ON )
+  Lookahead 1-step (48組)   | 平均總和 = 364.7t | 最佳 = 351t ([#097] Topo2_2Zone1x1 | M2=OFF | L=1 | G=ON | C=OFF | T=OFF | S=OFF)
+  Lookahead 2-step (48組)   | 平均總和 = 366.9t | 最佳 = 356t ([#038] Topo0_0Zone1x1 | M2=ON  | L=2 | G=ON | C=ON  | T=OFF | S=ON )
+  Lookahead 3-step (48組)   | 平均總和 = 367.3t | 最佳 = 355t ([#115] Topo2_2Zone1x1 | M2=OFF | L=3 | G=ON | C=OFF | T=ON  | S=OFF)
+
+★ 144 組總冠軍 (耗時 83.17s): [#097] Topo2_2Zone1x1 | M2=OFF | L=1 | G=ON | C=OFF | T=OFF | S=OFF (Tp1~6 總和=351t, done=210/210)
+ERR KeyboardInterrupt 

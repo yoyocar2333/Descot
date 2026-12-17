@@ -1,0 +1,31 @@
+﻿
+######## 執行 notebook cell 25 ########
+=== [全新 6x5=30 點陣（四角落留空 [(1, 1), (11, 9)] + d=2同邊自動對齊 + 0-anc-1）] Tp=1..6 掃描 ===
+  Tp= 1 | 總拍數= 46t | avg_idle=19.0t | d=2同邊直連CX=54 | done=210/210
+  Tp= 2 | 總拍數= 48t | avg_idle=19.5t | d=2同邊直連CX=54 | done=210/210
+  Tp= 3 | 總拍數= 46t | avg_idle=19.6t | d=2同邊直連CX=56 | done=210/210
+  Tp= 4 | 總拍數= 51t | avg_idle=25.3t | d=2同邊直連CX=56 | done=210/210
+  Tp= 5 | 總拍數= 62t | avg_idle=35.2t | d=2同邊直連CX=55 | done=210/210
+  Tp= 6 | 總拍數= 74t | avg_idle=44.6t | d=2同邊直連CX=56 | done=210/210
+######## cell 25 完成 36.6s
+python.exe : cell25:514: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+At line:1 char:245
++ ... 11\python.exe'; & $py scratch\run_cells.py run_6x5 25,26 2>&1 | Out-F ...
++                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (cell25:514: Use...cannot be shown:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+######## 執行 notebook cell 26 ########
+cell26:159: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+[6x5 點陣靜態基線 Tp=3] 總拍數=46t | avg_idle=19.6t | d=2同邊直連CX=56 | 完成=210/210
+[已產出全部 12 張 4 分圖] 目錄: C:\Users\USER\Desktop\python實作(找四個verify的py檔案並檢核是否完整復現該結果)\scratch\run_6x5\verify_6x5_46t_12figs | 打包下載: C:\Users\USER\Desktop\python實作(找四個verify的py檔案並檢核是否完整復現該結果)\scratch\run_6x5\verify_6x5_46t_12figs.zip
+
+=== [6x5 點陣 + 嚴格 0-anc-1 守恆 Corridor-Anchored Free-Move] Tp=1..6 對比 ===
+  Tp= 1 | 總拍數= 46t | avg_idle=19.0t | d=2直連=54 | Anchored-FM滑動=0次 | done=210/210
+  Tp= 2 | 總拍數= 48t | avg_idle=19.5t | d=2直連=54 | Anchored-FM滑動=0次 | done=210/210
+  Tp= 3 | 總拍數= 46t | avg_idle=19.6t | d=2直連=56 | Anchored-FM滑動=0次 | done=210/210
+  Tp= 4 | 總拍數= 51t | avg_idle=25.3t | d=2直連=56 | Anchored-FM滑動=0次 | done=210/210
+  Tp= 5 | 總拍數= 62t | avg_idle=35.2t | d=2直連=55 | Anchored-FM滑動=0次 | done=210/210
+  Tp= 6 | 總拍數= 74t | avg_idle=44.6t | d=2直連=56 | Anchored-FM滑動=0次 | done=210/210
+######## cell 26 完成 57.5s

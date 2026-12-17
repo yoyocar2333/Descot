@@ -1,0 +1,379 @@
+﻿from collections import defaultdict, deque
+import heapq
+import importlib
+import inspect
+import json
+from pathlib import Path
+import shutil
+import sys
+import matplotlib.patches as patches
+import matplotlib.pyplot as plt
+import numpy as np
+
+pkg_dir = Path("/content/clean_pure/clean")
+if str(pkg_dir) not in sys.path:
+    sys.path.insert(0, str(pkg_dir))
+
+import preprocessor
+import scheduler as orig_sched
+importlib.reload(preprocessor)
+importlib.reload(orig_sched)
+
+qasm_path = Path("/content/adder_n28_clifford_t.qasm")
+raw_out = preprocessor.parse_qasm_file(str(qasm_path))
+if isinstance(raw_out, preprocessor.PreprocessedCircuit):
+    circuit = raw_out
+elif isinstance(raw_out, tuple) and any(isinstance(x, preprocessor.PreprocessedCircuit) for x in raw_out):
+    circuit = next(x for x in raw_out if isinstance(x, preprocessor.PreprocessedCircuit))
+else:
+    circuit = None
+    for name, fn in inspect.getmembers(preprocessor, inspect.isfunction):
+        if fn.__module__ != preprocessor.__name__ or name == "parse_qasm_file":
+            continue
+        for args in [(raw_out,), raw_out if isinstance(raw_out, tuple) else (), (qasm_path.stem, *raw_out) if isinstance(raw_out, tuple) else ()]:
+            try:
+                cand = fn(*args)
+                if isinstance(cand, preprocessor.PreprocessedCircuit):
+                    circuit = cand
+                    break
+            except Exception:
+                pass
+        if circuit is not None:
+            break
+
+saved_pos = json.loads(Path("/content/best_46t_pos.json").read_text(encoding="utf-8"))
+c0_init_pos = {int(k): (int(v[0]), int(v[1])) for k, v in saved_pos["c0_pos"].items()}
+
+w, h, islands, magic_list, cell_roles = orig_sched.build_quad_island_grid(circuit.num_qubits, center_width=3)
+magic_set = set(magic_list)
+DIRS = ((1, 0), (-1, 0), (0, 1), (0, -1))
+
+init_base = orig_sched.dag_aware_island_mapping(circuit, islands, magic_list, max_per_island=4)
+heat_grid = np.zeros((h, w), dtype=float)
+for op in circuit.routable_ops.values():
+    if op.op == "cx":
+        c, t = op.qubits
+        x0, y0 = init_base[c]
+        x1, y1 = init_base[t]
+        for x in range(min(x0, x1), max(x0, x1) + 1):
+            heat_grid[y0, x] += 0.5
+        for y in range(min(y0, y1), max(y0, y1) + 1):
+            heat_grid[y, x1] += 0.5
+if heat_grid.max() > 0:
+    heat_grid /= heat_grid.max()
+
+rem_depth = {}
+for gid in sorted(circuit.routable_ops, reverse=True):
+    op = circuit.routable_ops[gid]
+    dur = 2 if op.op == "cx" else (1 if op.op in {"t", "tdg", "s", "sdg"} else 0)
+    succs = [s_id for s_id, s_op in circuit.routable_ops.items() if gid in s_op.predecessors]
+    rem_depth[gid] = dur if not succs else dur + max(rem_depth[s] for s in succs)
+
+
+def build_dual_0_anc_1_orient(pos_map: dict[int, tuple[int, int]]) -> dict[int, int]:
+    qs = sorted(pos_map.keys())
+    occ = {(int(pos_map[q][0]), int(pos_map[q][1])) for q in qs}
+    coord_to_q = {(int(pos_map[q][0]), int(pos_map[q][1])): q for q in qs}
+    graph: dict[int, list[int]] = defaultdict(list)
+    for q1 in qs:
+        x1, y1 = int(pos_map[q1][0]), int(pos_map[q1][1])
+        for dx, dy in DIRS:
+            q2_adj = coord_to_q.get((x1 + dx, y1 + dy))
+            if q2_adj is not None:
+                graph[q1].append(q2_adj)
+            for gap in (1, 3):
+                nx, ny = x1 + dx * (gap + 1), y1 + dy * (gap + 1)
+                q2_cor = coord_to_q.get((nx, ny))
+                if q2_cor is None:
+                    continue
+                mid_tiles = [(x1 + dx * k, y1 + dy * k) for k in range(1, gap + 1)]
+                if any(mt not in magic_set and mt not in occ for mt in mid_tiles):
+                    graph[q1].append(q2_cor)
+    ori: dict[int, int] = {}
+    for start_q in qs:
+        if start_q in ori:
+            continue
+        sx, sy = int(pos_map[start_q][0]), int(pos_map[start_q][1])
+        ori[start_q] = (sx + sy) % 2
+        dq = deque([start_q])
+        while dq:
+            u = dq.popleft()
+            for v in graph[u]:
+                if v not in ori:
+                    ori[v] = ori[u] ^ 1
+                    dq.append(v)
+    return ori
+
+
+def can_zero_ancilla_cx(c: int, t: int, pos_map: dict[int, tuple[int, int]], ori_map: dict[int, int]) -> bool:
+    """檢查相鄰 (dist==1) 的 CX(c, t) 是否滿足 0-ancilla 邊界對齊直連。"""
+    pc, pt = pos_map[c], pos_map[t]
+    dx, dy = pt[0] - pc[0], pt[1] - pc[1]
+    if abs(dx) + abs(dy) != 1:
+        return False
+    c_dirs = set(orig_sched.allowed_dirs(c, "Z", ori_map))
+    t_dirs = set(orig_sched.allowed_dirs(t, "X", ori_map))
+    return ((dx, dy) in c_dirs) and ((-dx, -dy) in t_dirs)
+
+
+def simulate_with_0anc_align(init_pos: dict[int, tuple[int, int]], t_period: int = 1):
+    ori = build_dual_0_anc_1_orient(init_pos)
+
+    def op_priority(op, pos_map, ori_map):
+        rd = float(rem_depth[op.gate_id])
+        if op.op == "cx":
+            c_q, t_q = op.qubits
+            # 0-ancilla 直連不佔走廊，給予最高優先加成
+            if can_zero_ancilla_cx(c_q, t_q, pos_map, ori_map):
+                return rd + 50.0
+        return rd
+
+    def find_path(start, goals, blocked, s_dirs=None, g_dirs=None, penalties=None):
+        if not goals:
+            return None
+        pen = penalties or {}
+        pq, best = [], {}
+        a_start = set(s_dirs) if s_dirs is not None else set(DIRS)
+        a_goal = set(g_dirs) if g_dirs is not None else None
+        for d_idx, (dx, dy) in enumerate(DIRS):
+            if (dx, dy) not in a_start:
+                continue
+            nx, ny = start[0] + dx, start[1] + dy
+            if not (0 <= nx < w and 0 <= ny < h) or ((nx, ny) in blocked and (nx, ny) not in goals):
+                continue
+            if (nx, ny) in goals:
+                if a_goal is None or (-dx, -dy) in a_goal:
+                    return [start, (nx, ny)], 0
+                continue
+            step_c = 1.0 + 0.25 * float(heat_grid[ny, nx])
+            h_val = min(abs(nx - g[0]) + abs(ny - g[1]) + pen.get(g, 0.0) for g in goals)
+            heapq.heappush(pq, (step_c + h_val, 0, step_c, nx, ny, d_idx, [start, (nx, ny)]))
+            best[(nx, ny, d_idx)] = (step_c, 0)
+        while pq:
+            _, turns, cost_so_far, x, y, d_idx, path = heapq.heappop(pq)
+            if (cost_so_far, turns) > best.get((x, y, d_idx), (1e18, 10**9)):
+                continue
+            for nd_idx, (dx, dy) in enumerate(DIRS):
+                nx, ny = x + dx, y + dy
+                if not (0 <= nx < w and 0 <= ny < h) or (nx, ny) in path or ((nx, ny) in blocked and (nx, ny) not in goals):
+                    continue
+                nturns = turns + (0 if nd_idx == d_idx else 1)
+                if (nx, ny) in goals:
+                    if a_goal is None or (-dx, -dy) in a_goal:
+                        return path + [(nx, ny)], nturns
+                    continue
+                ncost = cost_so_far + 1.0 + 0.25 * float(heat_grid[ny, nx])
+                st = (nx, ny, nd_idx)
+                if (ncost, nturns) < best.get(st, (1e18, 10**9)):
+                    best[st] = (ncost, nturns)
+                    h_val = min(abs(nx - g[0]) + abs(ny - g[1]) + pen.get(g, 0.0) for g in goals)
+                    heapq.heappush(pq, (ncost + h_val, nturns, ncost, nx, ny, nd_idx, path + [(nx, ny)]))
+        return None
+
+    positions, orient = dict(init_pos), dict(ori)
+    port_slots = {m: [0] for m in magic_list}
+    usage_count = {m: 0 for m in magic_list}
+
+    def ready_factories(tk: int):
+        return {m for m, sl in port_slots.items() if sl and sl[0] <= tk}
+
+    def load_penalty(m):
+        avg_u = sum(usage_count.values()) / max(1, len(magic_list))
+        return 1.5 * (usage_count[m] / avg_u) if avg_u > 1e-6 else 0.0
+
+    def consume_factory(m, tk: int):
+        port_slots[m][0] = tk + t_period
+        port_slots[m].sort()
+        usage_count[m] += 1
+
+    done, in_flight = set(), set()
+    busy_until = {q: 0 for q in range(circuit.num_qubits)}
+    cell_locked_until = {}
+    pending_rot_end = {}
+    pending_gate_done = defaultdict(list)
+    active_ops = {}
+    snapshots = []
+    zero_anc_cx_cnt = 0
+    tick = 0
+
+    def try_start_rotate(q: int, locked_now: set, occupied_now: set, tk: int) -> bool:
+        if busy_until[q] > tk:
+            return False
+        qx, qy = positions[q]
+        buf = next(((qx + dx, qy + dy) for dx, dy in DIRS if 0 <= qx + dx < w and 0 <= qy + dy < h and (qx + dx, qy + dy) not in occupied_now), None)
+        if buf is None:
+            return False
+        busy_until[q] = tk + 3
+        pending_rot_end[q] = tk + 3
+        cell_locked_until[buf] = tk + 3
+        locked_now.add(buf)
+        occupied_now.add(buf)
+        return True
+
+    while (len(done) < len(circuit.routable_ops) or len(in_flight) > 0 or len(pending_rot_end) > 0) and tick < 500:
+        for q_rot in list(pending_rot_end):
+            if tick >= pending_rot_end[q_rot]:
+                orient[q_rot] ^= 1
+                del pending_rot_end[q_rot]
+
+        for op_done in pending_gate_done.pop(tick, []):
+            in_flight.discard(op_done.gate_id)
+            done.add(op_done.gate_id)
+            active_ops.pop(op_done.gate_id, None)
+
+        locked_now = {c for c, t_end in cell_locked_until.items() if t_end > tick}
+        data_cells = set(positions.values())
+        occupied_now = data_cells | magic_set | locked_now
+        ready_m_now = ready_factories(tick)
+
+        ready = [
+            circuit.routable_ops[gid]
+            for gid in sorted(circuit.routable_ops, key=lambda g: (-op_priority(circuit.routable_ops[g], positions, orient), g))
+            if gid not in done and gid not in in_flight and all(p in done for p in circuit.routable_ops[gid].predecessors)
+        ]
+        free_ready = [op for op in ready if all(busy_until[q] <= tick for q in op.qubits)]
+
+        h_events = []
+        for op in free_ready:
+            if op.op == "h":
+                q = op.qubits[0]
+                orient[q] ^= 1
+                done.add(op.gate_id)
+                h_events.append(f"H(q{q})")
+
+        # 重新依最新 orient 排序 free_ready（讓剛被 H 門翻轉對齊的 0-ancilla CX 立刻搶先發射）
+        free_ready.sort(key=lambda op: (-op_priority(op, positions, orient), op.gate_id))
+
+        for op in free_ready:
+            if op.gate_id in done or op.op == "h" or any(busy_until[q] > tick for q in op.qubits):
+                continue
+            if op.op in {"s", "sdg"}:
+                q = op.qubits[0]
+                qx, qy = positions[q]
+                s_buf = next(((qx + dx, qy + dy) for dx, dy in orig_sched.allowed_dirs(q, "Z", orient) if 0 <= qx + dx < w and 0 <= qy + dy < h and (qx + dx, qy + dy) not in occupied_now), None)
+                if s_buf is not None:
+                    busy_until[q] = tick + 1
+                    cell_locked_until[s_buf] = tick + 1
+                    locked_now.add(s_buf)
+                    occupied_now.add(s_buf)
+                    in_flight.add(op.gate_id)
+                    path = [positions[q], s_buf]
+                    pending_gate_done[tick + 1].append(op)
+                    active_ops[op.gate_id] = {"kind": op.op.upper(), "qubits": [q], "path": path, "t_start": tick}
+            elif op.op in {"t", "tdg"}:
+                q = op.qubits[0]
+                ready_m = ready_factories(tick)
+                if not ready_m:
+                    continue
+                blocked = (data_cells - {positions[q]}) | (magic_set - ready_m) | locked_now
+                res = find_path(positions[q], ready_m, blocked, s_dirs=orig_sched.allowed_dirs(q, "Z", orient), penalties={m: load_penalty(m) for m in ready_m})
+                if res is not None:
+                    path, _ = res
+                    consume_factory(path[-1], tick)
+                    busy_until[q] = tick + 1
+                    for c in path[1:-1]:
+                        cell_locked_until[c] = tick + 1
+                        locked_now.add(c)
+                        occupied_now.add(c)
+                    in_flight.add(op.gate_id)
+                    pending_gate_done[tick + 1].append(op)
+                    active_ops[op.gate_id] = {"kind": op.op.upper(), "qubits": [q], "path": path, "t_start": tick}
+            elif op.op == "cx":
+                c, t = op.qubits
+                # 1) 若已是 0-ancilla 邊界對齊相鄰，直接發射（0 格走廊）
+                if can_zero_ancilla_cx(c, t, positions, orient):
+                    path = [positions[c], positions[t]]
+                    zero_anc_cx_cnt += 1
+                    busy_until[c] = tick + 2
+                    busy_until[t] = tick + 2
+                    in_flight.add(op.gate_id)
+                    pending_gate_done[tick + 2].append(op)
+                    active_ops[op.gate_id] = {"kind": "CX", "qubits": [c, t], "path": path, "t_start": tick}
+                    continue
+
+                # 2) 若兩人緊貼 (dist==1) 但朝向未對齊，檢查翻轉其中一顆能否達成 0-ancilla 自動對齊
+                dist_ct = abs(positions[c][0] - positions[t][0]) + abs(positions[c][1] - positions[t][1])
+                if dist_ct == 1:
+                    if can_zero_ancilla_cx(c, t, positions, {**orient, t: orient[t] ^ 1}):
+                        if try_start_rotate(t, locked_now, occupied_now, tick):
+                            continue
+                    if can_zero_ancilla_cx(c, t, positions, {**orient, c: orient[c] ^ 1}):
+                        if try_start_rotate(c, locked_now, occupied_now, tick):
+                            continue
+
+                blocked = (data_cells - {positions[c], positions[t]}) | magic_set | locked_now
+                res = find_path(positions[c], {positions[t]}, blocked, s_dirs=orig_sched.allowed_dirs(c, "Z", orient), g_dirs=orig_sched.allowed_dirs(t, "X", orient))
+                if res is not None:
+                    path, _ = res
+                    if len(path) == 2:
+                        zero_anc_cx_cnt += 1
+                    busy_until[c] = tick + 2
+                    busy_until[t] = tick + 2
+                    for c_tile in path[1:-1]:
+                        cell_locked_until[c_tile] = tick + 2
+                        locked_now.add(c_tile)
+                        occupied_now.add(c_tile)
+                    in_flight.add(op.gate_id)
+                    pending_gate_done[tick + 2].append(op)
+                    active_ops[op.gate_id] = {"kind": "CX", "qubits": [c, t], "path": path, "t_start": tick}
+
+        snapshots.append({
+            "tick": tick,
+            "positions": dict(positions),
+            "orient": dict(orient),
+            "ready_factories": set(ready_m_now),
+            "active_ops": [dict(v) for v in active_ops.values()],
+            "h_events": h_events,
+            "done_cnt": len(done),
+        })
+        tick += 1
+
+    return tick, zero_anc_cx_cnt, snapshots
+
+
+total_ticks, zero_anc_cnt, snaps = simulate_with_0anc_align(c0_init_pos, t_period=1)
+print(f"[開啟 CX 0-ancilla 自動對齊後] 總拍數 = {total_ticks}t | 0-ancilla 直連 CX 數 = {zero_anc_cnt} | 完成 = {snaps[-1]['done_cnt']}/{len(circuit.routable_ops)}")
+
+# 重繪第 1 張 4 分圖 (Ticks 00 ~ 03) 並顯示驗證
+island_set = {xy for isl in islands for xy in isl}
+OP_COLORS = {"CX": "#e63946", "T": "#2a9d8f", "TDG": "#2a9d8f", "S": "#f4a261", "SDG": "#f4a261"}
+
+fig, axes = plt.subplots(2, 2, figsize=(11, 8.2), dpi=150)
+for sub_i, ax in enumerate(axes.flat):
+    ax.set_xlim(-0.5, w - 0.5)
+    ax.set_ylim(h - 0.5, -0.5)
+    ax.set_xticks(range(w))
+    ax.set_yticks(range(h))
+    ax.tick_params(labelsize=6, length=2)
+    ax.set_aspect("equal")
+    snap = snaps[sub_i]
+    for x in range(w):
+        for y in range(h):
+            if (x, y) in magic_set:
+                fc = "#ffd166" if (x, y) in snap["ready_factories"] else "#ffe8a3"
+            elif (x, y) in island_set:
+                fc = "#e8eef5"
+            else:
+                fc = "#f8f9fa"
+            ax.add_patch(patches.Rectangle((x - 0.5, y - 0.5), 1, 1, facecolor=fc, edgecolor="#cfd8dc", linewidth=0.5))
+    for mx, my in magic_list:
+        ax.text(mx, my, "M", ha="center", va="center", fontsize=6.5, fontweight="bold", color="#7f4f24")
+    for op_info in snap["active_ops"]:
+        path = op_info["path"]
+        col = OP_COLORS.get(op_info["kind"], "#457b9d")
+        is_cont = (op_info["kind"] == "CX" and op_info["t_start"] < snap["tick"])
+        ax.plot([p[0] for p in path], [p[1] for p in path], color=col, linewidth=2.6, linestyle="--" if is_cont else "-", alpha=0.9, zorder=3)
+        for tx, ty in path[1:-1]:
+            ax.add_patch(patches.Rectangle((tx - 0.32, ty - 0.32), 0.64, 0.64, facecolor=col, alpha=0.22, edgecolor="none", zorder=2))
+    for q, (qx, qy) in snap["positions"].items():
+        o = snap["orient"][q]
+        patch = patches.Circle((qx, qy), radius=0.36, facecolor="#1d3557", edgecolor="white", linewidth=0.7, zorder=4) if o == 0 else patches.Rectangle((qx - 0.34, qy - 0.34), 0.68, 0.68, facecolor="#457b9d", edgecolor="white", linewidth=0.7, zorder=4)
+        ax.add_patch(patch)
+        ax.text(qx, qy, f"{q}", ha="center", va="center", fontsize=5.8, color="white", fontweight="bold", zorder=5)
+    title_str = f"T{snap['tick']:02d} | done={snap['done_cnt']} | act={len(snap['active_ops'])}" + (f" +{len(snap['h_events'])}H" if snap["h_events"] else "")
+    ax.set_title(title_str, fontsize=7.5, pad=3)
+
+fig.suptitle(f"DesCoT {total_ticks}t (0-Ancilla CX Auto-Align ON) — Ticks 00 ~ 03", fontsize=9.5, fontweight="bold")
+plt.tight_layout(rect=[0, 0, 1, 0.96])
+plt.savefig("/content/verify_0anc_aligned_t00_t03.png", dpi=150)
+plt.show()

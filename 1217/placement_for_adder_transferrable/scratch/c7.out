@@ -1,0 +1,13 @@
+﻿=== 代表性 Trace 行為統計對照 ===
+[p=5, cd= 0t] total= 60t | avg_CX_len=  8.5 | avg_T_len= 4.64 | avg_ops/tick= 3.5 -> trace_p5_cd0_readable.md
+[p=5, cd=10t] total= 60t | avg_CX_len= 8.71 | avg_T_len= 5.39 | avg_ops/tick= 3.5 -> trace_p5_cd10_readable.md
+[p=5, cd=12t] total= 67t | avg_CX_len= 9.18 | avg_T_len= 5.59 | avg_ops/tick=3.13 -> trace_p5_cd12_readable.md
+[p=2, cd= 4t] total= 63t | avg_CX_len= 8.46 | avg_T_len= 6.01 | avg_ops/tick=3.33 -> trace_p2_cd4_readable.md
+[p=2, cd=10t] total= 72t | avg_CX_len= 8.93 | avg_T_len= 9.19 | avg_ops/tick=2.92 -> trace_p2_cd10_readable.md
+[p=2, cd=16t] total=105t | avg_CX_len= 8.45 | avg_T_len=11.49 | avg_ops/tick= 2.0 -> trace_p2_cd16_readable.md
+[p=1, cd= 2t] total= 67t | avg_CX_len=  9.2 | avg_T_len= 6.21 | avg_ops/tick=3.13 -> trace_p1_cd2_readable.md
+[p=1, cd= 4t] total= 72t | avg_CX_len= 9.09 | avg_T_len= 7.76 | avg_ops/tick=2.92 -> trace_p1_cd4_readable.md
+[p=1, cd=10t] total=134t | avg_CX_len= 8.91 | avg_T_len=11.46 | avg_ops/tick=1.57 -> trace_p1_cd10_readable.md
+
+[已打包可讀 Markdown 棋盤 Trace] /content/verified_traces_readable_md.zip
+

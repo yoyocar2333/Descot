@@ -1,0 +1,44 @@
+﻿[90m2026-12-06T14:51:55Z[0m [32mINF[0m Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps
+[90m2026-12-06T14:51:55Z[0m [32mINF[0m Requesting new quick Tunnel on trycloudflare.com...
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m +--------------------------------------------------------------------------------------------+
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m |  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m |  https://records-video-with-investigated.trycloudflare.com                                 |
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m +--------------------------------------------------------------------------------------------+
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp /etc/cloudflared /usr/local/etc/cloudflared]
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m Version 2026.12.0 (Checksum 55a73f40dfac9bee4a3bde83d8e8ff9364ba35816c4921adca949dc4fb9ba3ef)
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m GOOS: linux, GOVersion: go1.27.4, GoArch: amd64
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m Settings: map[ha-connections:1 url:http://localhost:8888]
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m cloudflared will not automatically update when run from the shell. To enable auto-updates, run cloudflared as a service: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/configure-tunnels/local-management/as-a-service/
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m Generated Connector ID: 68bb979e-2f59-4173-902a-747da3538589
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m Initial protocol quic
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m ICMP proxy will use 172.28.0.12 as source for IPv4
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m ICMP proxy will use ::1 in zone lo as source for IPv6
+2026/12/06 14:52:00 failed to sufficiently increase receive buffer size (was: 208 kiB, wanted: 7168 kiB, got: 416 kiB). See https://github.com/quic-go/quic-go/wiki/UDP-Buffer-Sizes for details.
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m ICMP proxy will use 172.28.0.12 as source for IPv4
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m ICMP proxy will use ::1 in zone lo as source for IPv6
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m Starting metrics server on 127.0.0.1:20241/metrics
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256] [36mconnIndex=[0m0 [36mevent=[0m0 [36mip=[0m198.41.200.63
+[90m2026-12-06T14:52:00Z[0m [32mINF[0m Registered tunnel connection [36mconnIndex=[0m0 [36mconnection=[0mc7a50009-be64-4178-8f9b-5afe01bec3a8 [36mevent=[0m0 [36mip=[0m198.41.200.63 [36mlocation=[0msin02 [36mprotocol=[0mquic
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m +-------------------------------------------------------------------------------------+
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |                               CONNECTIVITY PRE-CHECKS                               |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m +-------------------------------------------------------------------------------------+
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |  COMPONENT         TARGET                     STATUS  DETAILS                       |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |                                                                                     |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m |  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m +-------------------------------------------------------------------------------------+
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m precheck [36mcomponent=[0m"DNS Resolution" [36mdetails=[0m"DNS Resolved successfully" [36mrun_id=[0mb38293d8-a844-4c91-942c-5de080fe38a6 [36mstatus=[0mpass [36mtarget=[0mregion1.v2.argotunnel.com
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m precheck [36mcomponent=[0m"DNS Resolution" [36mdetails=[0m"DNS Resolved successfully" [36mrun_id=[0mb38293d8-a844-4c91-942c-5de080fe38a6 [36mstatus=[0mpass [36mtarget=[0mregion2.v2.argotunnel.com
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m precheck [36mcomponent=[0m"UDP Connectivity" [36mdetails=[0m"QUIC connection successful" [36mrun_id=[0mb38293d8-a844-4c91-942c-5de080fe38a6 [36mstatus=[0mpass [36mtarget=[0mregion1.v2.argotunnel.com
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m precheck [36mcomponent=[0m"UDP Connectivity" [36mdetails=[0m"QUIC connection successful" [36mrun_id=[0mb38293d8-a844-4c91-942c-5de080fe38a6 [36mstatus=[0mpass [36mtarget=[0mregion2.v2.argotunnel.com
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m precheck [36mcomponent=[0m"TCP Connectivity" [36mdetails=[0m"HTTP/2 connection successful" [36mrun_id=[0mb38293d8-a844-4c91-942c-5de080fe38a6 [36mstatus=[0mpass [36mtarget=[0mregion1.v2.argotunnel.com
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m precheck [36mcomponent=[0m"TCP Connectivity" [36mdetails=[0m"HTTP/2 connection successful" [36mrun_id=[0mb38293d8-a844-4c91-942c-5de080fe38a6 [36mstatus=[0mpass [36mtarget=[0mregion2.v2.argotunnel.com
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m precheck [36mcomponent=[0m"Cloudflare API" [36mdetails=[0m"API is reachable" [36mrun_id=[0mb38293d8-a844-4c91-942c-5de080fe38a6 [36mstatus=[0mpass [36mtarget=[0mapi.cloudflare.com:443
+[90m2026-12-06T14:52:06Z[0m [32mINF[0m precheck complete [36mhard_fail=[0mfalse [36mrun_id=[0mb38293d8-a844-4c91-942c-5de080fe38a6 [36msuggested_protocol=[0mquic
+

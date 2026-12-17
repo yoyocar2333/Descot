@@ -262,6 +262,7 @@ def solve_heuristic_upper_bound(
     objective: str = "t_heur",
     patience: int = 400,
     render_dir: Optional[Path] = None,
+    out_details: Optional[dict] = None,
 ) -> Tuple[int, AuditReport]:
     gate_cands: Dict[int, List[GateCandidate]] = {}
     for op in ops:
@@ -340,14 +341,19 @@ def solve_heuristic_upper_bound(
             else:
                 no_improve += 1
 
-    if render_dir is not None:
-        from core.visualizer import render_schedule_figures
+    if render_dir is not None or out_details is not None:
         _run_single_schedule._capture = True  # type: ignore[attr-defined]
         _run_single_schedule(ops, layout, gate_cands, best_oris, best_prio, tp_cooldown=tp_cooldown)
         _run_single_schedule._capture = False  # type: ignore[attr-defined]
         gc, rots, ioris = _run_single_schedule._last  # type: ignore[attr-defined]
-        render_dir.mkdir(parents=True, exist_ok=True)
-        render_schedule_figures(best_T, ops, layout, gc, rots, ioris, render_dir, f"{layout.name}_T{best_T}")
+        if out_details is not None:
+            out_details["gate_choice"] = gc
+            out_details["rotations"] = rots
+            out_details["init_oris"] = ioris
+        if render_dir is not None:
+            from core.visualizer import render_schedule_figures
+            render_dir.mkdir(parents=True, exist_ok=True)
+            render_schedule_figures(best_T, ops, layout, gc, rots, ioris, render_dir, f"{layout.name}_T{best_T}")
 
     return best_T, best_rep
 

@@ -1,0 +1,17 @@
+﻿
+######## 執行 notebook cell 21 ########
+[多起點還原成功] Tp=1 C0 最優=45t | Tp=2 C1 最優=48t
+已將最優佈局永久存檔至 C:/Users/USER/Desktop/python實作(找四個verify的py檔案並檢核是否完整復現該結果)/scratch/run_2x2nr/best_46t_pos.json
+######## cell 21 完成 39.6s
+
+######## 執行 notebook cell 24 ########
+python.exe : cell24:437: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+At line:1 char:245
++ ... \python.exe'; & $py scratch\run_cells.py run_2x2nr 21,24 2>&1 | Out-F ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (cell24:437: Use...cannot be shown:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[完整繪圖追蹤] 總拍數 = 45t | 0-ancilla 直連 CX 數 = 21 | 完成 = 210/210
+[已產出全部 12 張 4 分圖] 目錄: C:\Users\USER\Desktop\python實作(找四個verify的py檔案並檢核是否完整復現該結果)\scratch\run_2x2nr\verify_0anc_aligned_12figs | 打包下載: C:\Users\USER\Desktop\python實作(找四個verify的py檔案並檢核是否完整復現該結果)\scratch\run_2x2nr\verify_0anc_aligned_12figs.zip
+######## cell 24 完成 22.9s

@@ -1,0 +1,32 @@
+﻿=== 8 項硬約束全稽核 T 出廠週期掃描 (board=13x11, pipes=5, balance=1.5) ===
+prep_ticks= 0t | total_ticks= 60t | rot=39 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 195.84ms
+prep_ticks= 2t | total_ticks= 60t | rot=39 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 165.33ms
+prep_ticks= 4t | total_ticks= 62t | rot=40 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 228.01ms
+prep_ticks= 6t | total_ticks= 62t | rot=56 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 159.88ms
+prep_ticks= 8t | total_ticks= 61t | rot=47 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 192.3ms
+prep_ticks=10t | total_ticks= 60t | rot=44 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 232.05ms
+prep_ticks=12t | total_ticks= 67t | rot=58 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 150.84ms
+prep_ticks=16t | total_ticks= 63t | rot=55 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 176.75ms
+
+=== 8 項硬約束全稽核 T 出廠週期掃描 (board=13x11, pipes=2, balance=1.5) ===
+prep_ticks= 0t | total_ticks= 60t | rot=39 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 148.1ms
+prep_ticks= 2t | total_ticks= 65t | rot=48 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 154.56ms
+prep_ticks= 4t | total_ticks= 63t | rot=56 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 156.63ms
+prep_ticks= 6t | total_ticks= 63t | rot=65 | mv= 0 | T_stall= 2 | 8項硬稽核=0違規 PASS | 108.43ms
+prep_ticks= 8t | total_ticks= 65t | rot=76 | mv= 0 | T_stall=10 | 8項硬稽核=0違規 PASS | 133.06ms
+prep_ticks=10t | total_ticks= 72t | rot=81 | mv= 0 | T_stall=38 | 8項硬稽核=0違規 PASS | 123.49ms
+prep_ticks=12t | total_ticks= 83t | rot=105 | mv= 0 | T_stall=55 | 8項硬稽核=0違規 PASS | 160.55ms
+prep_ticks=16t | total_ticks=105t | rot=79 | mv= 1 | T_stall=96 | 8項硬稽核=0違規 PASS | 178.98ms
+
+=== 8 項硬約束全稽核 T 出廠週期掃描 (board=13x11, pipes=1, balance=1.5) ===
+prep_ticks= 0t | total_ticks= 60t | rot=39 | mv= 0 | T_stall= 0 | 8項硬稽核=0違規 PASS | 153.1ms
+prep_ticks= 2t | total_ticks= 67t | rot=67 | mv= 0 | T_stall= 1 | 8項硬稽核=0違規 PASS | 155.0ms
+prep_ticks= 4t | total_ticks= 72t | rot=110 | mv= 0 | T_stall=32 | 8項硬稽核=0違規 PASS | 149.69ms
+prep_ticks= 6t | total_ticks= 90t | rot=94 | mv= 0 | T_stall=69 | 8項硬稽核=0違規 PASS | 163.59ms
+prep_ticks= 8t | total_ticks=111t | rot=93 | mv= 0 | T_stall=99 | 8項硬稽核=0違規 PASS | 144.23ms
+prep_ticks=10t | total_ticks=134t | rot=55 | mv= 0 | T_stall=129 | 8項硬稽核=0違規 PASS | 141.14ms
+prep_ticks=12t | total_ticks=158t | rot=13 | mv= 7 | T_stall=157 | 8項硬稽核=0違規 PASS | 144.99ms
+prep_ticks=16t | total_ticks=207t | rot=30 | mv=17 | T_stall=205 | 8項硬稽核=0違規 PASS | 129.52ms
+
+=== 全部 24 組 Trace 皆通過 8 項物理硬約束 0 違規稽核！正在下載: /content/verified_t_cycle_scan_pack.zip ===
+

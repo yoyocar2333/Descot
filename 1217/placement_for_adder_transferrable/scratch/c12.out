@@ -1,0 +1,24 @@
+﻿=== [平行實驗啟動] M4 閉環佈局搜尋 + M1/M2/M3/M4 全工作點對照 ===
+[M4 閉環佈局搜尋起點] mean_ticks(cd=0,2,10)=54.33t, sum_rot=115
+
+--- Pipes = 5 per port (全部經過 8 項硬約束 0 違規稽核) ---
+Baseline (Opening Yield Static)  |  56t  52t  55t  53t  56t  55t  57t  57t | avg=55.12t | moves=  0
+M1: CX-First (Least-Flex)        |  64t  64t  64t  64t  59t  58t  56t  58t | avg=60.88t | moves=  0
+M2: Footprint Heat-Aware         |  54t  52t  52t  53t  55t  55t  52t  56t | avg=53.62t | moves=  0
+M3: Slack-Window Parking         |  66t  66t  62t  66t  86t  59t  65t  60t | avg=66.25t | moves=218
+M4: Closed-Loop Layout Opt       |  56t  52t  55t  53t  56t  55t  57t  57t | avg=55.12t | moves=  0
+
+--- Pipes = 2 per port (全部經過 8 項硬約束 0 違規稽核) ---
+Baseline (Opening Yield Static)  |  56t  54t  53t  59t  63t  69t  80t 104t | avg=67.25t | moves=  0
+M1: CX-First (Least-Flex)        |  64t  64t  60t  60t  67t  75t  81t 105t | avg=72.00t | moves=  1
+M2: Footprint Heat-Aware         |  54t  51t  55t  60t  59t  69t  82t 104t | avg=66.75t | moves=  1
+M3: Slack-Window Parking         |  66t  68t  65t  86t  66t  77t  85t 104t | avg=77.12t | moves=202
+M4: Closed-Loop Layout Opt       |  56t  54t  53t  59t  63t  69t  80t 104t | avg=67.25t | moves=  0
+
+--- Pipes = 1 per port (全部經過 8 項硬約束 0 違規稽核) ---
+Baseline (Opening Yield Static)  |  55t  57t  67t  86t 110t 136t 158t 207t | avg=109.50t | moves= 33
+M1: CX-First (Least-Flex)        |  63t  61t  65t  87t 112t 134t 158t 207t | avg=110.88t | moves= 34
+M2: Footprint Heat-Aware         |  48t  55t  66t  88t 110t 134t 158t 207t | avg=108.25t | moves= 32
+M3: Slack-Window Parking         |  58t  64t  68t  89t 110t 134t 158t 207t | avg=111.00t | moves=178
+M4: Closed-Loop Layout Opt       |  55t  57t  67t  86t 110t 136t 158t 207t | avg=109.50t | moves= 33
+ERR KeyError 'prep_ticks'

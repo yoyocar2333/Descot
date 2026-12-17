@@ -1,0 +1,19 @@
+﻿
+=== [G+C 單一綜合流程] S0_F0 純數據掃描（不產圖）| fpp=5, prep=0 ===
+  G0_C0_S0_F0 | ticks= 56t | ops=210/210 | swallowed_cx=15 | viol=0 | 0.051s
+  G1_C0_S0_F0 | ticks= 49t | ops=210/210 | swallowed_cx=20 | viol=0 | 0.126s
+  G0_C1_S0_F0 | ticks= 55t | ops=210/210 | swallowed_cx=29 | viol=0 | 0.126s
+  G1_C1_S0_F0 | ticks= 48t | ops=210/210 | swallowed_cx=34 | viol=0 | 0.152s
+
+=== [G+C 單一綜合流程] S0_F0 純數據掃描（不產圖）| fpp=2, prep=0 ===
+  G0_C0_S0_F0 | ticks= 56t | ops=210/210 | swallowed_cx=15 | viol=0 | 0.048s
+  G1_C0_S0_F0 | ticks= 49t | ops=210/210 | swallowed_cx=20 | viol=0 | 0.136s
+  G0_C1_S0_F0 | ticks= 55t | ops=210/210 | swallowed_cx=29 | viol=0 | 0.125s
+  G1_C1_S0_F0 | ticks= 48t | ops=210/210 | swallowed_cx=34 | viol=0 | 0.124s
+
+=== [G+C 單一綜合流程] S0_F0 純數據掃描（不產圖）| fpp=1, prep=0 ===
+  G0_C0_S0_F0 | ticks= 56t | ops=210/210 | swallowed_cx=15 | viol=0 | 0.049s
+  G1_C0_S0_F0 | ticks= 50t | ops=210/210 | swallowed_cx=20 | viol=0 | 0.13s
+  G0_C1_S0_F0 | ticks= 56t | ops=210/210 | swallowed_cx=29 | viol=0 | 0.123s
+  G1_C1_S0_F0 | ticks= 48t | ops=210/210 | swallowed_cx=34 | viol=0 | 0.121s
+

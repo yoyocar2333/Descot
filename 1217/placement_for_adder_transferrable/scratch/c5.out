@@ -1,0 +1,22 @@
+﻿[已還原乾淨基準] /content/descot_main/clean/scheduler.py (65,809 bytes)
+[已定位電路] /content/restored_workspace/clean/clean/benchmarks/adder_n28_clifford_t.qasm
+=== 乾淨基準 T 出廠週期掃描 (board=13x11, pipes=5, balance=1.5) ===
+prep_ticks= 0t | total_ticks= 60t | rot=39 | T_stall= 0 | violations=0 | 142.76ms
+prep_ticks= 2t | total_ticks= 60t | rot=39 | T_stall= 0 | violations=0 | 151.97ms
+prep_ticks= 4t | total_ticks= 62t | rot=40 | T_stall= 0 | violations=0 | 143.89ms
+prep_ticks= 6t | total_ticks= 62t | rot=56 | T_stall= 0 | violations=0 | 149.24ms
+prep_ticks= 8t | total_ticks= 61t | rot=47 | T_stall= 0 | violations=0 | 149.87ms
+prep_ticks=10t | total_ticks= 60t | rot=44 | T_stall= 0 | violations=0 | 146.9ms
+prep_ticks=12t | total_ticks= 67t | rot=58 | T_stall= 0 | violations=0 | 137.24ms
+prep_ticks=16t | total_ticks= 63t | rot=55 | T_stall= 0 | violations=0 | 130.55ms
+
+=== 乾淨基準 T 出廠週期掃描 (board=13x11, pipes=1, balance=1.5) ===
+prep_ticks= 0t | total_ticks= 60t | rot=39 | T_stall= 0 | violations=0 | 137.27ms
+prep_ticks= 2t | total_ticks= 67t | rot=67 | T_stall= 1 | violations=0 | 149.29ms
+prep_ticks= 4t | total_ticks= 72t | rot=110 | T_stall=32 | violations=0 | 135.16ms
+prep_ticks= 6t | total_ticks= 90t | rot=94 | T_stall=69 | violations=0 | 134.89ms
+prep_ticks= 8t | total_ticks=111t | rot=93 | T_stall=99 | violations=0 | 139.04ms
+prep_ticks=10t | total_ticks=134t | rot=55 | T_stall=129 | violations=0 | 132.25ms
+prep_ticks=12t | total_ticks=158t | rot=13 | T_stall=157 | violations=0 | 114.88ms
+prep_ticks=16t | total_ticks=207t | rot=30 | T_stall=205 | violations=0 | 105.94ms
+
