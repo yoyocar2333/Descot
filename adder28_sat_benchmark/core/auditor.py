@@ -33,6 +33,8 @@ class AuditReport:
     rot_penalty_decay: float = 0.0
     outer_rot_count: int = 0
     center_rot_count: int = 0
+    factory_usage: Tuple[int, ...] = ()
+    factory_imbalance: int = 0
 
 
 def audit_schedule(
@@ -200,6 +202,15 @@ def audit_schedule(
             rot_penalty += base_p
             rot_penalty_decay += base_p / (1.0 + math.log1p(tr))
 
+    port_counts = {p: 0 for p in layout.factory_ports}
+    for op in ops:
+        if op.name in ("t", "tdg") and op.gid in gate_choice:
+            p = gate_choice[op.gid][1].port
+            if p is not None and p in port_counts:
+                port_counts[p] += 1
+    f_usage = tuple(port_counts[p] for p in layout.factory_ports)
+    f_imb = (max(f_usage) - min(f_usage)) if f_usage else 0
+
     return AuditReport(
         violations=len(reasons),
         violation_reasons=reasons[:20],
@@ -220,4 +231,6 @@ def audit_schedule(
         rot_penalty_decay=round(rot_penalty_decay, 4),
         outer_rot_count=outer_rot_cnt,
         center_rot_count=center_rot_cnt,
+        factory_usage=f_usage,
+        factory_imbalance=f_imb,
     )

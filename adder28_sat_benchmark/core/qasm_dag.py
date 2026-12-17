@@ -52,6 +52,24 @@ def parse_qasm_dag(
             for tok in parts[1:]:
                 if "[" in tok and "]" in tok:
                     qs.append(int(tok[tok.index("[") + 1 : tok.index("]")]))
+            if gname == "ccx" and len(qs) == 3:
+                a, b, c = qs
+                # Exact Qiskit 2.5.2 7-T / 6-CX Toffoli decomposition
+                raw_ops.extend([
+                    ("h", (c,)), ("cx", (b, c)), ("tdg", (c,)), ("cx", (a, c)),
+                    ("t", (c,)), ("cx", (b, c)), ("tdg", (c,)), ("cx", (a, c)),
+                    ("t", (b,)), ("t", (c,)), ("h", (c,)), ("cx", (a, b)),
+                    ("t", (a,)), ("tdg", (b,)), ("cx", (a, b)),
+                ])
+                if max_gates is not None and len(raw_ops) >= max_gates:
+                    raw_ops = raw_ops[:max_gates]
+                    break
+                continue
+            if gname == "measure" and qs:
+                raw_ops.append(("measure", (qs[0],)))
+                if max_gates is not None and len(raw_ops) >= max_gates:
+                    break
+                continue
             if qs:
                 raw_ops.append((gname, tuple(qs)))
                 if max_gates is not None and len(raw_ops) >= max_gates:

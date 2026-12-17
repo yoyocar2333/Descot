@@ -69,3 +69,51 @@
 2. **旋轉自由度**：`cross_island_8_25` 已設 `allow_outer_rot=True`（所有 28 顆位元皆可借用島心或外圍走廊空格進行 `2-tick` 旋轉，且嚴格排除 `M` 工廠格）。
 3. **`H` 閘與初始朝向**：`--h-ticks 1` 同步翻轉 `ori (0↔1)`；`--phase B` 開放除 `anchor_qubit=0` 外所有位元於 `t=0` 自由優化初始朝向。
 4. **工廠與互斥**：預設 `--factory-mode ports --factory-count 4 --tp 1`，嚴格逐拍逐格 tile-disjoint 與 port-cooldown，經 `core/auditor.py` 驗證 `Viol = 0`。
+
+---
+
+## 四、公開電路對接（`public_adder_n28.qasm`）與 4 廠負載均衡
+
+- **對接來源**：匯入 `results/public_adder_2026-12-16/adder_n28.qasm` 至 `public_adder_n28.qasm`（452 gates），並於 `core/qasm_dag.py` 擴充精確 `ccx`（7-T / 6-CX 分解）與 `measure` 支援。
+- **負載均衡**：於啟發式排程加入 `FacUse` tie-breaker，並在 `AuditReport` 追蹤 `factory_usage` 與 `factory_imbalance`。
+- **WSL2 實測結果（`--iters 300 --patience 150`, `Viol=0`）**：
+  - `cross_island_8_25`：`T_heur=299`, `STV=29900`, `1t-CX=167`, `2t-CX=28`, `Rot=126` (`OutRot=26`), `RotPen=3.22`, `EffPar=1.37`, `Idle%=92.1%`, `Idl/Par=0.670`, `FacUse=[41, 42, 42, 43]`
+  - `corridor_10x10_8668`：`T_heur=379`, `STV=37900`, `1t-CX=143`, `2t-CX=52`, `Rot=200` (`OutRot=200`), `RotPen=10.90`, `EffPar=1.08`, `Idle%=93.3%`, `Idl/Par=0.860`, `FacUse=[43, 41, 42, 42]`
+  - `corridor_18x6`：`T_heur=498`, `STV=53784`, `1t-CX=152`, `2t-CX=43`, `Rot=283` (`OutRot=283`), `RotPen=12.14`, `EffPar=0.83`, `Idle%=95.0%`, `Idl/Par=1.151`, `FacUse=[42, 42, 42, 42]`
+
+---
+
+## 五、28-Qubit 消融實驗與 Stim 物理錯誤率對照（`ablation_28q_stim_summary.json`）
+
+透過 `tqec_3d/verify_28q_ablation_stim.py`（`d=3`, `p=0.001`, `1 beat = 3 QEC rounds`, `3000 shots`）將 `adder_n28_clifford_t.qasm` 的排程直接轉為 28-qubit 空間-時間 Stim 雜訊評估，研究總覽流程圖見 `research_flowchart.svg`：
+
+| 組別 | Tiles | `T_heur` | `STV` | `1t-CX` | `2t-CX` | `Rot` (`Out`) | `EffPar` | `Idle%` | `Idl/Par` | `ler_1q` | `ler_28q_joint` |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `A0_wisq_squaresparse_15x15` | 225 | 49 | 11025 | 64 | 48 | 0 | 4.9592 | 67.1% | 0.1354 | 0.031667 | 0.593840 |
+| `B0_cross_island_fixed0_noOut` | 100 | 68 | 6800 | 86 | 26 | 48 (0) | 3.5735 | 78.6% | 0.2200 | 0.043333 | 0.710734 |
+| `B1_cross_island_unrouted` | 100 | 61 | 6100 | 83 | 29 | 68 (16) | 3.9836 | 75.8% | 0.1903 | 0.040333 | 0.684230 |
+| `B2_cross_island_routed` | 100 | 53 | 5300 | 71 | 41 | 65 (22) | 4.5849 | 70.5% | 0.1539 | 0.032333 | 0.601598 |
+| `C1_corridor_10x10_8668` | 100 | 69 | 6900 | 50 | 62 | 100 (100) | 3.5217 | 75.2% | 0.2136 | 0.047667 | 0.745263 |
+| `C2_corridor_18x6` | 108 | 83 | 8964 | 75 | 37 | 127 (127) | 2.9277 | 81.5% | 0.2785 | 0.057667 | 0.810448 |
+
+- **核心結論**：`B2_cross_island_routed` 相較 `A0_wisq_squaresparse_15x15` 將空間-時間體積 `STV` 壓低 **51.9%**（`11025 → 5300`），同時 `ler_1q` 僅差 `+0.000666`（`0.032333` vs `0.031667`）、`ler_28q_joint` 維持同級（`0.601598` vs `0.593840`），且大幅領先同面積 `C1_corridor_10x10_8668` 與 `C2_corridor_18x6`。
+
+---
+
+## 六、五篇相關文獻對比與 LER 評估方法定位
+
+### 1. 編譯器與基礎原語對照（注意基準差異）
+| 方法 | Placement / 走道策略 | CX 拍數假設 | Rotation / H 模型 | 與本研究（`Cross-Island 8/25 + 2-Step Lookahead`）的差異 |
+| :--- | :--- | :--- | :--- | :--- |
+| **DASCOT (`wisq`)** | 靜態 `15×15` `SquareSparse`（模擬退火 SA） | 抽象單一 CX（未考慮真實邊界朝向與 `2×2` Bell 空間） | 原生不建模 `X/Z` 邊界翻轉與 `2-tick` 旋轉阻塞 | 僅適合作純排程與大面積稀疏上界參考；我們在 `10×10` 緊湊網格上以嚴格邊界 + `2-tick Rot` 達成同級 LER 與 `-51.9%` STV |
+| **MiniFlash** (`arXiv:2610.30747v1`) | 虛擬固定平面 + 階段間 `walking`（每步 1 格）動態縮放走道 | 固定 `CX=2`（無 `1-tick 2×2` Bell-CNOT） | 固定朝向，不開放主動旋轉 | MiniFlash 靠整體平移換取 `5×16` 低 STV；我們在靜態資料位置下靠 `1-tick 2×2` + `decay_c` 旋轉避開全域搬移 |
+| **RushHour** (`arXiv:2608.18985v2`) | 動態階梯走廊，`1` round `walking` 重塑路徑 | `CX=2` 或 Bell-pair 傳送 `CX=1`（`bell 1 + cx_tel 1`） | `H=0` 延遲追蹤，強制旋轉需 `3` rounds | RushHour 依賴動態重塑走廊與 FLASQ 預算式；我們採靜態 `8/25` 島嶼並整合 CircLS 合法 `L-turn` 與 `2-tick` 旋轉 |
+| **SpiderLS** (`arXiv:2608.30228v1`) | 固定近正方形蛇形排布 + bounded A* / Steiner | 多量子位元 `M_{Z^k X}` 多點 PPM | ZX-calculus `full_reduce` 先化簡電路再排程 | SpiderLS 偏重前端 ZX 重寫與多體 PPM；我們聚焦固定 Clifford+T DAG 下的雙模式 CX 與前瞻排程 |
+| **O3LS** (`arXiv:2604.15099v1`) | 搜尋緊湊不規則布局 `S(B)` + `Y` 消除 | 標準鬆散排程（`Move=1, Meas=1`） | `Rot=3` | O3LS 無公開原始碼；我們與其同樣驗證了「縮短路徑之緊湊布局可打敗稀疏布局 LER」，並進一步導入 `1-tick 2×2` 紅利 |
+
+### 2. LER 與保真度模型定位（`hard_circuit_fidelity.pdf` vs `O3LS` / `RushHour`）
+- **`hard_circuit_fidelity.pdf`（Doped Clifford Sampling, `arXiv:2607.25941v3`）**：針對的是**時空錯誤偵測（error detection + post-selection，而非 QEC 解碼）**之電路保真度下界認證——先用 DFE 測 Clifford 骨架保真度 $F_1$，再將無雜訊 `virtual RZ` T 閘插入與時空檢查可交換的區間，得出 $F_2 \ge F_1 - \Pr(\text{harmless} \mid \text{accept})$。**不直接取代 Surface Code 的邏輯錯誤率（LER）計算**，但適合作為未來小規模硬體實驗或後選擇基準的認證工具。
+- **Surface Code Lattice Surgery 實用 LER 公式**：
+  - **O3LS 逐層累加**：$p_{\text{total}} \approx \sum_{t=1}^T [1 - (1 - P_{\text{PPM}}^{(t)})(1 - P_{\text{PR}}^{(t)})(1 - P_{\text{idle}}^{(t)})]$（適合依各 tick 的 `PPM` 面積、旋轉與閒置格數快速估算）。
+  - **RushHour / FLASQ 一階暴露預算**：$\varepsilon = d \, p_{\text{cyc}}(d)(V + M t_r(d)) + p_{\text{mag}} M,\; P_{\text{succ}} = e^{-\varepsilon}$（適合在進入 Stim 模擬前作快速架構篩選）。
+  - 本研究目前以 `tqec_3d/verify_28q_ablation_stim.py` 進行真實 `d=3` Stim + PyMatching 抽樣驗證，兩者方向一致。

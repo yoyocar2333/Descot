@@ -138,6 +138,7 @@ def _run_single_schedule(
     q_busy_until: Dict[int, int] = defaultdict(int)
     tile_busy: Set[Tuple[Coord, int]] = set()
     port_busy: Set[Tuple[Coord, int]] = set()
+    port_use_count: Dict[Coord, int] = defaultdict(int)
     rot_finish_at: Dict[int, List[int]] = defaultdict(list)
     h_finish_at: Dict[int, List[int]] = defaultdict(list)
 
@@ -178,7 +179,7 @@ def _run_single_schedule(
 
             # Try legal candidates matching current orientation and free tiles/ports
             cands = gate_cands[op.gid]
-            chosen: Optional[GateCandidate] = None
+            legal_cands: List[GateCandidate] = []
             for cand in cands:
                 if cand.ctrl_ori is not None and cur_ori[op.qubits[0]] != cand.ctrl_ori:
                     continue
@@ -188,8 +189,15 @@ def _run_single_schedule(
                     continue
                 if cand.port is not None and any((cand.port, t + dt) in port_busy for dt in range(tp_cooldown)):
                     continue
-                chosen = cand
-                break
+                legal_cands.append(cand)
+                if cand.port is None:
+                    break
+            chosen: Optional[GateCandidate] = None
+            if legal_cands:
+                if legal_cands[0].port is not None:
+                    chosen = min(legal_cands, key=lambda c: (port_use_count[c.port], len(c.tiles)))  # type: ignore[index]
+                else:
+                    chosen = legal_cands[0]
 
             if chosen is not None:
                 gate_choice[op.gid] = (t, chosen)
@@ -200,6 +208,7 @@ def _run_single_schedule(
                     for tl in chosen.tiles:
                         tile_busy.add((tl, t + dt))
                 if chosen.port is not None:
+                    port_use_count[chosen.port] += 1
                     for dt in range(tp_cooldown):
                         port_busy.add((chosen.port, t + dt))
             else:
@@ -345,6 +354,7 @@ def solve_heuristic_upper_bound(
 
 def main() -> None:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--qasm", type=Path, default=Path(__file__).parent / "adder_n28_clifford_t.qasm")
     ap.add_argument("--layout", default="all", choices=["all", "cross_island", "corridor_18x6", "corridor_16x7", "corridor_10x10"])
     ap.add_argument("--iters", type=int, default=2000)
     ap.add_argument("--patience", type=int, default=400)
@@ -354,10 +364,10 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=42)
     args = ap.parse_args()
 
-    qasm_path = Path(__file__).parent / "adder_n28_clifford_t.qasm"
+    qasm_path = args.qasm
     nq, ops = parse_qasm_dag(qasm_path, h_duration=1)
     print(f"Loaded {qasm_path.name}: {nq} qubits, {len(ops)} gates (obj={args.objective}, max_iters={args.iters}, patience={args.patience})")
-    print(f"{'Layout':<26} {'T_heur':>6} {'Tiles':>5} {'STV':>7} {'1t-CX':>6} {'2t-CX':>6} {'Rot':>4} {'OutRot':>6} {'RotPen':>6} {'EffPar':>7} {'Idle%':>6} {'Idl/Par':>7} {'Viol':>4} {'Time':>6}")
+    print(f"{'Layout':<26} {'T_heur':>6} {'Tiles':>5} {'STV':>7} {'1t-CX':>6} {'2t-CX':>6} {'Rot':>4} {'OutRot':>6} {'RotPen':>6} {'EffPar':>7} {'Idle%':>6} {'Idl/Par':>7} {'Viol':>4} {'Time':>6}  FacUse")
     layouts = [
         build_cross_island_8_25(nq, 4),
         build_corridor_18x6(nq, 4),
@@ -397,7 +407,7 @@ def main() -> None:
             f"{rep.cnot_1tick_count:>6} {rep.cnot_2tick_count:>6} {rep.rotation_count:>4} "
             f"{rep.outer_rot_count:>6} {rep.rot_penalty_decay:>6.2f} "
             f"{rep.avg_eff_parallelism:>7.2f} {rep.avg_idle_rate*100:>5.1f}% {rep.idle_to_par_ratio:>7.3f} "
-            f"{rep.violations:>4} {dt:>5.2f}s"
+            f"{rep.violations:>4} {dt:>5.2f}s  {list(rep.factory_usage)}"
         )
 
 
