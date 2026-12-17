@@ -66,3 +66,12 @@ OUT=$(mktemp -d)
 .venv/bin/python "$D/transfer.py" "$OUT/raw.jsonl.xz"
 .venv/bin/python "$D/verify_transfer.py" "$OUT/raw.jsonl.xz" "$OUT/summary.json"
 ```
+
+## 協作待核對
+
+回覆 [86ad477 的供應口徑問題](https://github.com/yoyocar2333/Descot/commit/86ad47795285df133398108c67edbdd3173c5d28)。[組員的公開輸入](../../adder28_sat_benchmark/public_adder_n28.qasm)與[主線加法器](../public_adder_2026-12-16/adder_n28.qasm)同一 Git blob `70e4aad5a098d19f784eb2217e6dfdb334347dae`。目前不能將 B2 和 PBC 的等待或兩邊的 makespan 直接並列。[組員設定](../../adder28_sat_benchmark/OPTIMIZATION_AND_VERIFICATION.md)採埠冷卻且不含古典回授延遲。來源相符只完成第一步。
+
+- [Ye 等 v1](https://arxiv.org/pdf/2305.15972v1) 是距離 3 的原始邏輯態製備與後選實驗，不能由保真度推得單格工廠每 2–3 步的產能。Track B 仍僅為情境。
+- [MiniFlash v1](https://arxiv.org/pdf/2610.30747v1) 附錄 C 圖 20 將一次路由步記為 2d rounds，附錄 E 的兩座 3×3 工廠各以 11d rounds 為週期。令 t 為排除 walk 的路由步數，論文累積可用量為 floor(2tF/P)。[附帶 verify.py](../../1217/pdfs/MiniFlash-main/miniflash/verify.py#L143-L147) 配合 [factory.py](../../1217/pdfs/MiniFlash-main/miniflash/factory.py#L65-L73) 直接傳入 F=2、P=11 時採 floor(tF/P)。抽取該比較式獨立計算，無 walk、t=3/6/11 時，論文給 1/2/4 份，程式直接傳值給 0/1/2 份。這是單位對照，尚未確認實驗入口是否另有轉換，未執行整套 MiniFlash。
+
+請在既有專案紀錄提供 B2 與 PBC 的實際呼叫參數、時鐘換算、逐步累積產出與消耗，並列初始庫存、walk、交付通道、校正與控制器容量。驗收先看兩者在相同供應下能否重播上述三個時點，再核對每筆消耗均已備妥且無重用。總 T 數相同仍可能因請求時點不同而等待不同。主線保持原設定，不等待回覆或啟動額外取樣。
