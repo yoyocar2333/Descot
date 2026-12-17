@@ -1,5 +1,9 @@
 # Research continuity
 
+## Corrected Joint transfer (2026-12-18)
+
+Read [the full transfer panel](results/joint_transfer_2026-12-18/README_ZH.md) and replay verify_transfer.py without search. Seen Simon 124 to 108 with identical ordered trials, author 3_17_13 102 to 90 with changed paths and 53 to 65 peak live tiles, H-only encoder 32 tie. Fixed-delay 1/2 sensitivity retains the differences. Next verify actual supply and controller bandwidth before introducing contention. At step 13 the author overlap plan needs three concurrent feedback pairs vs a baseline peak of two. Preserve the original schedules, controls, prior stops, mu=0 and all frozen data. No new noisy runs, physical inference or seed tuning.
+
 ## Public adder conditional corrections (2026-12-17)
 
 Read [the corrected event timeline](results/adder_correction_2026-12-17/README_ZH.md) and run verify_correction.py read-only. Keep the 12/16 instantaneous Joint control and earlier TA models. Each T now waits for internal ZZ/X and a padded conditional S/Sdg slot on a free Z neighbor before a zero-step Z correction. Within this development source at zero extra latency, CX launch vs demand saves 64–84 model steps. Orientation ties. The one helper conflict has a local alternative only. Keep delay 1/2 as sensitivity, no physical conversion. Next validate on another complete seen T source and qualify actual supply/controller resources. No tuning on this case, no DEM, mu=0.
