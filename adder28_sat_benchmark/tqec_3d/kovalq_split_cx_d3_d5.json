@@ -1,0 +1,46 @@
+[
+  {
+    "d": 3,
+    "basis": "Z",
+    "ticks": 122,
+    "qubits": 196,
+    "detectors": 239,
+    "d_graph": 3,
+    "ler": 0.0018,
+    "status": "PASS",
+    "time_s": 0.35
+  },
+  {
+    "d": 3,
+    "basis": "X",
+    "ticks": 122,
+    "qubits": 196,
+    "detectors": 239,
+    "d_graph": 2,
+    "ler": 0.0161,
+    "status": "DISTANCE_DROP",
+    "time_s": 0.35
+  },
+  {
+    "d": 5,
+    "basis": "Z",
+    "ticks": 202,
+    "qubits": 548,
+    "detectors": 1197,
+    "d_graph": 5,
+    "ler": 0.0001,
+    "status": "PASS",
+    "time_s": 1.72
+  },
+  {
+    "d": 5,
+    "basis": "X",
+    "ticks": 202,
+    "qubits": 548,
+    "detectors": 1197,
+    "d_graph": 3,
+    "ler": 0.002,
+    "status": "DISTANCE_DROP",
+    "time_s": 1.69
+  }
+]

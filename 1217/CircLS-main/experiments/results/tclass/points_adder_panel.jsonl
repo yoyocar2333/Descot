@@ -1,0 +1,11 @@
+{"record": "note", "config": "none", "what": "adder_n4 (Y-state approximation) dynamic vs static, d = 3..11 at p = 5e-4 -- panel (b) of fig:dscaling", "provenance": "assembled from development-session shard runs predating the parameterized sampler; per-row seeds and the generating commit were NOT recorded at the time; the d = 11 rows aggregate 24 x 3M-shot shards (see their 'source' field); the sibling tclass dscaling pipeline is PyMatching-only with uniform circuit-level noise", "regenerate": "python experiments/tclass_dscaling.py --program adder_n4 (fresh seeds: statistically compatible values, not byte-identical; d = 3 spot-check 2026-08-24: full 0.0251 vs 0.0238, static 0.0406 vs 0.038, both within sampling error)", "note_added": "2026-08-24"}
+{"config": "full", "d": 3, "ler": 0.0238, "shots": 10000, "errors": 238}
+{"config": "static", "d": 3, "ler": 0.038, "shots": 10000, "errors": 380}
+{"config": "full", "d": 5, "ler": 0.0029857142857142856, "shots": 70000, "errors": 209}
+{"config": "static", "d": 5, "ler": 0.00488, "shots": 50000, "errors": 244}
+{"config": "full", "d": 7, "ler": 0.0003456896551724138, "shots": 1160000, "errors": 401}
+{"config": "static", "d": 7, "ler": 0.0006215384615384616, "shots": 650000, "errors": 404}
+{"config": "full", "d": 9, "ler": 3.05e-05, "shots": 6000000, "errors": 183}
+{"config": "static", "d": 9, "ler": 5.683333333333333e-05, "shots": 6000000, "errors": 341}
+{"config": "full", "d": 11, "ler": 3.0555555555555556e-06, "shots": 72000000, "errors": 220, "source": "d11shards_aggregate_24x3M"}
+{"config": "static", "d": 11, "ler": 6.597222222222222e-06, "shots": 72000000, "errors": 475, "source": "d11shards_aggregate_24x3M"}

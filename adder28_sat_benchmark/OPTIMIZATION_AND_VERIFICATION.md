@@ -38,9 +38,12 @@
 
 ## 二、物理合法性驗證（補齊 `reviews/tactical_1217` 檢查項目）
 
-### 1. 2D Stim + PyMatching 與 CircLS（`d=3, p=0.001`）
-- **KOVAL-Q 1-Beat `2×2` Bell-Ancilla（`verify_kovalq_2d_stim.py`）**：驗證 `(2,0)+(0,2)` 6 段交替邊界、四條邏輯算符流、以及凹角 `(1,0)`（含 weight-3 X 穩定子）與 `(0,1)`（無 weight-3）放置閒置 Data Qubit 時，在獨立不縫合條件下皆維持 `d_graph = 3`。
-- **CircLS `seam=True` L-Turn（`run_circls_lturn_verified.py`）**：5 組案例（含 `2×2` 障礙繞道與 `T-junction`）全數 `PASS_FULL_D3`（`d_graph = 3`, `LER = 0.0006–0.0014`）；加入內凹角 `idle` 位元測試亦維持 `d_graph = 3`。
+### 1. 2D Stim + PyMatching 與 CircLS（`d=3` & `d=5`, `p=0.001`）
+- **KOVAL-Q 1-Beat `2×2` Bell-Ancilla 拆層驗證（`tqec_3d/verify_kovalq_split_cx_d3_d5.py`）**：
+  - 將所有 CX 拆成嚴格 qubit-disjoint 雙位元閘層（`d=3`: 122 TICK、`d=5`: 202 TICK）並重建 detectors：
+  - **`basis = Z`（Control `Z_L`）**：`d=3` 得 `d_graph = 3, LER = 0.0018`（**PASS**）；`d=5` 得 `d_graph = 5, LER = 0.0001`（**PASS**，壓抑 `18×`）。
+  - **`basis = X`（Target `X_L`, 統一 Z-order CX）**：`d=3` 得 `d_graph = 2, LER = 0.0161`、`d=5` 得 `d_graph = 3, LER = 0.0020`（因 `Z`-order CX 與垂直 `X_L` 產生平行 hook error，尚待為 `X`/`Z` 雙基底各自最佳化交錯排程）。
+- **CircLS `seam=True` L-Turn（`1217/CircLS-main/` & `run_circls_lturn_verified.py`）**：已隨本次提交完整附上 `1217/CircLS-main/` 原始碼；5 組案例（含 `2×2` 障礙繞道與 `T-junction`）全數 `PASS_FULL_D3`（`d_graph = 3`, `LER = 0.0006–0.0014`）；加入內凹角 `idle` 位元測試亦維持 `d_graph = 3`。
 
 ### 2. TQEC 3D 時空解碼（`tqec 0.2.0`, `tqec_3d/`）
 - **組合與分類（`verify_tqec_3d_combos.py`, `d=3` & `d=5`）**：
@@ -52,9 +55,10 @@
   - Step 3 (雙側 `LturnOverIdle-1x1-CNOT-1x1-LturnOverIdle`)：`d=3 LER=0.0808` → `d=5 LER=0.0282`（`2.87×`），無連鎖掉碼距。
 - **高碼距掃描（`sweep_distance_to_15.py`, `d=3..15`, 固定 `z=0..4`, `p=0.004`）**：四組構型於 `d=5→15` 均穩定平行下降，結果繪於 `tqec_3d/ler_vs_distance_d3_to_d15.png`。
 
-### 3. 誠實邊界聲明（對齊 `reviews/tactical_1217/README_ZH.md`）
-- 本工具包將上述 Stim / CircLS / TQEC 3D 單次組合之 `d=3..15` 結果作為排程硬約束基礎，**尚未**將整條 `adder_n28` 51 拍連續多閘門轉場編入單一 28-qubit 3D 時空電路。
-- T 工廠採抽象端口冷卻模型（`--factory-mode ports --tp 1`），不含蒸餾錯誤、工廠微架構與控制器古典回饋延遲（`mu=0`）。
+### 3. 誠實邊界聲明與時鐘域對照（對齊 `reviews/tactical_1217/README_ZH.md`）
+- **時鐘域區分**：本工具包的 SAT / 啟發式 `tick` 屬於抽象排程拍（`1-tick 2×2`、標準 `2-tick` 走廊、`2-tick` 旋轉、`1-tick H`），尚未與實體輪數（`KOVAL-Q` `1 beat = d cycles`、`ROTATE_2_tick` Balanced `d+3` / Sequential `2d+2` 輪）做統一實體時鐘換算；`ROTATE_2_tick` 亦尚未完成 CNOT-level 實體 syndrome extraction 全驗證。
+- **全電路範圍**：尚未將整條 `adder_n28` 51 拍連續多閘門轉場編入單一 28-qubit 3D 時空電路。
+- **T 工廠與回饋**：T 工廠採抽象端口冷卻模型（`--factory-mode ports --tp 1`），不含蒸餾錯誤、工廠微架構與控制器古典回饋延遲（`mu=0`）。
 
 ---
 
