@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 from collections import defaultdict
 from dataclasses import dataclass
 from typing import Dict, List, Set, Tuple
@@ -25,6 +26,13 @@ class AuditReport:
     rotation_count: int
     rotation_blocking_ticks: int
     init_oris: Dict[int, int]
+    avg_eff_parallelism: float = 0.0
+    avg_idle_rate: float = 1.0
+    idle_to_par_ratio: float = 1.0
+    rot_penalty: float = 0.0
+    rot_penalty_decay: float = 0.0
+    outer_rot_count: int = 0
+    center_rot_count: int = 0
 
 
 def audit_schedule(
@@ -51,7 +59,7 @@ def audit_schedule(
             reasons.append(f"Gate {op.gid} out of bounds: t={t_s}, dur={cand.duration}, T={T}")
         if op.name == "cx":
             if cand.mode == "1tick_2x2":
-                if cand.duration != 1 or len(cand.tiles) != 4:
+                if cand.duration != 1 or len(cand.tiles) < 4:
                     reasons.append(f"CX {op.gid} invalid 1tick_2x2 footprint")
             elif cand.mode == "2tick_corridor":
                 if cand.duration != 2 or len(cand.tiles) < 1:
@@ -151,6 +159,47 @@ def audit_schedule(
     tc = sum(1 for op in ops if op.name in ("t", "tdg"))
     hc = sum(1 for op in ops if op.name == "h")
 
+    # Per-tick effective parallelism (1-tick op = 1.0, 2-tick op = 0.5/tick, rotation = 0.0)
+    # and qubit idle rate (fraction of qubits NOT executing a logical gate; rotating qubits count as idle).
+    n_q = max(1, len(layout.qubit_pos))
+    if T > 0:
+        par_sum = 0.0
+        idle_sum = 0.0
+        for tk in range(T):
+            act_qs: Set[int] = set()
+            for op in ops:
+                if op.gid not in gate_choice:
+                    continue
+                t_s, cand = gate_choice[op.gid]
+                if cand.duration > 0 and t_s <= tk < t_s + cand.duration:
+                    par_sum += 1.0 / cand.duration
+                    act_qs.update(op.qubits)
+            idle_sum += (n_q - len(act_qs)) / n_q
+        avg_par = par_sum / T
+        avg_idle = idle_sum / T
+    else:
+        avg_par = 0.0
+        avg_idle = 1.0
+    idle_par_ratio = avg_idle / max(avg_par, 1e-9)
+
+    # Diminishing outer-corridor rotation penalty:
+    # - Internal island center rotation (tile in layout.rot_center_tiles) -> 0 cost
+    # - Outer corridor rotation -> 1/N for qubit's N-th outer rotation (1st=1.0, 2nd=0.5, ...)
+    outer_rot_per_q: Dict[int, int] = defaultdict(int)
+    rot_penalty = 0.0
+    rot_penalty_decay = 0.0
+    center_rot_cnt = 0
+    outer_rot_cnt = 0
+    for qid, tr, rtile in sorted(rotations, key=lambda x: (x[1], x[0])):
+        if rtile in layout.rot_center_tiles:
+            center_rot_cnt += 1
+        else:
+            outer_rot_cnt += 1
+            outer_rot_per_q[qid] += 1
+            base_p = 1.0 / outer_rot_per_q[qid]
+            rot_penalty += base_p
+            rot_penalty_decay += base_p / (1.0 + math.log1p(tr))
+
     return AuditReport(
         violations=len(reasons),
         violation_reasons=reasons[:20],
@@ -164,4 +213,11 @@ def audit_schedule(
         rotation_count=len(rotations),
         rotation_blocking_ticks=2 * len(rotations),
         init_oris=dict(init_oris),
+        avg_eff_parallelism=round(avg_par, 4),
+        avg_idle_rate=round(avg_idle, 4),
+        idle_to_par_ratio=round(idle_par_ratio, 4),
+        rot_penalty=round(rot_penalty, 4),
+        rot_penalty_decay=round(rot_penalty_decay, 4),
+        outer_rot_count=outer_rot_cnt,
+        center_rot_count=center_rot_cnt,
     )

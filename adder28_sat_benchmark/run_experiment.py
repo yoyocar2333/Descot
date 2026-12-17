@@ -15,7 +15,16 @@ from typing import Dict, List, Optional, Set, Tuple
 from core.auditor import AuditReport, audit_schedule
 from core.physical_rules import GateCandidate
 from core.qasm_dag import parse_qasm_dag
-from placements.layouts import Coord, PlacementLayout, build_corridor_equal_density, build_cross_island_8_25
+from placements.layouts import (
+    Coord,
+    PlacementLayout,
+    build_corridor_10x10_8668,
+    build_corridor_16x7_1aisle,
+    build_corridor_16x7_3aisle,
+    build_corridor_18x6,
+    build_corridor_equal_density,
+    build_cross_island_8_25,
+)
 from sat_encoder import EncodedProblem, build_cnf
 
 
@@ -64,7 +73,7 @@ def run_kissat_with_guards(
                     status = f"ERROR_{ret}"
                 break
 
-            if time.perf_counter() - t0 > timeout_s:
+            if timeout_s > 0 and time.perf_counter() - t0 > timeout_s:
                 proc.kill()
                 proc.wait()
                 status = "TIMEOUT"
@@ -128,8 +137,16 @@ def decode_and_audit(
 def get_layout(name: str, n_qubits: int, factory_count: int) -> PlacementLayout:
     if name == "cross_island":
         return build_cross_island_8_25(n_qubits, factory_count=factory_count)
-    if name == "corridor":
+    if name in ("corridor", "corridor_17x6"):
         return build_corridor_equal_density(n_qubits, factory_count=factory_count)
+    if name == "corridor_16x7_1aisle":
+        return build_corridor_16x7_1aisle(n_qubits, factory_count=factory_count)
+    if name == "corridor_16x7_3aisle":
+        return build_corridor_16x7_3aisle(n_qubits, factory_count=factory_count)
+    if name == "corridor_10x10_8668":
+        return build_corridor_10x10_8668(n_qubits, factory_count=factory_count)
+    if name == "corridor_18x6":
+        return build_corridor_18x6(n_qubits, factory_count=factory_count)
     raise ValueError(f"Unknown layout: {name}")
 
 
@@ -151,13 +168,22 @@ def run_layout_scan(
     ram_limit_pct: float,
     max_gates: Optional[int],
     keep_cnf: bool,
+    render_figs: bool = True,
 ) -> Dict[str, object]:
     n_qubits, ops = parse_qasm_dag(qasm_path, h_duration=h_ticks, max_gates=max_gates)
     layout = get_layout(layout_name, n_qubits, factory_count=factory_count)
 
     dag_lb = max((op.asap + op.duration for op in ops), default=1)
     start_T = t_min if t_min is not None else dag_lb
-    end_T = t_max if t_max is not None else max(dag_lb * 2 + 40, start_T + 40)
+    if t_max is not None:
+        end_T = t_max
+    else:
+        from heuristic_upper_bound import solve_heuristic_upper_bound
+        t_heur, h_rep = solve_heuristic_upper_bound(
+            ops, layout, factory_mode=factory_mode, tp_cooldown=tp, max_2tick_paths=max_2tick_paths
+        )
+        end_T = max(start_T, t_heur)
+        print(f"[{layout.name}] 2-step lookahead heuristic UB: T_heur={t_heur} (STV={h_rep.stv}, Rot={h_rep.rotation_count}, Viol={h_rep.violations})")
 
     ckpt_path = out_dir / f"{layout.name}_phase{phase}_{factory_mode}_fc{factory_count}_tp{tp}_checkpoint.json"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -244,6 +270,7 @@ def run_layout_scan(
             })
             if best_sat_ref[0] is None or T < int(best_sat_ref[0]["T"]):
                 best_sat_ref[0] = rec
+                best_model_ref[0] = (prob, true_vars)
 
         history[t_key] = rec
         save_ckpt(best_sat_ref[0])
@@ -254,6 +281,7 @@ def run_layout_scan(
         return rec
 
     best_sat_ref: List[Optional[Dict[str, object]]] = [None]
+    best_model_ref: List[Optional[Tuple[EncodedProblem, Set[int]]]] = [None]
     for rec in history.values():
         if rec.get("status") == "SAT":
             if best_sat_ref[0] is None or int(rec["T"]) < int(best_sat_ref[0]["T"]):
@@ -297,6 +325,62 @@ def run_layout_scan(
                     lo = mid + 1
 
     save_ckpt(best_sat_ref[0])
+
+    # Render ceil(T* / 4) 4-panel square-wedge figures for the optimal SAT model
+    if render_figs and best_model_ref[0] is not None:
+        from core.visualizer import render_schedule_figures
+        b_prob, b_tv = best_model_ref[0]
+        g_choice = {
+            gid: (t, b_prob.gate_cands[gid][cid])
+            for (gid, t, cid), var in b_prob.x_vars.items()
+            if var in b_tv
+        }
+        rots = [
+            (qid, t, rtile)
+            for (qid, t, rtile), var in b_prob.rot_vars.items()
+            if var in b_tv
+        ]
+        i_oris = {
+            q: (1 if b_prob.ori_vars[(q, 0)] in b_tv else 0)
+            for q in b_prob.layout.qubit_pos
+        }
+        prefix = f"{layout.name}_T{b_prob.T}_phase{phase}_{factory_mode}_fc{factory_count}_tp{tp}"
+        sched_path = out_dir / f"{prefix}_schedule.json"
+        sched_path.write_text(
+            json.dumps(
+                {
+                    "T": b_prob.T,
+                    "init_oris": {str(k): v for k, v in sorted(i_oris.items())},
+                    "rotations": [{"q": q, "t": t, "tile": list(rt)} for q, t, rt in rots],
+                    "gates": [
+                        {
+                            "gid": op.gid,
+                            "op": op.name,
+                            "qubits": list(op.qubits),
+                            "t_start": g_choice[op.gid][0],
+                            "t_end": g_choice[op.gid][0] + g_choice[op.gid][1].duration,
+                            "mode": g_choice[op.gid][1].mode,
+                            "tiles": [list(tl) for tl in g_choice[op.gid][1].tiles],
+                        }
+                        for op in b_prob.ops
+                    ],
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        figs_zip = render_schedule_figures(
+            T_opt=b_prob.T,
+            ops=b_prob.ops,
+            layout=b_prob.layout,
+            gate_choice=g_choice,
+            rotations=rots,
+            init_oris=i_oris,
+            out_dir=out_dir,
+            prefix=prefix,
+        )
+        print(f"[{layout.name}] Rendered figures -> {figs_zip}")
+
     return json.loads(ckpt_path.read_text(encoding="utf-8"))
 
 
@@ -304,25 +388,49 @@ def main() -> None:
     p = argparse.ArgumentParser(description="adder_n28 SAT lower-bound & verification")
     p.add_argument("--qasm", type=Path, default=Path(__file__).parent / "adder_n28_clifford_t.qasm")
     p.add_argument("--kissat", type=str, default="kissat")
-    p.add_argument("--layout", choices=["cross_island", "corridor", "both"], default="both")
+    p.add_argument(
+        "--layout",
+        choices=[
+            "cross_island",
+            "corridor",
+            "corridor_17x6",
+            "corridor_16x7_1aisle",
+            "corridor_16x7_3aisle",
+            "corridor_10x10_8668",
+            "corridor_18x6",
+            "both",
+            "all",
+        ],
+        default="all",
+    )
     p.add_argument("--phase", choices=["A", "B"], default="B")
     p.add_argument("--factory-mode", choices=["ports", "always_supply"], default="ports")
-    p.add_argument("--factory-count", type=int, choices=[4, 6, 8], default=6)
+    p.add_argument("--factory-count", type=int, choices=[4, 6, 8], default=4)
     p.add_argument("--tp", type=int, default=1)
     p.add_argument("--h-ticks", type=int, default=1)
     p.add_argument("--search", choices=["binary", "linear"], default="binary")
     p.add_argument("--max-2tick-paths", type=int, default=8)
     p.add_argument("--t-min", type=int, default=None)
     p.add_argument("--t-max", type=int, default=None)
-    p.add_argument("--timeout", type=int, default=300)
+    p.add_argument("--timeout", type=int, default=0, help="Per-T timeout in seconds (0 = unlimited)")
     p.add_argument("--ram-limit-pct", type=float, default=80.0)
     p.add_argument("--out-dir", type=Path, default=Path(__file__).parent / "checkpoints")
     p.add_argument("--smoke", action="store_true", help="Run tiny 4-gate smoke test")
     p.add_argument("--keep-cnf", action="store_true")
+    p.add_argument("--no-render", action="store_true", help="Skip PNG figure rendering")
     args = p.parse_args()
 
     max_gates = 4 if args.smoke else None
-    layouts = ["cross_island", "corridor"] if args.layout == "both" else [args.layout]
+    if args.layout == "both":
+        layouts = ["cross_island", "corridor_10x10_8668"]
+    elif args.layout == "all":
+        layouts = [
+            "cross_island",
+            "corridor_18x6",
+            "corridor_10x10_8668",
+        ]
+    else:
+        layouts = [args.layout]
     results = []
     for lname in layouts:
         res = run_layout_scan(
@@ -343,6 +451,7 @@ def main() -> None:
             ram_limit_pct=args.ram_limit_pct,
             max_gates=max_gates,
             keep_cnf=args.keep_cnf,
+            render_figs=not args.no_render,
         )
         results.append(res)
 

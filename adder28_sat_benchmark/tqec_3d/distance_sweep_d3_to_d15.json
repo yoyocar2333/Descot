@@ -1,0 +1,290 @@
+{
+  "1x1_straight_wire": [
+    {
+      "d": 3,
+      "k": 1,
+      "shots": 10000,
+      "errors": 1616,
+      "ler": 0.1616,
+      "ler_plot": 0.1616,
+      "qubits": 25,
+      "time_s": 1.6
+    },
+    {
+      "d": 5,
+      "k": 2,
+      "shots": 10000,
+      "errors": 1854,
+      "ler": 0.1854,
+      "ler_plot": 0.1854,
+      "qubits": 61,
+      "time_s": 2.95
+    },
+    {
+      "d": 7,
+      "k": 3,
+      "shots": 10000,
+      "errors": 1702,
+      "ler": 0.1702,
+      "ler_plot": 0.1702,
+      "qubits": 113,
+      "time_s": 12.57
+    },
+    {
+      "d": 9,
+      "k": 4,
+      "shots": 10000,
+      "errors": 1420,
+      "ler": 0.142,
+      "ler_plot": 0.142,
+      "qubits": 181,
+      "time_s": 10.51
+    },
+    {
+      "d": 11,
+      "k": 5,
+      "shots": 25000,
+      "errors": 3106,
+      "ler": 0.12424,
+      "ler_plot": 0.12424,
+      "qubits": 265,
+      "time_s": 34.52
+    },
+    {
+      "d": 13,
+      "k": 6,
+      "shots": 25000,
+      "errors": 2584,
+      "ler": 0.10336,
+      "ler_plot": 0.10336,
+      "qubits": 365,
+      "time_s": 60.31
+    },
+    {
+      "d": 15,
+      "k": 7,
+      "shots": 25000,
+      "errors": 2125,
+      "ler": 0.085,
+      "ler_plot": 0.085,
+      "qubits": 481,
+      "time_s": 115.21
+    }
+  ],
+  "2x2_cnot_core": [
+    {
+      "d": 3,
+      "k": 1,
+      "shots": 10000,
+      "errors": 3573,
+      "ler": 0.3573,
+      "ler_plot": 0.3573,
+      "qubits": 81,
+      "time_s": 2.43
+    },
+    {
+      "d": 5,
+      "k": 2,
+      "shots": 10000,
+      "errors": 3777,
+      "ler": 0.3777,
+      "ler_plot": 0.3777,
+      "qubits": 193,
+      "time_s": 5.77
+    },
+    {
+      "d": 7,
+      "k": 3,
+      "shots": 10000,
+      "errors": 3378,
+      "ler": 0.3378,
+      "ler_plot": 0.3378,
+      "qubits": 353,
+      "time_s": 27.14
+    },
+    {
+      "d": 9,
+      "k": 4,
+      "shots": 10000,
+      "errors": 2912,
+      "ler": 0.2912,
+      "ler_plot": 0.2912,
+      "qubits": 561,
+      "time_s": 27.34
+    },
+    {
+      "d": 11,
+      "k": 5,
+      "shots": 25000,
+      "errors": 6412,
+      "ler": 0.25648,
+      "ler_plot": 0.25648,
+      "qubits": 817,
+      "time_s": 111.8
+    },
+    {
+      "d": 13,
+      "k": 6,
+      "shots": 25000,
+      "errors": 5558,
+      "ler": 0.22232,
+      "ler_plot": 0.22232,
+      "qubits": 1121,
+      "time_s": 218.85
+    },
+    {
+      "d": 15,
+      "k": 7,
+      "shots": 25000,
+      "errors": 4611,
+      "ler": 0.18444,
+      "ler_plot": 0.18444,
+      "qubits": 1473,
+      "time_s": 384.17
+    }
+  ],
+  "2x2_plus_1x1_ext": [
+    {
+      "d": 3,
+      "k": 1,
+      "shots": 10000,
+      "errors": 3839,
+      "ler": 0.3839,
+      "ler_plot": 0.3839,
+      "qubits": 137,
+      "time_s": 3.68
+    },
+    {
+      "d": 5,
+      "k": 2,
+      "shots": 10000,
+      "errors": 4144,
+      "ler": 0.4144,
+      "ler_plot": 0.4144,
+      "qubits": 325,
+      "time_s": 7.22
+    },
+    {
+      "d": 7,
+      "k": 3,
+      "shots": 10000,
+      "errors": 3708,
+      "ler": 0.3708,
+      "ler_plot": 0.3708,
+      "qubits": 593,
+      "time_s": 25.3
+    },
+    {
+      "d": 9,
+      "k": 4,
+      "shots": 10000,
+      "errors": 3319,
+      "ler": 0.3319,
+      "ler_plot": 0.3319,
+      "qubits": 941,
+      "time_s": 32.06
+    },
+    {
+      "d": 11,
+      "k": 5,
+      "shots": 25000,
+      "errors": 7087,
+      "ler": 0.28348,
+      "ler_plot": 0.28348,
+      "qubits": 1369,
+      "time_s": 139.47
+    },
+    {
+      "d": 13,
+      "k": 6,
+      "shots": 25000,
+      "errors": 6089,
+      "ler": 0.24356,
+      "ler_plot": 0.24356,
+      "qubits": 1877,
+      "time_s": 288.11
+    },
+    {
+      "d": 15,
+      "k": 7,
+      "shots": 25000,
+      "errors": 5188,
+      "ler": 0.20752,
+      "ler_plot": 0.20752,
+      "qubits": 2465,
+      "time_s": 541.75
+    }
+  ],
+  "2x2_1x1_Lturn_idle": [
+    {
+      "d": 3,
+      "k": 1,
+      "shots": 10000,
+      "errors": 4659,
+      "ler": 0.4659,
+      "ler_plot": 0.4659,
+      "qubits": 190,
+      "time_s": 4.91
+    },
+    {
+      "d": 5,
+      "k": 2,
+      "shots": 10000,
+      "errors": 4835,
+      "ler": 0.4835,
+      "ler_plot": 0.4835,
+      "qubits": 452,
+      "time_s": 10.84
+    },
+    {
+      "d": 7,
+      "k": 3,
+      "shots": 10000,
+      "errors": 4375,
+      "ler": 0.4375,
+      "ler_plot": 0.4375,
+      "qubits": 826,
+      "time_s": 32.19
+    },
+    {
+      "d": 9,
+      "k": 4,
+      "shots": 10000,
+      "errors": 3952,
+      "ler": 0.3952,
+      "ler_plot": 0.3952,
+      "qubits": 1312,
+      "time_s": 61.26
+    },
+    {
+      "d": 11,
+      "k": 5,
+      "shots": 25000,
+      "errors": 8782,
+      "ler": 0.35128,
+      "ler_plot": 0.35128,
+      "qubits": 1910,
+      "time_s": 249.76
+    },
+    {
+      "d": 13,
+      "k": 6,
+      "shots": 25000,
+      "errors": 7516,
+      "ler": 0.30064,
+      "ler_plot": 0.30064,
+      "qubits": 2620,
+      "time_s": 491.32
+    },
+    {
+      "d": 15,
+      "k": 7,
+      "shots": 25000,
+      "errors": 6603,
+      "ler": 0.26412,
+      "ler_plot": 0.26412,
+      "qubits": 3442,
+      "time_s": 837.92
+    }
+  ]
+}

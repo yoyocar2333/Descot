@@ -1,0 +1,65 @@
+[
+  {
+    "name": "step1_straight_ext_cnot",
+    "results": {
+      "d3": {
+        "status": "PASS",
+        "d_graph": 3,
+        "d_target": 3,
+        "ler": 0.0292,
+        "num_qubits": 137,
+        "num_detectors": 296
+      },
+      "d5": {
+        "status": "PASS",
+        "d_graph": 5,
+        "d_target": 5,
+        "ler": 0.0106,
+        "num_qubits": 325,
+        "num_detectors": 1416
+      }
+    }
+  },
+  {
+    "name": "step2_one_lturn_idle_cnot",
+    "results": {
+      "d3": {
+        "status": "PASS",
+        "d_graph": 3,
+        "d_target": 3,
+        "ler": 0.059,
+        "num_qubits": 190,
+        "num_detectors": 496
+      },
+      "d5": {
+        "status": "PASS",
+        "d_graph": 5,
+        "d_target": 5,
+        "ler": 0.0168,
+        "num_qubits": 452,
+        "num_detectors": 2400
+      }
+    }
+  },
+  {
+    "name": "step3_both_lturn_idle_cnot",
+    "results": {
+      "d3": {
+        "status": "PASS",
+        "d_graph": 3,
+        "d_target": 3,
+        "ler": 0.0808,
+        "num_qubits": 243,
+        "num_detectors": 744
+      },
+      "d5": {
+        "status": "PASS",
+        "d_graph": 5,
+        "d_target": 5,
+        "ler": 0.0282,
+        "num_qubits": 579,
+        "num_detectors": 3624
+      }
+    }
+  }
+]

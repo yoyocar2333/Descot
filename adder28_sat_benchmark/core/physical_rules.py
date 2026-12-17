@@ -86,40 +86,162 @@ def _kovalq_8_symmetries() -> List[Tuple[Coord, Coord, Coord, Coord]]:
 KOVALQ_SYMMETRIES = _kovalq_8_symmetries()
 
 
+def _bfs_corridor_paths(
+    layout: PlacementLayout,
+    entry: Coord,
+    target_pos: Coord,
+    blocked: Set[Coord],
+    max_len: int = 8,
+    max_paths: int = 3,
+) -> List[Tuple[Coord, ...]]:
+    """Shortest simple paths inside corridor_tiles from `entry` to any tile adjacent to `target_pos`."""
+    if entry not in layout.corridor_tiles or entry in blocked:
+        return []
+    goals = {
+        (target_pos[0] + dr, target_pos[1] + dc)
+        for dr, dc in ((-1, 0), (1, 0), (0, 1), (0, -1))
+        if (target_pos[0] + dr, target_pos[1] + dc) in layout.corridor_tiles
+        and (target_pos[0] + dr, target_pos[1] + dc) not in blocked
+    }
+    if not goals:
+        return []
+    if entry in goals:
+        return [(entry,)]
+
+    q = deque([(entry, (entry,))])
+    best_dist: Dict[Coord, int] = {entry: 1}
+    results: List[Tuple[Coord, ...]] = []
+    min_found: Optional[int] = None
+
+    while q:
+        cur, path = q.popleft()
+        if min_found is not None and len(path) >= min_found:
+            continue
+        if len(path) >= max_len:
+            continue
+        for dr, dc in ((-1, 0), (1, 0), (0, 1), (0, -1)):
+            nxt = (cur[0] + dr, cur[1] + dc)
+            if nxt in path or nxt in blocked or nxt not in layout.corridor_tiles:
+                continue
+            npath = path + (nxt,)
+            if nxt in goals:
+                if min_found is None:
+                    min_found = len(npath)
+                results.append(npath)
+                if len(results) >= max_paths * 2:
+                    break
+                continue
+            if len(npath) <= best_dist.get(nxt, 10**9) + 1:
+                if nxt not in best_dist:
+                    best_dist[nxt] = len(npath)
+                q.append((nxt, npath))
+        if len(results) >= max_paths * 2:
+            break
+
+    results.sort(key=lambda p: (len(p), count_turns(p)))
+    return results[:max_paths]
+
+
 def find_1tick_cnot_candidates(
     layout: PlacementLayout,
     ctrl: int,
     tgt: int,
+    max_ext: int = 8,
+    max_cands: int = 12,
     start_cid: int = 0,
 ) -> List[GateCandidate]:
-    """Find all valid 1-tick 2x2 Bell-Ancilla CNOT placements for (ctrl, tgt)."""
+    """
+    Find valid 1-tick 2x2 Bell-Ancilla CNOT placements for (ctrl, tgt),
+    including CircLS-verified (d=3, PASS_FULL_D3) 1x1 corridor extensions with L-turns
+    and adjacent idle qubits. Uses round-robin across (c_ori, t_ori) buckets so
+    no orientation pair is starved.
+    """
     c_pos = layout.qubit_pos[ctrl]
     t_pos = layout.qubit_pos[tgt]
-    cands: List[GateCandidate] = []
-    cid = start_cid
+    buckets: Dict[Tuple[int, int], List[Tuple[int, int, Tuple[Coord, ...]]]] = {}
+    seen_footprints: Set[Tuple[Tuple[Coord, ...], int, int]] = set()
 
     for r0 in range(layout.rows - 1):
         for c0 in range(layout.cols - 1):
             block = ((r0, c0), (r0, c0 + 1), (r0 + 1, c0), (r0 + 1, c0 + 1))
             if not all(tile in layout.corridor_tiles for tile in block):
                 continue
+            block_set = set(block)
             for c_rel, c_touch_rel, t_rel, t_touch_rel in KOVALQ_SYMMETRIES:
-                if (r0 + c_rel[0], c0 + c_rel[1]) == c_pos and (r0 + t_rel[0], c0 + t_rel[1]) == t_pos:
-                    c_touch = (r0 + c_touch_rel[0], c0 + c_touch_rel[1])
-                    t_touch = (r0 + t_touch_rel[0], c0 + t_touch_rel[1])
-                    c_ori = required_ori_for_edge(edge_dir_between(c_pos, c_touch), "X")
-                    t_ori = required_ori_for_edge(edge_dir_between(t_pos, t_touch), "Z")
-                    cands.append(
-                        GateCandidate(
-                            cid=cid,
-                            mode="1tick_2x2",
-                            duration=1,
-                            tiles=block,
-                            ctrl_ori=c_ori,
-                            tgt_ori=t_ori,
-                        )
-                    )
-                    cid += 1
+                c_out_dr = c_rel[0] - c_touch_rel[0]
+                c_out_dc = c_rel[1] - c_touch_rel[1]
+                t_out_dr = t_rel[0] - t_touch_rel[0]
+                t_out_dc = t_rel[1] - t_touch_rel[1]
+
+                c_touch = (r0 + c_touch_rel[0], c0 + c_touch_rel[1])
+                t_touch = (r0 + t_touch_rel[0], c0 + t_touch_rel[1])
+                c_entry = (c_touch[0] + c_out_dr, c_touch[1] + c_out_dc)
+                t_entry = (t_touch[0] + t_out_dr, t_touch[1] + t_out_dc)
+
+                if abs(c_entry[0] - c_pos[0]) + abs(c_entry[1] - c_pos[1]) > max_ext + 1:
+                    continue
+                if abs(t_entry[0] - t_pos[0]) + abs(t_entry[1] - t_pos[1]) > max_ext + 1:
+                    continue
+
+                if c_entry == c_pos:
+                    c_exts: List[Tuple[Coord, ...]] = [()]
+                    c_last_touches = [c_touch]
+                else:
+                    c_exts = _bfs_corridor_paths(layout, c_entry, c_pos, block_set, max_len=max_ext, max_paths=2)
+                    c_last_touches = [p[-1] for p in c_exts]
+
+                if not c_exts:
+                    continue
+
+                for c_ext, c_last in zip(c_exts, c_last_touches):
+                    c_ori = required_ori_for_edge(edge_dir_between(c_pos, c_last), "X")
+                    blocked_for_t = block_set | set(c_ext)
+                    if t_entry == t_pos:
+                        t_exts: List[Tuple[Coord, ...]] = [()]
+                        t_last_touches = [t_touch]
+                    else:
+                        t_exts = _bfs_corridor_paths(layout, t_entry, t_pos, blocked_for_t, max_len=max_ext, max_paths=2)
+                        t_last_touches = [p[-1] for p in t_exts]
+
+                    for t_ext, t_last in zip(t_exts, t_last_touches):
+                        all_tiles = block + c_ext + t_ext
+                        if len(set(all_tiles)) != len(all_tiles):
+                            continue
+                        t_ori = required_ori_for_edge(edge_dir_between(t_pos, t_last), "Z")
+                        fp_key = (tuple(sorted(all_tiles)), c_ori, t_ori)
+                        if fp_key in seen_footprints:
+                            continue
+                        seen_footprints.add(fp_key)
+                        turns = count_turns((c_touch,) + c_ext + (c_pos,)) + count_turns((t_touch,) + t_ext + (t_pos,))
+                        buckets.setdefault((c_ori, t_ori), []).append((len(all_tiles), turns, all_tiles))
+
+    for k in buckets:
+        buckets[k].sort(key=lambda x: (x[0], x[1]))
+    ordered_keys = sorted(buckets.keys(), key=lambda k: (buckets[k][0][0], buckets[k][0][1]))
+    kept: List[Tuple[Tuple[Coord, ...], int, int]] = []
+    idx = 0
+    while len(kept) < max_cands:
+        added = False
+        for k in ordered_keys:
+            if idx < len(buckets[k]) and len(kept) < max_cands:
+                kept.append((buckets[k][idx][2], k[0], k[1]))
+                added = True
+        if not added:
+            break
+        idx += 1
+
+    cands: List[GateCandidate] = []
+    for i, (all_tiles, c_ori, t_ori) in enumerate(kept):
+        cands.append(
+            GateCandidate(
+                cid=start_cid + i,
+                mode="1tick_2x2",
+                duration=1,
+                tiles=all_tiles,
+                ctrl_ori=c_ori,
+                tgt_ori=t_ori,
+            )
+        )
     return cands
 
 
@@ -157,33 +279,60 @@ def find_2tick_cnot_candidates(
         return []
 
     found_paths: List[Tuple[Coord, ...]] = []
-    q: deque[Tuple[Coord, ...]] = deque((s,) for s in start_tiles)
-    seen_len_limit = max_path_len
-    visited_best_len: Dict[Coord, int] = {s: 1 for s in start_tiles}
+    buckets: Dict[Tuple[int, int], List[Tuple[Coord, ...]]] = {}
 
-    while q and len(found_paths) < max_paths_per_pair * 4:
-        path = q.popleft()
-        if len(path) > seen_len_limit:
+    # Run independent shortest-path BFS per (start_tile, end_tile) pair so no exit/entry
+    # orientation of a corner qubit is ever blocked by a shorter path to another end_tile.
+    for s in start_tiles:
+        c_ori = required_ori_for_edge(edge_dir_between(c_pos, s), "X")
+        for e in sorted(end_set):
+            t_ori = required_ori_for_edge(edge_dir_between(t_pos, e), "Z")
+            if s == e:
+                path = (s,)
+                buckets.setdefault((c_ori, t_ori), []).append(path)
+                found_paths.append(path)
+                continue
+            q: deque[Tuple[Coord, ...]] = deque([(s,)])
+            vis: Dict[Coord, int] = {s: 1}
+            local_found = 0
+            local_limit = max_path_len
+            while q and local_found < 3:
+                path = q.popleft()
+                if len(path) > local_limit:
+                    break
+                cur = path[-1]
+                for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+                    nb = (cur[0] + dr, cur[1] + dc)
+                    if nb not in layout.corridor_tiles or nb in path:
+                        continue
+                    nxt = path + (nb,)
+                    if nb == e:
+                        buckets.setdefault((c_ori, t_ori), []).append(nxt)
+                        found_paths.append(nxt)
+                        local_found += 1
+                        if local_found == 1:
+                            local_limit = min(max_path_len, len(nxt) + 2)
+                        continue
+                    if len(nxt) < local_limit and len(nxt) <= vis.get(nb, 10**9) + 1:
+                        if len(nxt) < vis.get(nb, 10**9):
+                            vis[nb] = len(nxt)
+                        q.append(nxt)
+
+    # Round-robin across (ctrl_ori, tgt_ori) buckets so no corner orientation is starved
+    for k in buckets:
+        buckets[k].sort(key=lambda p: (len(p), count_turns(p)))
+    kept: List[Tuple[Coord, ...]] = []
+    idx = 0
+    ordered_keys = sorted(buckets.keys(), key=lambda k: (len(buckets[k][0]), count_turns(buckets[k][0])))
+    while len(kept) < max_paths_per_pair:
+        added = False
+        for k in ordered_keys:
+            if idx < len(buckets[k]) and len(kept) < max_paths_per_pair:
+                kept.append(buckets[k][idx])
+                added = True
+        if not added:
             break
-        cur = path[-1]
-        if cur in end_set:
-            found_paths.append(path)
-            if len(found_paths) == 1:
-                seen_len_limit = min(max_path_len, len(path) + 4)
-            continue
-        if len(path) >= seen_len_limit:
-            continue
-        for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-            nb = (cur[0] + dr, cur[1] + dc)
-            if nb in layout.corridor_tiles and nb not in path:
-                # Relaxed slack (+4) to preserve valid detours around congested corridors
-                if len(path) + 1 <= visited_best_len.get(nb, 10**9) + 4:
-                    if len(path) + 1 < visited_best_len.get(nb, 10**9):
-                        visited_best_len[nb] = len(path) + 1
-                    q.append(path + (nb,))
-
-    found_paths.sort(key=lambda p: (len(p), count_turns(p)))
-    kept = found_paths[:max_paths_per_pair]
+        idx += 1
 
     cands: List[GateCandidate] = []
     cid = start_cid
@@ -218,10 +367,12 @@ def find_t_candidates(
     - always_supply: 1 tick, no factory port contention.
     """
     q_pos = layout.qubit_pos[qubit]
+    port_set = set(layout.factory_ports)
     adj_corridors = [
         (q_pos[0] + dr, q_pos[1] + dc)
         for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1))
         if (q_pos[0] + dr, q_pos[1] + dc) in layout.corridor_tiles
+        or (factory_mode == "ports" and (q_pos[0] + dr, q_pos[1] + dc) in port_set)
     ]
     if factory_mode == "always_supply":
         oris_seen: Set[int] = set()
@@ -244,49 +395,54 @@ def find_t_candidates(
                 cid += 1
         return cands
 
-    # factory_mode == "ports": find diverse paths across multiple factory ports
+    # factory_mode == "ports": run BFS per adjacent exit tile so BOTH orientations (0 and 1)
+    # of a corner qubit are guaranteed to get paths to factory ports!
     max_path_len = layout.rows + layout.cols
     port_set = set(layout.factory_ports)
-    paths_by_port: Dict[Coord, List[Tuple[Coord, ...]]] = {}
-    q: deque[Tuple[Coord, ...]] = deque((s,) for s in adj_corridors)
-    visited: Dict[Coord, int] = {s: 1 for s in adj_corridors}
+    by_ori: Dict[int, List[Tuple[Tuple[Coord, ...], Coord]]] = {}
 
-    while q:
-        path = q.popleft()
-        cur = path[-1]
-        if cur in port_set:
-            plist = paths_by_port.setdefault(cur, [])
-            if len(plist) < 2:
-                plist.append(path)
-            if len(paths_by_port) == len(port_set) and all(len(v) >= 1 for v in paths_by_port.values()):
-                break
+    for s in adj_corridors:
+        req_ori = required_ori_for_edge(edge_dir_between(q_pos, s), "X")
+        if s in port_set:
+            by_ori.setdefault(req_ori, []).append(((s,), s))
             continue
-        if len(path) >= max_path_len:
-            continue
-        for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-            nb = (cur[0] + dr, cur[1] + dc)
-            if nb in layout.corridor_tiles and nb not in path:
-                if len(path) + 1 <= visited.get(nb, 10**9) + 2:
-                    if len(path) + 1 < visited.get(nb, 10**9):
-                        visited[nb] = len(path) + 1
-                    q.append(path + (nb,))
+        q: deque[Tuple[Coord, ...]] = deque([(s,)])
+        vis: Dict[Coord, int] = {s: 1}
+        ports_seen: Set[Coord] = set()
+        while q and len(ports_seen) < len(port_set):
+            path = q.popleft()
+            if len(path) >= max_path_len:
+                continue
+            cur = path[-1]
+            for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+                nb = (cur[0] + dr, cur[1] + dc)
+                if (nb in layout.corridor_tiles or nb in port_set) and nb not in path:
+                    nxt = path + (nb,)
+                    if nb in port_set:
+                        if nb not in ports_seen:
+                            ports_seen.add(nb)
+                            by_ori.setdefault(req_ori, []).append((nxt, nb))
+                        continue
+                    if len(nxt) <= vis.get(nb, 10**9):
+                        if len(nxt) < vis.get(nb, 10**9):
+                            vis[nb] = len(nxt)
+                        q.append(nxt)
 
-    # Collect best path per port first (ensuring port diversity), then extras sorted by (len, turns)
+    for k in by_ori:
+        by_ori[k].sort(key=lambda item: (len(item[0]), count_turns(item[0])))
+
     all_port_paths: List[Tuple[Tuple[Coord, ...], Coord]] = []
-    for port, plist in paths_by_port.items():
-        plist.sort(key=lambda p: (len(p), count_turns(p)))
-        all_port_paths.append((plist[0], port))
-    all_port_paths.sort(key=lambda item: (len(item[0]), count_turns(item[0])))
-
-    if len(all_port_paths) < max_t_paths:
-        extras: List[Tuple[Tuple[Coord, ...], Coord]] = []
-        for port, plist in paths_by_port.items():
-            for p in plist[1:]:
-                extras.append((p, port))
-        extras.sort(key=lambda item: (len(item[0]), count_turns(item[0])))
-        all_port_paths.extend(extras[: max_t_paths - len(all_port_paths)])
-    else:
-        all_port_paths = all_port_paths[:max_t_paths]
+    idx = 0
+    ori_keys = sorted(by_ori.keys())
+    while len(all_port_paths) < max_t_paths:
+        added = False
+        for k in ori_keys:
+            if idx < len(by_ori[k]) and len(all_port_paths) < max_t_paths:
+                all_port_paths.append(by_ori[k][idx])
+                added = True
+        if not added:
+            break
+        idx += 1
 
     cands = []
     cid = start_cid

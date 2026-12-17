@@ -1,0 +1,92 @@
+[
+  {
+    "name": "standard_cnot_3d",
+    "results": {
+      "d3": {
+        "status": "PASS",
+        "d_graph": 3,
+        "d_target": 3,
+        "ler": 0.0292,
+        "num_qubits": 81,
+        "num_detectors": 256
+      },
+      "d5": {
+        "status": "PASS",
+        "d_graph": 5,
+        "d_target": 5,
+        "ler": 0.0116,
+        "num_qubits": 193,
+        "num_detectors": 1248
+      }
+    }
+  },
+  {
+    "name": "lturn_corridor_3d",
+    "results": {
+      "d3": {
+        "status": "PASS",
+        "d_graph": 3,
+        "d_target": 3,
+        "ler": 0.0166,
+        "num_qubits": 81,
+        "num_detectors": 160
+      },
+      "d5": {
+        "status": "PASS",
+        "d_graph": 5,
+        "d_target": 5,
+        "ler": 0.0036,
+        "num_qubits": 193,
+        "num_detectors": 768
+      }
+    }
+  },
+  {
+    "name": "lturn_with_idle_inner_corner_3d",
+    "results": {
+      "d3": {
+        "status": "PASS",
+        "d_graph": 3,
+        "d_target": 3,
+        "ler": 0.025,
+        "num_qubits": 106,
+        "num_detectors": 256
+      },
+      "d5": {
+        "status": "PASS",
+        "d_graph": 5,
+        "d_target": 5,
+        "ler": 0.0104,
+        "num_qubits": 254,
+        "num_detectors": 1248
+      }
+    }
+  },
+  {
+    "name": "h_flip_temporal_3d",
+    "results": {
+      "d3": {
+        "status": "PASS",
+        "d_graph": 3,
+        "d_target": 3,
+        "ler": 0.0096,
+        "num_qubits": 25,
+        "num_detectors": 80
+      },
+      "d5": {
+        "status": "PASS",
+        "d_graph": 5,
+        "d_target": 5,
+        "ler": 0.002,
+        "num_qubits": 61,
+        "num_detectors": 384
+      }
+    }
+  },
+  {
+    "name": "invalid_boundary_mismatch_3d",
+    "results": {},
+    "status": "COMPILE_IMPOSSIBLE",
+    "error": "TQECError: Cannot infer a valid pipe kind from the cubes."
+  }
+]
