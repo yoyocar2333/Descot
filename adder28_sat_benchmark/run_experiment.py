@@ -292,6 +292,17 @@ def run_layout_scan(
             rec = eval_T(T, best_sat_ref)
             if rec["status"] in ("SAT", "TIMEOUT", "MEMOUT"):
                 break
+    elif search_mode == "descending":
+        for T in range(end_T, start_T - 1, -1):
+            rec = eval_T(T, best_sat_ref)
+            if rec["status"] != "SAT":
+                b_t = best_sat_ref[0]["T"] if best_sat_ref[0] else None
+                print(
+                    f"[{layout.name} | Phase {phase}] Descending stopped at T={T} "
+                    f"({rec['status']} treated as UNSAT bound); best_sat={b_t}",
+                    flush=True,
+                )
+                break
     else:
         # Binary search:
         # 1) Find an upper SAT bound `hi` starting from min(end_T, max(start_T + 8, start_T * 2))
@@ -408,7 +419,7 @@ def main() -> None:
     p.add_argument("--factory-count", type=int, choices=[4, 6, 8], default=4)
     p.add_argument("--tp", type=int, default=1)
     p.add_argument("--h-ticks", type=int, default=1)
-    p.add_argument("--search", choices=["binary", "linear"], default="binary")
+    p.add_argument("--search", choices=["binary", "linear", "descending"], default="binary")
     p.add_argument("--max-2tick-paths", type=int, default=8)
     p.add_argument("--t-min", type=int, default=None)
     p.add_argument("--t-max", type=int, default=None)
