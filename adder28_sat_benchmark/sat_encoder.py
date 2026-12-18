@@ -99,6 +99,60 @@ class StreamingCNFWriter:
         self.add_amo(lits)
 
 
+def add_sinz_at_most_k(
+    w: StreamingCNFWriter,
+    lits: Sequence[int],
+    k: int,
+) -> List[int]:
+    """
+    Sinz sequential counter enforcing sum(lits) <= k.
+    Returns indicator literals [ge_1, ge_2, ..., ge_k] where ge_j is true if sum >= j.
+    """
+    n = len(lits)
+    if n == 0 or k <= 0:
+        if k <= 0:
+            for l in lits:
+                w.add_clause((-l,))
+        return []
+    if n <= k:
+        # Still build indicators if needed? Caller checks len, or just build up to min(n, k)
+        pass
+    # s[i][j] for j in 0..k-1: at least j+1 of lits[0..i] are true
+    prev_s: List[int] = []
+    for i, x in enumerate(lits):
+        cols = min(i + 1, k)
+        cur_s = [w.new_var() for _ in range(cols)]
+        w.add_clause((-x, cur_s[0]))
+        if i > 0:
+            for j in range(min(i, k)):
+                w.add_clause((-prev_s[j], cur_s[j]))
+            for j in range(1, cols):
+                w.add_clause((-x, -prev_s[j - 1], cur_s[j]))
+            if len(prev_s) == k:
+                w.add_clause((-x, -prev_s[k - 1]))
+        prev_s = cur_s
+    return prev_s
+
+
+def detect_central_edge_qubits(layout: PlacementLayout) -> set[int]:
+    """
+    Dynamically detect qubits pinched on two opposite sides (up+down OR left+right occupied)
+    and adjacent to an internal rotation center (no hardcoded coordinates/roles).
+    """
+    occupied = set(layout.pos_to_qubit.keys()) | set(layout.factory_ports)
+    central: set[int] = set()
+    for q, (r, c) in layout.qubit_pos.items():
+        pinched_v = ((r - 1, c) in occupied and (r + 1, c) in occupied)
+        pinched_h = ((r, c - 1) in occupied and (r, c + 1) in occupied)
+        has_center_nb = any(
+            (r + dr, c + dc) in layout.rot_center_tiles
+            for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1))
+        )
+        if (pinched_v or pinched_h) and has_center_nb:
+            central.add(q)
+    return central
+
+
 def build_cnf(
     cnf_path: Path,
     T: int,
@@ -109,7 +163,12 @@ def build_cnf(
     tp_cooldown: int = 1,
     allow_1tick_cnot: bool = True,
     max_2tick_paths: int = 8,
-    max_t_paths: int = 6,
+    max_t_paths: int = 4,
+    tight_sat: bool = False,
+    max_2tick_per_tick: int = 5,
+    max_2tick_5_ticks: int = 1,
+    max_2tick_4_ticks: int = 13,
+    init_ori_overrides: Optional[Dict[int, int]] = None,
 ) -> EncodedProblem:
     """Stream CNF for makespan T to `cnf_path`."""
     gate_cands: Dict[int, List[GateCandidate]] = {}
@@ -137,6 +196,24 @@ def build_cnf(
                 GateCandidate(cid=0, mode="clifford_0", duration=0, tiles=(), ctrl_ori=None, tgt_ori=None)
             ]
 
+    # When tight_sat=True on cross_island (rot_center_tiles non-empty),
+    # only allow central-edge qubits (pinched on opposite sides & adjacent to island center) to rotate.
+    rotatable_qubits = (
+        detect_central_edge_qubits(layout)
+        if (tight_sat and layout.rot_center_tiles)
+        else {q for q, rtiles in layout.rot_tiles.items() if rtiles}
+    )
+
+    # Precompute per-qubit operation timeline for deterministic rotation pruning
+    q_ops: Dict[int, List[GateOp]] = defaultdict(list)
+    for op in ops:
+        for q in op.qubits:
+            q_ops[q].append(op)
+    last_ori_gate_t_hi: Dict[int, int] = {}
+    for q, oplist in q_ops.items():
+        ori_gates = [o for o in oplist if o.name in ("cx", "t", "tdg", "s", "sdg")]
+        last_ori_gate_t_hi[q] = max((T - o.rem_ticks for o in ori_gates), default=-1)
+
     x_vars: Dict[Tuple[int, int, int], int] = {}
     rot_vars: Dict[Tuple[int, int, Coord], int] = {}
     ori_vars: Dict[Tuple[int, int], int] = {}
@@ -147,24 +224,51 @@ def build_cnf(
                 ori_vars[(q, t)] = w.new_var()
 
         if phase == "A":
-            for q, o0 in layout.init_ori.items():
+            src_oris = init_ori_overrides if init_ori_overrides is not None else layout.init_ori
+            for q, o0 in src_oris.items():
                 w.add_clause((ori_vars[(q, 0)],) if o0 == 1 else (-ori_vars[(q, 0)],))
-        # Phase B: leave ALL qubits' t=0 orientations unconstrained (2^N),
-        # matching heuristic_upper_bound.py (anchor flip is not exact under asymmetric T-ports).
+        elif tight_sat:
+            # Lock non-rotatable qubits (and optionally overrides) to reduce 2^28 blind branching
+            src_oris = init_ori_overrides if init_ori_overrides is not None else layout.init_ori
+            for q, o0 in src_oris.items():
+                if q not in rotatable_qubits or init_ori_overrides is not None:
+                    w.add_clause((ori_vars[(q, 0)],) if o0 == 1 else (-ori_vars[(q, 0)],))
 
         rot_by_qt: Dict[Tuple[int, int], List[int]] = defaultdict(list)
         rot_by_tile_t: Dict[Tuple[Coord, int], List[int]] = defaultdict(list)
 
         for q, rtiles in layout.rot_tiles.items():
-            if not rtiles:
+            if not rtiles or q not in rotatable_qubits:
                 continue
-            for t in range(max(0, T - 1)):
-                for rtile in rtiles:
+            # Filter rtiles to center-only if tight_sat and rot_center_tiles is non-empty
+            allowed_rtiles = (
+                [rt for rt in rtiles if rt in layout.rot_center_tiles]
+                if (tight_sat and layout.rot_center_tiles)
+                else list(rtiles)
+            )
+            if not allowed_rtiles:
+                continue
+            t_rot_max = max(0, T - 1)
+            if tight_sat and last_ori_gate_t_hi.get(q, -1) >= 0:
+                t_rot_max = min(t_rot_max, max(0, last_ori_gate_t_hi[q] - 1))
+            for t in range(t_rot_max):
+                for rtile in allowed_rtiles:
                     v = w.new_var()
                     rot_vars[(q, t, rtile)] = v
                     rot_by_qt[(q, t)].append(v)
                     for dt in range(2):
                         rot_by_tile_t[(rtile, t + dt)].append(v)
+
+        # Deterministic useful-rotation rule: forbid back-to-back rotations on the same qubit
+        if tight_sat:
+            for q in rotatable_qubits:
+                for t in range(max(0, T - 3)):
+                    r_now = rot_by_qt.get((q, t), [])
+                    r_next = rot_by_qt.get((q, t + 2), [])
+                    if r_now and r_next:
+                        for v1 in r_now:
+                            for v2 in r_next:
+                                w.add_clause((-v1, -v2))
 
         # Gate-candidate variables with ASAP + ALAP pruning
         start_at: Dict[Tuple[int, int], int] = {}
@@ -173,6 +277,7 @@ def build_cnf(
         tile_busy_lits: Dict[Tuple[Coord, int], List[int]] = defaultdict(list)
         port_busy_lits: Dict[Tuple[Coord, int], List[int]] = defaultdict(list)
         h_at_qt: Dict[Tuple[int, int], List[int]] = defaultdict(list)
+        cx2_active_t: Dict[int, List[int]] = defaultdict(list)
 
         for op in ops:
             cands = gate_cands[op.gid]
@@ -204,6 +309,10 @@ def build_cnf(
                             q_busy_lits[(q, t + dt)].append(xv)
                         for tile in cand.tiles:
                             tile_busy_lits[(tile, t + dt)].append(xv)
+                    if cand.mode == "2tick_corridor":
+                        for dt in range(cand.duration):
+                            if t + dt < T:
+                                cx2_active_t[t + dt].append(xv)
                     if cand.port is not None:
                         for dt in range(tp_cooldown):
                             if t + dt < T:
@@ -291,6 +400,26 @@ def build_cnf(
         # Strict per-port factory exclusivity & cooldown
         for (_, _), plits in port_busy_lits.items():
             w.add_amo(plits)
+
+        # Cumulative 2-tick CX concurrency caps (when tight_sat=True):
+        #   - Per-tick active 2-tick CX <= max_2tick_per_tick (default 5)
+        #   - Count of ticks with == 5 active <= max_2tick_5_ticks (default 1)
+        #   - Count of ticks with >= 4 active <= max_2tick_4_ticks (default 13)
+        if tight_sat and max_2tick_per_tick > 0:
+            ge4_lits: List[int] = []
+            ge5_lits: List[int] = []
+            for t in range(T):
+                lits_t = cx2_active_t.get(t, [])
+                if len(lits_t) > max_2tick_per_tick:
+                    inds = add_sinz_at_most_k(w, lits_t, max_2tick_per_tick)
+                    if len(inds) >= 4:
+                        ge4_lits.append(inds[3])
+                    if len(inds) >= 5:
+                        ge5_lits.append(inds[4])
+            if ge5_lits and max_2tick_5_ticks >= 0:
+                add_sinz_at_most_k(w, ge5_lits, max_2tick_5_ticks)
+            if ge4_lits and max_2tick_4_ticks >= 0:
+                add_sinz_at_most_k(w, ge4_lits, max_2tick_4_ticks)
 
     return EncodedProblem(
         T=T,

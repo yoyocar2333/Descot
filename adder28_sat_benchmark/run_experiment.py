@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import json
 import subprocess
+import threading
 import time
 from pathlib import Path
 from typing import Dict, List, Optional, Set, Tuple
@@ -48,23 +49,44 @@ def run_kissat_with_guards(
     cnf_path: Path,
     timeout_s: int,
     ram_limit_pct: float,
+    progress_interval_s: int = 300,
 ) -> Tuple[str, Set[int], float]:
     t0 = time.perf_counter()
+    # Run without -q so Kissat emits periodic 'c ' search progress (conflicts, decisions, remaining)
     proc = subprocess.Popen(
-        [kissat_bin, "-q", str(cnf_path)],
+        [kissat_bin, str(cnf_path)],
         stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
         text=True,
+        bufsize=1,
     )
-    stdout_chunks: List[str] = []
+    v_lines: List[str] = []
+    latest_c_line: List[str] = ["(starting kissat search...)"]
+    lock = threading.Lock()
+
+    def _reader() -> None:
+        assert proc.stdout is not None
+        for line in proc.stdout:
+            s = line.strip()
+            if s.startswith("v "):
+                with lock:
+                    v_lines.append(s)
+            elif s.startswith("c ") and len(s) > 3:
+                # Filter out static header/banner noise; keep search/progress lines
+                if any(k in s for k in ("[", "conflicts", "decisions", "switched", "probing", "search", "eliminated", "variables")):
+                    with lock:
+                        latest_c_line[0] = s
+
+    reader_thr = threading.Thread(target=_reader, daemon=True)
+    reader_thr.start()
     status = "ERROR"
+    last_report = t0
 
     try:
         while True:
             ret = proc.poll()
             if ret is not None:
-                out, _ = proc.communicate()
-                stdout_chunks.append(out)
+                reader_thr.join(timeout=5.0)
                 if ret == 10:
                     status = "SAT"
                 elif ret == 20:
@@ -73,7 +95,15 @@ def run_kissat_with_guards(
                     status = f"ERROR_{ret}"
                 break
 
-            if timeout_s > 0 and time.perf_counter() - t0 > timeout_s:
+            now = time.perf_counter()
+            if progress_interval_s > 0 and now - last_report >= progress_interval_s:
+                ram = read_mem_used_pct()
+                with lock:
+                    msg = latest_c_line[0]
+                print(f"  [kissat +{now - t0:.0f}s] RAM={ram:.1f}% | {msg}", flush=True)
+                last_report = now
+
+            if timeout_s > 0 and now - t0 > timeout_s:
                 proc.kill()
                 proc.wait()
                 status = "TIMEOUT"
@@ -94,13 +124,11 @@ def run_kissat_with_guards(
     elapsed = time.perf_counter() - t0
     true_vars: Set[int] = set()
     if status == "SAT":
-        full_out = "".join(stdout_chunks)
-        for line in full_out.splitlines():
-            if line.startswith("v "):
-                for tok in line[2:].split():
-                    val = int(tok)
-                    if val > 0:
-                        true_vars.add(val)
+        for line in v_lines:
+            for tok in line[2:].split():
+                val = int(tok)
+                if val > 0:
+                    true_vars.add(val)
     return status, true_vars, elapsed
 
 
@@ -169,20 +197,33 @@ def run_layout_scan(
     max_gates: Optional[int],
     keep_cnf: bool,
     render_figs: bool = True,
+    max_t_paths: int = 4,
+    tight_sat: bool = False,
+    max_2tick_per_tick: int = 5,
+    max_2tick_5_ticks: int = 1,
+    max_2tick_4_ticks: int = 13,
+    progress_interval_s: int = 300,
+    seed_heur_oris: bool = False,
 ) -> Dict[str, object]:
     n_qubits, ops = parse_qasm_dag(qasm_path, h_duration=h_ticks, max_gates=max_gates)
     layout = get_layout(layout_name, n_qubits, factory_count=factory_count)
 
+    init_ori_overrides: Optional[Dict[int, int]] = None
     dag_lb = max((op.asap + op.duration for op in ops), default=1)
     start_T = t_min if t_min is not None else dag_lb
-    if t_max is not None:
+    if t_max is not None and not seed_heur_oris:
         end_T = t_max
     else:
         from heuristic_upper_bound import solve_heuristic_upper_bound
+        det: Dict = {}
         t_heur, h_rep = solve_heuristic_upper_bound(
-            ops, layout, factory_mode=factory_mode, tp_cooldown=tp, max_2tick_paths=max_2tick_paths
+            ops, layout, factory_mode=factory_mode, tp_cooldown=tp,
+            max_2tick_paths=max_2tick_paths, n_iters=100, objective="decay_c", patience=50,
+            out_details=det if seed_heur_oris else None,
         )
-        end_T = max(start_T, t_heur)
+        if seed_heur_oris:
+            init_ori_overrides = det["init_oris"]
+        end_T = t_max if t_max is not None else max(start_T, t_heur)
         print(f"[{layout.name}] 2-step lookahead heuristic UB: T_heur={t_heur} (STV={h_rep.stv}, Rot={h_rep.rotation_count}, Viol={h_rep.violations})")
 
     ckpt_path = out_dir / f"{layout.name}_phase{phase}_{factory_mode}_fc{factory_count}_tp{tp}_checkpoint.json"
@@ -231,6 +272,12 @@ def run_layout_scan(
             factory_mode=factory_mode,
             tp_cooldown=tp,
             max_2tick_paths=max_2tick_paths,
+            max_t_paths=max_t_paths,
+            tight_sat=tight_sat,
+            max_2tick_per_tick=max_2tick_per_tick,
+            max_2tick_5_ticks=max_2tick_5_ticks,
+            max_2tick_4_ticks=max_2tick_4_ticks,
+            init_ori_overrides=init_ori_overrides,
         )
         t_enc = time.perf_counter() - t_enc0
 
@@ -239,6 +286,7 @@ def run_layout_scan(
             cnf_path=cnf_path,
             timeout_s=timeout_s,
             ram_limit_pct=ram_limit_pct,
+            progress_interval_s=progress_interval_s,
         )
         if not keep_cnf and cnf_path.exists():
             cnf_path.unlink()
@@ -421,6 +469,13 @@ def main() -> None:
     p.add_argument("--h-ticks", type=int, default=1)
     p.add_argument("--search", choices=["binary", "linear", "descending"], default="binary")
     p.add_argument("--max-2tick-paths", type=int, default=8)
+    p.add_argument("--max-t-paths", type=int, default=4)
+    p.add_argument("--tight-sat", action="store_true", help="Enable central-edge rot, back-to-back rot guard, non-rot lock, and 2-tick CX cumulative caps")
+    p.add_argument("--max-2tick-per-tick", type=int, default=5)
+    p.add_argument("--max-2tick-5-ticks", type=int, default=1)
+    p.add_argument("--max-2tick-4-ticks", type=int, default=13)
+    p.add_argument("--seed-heur-oris", action="store_true", help="Lock t=0 orientations to heuristic_upper_bound best_oris")
+    p.add_argument("--progress-interval", type=int, default=300, help="Seconds between live Kissat progress heartbeats (default 300s)")
     p.add_argument("--t-min", type=int, default=None)
     p.add_argument("--t-max", type=int, default=None)
     p.add_argument("--timeout", type=int, default=0, help="Per-T timeout in seconds (0 = unlimited)")
@@ -463,6 +518,13 @@ def main() -> None:
             max_gates=max_gates,
             keep_cnf=args.keep_cnf,
             render_figs=not args.no_render,
+            max_t_paths=args.max_t_paths,
+            tight_sat=args.tight_sat,
+            max_2tick_per_tick=args.max_2tick_per_tick,
+            max_2tick_5_ticks=args.max_2tick_5_ticks,
+            max_2tick_4_ticks=args.max_2tick_4_ticks,
+            progress_interval_s=args.progress_interval,
+            seed_heur_oris=args.seed_heur_oris,
         )
         results.append(res)
 
