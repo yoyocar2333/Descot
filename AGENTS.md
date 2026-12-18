@@ -1,5 +1,9 @@
 # Research continuity
 
+## Feedback control replay (2026-12-19)
+
+Read [controller results](results/feedback_rtl_2026-12-19/README_ZH.md). Preserve 6af67b7 and both parent panels. All 54 complete schedules replay on one five-lane RTL bank, confirmed at generic gate level. At zero delay, peak demand to overlap is 2 to 3 for 3_17_13 and 5 to 4 for grid adder. This tests delivery of correction commands conditional on timely decoded pairs. No FPGA timing, upstream decoder or factory qualification. Next check per-port supply and result delivery against executable evidence. Do not impose five as a routing cap, retune, or change TA defaults. No noisy runs, mu=0.
+
 ## Corrected Joint transfer (2026-12-18)
 
 Read [the full transfer panel](results/joint_transfer_2026-12-18/README_ZH.md) and replay verify_transfer.py without search. Seen Simon 124 to 108 with identical ordered trials, author 3_17_13 102 to 90 with changed paths and 53 to 65 peak live tiles, H-only encoder 32 tie. Fixed-delay 1/2 sensitivity retains the differences. Next verify actual supply and controller bandwidth before introducing contention. At step 13 the author overlap plan needs three concurrent feedback pairs vs a baseline peak of two. Preserve the original schedules, controls, prior stops, mu=0 and all frozen data. No new noisy runs, physical inference or seed tuning.

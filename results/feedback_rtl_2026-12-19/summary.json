@@ -1,0 +1,1742 @@
+{
+  "base": "d3d08d4424142f98b3c10116c700ff4400902e6b",
+  "code_sha256": {
+    "feedback.v": "782eea563b4d1c9abe179b8a132e1397f11b27fedcb81222e495c2ff8548d19f",
+    "replay.py": "ed33ddf7d153ab5501b418db695679e3323fa7032e1c4fd9c8887d3c8029b232",
+    "test_feedback.py": "3a0cbb20221eb3ebdbabbb38b7f712a9519805ef76ba81e7a788ed6b9ed1ac52"
+  },
+  "lock_sha256": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9",
+  "tools_sha256": {
+    "iverilog": "99633b21371b5fc6ddc3156c9402c10e2915a94feb99ddc5eb01ba8f02758462",
+    "vvp": "dc287630d71c187dcf258a9d3c7d4aa77d2c3c2c4c7515debe91d000ea40c1df"
+  },
+  "parent_summary_sha256": {
+    "joint_transfer_2026-12-18": "442fd527e4846e82bf7a032116271becdf0f453f49a10f8299df36c0bfbe4495",
+    "adder_correction_2026-12-17": "e631321bf08fa4a0514f0bf5e475277fc5d2e7f4467cfd3ef4259652f0b41508"
+  },
+  "width": 5,
+  "jobs": [
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "simon_n6",
+        0,
+        0,
+        "demand"
+      ],
+      "source": "simon_n6",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "plan_sha256": "f401d9b99efec61c72aa8a1e6b0502148d4d7816d635c8467ad96c645b8e7e81",
+      "profile_sha256": "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+      "timeline_sha256": "8d0418ae7ab649a4fe462a41899021743d440f188c6e77c0546dc3d7b535685d",
+      "original_scmr_slots": 22,
+      "original_compile_wall_s": 0.027905471000053694,
+      "joint_steps": 124,
+      "launch_fronts": 24,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 45,
+      "peak_ids": [
+        14,
+        16
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "simon_n6",
+        0,
+        0,
+        "overlap"
+      ],
+      "source": "simon_n6",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "plan_sha256": "f401d9b99efec61c72aa8a1e6b0502148d4d7816d635c8467ad96c645b8e7e81",
+      "profile_sha256": "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+      "timeline_sha256": "75e45d1132a25a98b0b2ebe40edd7d18e7ca1e6224b84799c3d96be6fd78011a",
+      "original_scmr_slots": 22,
+      "original_compile_wall_s": 0.026489591000085966,
+      "joint_steps": 108,
+      "launch_fronts": 24,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 39,
+      "peak_ids": [
+        14,
+        16
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "simon_n6",
+        0,
+        1,
+        "overlap"
+      ],
+      "source": "simon_n6",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "plan_sha256": "f401d9b99efec61c72aa8a1e6b0502148d4d7816d635c8467ad96c645b8e7e81",
+      "profile_sha256": "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+      "timeline_sha256": "75e45d1132a25a98b0b2ebe40edd7d18e7ca1e6224b84799c3d96be6fd78011a",
+      "original_scmr_slots": 22,
+      "original_compile_wall_s": 0.02668998100000408,
+      "joint_steps": 108,
+      "launch_fronts": 24,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 39,
+      "peak_ids": [
+        14,
+        16
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "simon_n6",
+        0,
+        1,
+        "demand"
+      ],
+      "source": "simon_n6",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "plan_sha256": "f401d9b99efec61c72aa8a1e6b0502148d4d7816d635c8467ad96c645b8e7e81",
+      "profile_sha256": "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+      "timeline_sha256": "8d0418ae7ab649a4fe462a41899021743d440f188c6e77c0546dc3d7b535685d",
+      "original_scmr_slots": 22,
+      "original_compile_wall_s": 0.026624633000096765,
+      "joint_steps": 124,
+      "launch_fronts": 24,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 45,
+      "peak_ids": [
+        14,
+        16
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "simon_n6",
+        0,
+        2,
+        "demand"
+      ],
+      "source": "simon_n6",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "plan_sha256": "f401d9b99efec61c72aa8a1e6b0502148d4d7816d635c8467ad96c645b8e7e81",
+      "profile_sha256": "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+      "timeline_sha256": "8d0418ae7ab649a4fe462a41899021743d440f188c6e77c0546dc3d7b535685d",
+      "original_scmr_slots": 22,
+      "original_compile_wall_s": 0.027789338000047792,
+      "joint_steps": 124,
+      "launch_fronts": 24,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 45,
+      "peak_ids": [
+        14,
+        16
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "simon_n6",
+        0,
+        2,
+        "overlap"
+      ],
+      "source": "simon_n6",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "plan_sha256": "f401d9b99efec61c72aa8a1e6b0502148d4d7816d635c8467ad96c645b8e7e81",
+      "profile_sha256": "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+      "timeline_sha256": "75e45d1132a25a98b0b2ebe40edd7d18e7ca1e6224b84799c3d96be6fd78011a",
+      "original_scmr_slots": 22,
+      "original_compile_wall_s": 0.05682813900000383,
+      "joint_steps": 108,
+      "launch_fronts": 24,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 39,
+      "peak_ids": [
+        14,
+        16
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "3_17_13",
+        0,
+        0,
+        "overlap"
+      ],
+      "source": "3_17_13",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "plan_sha256": "3d0e5b78763e0a5b09be5b607b15bf4471fd99e6f520694dde1c69554aef42aa",
+      "profile_sha256": "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+      "timeline_sha256": "01048200b6b9beb197ab768ab4a2bff393bfc09e1345dda110b4f80277d38533",
+      "original_scmr_slots": 21,
+      "original_compile_wall_s": 0.029629054999986693,
+      "joint_steps": 90,
+      "launch_fronts": 23,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 3,
+      "grant_peak": 3,
+      "min_lanes": 3,
+      "first_peak": 13,
+      "peak_ids": [
+        4,
+        5,
+        6
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "3_17_13",
+        0,
+        0,
+        "demand"
+      ],
+      "source": "3_17_13",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "plan_sha256": "fa18a0f85e8720b287e00fd2d72749d59cbb221f6f5d6a79bb85ed4947a0c8bf",
+      "profile_sha256": "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+      "timeline_sha256": "8cec3e6254412172af78ed65ae536dd6e6b039b1cca8e30456b1ef6064478692",
+      "original_scmr_slots": 21,
+      "original_compile_wall_s": 0.03017574400007561,
+      "joint_steps": 102,
+      "launch_fronts": 25,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 15,
+      "peak_ids": [
+        5,
+        6
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "3_17_13",
+        0,
+        1,
+        "demand"
+      ],
+      "source": "3_17_13",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "plan_sha256": "fa18a0f85e8720b287e00fd2d72749d59cbb221f6f5d6a79bb85ed4947a0c8bf",
+      "profile_sha256": "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+      "timeline_sha256": "8cec3e6254412172af78ed65ae536dd6e6b039b1cca8e30456b1ef6064478692",
+      "original_scmr_slots": 21,
+      "original_compile_wall_s": 0.031311476000041694,
+      "joint_steps": 102,
+      "launch_fronts": 25,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 15,
+      "peak_ids": [
+        5,
+        6
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "3_17_13",
+        0,
+        1,
+        "overlap"
+      ],
+      "source": "3_17_13",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "plan_sha256": "3d0e5b78763e0a5b09be5b607b15bf4471fd99e6f520694dde1c69554aef42aa",
+      "profile_sha256": "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+      "timeline_sha256": "01048200b6b9beb197ab768ab4a2bff393bfc09e1345dda110b4f80277d38533",
+      "original_scmr_slots": 21,
+      "original_compile_wall_s": 0.02865115899999182,
+      "joint_steps": 90,
+      "launch_fronts": 23,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 3,
+      "grant_peak": 3,
+      "min_lanes": 3,
+      "first_peak": 13,
+      "peak_ids": [
+        4,
+        5,
+        6
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "3_17_13",
+        0,
+        2,
+        "overlap"
+      ],
+      "source": "3_17_13",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "plan_sha256": "3d0e5b78763e0a5b09be5b607b15bf4471fd99e6f520694dde1c69554aef42aa",
+      "profile_sha256": "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+      "timeline_sha256": "01048200b6b9beb197ab768ab4a2bff393bfc09e1345dda110b4f80277d38533",
+      "original_scmr_slots": 21,
+      "original_compile_wall_s": 0.029553661000022657,
+      "joint_steps": 90,
+      "launch_fronts": 23,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 3,
+      "grant_peak": 3,
+      "min_lanes": 3,
+      "first_peak": 13,
+      "peak_ids": [
+        4,
+        5,
+        6
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "3_17_13",
+        0,
+        2,
+        "demand"
+      ],
+      "source": "3_17_13",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "plan_sha256": "fa18a0f85e8720b287e00fd2d72749d59cbb221f6f5d6a79bb85ed4947a0c8bf",
+      "profile_sha256": "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+      "timeline_sha256": "8cec3e6254412172af78ed65ae536dd6e6b039b1cca8e30456b1ef6064478692",
+      "original_scmr_slots": 21,
+      "original_compile_wall_s": 0.03054665499996645,
+      "joint_steps": 102,
+      "launch_fronts": 25,
+      "delay": 0,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 15,
+      "peak_ids": [
+        5,
+        6
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "qec_en_n5",
+        0,
+        0,
+        "demand"
+      ],
+      "source": "qec_en_n5",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+      "timeline_sha256": "45a4d40249185fab44e8154d750054ee73de3b4905aaf5bafb9f4c49710c8c48",
+      "original_scmr_slots": 11,
+      "original_compile_wall_s": 0.007411175000015646,
+      "joint_steps": 32,
+      "launch_fronts": 11,
+      "delay": 0,
+      "pairs": 1,
+      "dagger": 0,
+      "arrival_peak": 1,
+      "grant_peak": 1,
+      "min_lanes": 1,
+      "first_peak": 11,
+      "peak_ids": [
+        1
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "qec_en_n5",
+        0,
+        0,
+        "overlap"
+      ],
+      "source": "qec_en_n5",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+      "timeline_sha256": "873b9399fddc2ad6ff1334e95337c6c1f74167091e06e223ad36789c9924cb9c",
+      "original_scmr_slots": 11,
+      "original_compile_wall_s": 0.007114780000051724,
+      "joint_steps": 32,
+      "launch_fronts": 11,
+      "delay": 0,
+      "pairs": 1,
+      "dagger": 0,
+      "arrival_peak": 1,
+      "grant_peak": 1,
+      "min_lanes": 1,
+      "first_peak": 11,
+      "peak_ids": [
+        1
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "qec_en_n5",
+        0,
+        1,
+        "overlap"
+      ],
+      "source": "qec_en_n5",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+      "timeline_sha256": "873b9399fddc2ad6ff1334e95337c6c1f74167091e06e223ad36789c9924cb9c",
+      "original_scmr_slots": 11,
+      "original_compile_wall_s": 0.006665888000043196,
+      "joint_steps": 32,
+      "launch_fronts": 11,
+      "delay": 0,
+      "pairs": 1,
+      "dagger": 0,
+      "arrival_peak": 1,
+      "grant_peak": 1,
+      "min_lanes": 1,
+      "first_peak": 11,
+      "peak_ids": [
+        1
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "qec_en_n5",
+        0,
+        1,
+        "demand"
+      ],
+      "source": "qec_en_n5",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+      "timeline_sha256": "45a4d40249185fab44e8154d750054ee73de3b4905aaf5bafb9f4c49710c8c48",
+      "original_scmr_slots": 11,
+      "original_compile_wall_s": 0.006544094999981098,
+      "joint_steps": 32,
+      "launch_fronts": 11,
+      "delay": 0,
+      "pairs": 1,
+      "dagger": 0,
+      "arrival_peak": 1,
+      "grant_peak": 1,
+      "min_lanes": 1,
+      "first_peak": 11,
+      "peak_ids": [
+        1
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "qec_en_n5",
+        0,
+        2,
+        "demand"
+      ],
+      "source": "qec_en_n5",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+      "timeline_sha256": "45a4d40249185fab44e8154d750054ee73de3b4905aaf5bafb9f4c49710c8c48",
+      "original_scmr_slots": 11,
+      "original_compile_wall_s": 0.006714211000030446,
+      "joint_steps": 32,
+      "launch_fronts": 11,
+      "delay": 0,
+      "pairs": 1,
+      "dagger": 0,
+      "arrival_peak": 1,
+      "grant_peak": 1,
+      "min_lanes": 1,
+      "first_peak": 11,
+      "peak_ids": [
+        1
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "qec_en_n5",
+        0,
+        2,
+        "overlap"
+      ],
+      "source": "qec_en_n5",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+      "timeline_sha256": "873b9399fddc2ad6ff1334e95337c6c1f74167091e06e223ad36789c9924cb9c",
+      "original_scmr_slots": 11,
+      "original_compile_wall_s": 0.00665401000003385,
+      "joint_steps": 32,
+      "launch_fronts": 11,
+      "delay": 0,
+      "pairs": 1,
+      "dagger": 0,
+      "arrival_peak": 1,
+      "grant_peak": 1,
+      "min_lanes": 1,
+      "first_peak": 11,
+      "peak_ids": [
+        1
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "simon_n6",
+        1,
+        0,
+        "overlap"
+      ],
+      "source": "simon_n6",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "plan_sha256": "93e62dcdd5eb09ccaeaf40e6fd0268a5847e9ecd82281b6a76c1c2b3cf065476",
+      "profile_sha256": "8dea22ad1d09ddc43bdf5054367c3f78d88279f9a99e5f1eabe90d99b8e993ae",
+      "timeline_sha256": "b18500b48113eb75664e919aab84f4b81bccda2edc2f6495f23d1da0413c9c84",
+      "original_scmr_slots": 22,
+      "original_compile_wall_s": 0.026878483000018605,
+      "joint_steps": 116,
+      "launch_fronts": 24,
+      "delay": 1,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 42,
+      "peak_ids": [
+        14,
+        16
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "simon_n6",
+        1,
+        0,
+        "demand"
+      ],
+      "source": "simon_n6",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "plan_sha256": "93e62dcdd5eb09ccaeaf40e6fd0268a5847e9ecd82281b6a76c1c2b3cf065476",
+      "profile_sha256": "6e969b63d67b40e49c8d28cc701c7d5d14bd3c8f3047b29ca6967fa2c0e67324",
+      "timeline_sha256": "32b2d956f6508498a06e8762932183796923d69dce26c2d3809662de2a6a84b2",
+      "original_scmr_slots": 22,
+      "original_compile_wall_s": 0.027130800999998428,
+      "joint_steps": 132,
+      "launch_fronts": 24,
+      "delay": 1,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 48,
+      "peak_ids": [
+        14,
+        16
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "3_17_13",
+        1,
+        0,
+        "demand"
+      ],
+      "source": "3_17_13",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "plan_sha256": "1db3e589a9af8eb033ac4b0357d4c104db3f0ca0ebfa670b6721f4fe120e6887",
+      "profile_sha256": "6e969b63d67b40e49c8d28cc701c7d5d14bd3c8f3047b29ca6967fa2c0e67324",
+      "timeline_sha256": "68355701155e9fccc5ea624b89924448e1d04e6eb4ebe8a6bcc62297e3ac7308",
+      "original_scmr_slots": 21,
+      "original_compile_wall_s": 0.03209384699994189,
+      "joint_steps": 108,
+      "launch_fronts": 27,
+      "delay": 1,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 16,
+      "peak_ids": [
+        5,
+        6
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "3_17_13",
+        1,
+        0,
+        "overlap"
+      ],
+      "source": "3_17_13",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "plan_sha256": "09cf3aeac99598c1f8c01929c5de6eb760d5840e036ca8152f9364c78d2ebffb",
+      "profile_sha256": "8dea22ad1d09ddc43bdf5054367c3f78d88279f9a99e5f1eabe90d99b8e993ae",
+      "timeline_sha256": "4fb1d348e2d877c20f349737087eaa42159bf94bed7603c03440ccce81ad7044",
+      "original_scmr_slots": 21,
+      "original_compile_wall_s": 0.03066887099998894,
+      "joint_steps": 96,
+      "launch_fronts": 26,
+      "delay": 1,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 3,
+      "grant_peak": 3,
+      "min_lanes": 3,
+      "first_peak": 14,
+      "peak_ids": [
+        4,
+        5,
+        6
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "qec_en_n5",
+        1,
+        0,
+        "overlap"
+      ],
+      "source": "qec_en_n5",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "8dea22ad1d09ddc43bdf5054367c3f78d88279f9a99e5f1eabe90d99b8e993ae",
+      "timeline_sha256": "105441c10ce8ba3cad2c74836f1e67e2115ed507b353b8837e3b94951f6a4a57",
+      "original_scmr_slots": 11,
+      "original_compile_wall_s": 0.007845745999929932,
+      "joint_steps": 33,
+      "launch_fronts": 11,
+      "delay": 1,
+      "pairs": 1,
+      "dagger": 0,
+      "arrival_peak": 1,
+      "grant_peak": 1,
+      "min_lanes": 1,
+      "first_peak": 12,
+      "peak_ids": [
+        1
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "qec_en_n5",
+        1,
+        0,
+        "demand"
+      ],
+      "source": "qec_en_n5",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "6e969b63d67b40e49c8d28cc701c7d5d14bd3c8f3047b29ca6967fa2c0e67324",
+      "timeline_sha256": "fd4291c8d35c9ef43799c12827014302e7a34b04c6a84ba0627dc2ea6b8f2ea2",
+      "original_scmr_slots": 11,
+      "original_compile_wall_s": 0.006930033000003277,
+      "joint_steps": 33,
+      "launch_fronts": 11,
+      "delay": 1,
+      "pairs": 1,
+      "dagger": 0,
+      "arrival_peak": 1,
+      "grant_peak": 1,
+      "min_lanes": 1,
+      "first_peak": 12,
+      "peak_ids": [
+        1
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "simon_n6",
+        2,
+        0,
+        "demand"
+      ],
+      "source": "simon_n6",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "plan_sha256": "f401d9b99efec61c72aa8a1e6b0502148d4d7816d635c8467ad96c645b8e7e81",
+      "profile_sha256": "b452b509bbbbb7eea0f0a3a1d45140286795a32addb1a319f84db402e50711cd",
+      "timeline_sha256": "96cc3dd465ef0637d344c8ba6a4aaea0bf17d1e209bf2ea53f176d1bad0bbd9d",
+      "original_scmr_slots": 22,
+      "original_compile_wall_s": 0.029208584000002702,
+      "joint_steps": 140,
+      "launch_fronts": 24,
+      "delay": 2,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 51,
+      "peak_ids": [
+        14,
+        16
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "simon_n6",
+        2,
+        0,
+        "overlap"
+      ],
+      "source": "simon_n6",
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9",
+      "plan_sha256": "f401d9b99efec61c72aa8a1e6b0502148d4d7816d635c8467ad96c645b8e7e81",
+      "profile_sha256": "16bdb58585f456147332f52fcab02f4de1369cdc25c96368b6c2eea396ba975d",
+      "timeline_sha256": "8afac4bdd97418b0579dca8451d29a48329d4e8f2b629bc61966c2ed0cb97d15",
+      "original_scmr_slots": 22,
+      "original_compile_wall_s": 0.029442994999953953,
+      "joint_steps": 124,
+      "launch_fronts": 24,
+      "delay": 2,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 45,
+      "peak_ids": [
+        14,
+        16
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "3_17_13",
+        2,
+        0,
+        "overlap"
+      ],
+      "source": "3_17_13",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "plan_sha256": "43741526ae7833f87d082d300793ac0449d9184fce782cd42365cc263e874692",
+      "profile_sha256": "16bdb58585f456147332f52fcab02f4de1369cdc25c96368b6c2eea396ba975d",
+      "timeline_sha256": "437356015827b90df223f5dc127c02a456a321781990afe9e99c1649f386f1a1",
+      "original_scmr_slots": 21,
+      "original_compile_wall_s": 0.02861210100002154,
+      "joint_steps": 102,
+      "launch_fronts": 26,
+      "delay": 2,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 3,
+      "grant_peak": 3,
+      "min_lanes": 3,
+      "first_peak": 15,
+      "peak_ids": [
+        4,
+        5,
+        6
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "3_17_13",
+        2,
+        0,
+        "demand"
+      ],
+      "source": "3_17_13",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "plan_sha256": "1a4659364e3b1bfe0ec6f044ca4a4aefd0bb8ed220a445fa5081c1812b365392",
+      "profile_sha256": "b452b509bbbbb7eea0f0a3a1d45140286795a32addb1a319f84db402e50711cd",
+      "timeline_sha256": "354ec764cd8023ba00de255e9526901912108ed77b2a2d23d015ac84fda6aa73",
+      "original_scmr_slots": 21,
+      "original_compile_wall_s": 0.03165118499998698,
+      "joint_steps": 114,
+      "launch_fronts": 27,
+      "delay": 2,
+      "pairs": 14,
+      "dagger": 6,
+      "arrival_peak": 2,
+      "grant_peak": 2,
+      "min_lanes": 2,
+      "first_peak": 17,
+      "peak_ids": [
+        5,
+        6
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "qec_en_n5",
+        2,
+        0,
+        "demand"
+      ],
+      "source": "qec_en_n5",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "b452b509bbbbb7eea0f0a3a1d45140286795a32addb1a319f84db402e50711cd",
+      "timeline_sha256": "78cbc9125f7f9afc18fcacecba8a8004c3c16b5a7ba28df93945c578583f8ef0",
+      "original_scmr_slots": 11,
+      "original_compile_wall_s": 0.007082882999952744,
+      "joint_steps": 34,
+      "launch_fronts": 11,
+      "delay": 2,
+      "pairs": 1,
+      "dagger": 0,
+      "arrival_peak": 1,
+      "grant_peak": 1,
+      "min_lanes": 1,
+      "first_peak": 13,
+      "peak_ids": [
+        1
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "joint_transfer_2026-12-18",
+      "job": [
+        "qec_en_n5",
+        2,
+        0,
+        "overlap"
+      ],
+      "source": "qec_en_n5",
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "16bdb58585f456147332f52fcab02f4de1369cdc25c96368b6c2eea396ba975d",
+      "timeline_sha256": "52608ff29d71d0cc102192b78e31e731659623293178d1cb5ad78cf62b1f0853",
+      "original_scmr_slots": 11,
+      "original_compile_wall_s": 0.006797976000029848,
+      "joint_steps": 34,
+      "launch_fronts": 11,
+      "delay": 2,
+      "pairs": 1,
+      "dagger": 0,
+      "arrival_peak": 1,
+      "grant_peak": 1,
+      "min_lanes": 1,
+      "first_peak": 13,
+      "peak_ids": [
+        1
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        0,
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "ced3fa23831413b77706c9df8de4d2e48be81fc91e1a13afc8b97277a3d59cb8",
+      "profile_sha256": "cfb019e2c76975de35fa459805c28a9409252a155a5b693eab5d725ad839a361",
+      "timeline_sha256": "052d12550a7c7b76f82b130051f9f4213c1a7ca0c471f5d42aab11638cbbb18f",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.5769527119999793,
+      "joint_steps": 906,
+      "launch_fronts": 239,
+      "delay": 0,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 309,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        0,
+        "square",
+        "checker",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "90515951e91d2af79c4786a33ee40af875eb2040ab6ffdddffd301b1e166dcf7",
+      "profile_sha256": "4ec71b371d8c6647e7ebbf8384359e8baa19390e16544741f91d224a44337c44",
+      "timeline_sha256": "750788f165c110c8af565d3ef09e370c5413b73ab53c322723054bd214954dba",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.6577583549999986,
+      "joint_steps": 906,
+      "launch_fronts": 238,
+      "delay": 0,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 309,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        0,
+        "square",
+        "checker",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "f0d65cf597680fa6b7ad4a7658f2d84eb47a1faf4728149dc6ce78ac3cc48803",
+      "profile_sha256": "53fd09a494ce18615242f129ae378a589c509e1719ded5cdb3d48f0d2ff7e2db",
+      "timeline_sha256": "a6caef6e5144779df3cc9fd64380d044e9661f483ec563cc25950aaff168ef50",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.5193592050000007,
+      "joint_steps": 822,
+      "launch_fronts": 228,
+      "delay": 0,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 269,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        0,
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "423aa4d9937c006d1415e791946e6318eddb4db2adacc468e833aaf5ddd8c379",
+      "profile_sha256": "4879d806c01e98f96fcd2772640b372f0f268b284fd0f2f81ff2586594afbea7",
+      "timeline_sha256": "4b286b4360d3dad2d6b63c90eb293439501e7b5f5967bcd6f820b7e431aac5fb",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.8908125230000223,
+      "joint_steps": 822,
+      "launch_fronts": 228,
+      "delay": 0,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 269,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        0,
+        "grid",
+        "uniform",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "a2a21352dfd59fcfe09103265105e089aafbf0688f4570e7957240a98a03c4aa",
+      "profile_sha256": "a14b2975b70b0e96640ad70c9d583ce770bc40f27ebde45fa554089a98efb8b0",
+      "timeline_sha256": "1873439a4b21949f0abe9bd46dede33ea16f3fcb4d064fc0bcc2566a5d78d21e",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.1583908899999642,
+      "joint_steps": 822,
+      "launch_fronts": 229,
+      "delay": 0,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 269,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        0,
+        "grid",
+        "checker",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "612a27ab2b32aaa53af1c8594151b88a136190ba59a4758a9e39309427f1a554",
+      "profile_sha256": "49145ff882c4f1e957410975de7a613961fdcbea581f7706e6bffa2b9d8377c9",
+      "timeline_sha256": "39c977bccbb30530aa9986c6753d6300eeaf5e074e294464bdecb1d1ade7b158",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.075729373999991,
+      "joint_steps": 822,
+      "launch_fronts": 228,
+      "delay": 0,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 269,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 1
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        0,
+        "grid",
+        "checker",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "edbc803dab549c397465a2a3fa3764ab6629284524294ecfe7681d7b46a43c39",
+      "profile_sha256": "0a0c4334a655ce3259903bec784f732032442ac7fb28b1a66410b8b920731bac",
+      "timeline_sha256": "edb75b4487674f6e8051f202e8bed6c9c7ba64d6b511bad9a431134c4db6d017",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.4750727939999706,
+      "joint_steps": 886,
+      "launch_fronts": 230,
+      "delay": 0,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 5,
+      "grant_peak": 5,
+      "min_lanes": 5,
+      "first_peak": 541,
+      "peak_ids": [
+        161,
+        253,
+        257,
+        334,
+        335
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        0,
+        "grid",
+        "uniform",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "ae24aacd9a9f7766657b805100fdc929dd97e8c036c185759c7ad7e6f4c82969",
+      "profile_sha256": "59bf4fdf6c495384ec88e7f83aca986f3419e44b24a868a5f22e21cd973f996e",
+      "timeline_sha256": "a68a210e8fd4214364486064a317dfe9591c82e6112333a694b1c590521c4fca",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.069132790000026,
+      "joint_steps": 886,
+      "launch_fronts": 230,
+      "delay": 0,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 5,
+      "grant_peak": 5,
+      "min_lanes": 5,
+      "first_peak": 541,
+      "peak_ids": [
+        161,
+        253,
+        257,
+        334,
+        335
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        1,
+        "grid",
+        "uniform",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "9f167ca1d6e9c435da75354afd42527c8a7f35f89a585aa266537d7746fa3be6",
+      "profile_sha256": "6816dbcd39a1c84556d0587256afeba059c65b9bf689b50b094b0b5c1ec3e549",
+      "timeline_sha256": "1ce0fdf5d1c901cd616649f99a8f739ebe70431b07b83ae3c3c83fe708ea15cd",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.0898129410000479,
+      "joint_steps": 1068,
+      "launch_fronts": 263,
+      "delay": 1,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 329,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        1,
+        "grid",
+        "checker",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "24d18a33e1025bd220124b40263319a7beb95c6394d7b199dd0c75dd7d190197",
+      "profile_sha256": "15014c34dc96de5dfdcb5c8203404e0045badc9f34232e77d350d29e498c3d65",
+      "timeline_sha256": "df2d7505c01148d465f02cd5937e31241409acc98b41c0f5112564c3624dc315",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.2708299450000027,
+      "joint_steps": 1068,
+      "launch_fronts": 264,
+      "delay": 1,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 329,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        1,
+        "grid",
+        "checker",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "12e6337e6acef100b9d0e76555eeac2653aa266726d022a1dc8419363226c5d5",
+      "profile_sha256": "0f4b606f5b20f0705da1d762b355ba6e23854209e391820ec32dd2479b747106",
+      "timeline_sha256": "d93c75916af5f5d8c03db2db0dc3f8d19049cc54651d5e6a5f4fa48d2179f211",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.0695200779999823,
+      "joint_steps": 940,
+      "launch_fronts": 264,
+      "delay": 1,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 289,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        1,
+        "grid",
+        "uniform",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "a7dc463937cbed774751dea55888eaffdb1d68eca654aad4765f04973b028fc8",
+      "profile_sha256": "bcd054570640b2d26dd2326d366590a7c2eb385e32572dc96f0f50f983dc592f",
+      "timeline_sha256": "efe4c926931787ee4400ddf3f3cda87eefe859b89f5b0e024512028b880d415c",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.2815492800000357,
+      "joint_steps": 940,
+      "launch_fronts": 263,
+      "delay": 1,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 289,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        1,
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "ad82cbbb67c8b40c95d2f8a7cd428f6192aaf76ebcb357c211dea9541e6d4e0a",
+      "profile_sha256": "d1e22d3f6dbb0025eb371087f91a2c6ceb7c597c7701f30a43f0b72e982d9683",
+      "timeline_sha256": "413276ec13edb090fa57e1894f32117cd97399bb3945c947c9debef47f27ef3f",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.4941411889999472,
+      "joint_steps": 941,
+      "launch_fronts": 268,
+      "delay": 1,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 289,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        1,
+        "square",
+        "checker",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "9d01cd5cc2d3d5182cdcfecb371fec737c72a2c3626980a4a75024f4426b8d30",
+      "profile_sha256": "9f954bd18b9db88a3424741cc284a69031873f88a61bf928ba7a7b640a0170d4",
+      "timeline_sha256": "72a24ae56221e6f3a27e7f1b628262586f2aa61aed7de1565da2c1007b829137",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.4788078749999727,
+      "joint_steps": 941,
+      "launch_fronts": 269,
+      "delay": 1,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 289,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        1,
+        "square",
+        "checker",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "c6b564ef2f1389f57616d60b037bc3171633801b9f3593919fdd0621b82617e1",
+      "profile_sha256": "3167363d6a83dfc90222b82ca5985b0ac7f90ad55b55d0d76decd07fb838a6d0",
+      "timeline_sha256": "2984fa2c32cff8da146fe7ff168c6c5cf3d4ebb801e4db8dda67bd07b0500ec6",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.7346847340000409,
+      "joint_steps": 1069,
+      "launch_fronts": 260,
+      "delay": 1,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 329,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        1,
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "0cdaa7076878cbf7319fba5286798335c3a66caa1601f9a9bf331a98bd23dc4b",
+      "profile_sha256": "7dfa21d8a4363acc90f722124a37e22a847ad4a26860a9e8e717e1ee372eb22b",
+      "timeline_sha256": "4b7d86b76b08ae07b9c2c62b1cd223be52f61bbb0e5acb4c2a6c4ab36917b916",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.5698026240000331,
+      "joint_steps": 1069,
+      "launch_fronts": 268,
+      "delay": 1,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 329,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        2,
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "a488ed4d21a3f8c7f6a79c8044803162daea7a075775019c16200c283909bd1d",
+      "profile_sha256": "dd15daccc79821e20902e1bf7544d9fd631dc815d6a3eb732985db2afd7d3de5",
+      "timeline_sha256": "92880439a6366ea30514a5fffa4c1983d7539c5f3af1d5bb5e162f67ca6a69db",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.5637513849999891,
+      "joint_steps": 1132,
+      "launch_fronts": 255,
+      "delay": 2,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 349,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        2,
+        "square",
+        "checker",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "95d1e2d581387a6c232db087375a69600cd14a1fde766565da7d698240736359",
+      "profile_sha256": "bffeaabbf899741f67f611e8e853832dd8f71d14558bb4e3772732b8714b1c72",
+      "timeline_sha256": "47e090a3407eef79c90931a961f45b4bedf57e61e54342932449115caba5ba73",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.950673351999967,
+      "joint_steps": 1132,
+      "launch_fronts": 255,
+      "delay": 2,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 349,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        2,
+        "square",
+        "checker",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "d69c50cd8280aae417061155dc370ca470853d539f4a54cad059c322f7dc2a64",
+      "profile_sha256": "d9f4553ac5b97782fdf74f48eb5c6bce670bc5e0056ae6147bc980def229414b",
+      "timeline_sha256": "bfb6b2d711da4d199ffa3bb21b42fcfc4cc20f441b728d2871ad5b4241c4297b",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.616596501999993,
+      "joint_steps": 1004,
+      "launch_fronts": 255,
+      "delay": 2,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 309,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        2,
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "01a84d084f19b3c9be4423fe4826145341ac0ea2da5c71c0a676d4e9a1bf05d2",
+      "profile_sha256": "54b2937e92490b9b95705f103ee8f5bbbef14c104a796b9fbad7af54fa2b561e",
+      "timeline_sha256": "dd42f33d237dabfb2bd2c3b6dd355a9bb408e31cab7df8cd301f86ae7abad360",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.5209818170000062,
+      "joint_steps": 1004,
+      "launch_fronts": 255,
+      "delay": 2,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 309,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        2,
+        "grid",
+        "uniform",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "280aed4068a4b4c70c3ec736f57182a1aa6309d9d92d6e13dc8a5501147fca72",
+      "profile_sha256": "94bd3860702c44fd9b89cb5b5095767a21107a54ab56667cd0d5d3c8ff818c4c",
+      "timeline_sha256": "5b884dae8c8ef3a71bd0619856a54145d5a66b0467209bf5be650dc8c440176c",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.3550920440000027,
+      "joint_steps": 1004,
+      "launch_fronts": 255,
+      "delay": 2,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 309,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        2,
+        "grid",
+        "checker",
+        "overlap"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "8ae33e0a1ff035048006c102407362a25faee7c1f2ee0536c6d722ea5eb3be50",
+      "profile_sha256": "a669e3938616cca2b17d39b493c3d4979ce1db8605e16e7b55b0526fe415a319",
+      "timeline_sha256": "aeeaa62c4a6321cf796ab1d97a1af4e0a574f6ce4c042606887e2b99e7942a6b",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.1116816079999126,
+      "joint_steps": 1004,
+      "launch_fronts": 255,
+      "delay": 2,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 309,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        2,
+        "grid",
+        "checker",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "a08ac86729581afbb9c83120b976fd56e6d6a666db8091a042b4d7fe3cdab0ce",
+      "profile_sha256": "899b98d5b999adf3745ea398c5666068471c23bc6d7a0c8e8f12290d044f9fbd",
+      "timeline_sha256": "8ab696be97e1d6384c8b295441467881ad9bafc82e000fe0b308d5f6095a0314",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.1636737270000594,
+      "joint_steps": 1132,
+      "launch_fronts": 255,
+      "delay": 2,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 349,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    },
+    {
+      "archive": "adder_correction_2026-12-17",
+      "job": [
+        2,
+        "grid",
+        "uniform",
+        "demand"
+      ],
+      "source": "adder_n28",
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf",
+      "plan_sha256": "be3ce0e9bdd48e62270c4eb7c755b914a8ee44eefc5bfeddcf08e3cb20c9d053",
+      "profile_sha256": "b620a9490560a8232e0a1a620684b36874e423d75118ca0582b438cd3a1d68d8",
+      "timeline_sha256": "30bd0de1f302494aa5b7a9cf2ae2112c4f32594b43e834d5fce89a6bc1c58135",
+      "original_scmr_slots": 161,
+      "original_compile_wall_s": 1.272294185000078,
+      "joint_steps": 1132,
+      "launch_fronts": 255,
+      "delay": 2,
+      "pairs": 168,
+      "dagger": 72,
+      "arrival_peak": 4,
+      "grant_peak": 4,
+      "min_lanes": 4,
+      "first_peak": 349,
+      "peak_ids": [
+        100,
+        104,
+        181,
+        182
+      ],
+      "held_steps": 0
+    }
+  ],
+  "full_traces": 216,
+  "local_exhaustive": [
+    {
+      "job_index": 0,
+      "boundary": 17,
+      "simultaneous": 1,
+      "cases": 4
+    },
+    {
+      "job_index": 0,
+      "boundary": 45,
+      "simultaneous": 2,
+      "cases": 16
+    },
+    {
+      "job_index": 6,
+      "boundary": 13,
+      "simultaneous": 3,
+      "cases": 64
+    },
+    {
+      "job_index": 30,
+      "boundary": 309,
+      "simultaneous": 4,
+      "cases": 256
+    },
+    {
+      "job_index": 36,
+      "boundary": 541,
+      "simultaneous": 5,
+      "cases": 1024
+    }
+  ],
+  "boundaries": 108452,
+  "pairs": 4322,
+  "held_steps": 1,
+  "trace_sha256": "38504fe37d3d4176951d8f6de77e7387e50ff5b51dc491781c32f228fd20e2b2",
+  "mismatches": 0,
+  "new_shots": 0,
+  "mu": 0,
+  "new_route_searches": 0,
+  "new_dascot_compile_s": null,
+  "new_routing_s": null,
+  "new_scorer_s": null,
+  "physical_compile_s": null,
+  "monte_carlo_s": null,
+  "decode_s": null,
+  "ls_tau": null,
+  "h_layers": null,
+  "template_blocks_z": null,
+  "qec_rounds": null,
+  "stim_ticks": null,
+  "wall": {
+    "iverilog_wall_s": 0.018885033000060503,
+    "vvp_wall_s": 1.6538828279999507,
+    "control_lowering_and_vectors_wall_s": 0.048254979000148523
+  }
+}
