@@ -149,9 +149,8 @@ def build_cnf(
         if phase == "A":
             for q, o0 in layout.init_ori.items():
                 w.add_clause((ori_vars[(q, 0)],) if o0 == 1 else (-ori_vars[(q, 0)],))
-        else:
-            o0 = layout.init_ori[layout.anchor_qubit]
-            w.add_clause((ori_vars[(layout.anchor_qubit, 0)],) if o0 == 1 else (-ori_vars[(layout.anchor_qubit, 0)],))
+        # Phase B: leave ALL qubits' t=0 orientations unconstrained (2^N),
+        # matching heuristic_upper_bound.py (anchor flip is not exact under asymmetric T-ports).
 
         rot_by_qt: Dict[Tuple[int, int], List[int]] = defaultdict(list)
         rot_by_tile_t: Dict[Tuple[Coord, int], List[int]] = defaultdict(list)
