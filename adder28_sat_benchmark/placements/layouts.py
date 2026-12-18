@@ -339,7 +339,7 @@ def build_corridor_16x7_3aisle(n_qubits: int = 28, factory_count: int = 6) -> Pl
     )
 
 
-def build_corridor_10x10_8668(n_qubits: int = 28, factory_count: int = 6) -> PlacementLayout:
+def build_corridor_10x10_8668(n_qubits: int = 28, factory_count: int = 6, use_routed_mapping: bool = True) -> PlacementLayout:
     """
     10 x 10 = 100 tiles (density = 28 / 100 = 0.28), matching the user's 4-row 8/6/6/8 diagram:
       - r=1: 8 qubits at c=1..8
@@ -361,7 +361,14 @@ def build_corridor_10x10_8668(n_qubits: int = 28, factory_count: int = 6) -> Pla
         data_coords.append((7, c))
     assert len(data_coords) == n_qubits == 28
 
-    qubit_pos = {q: data_coords[q] for q in range(n_qubits)}
+    from pathlib import Path
+    import json
+    routed_json = Path(__file__).resolve().parents[1] / "optimized_corridor_10x10_mapping.json"
+    if use_routed_mapping and routed_json.exists():
+        rmap = json.loads(routed_json.read_text(encoding="utf-8"))
+        qubit_pos = {q: tuple(rmap[str(q)]) for q in range(n_qubits)}  # type: ignore[misc]
+    else:
+        qubit_pos = {q: data_coords[q] for q in range(n_qubits)}
     pos_to_qubit = {pos: q for q, pos in qubit_pos.items()}
     qubit_role = {q: "corridor_data" for q in range(n_qubits)}
     corridor_tiles = {(r, c) for r in range(rows) for c in range(cols) if (r, c) not in pos_to_qubit}
