@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="1120" height="420" font-family="Arial, Microsoft JhengHei, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#008080"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="420" fill="#F8FAFC" rx="10"/>
+  <text x="560" y="34" text-anchor="middle" font-size="18" font-weight="bold" fill="#0F2537">Cross-Island 8/25 研究驗證全流程與檔案入口地圖</text>
+  <text x="560" y="54" text-anchor="middle" font-size="12" fill="#008080">TQEC/Stim 物理標定 → 幾何與 Hybrid Mapping → 2-Step Lookahead → Exact SAT (T*=40) &amp; O3LS LER</text>
+
+  <!-- Stage 1 -->
+  <g id="stage1">
+    <rect x="25" y="75" width="245" height="310" rx="8" fill="#FFFFFF" stroke="#0F2537" stroke-width="1.8"/>
+    <rect x="25" y="75" width="245" height="36" rx="8" fill="#0F2537"/>
+    <text x="147" y="98" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">1. 物理原語 &amp; TQEC/Stim</text>
+    <text x="38" y="132" font-size="11.5" font-weight="bold" fill="#008080">引入原語 (KOVAL-Q / CircLS / 2t-Rot)</text>
+    <text x="38" y="152" font-size="10.5" fill="#1E293B">• 1-tick 2×2 CNOT + 合法 L-turn</text>
+    <text x="38" y="168" font-size="10.5" fill="#1E293B">• 2-tick 旋轉 (無掉碼距)</text>
+    <text x="38" y="184" font-size="10.5" fill="#1E293B">• d=3..15 Stim + PyMatching</text>
+    <line x1="38" y1="198" x2="255" y2="198" stroke="#CBD5E1"/>
+    <text x="38" y="216" font-size="10.5" font-weight="bold" fill="#0F2537">檔案入口 (相對路徑)：</text>
+    <text x="38" y="234" font-size="9.5" font-family="Consolas" fill="#334155">1217/tactical_phase1_2026-12-16/</text>
+    <text x="38" y="250" font-size="9.5" font-family="Consolas" fill="#334155">adder28_sat_benchmark/tqec_3d/</text>
+    <text x="38" y="266" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ sweep_distance_to_15.py</text>
+    <text x="38" y="282" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ ler_vs_distance_d3_to_d15.png</text>
+    <text x="38" y="298" font-size="9.5" font-family="Consolas" fill="#008080">  └─ verify_kovalq_split_cx_d3_d5.py</text>
+    <rect x="38" y="320" width="219" height="48" rx="5" fill="#E6F4F1"/>
+    <text x="147" y="340" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0F2537">實證：d=3→15 平行下降</text>
+    <text x="147" y="356" text-anchor="middle" font-size="10" fill="#008080">2×2+1×1+Lturn 無連鎖掉碼距</text>
+  </g>
+
+  <path d="M 272 230 L 296 230" stroke="#008080" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <g id="stage2">
+    <rect x="300" y="75" width="245" height="310" rx="8" fill="#FFFFFF" stroke="#0F2537" stroke-width="1.8"/>
+    <rect x="300" y="75" width="245" height="36" rx="8" fill="#0F2537"/>
+    <text x="422" y="98" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">2. 幾何布局 &amp; Mapping</text>
+    <text x="313" y="132" font-size="11.5" font-weight="bold" fill="#008080">8/25 島嶼 + Hybrid Placement</text>
+    <text x="313" y="152" font-size="10.5" fill="#1E293B">• 10×10 網格 (20雙邊 + 8島心單邊)</text>
+    <text x="313" y="168" font-size="10.5" fill="#1E293B">• AutoBraid 譜聚類 + Tabu-SA</text>
+    <text x="313" y="184" font-size="10.5" fill="#1E293B">• 目標：最小化 Idl/Par (排除島心)</text>
+    <line x1="313" y1="198" x2="530" y2="198" stroke="#CBD5E1"/>
+    <text x="313" y="216" font-size="10.5" font-weight="bold" fill="#0F2537">檔案入口 (相對路徑)：</text>
+    <text x="313" y="234" font-size="9.5" font-family="Consolas" fill="#334155">adder28_sat_benchmark/</text>
+    <text x="313" y="250" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ placements/layouts.py</text>
+    <text x="313" y="266" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ optimize_routed_placement.py</text>
+    <text x="313" y="282" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ optimized_cross_island_mapping.json</text>
+    <text x="313" y="298" font-size="9.5" font-family="Consolas" fill="#008080">  └─ placement_ablation_*.json</text>
+    <rect x="313" y="320" width="219" height="48" rx="5" fill="#E6F4F1"/>
+    <text x="422" y="340" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0F2537">Idl/Par: 0.1539 → 0.1201</text>
+    <text x="422" y="356" text-anchor="middle" font-size="10" fill="#008080">完整 A/B 消融驗證各模組有效</text>
+  </g>
+
+  <path d="M 547 230 L 571 230" stroke="#008080" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <g id="stage3">
+    <rect x="575" y="75" width="245" height="310" rx="8" fill="#FFFFFF" stroke="#0F2537" stroke-width="1.8"/>
+    <rect x="575" y="75" width="245" height="36" rx="8" fill="#0F2537"/>
+    <text x="697" y="98" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">3. 2-Step Routing (HEUR)</text>
+    <text x="588" y="132" font-size="11.5" font-weight="bold" fill="#008080">前瞻路由 + decay_c 旋轉懲罰</text>
+    <text x="588" y="152" font-size="10.5" fill="#1E293B">• 2-step lookahead 壓縮擁塞</text>
+    <text x="588" y="168" font-size="10.5" fill="#1E293B">• 雙模式 CX + 4廠負載均衡</text>
+    <text x="588" y="184" font-size="10.5" fill="#1E293B">• 獨立物理稽核 Viol = 0</text>
+    <line x1="588" y1="198" x2="805" y2="198" stroke="#CBD5E1"/>
+    <text x="588" y="216" font-size="10.5" font-weight="bold" fill="#0F2537">檔案入口 (相對路徑)：</text>
+    <text x="588" y="234" font-size="9.5" font-family="Consolas" fill="#334155">adder28_sat_benchmark/</text>
+    <text x="588" y="250" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ heuristic_upper_bound.py</text>
+    <text x="588" y="266" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ core/physical_rules.py</text>
+    <text x="588" y="282" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ core/auditor.py</text>
+    <text x="588" y="298" font-size="9.5" font-family="Consolas" fill="#008080">  └─ heuristic_viz_v4/ (逐拍圖)</text>
+    <rect x="588" y="320" width="219" height="48" rx="5" fill="#E6F4F1"/>
+    <text x="697" y="340" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0F2537">T_heur = 46 (STV = 4600)</text>
+    <text x="697" y="356" text-anchor="middle" font-size="10" fill="#008080">公開 452-gate 電路 T_heur=299</text>
+  </g>
+
+  <path d="M 822 230 L 846 230" stroke="#008080" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4 -->
+  <g id="stage4">
+    <rect x="850" y="75" width="245" height="310" rx="8" fill="#FFFFFF" stroke="#0F2537" stroke-width="1.8"/>
+    <rect x="850" y="75" width="245" height="36" rx="8" fill="#0F2537"/>
+    <text x="972" y="98" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">4. Exact SAT &amp; O3LS LER</text>
+    <text x="863" y="132" font-size="11.5" font-weight="bold" fill="#008080">Kissat 精確下界 + 同口徑 LER</text>
+    <text x="863" y="152" font-size="10.5" fill="#1E293B">• --tight-sat (8中央邊格 + ≤5 2tCX)</text>
+    <text x="863" y="168" font-size="10.5" fill="#1E293B">• 8/25 T*=40 vs 10×10 T*=46</text>
+    <text x="863" y="184" font-size="10.5" fill="#1E293B">• O3LS d=9 LER 較 wisq 降 13.97%</text>
+    <line x1="863" y1="198" x2="1080" y2="198" stroke="#CBD5E1"/>
+    <text x="863" y="216" font-size="10.5" font-weight="bold" fill="#0F2537">檔案入口 (相對路徑)：</text>
+    <text x="863" y="234" font-size="9.5" font-family="Consolas" fill="#334155">adder28_sat_benchmark/</text>
+    <text x="863" y="250" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ sat_encoder.py / run_experiment.py</text>
+    <text x="863" y="266" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ tqec_3d/verify_o3ls_ler_benchmark.py</text>
+    <text x="863" y="282" font-size="9.5" font-family="Consolas" fill="#008080">  ├─ tqec_3d/o3ls_ler_comparison.json</text>
+    <text x="863" y="298" font-size="9.5" font-family="Consolas" fill="#008080">  └─ tqec_3d/ablation_28q_stim_summary.json</text>
+    <rect x="863" y="320" width="219" height="48" rx="5" fill="#E6F4F1"/>
+    <text x="972" y="340" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0F2537">Exact SAT T* = 40 (STV 4000)</text>
+    <text x="972" y="356" text-anchor="middle" font-size="10" fill="#008080">較 15×15 wisq 省 63.7% 體積</text>
+  </g>
+</svg>
