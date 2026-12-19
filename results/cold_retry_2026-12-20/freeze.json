@@ -1,0 +1,219 @@
+{
+  "base": "fd9f33934e4a1e912e85b7cd180d97f73d63e9b3",
+  "budgets": "One serial warm compile per arm. Seed 1. Same within-pair native parameters and CPU acceptance ceilings (1 s small, 30 s adder), driver 300 s, max 10000 steps. Keep failures, no repeat compiles. No resource or path caps. Not same global pools.",
+  "files": {
+    "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9",
+    "results/adder_correction_2026-12-17/freeze.json": "e3969412612ce45190584bf3e5078542e7c101d6c864a6ec9c7ca79500993283",
+    "results/cold_retry_2026-12-20/ports.v": "13d85afc2c689e35e09b8d79c5d05199d0080c7c5bba11a206ff9971602c0d68",
+    "results/cold_retry_2026-12-20/retry.py": "a8f22e232b9ffefc7c41204fb43e967486ad3e71b6c98f583fdec357f66ab247",
+    "results/cold_retry_2026-12-20/verify_retry.py": "bf8f7315c17695503f09618d0ecff667e2f2c1abbbf7f1efa15c2879fd75e790",
+    "results/feedback_rtl_2026-12-19/feedback.v": "782eea563b4d1c9abe179b8a132e1397f11b27fedcb81222e495c2ff8548d19f",
+    "results/feedback_rtl_2026-12-19/replay.py": "ed33ddf7d153ab5501b418db695679e3323fa7032e1c4fd9c8887d3c8029b232",
+    "results/feedback_rtl_2026-12-19/summary.json": "cf89f7774c89862794ad08c6c5c4b66d6792d9c182ddc4e08c9c798e08b68f72",
+    "results/joint_transfer_2026-12-18/freeze.json": "f80d4ec5faae91870998c2958965fefef0d6d80dd00b1d4da6fa6ad350d33e74",
+    "results/joint_transfer_2026-12-18/verify_transfer.py": "52f9d095a7e26acf676fca46733d83d95a793e49803a212e359e562fc3b7b05d"
+  },
+  "held_out": 0,
+  "inherited": {
+    "cpu_limit_seconds": 1.0,
+    "environment": {
+      "packages": {
+        "asttokens": "3.0.2",
+        "comm": "0.2.3",
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "dill": "0.4.1",
+        "executing": "2.3.0",
+        "fonttools": "4.68.0",
+        "iniconfig": "2.3.1",
+        "ipython": "9.18.0",
+        "ipython-pygments-lexers": "1.1.1",
+        "ipywidgets": "8.1.9",
+        "jedi": "0.20.1",
+        "jupyterlab-widgets": "3.0.17",
+        "kiwisolver": "1.5.1",
+        "lark": "1.3.1",
+        "markdown-it-py": "4.2.0",
+        "matplotlib": "3.11.2",
+        "matplotlib-inline": "0.2.2",
+        "mdurl": "0.1.2",
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "packaging": "26.3",
+        "parso": "0.8.7",
+        "pexpect": "4.9.0",
+        "pillow": "13.0.0",
+        "platformdirs": "4.14.0",
+        "pluggy": "1.7.0",
+        "prompt-toolkit": "3.0.53",
+        "psutil": "7.2.2",
+        "ptyprocess": "0.7.0",
+        "pure-eval": "0.2.4",
+        "pycollada": "0.9.3",
+        "pygments": "2.21.0",
+        "pymatching": "2.4.0",
+        "pyparsing": "3.3.3",
+        "pyperclip": "1.11.0",
+        "pytest": "9.2.0",
+        "python-dateutil": "3.0.0",
+        "python-sat": "1.9.dev15",
+        "pyzx": "0.10.7",
+        "qiskit": "2.5.2",
+        "rich": "15.0.0",
+        "rustworkx": "0.18.1",
+        "scipy": "1.18.1",
+        "semver": "3.1.0",
+        "sinter": "1.16.0",
+        "six": "1.17.0",
+        "stack-data": "0.6.3",
+        "stevedore": "5.9.1",
+        "stim": "1.16.0",
+        "svg-py": "1.10.0",
+        "tqdm": "4.70.1",
+        "tqecd": "0.2.1",
+        "traitlets": "5.16.1",
+        "typing-extensions": "4.16.0",
+        "tzdata": "2026.6",
+        "wcwidth": "0.9.4",
+        "widgetsnbextension": "4.0.16"
+      },
+      "python": "3.12.16",
+      "tqec": "50fa2210597632a79bd266b56a5fb8d9b00747bb"
+    },
+    "max_steps": 10000,
+    "native_parameters": {
+      "cooling_rate": 0.1,
+      "initial_order": "random",
+      "order_fraction": 1,
+      "take_first_ms": false,
+      "temperature": 10,
+      "termination_temp": 0.1,
+      "wall_timeout_seconds": 300
+    },
+    "native_revision": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+    "patched_router_sha256": "c2fca255445776c47631cd7edd9ceea3464b4b5c15296c0b61ff4ac802155af1",
+    "seed": 1
+  },
+  "jobs": [
+    [
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ]
+  ],
+  "mu": 0,
+  "new_shots": 0,
+  "primary": "Joint steps, demand vs overlap per source/board/style at delay 0. Report all W/T/L/incomplete, small sources separate from adder settings. No pooling.",
+  "profile_sha256": [
+    "f1afdfcfd5914a5443ddf2b9ec7748f827e0ce6220386426f19744ac8bd4428f",
+    "44f2897a87a9f3fffe876d15c6a74059bd82913af3c7e1cb16257c0a98d05625",
+    "44f2897a87a9f3fffe876d15c6a74059bd82913af3c7e1cb16257c0a98d05625",
+    "f1afdfcfd5914a5443ddf2b9ec7748f827e0ce6220386426f19744ac8bd4428f",
+    "f1afdfcfd5914a5443ddf2b9ec7748f827e0ce6220386426f19744ac8bd4428f",
+    "44f2897a87a9f3fffe876d15c6a74059bd82913af3c7e1cb16257c0a98d05625",
+    "8d5561a46d9c9154cfb0af2dd4add82d234089f12f53c3f1928d47a8abe7850c",
+    "e09f48cd735fd35efe870cb63fa10b3f466bf79c39cfbc640f9b47886fe1cdac",
+    "3c84ea232a3bfd488fa2d2d7197ab2f18060af88015222296c33120f556a00dc",
+    "f51f9a1617ec51e4a55bb822cbadd6a28f2e6ff05cfd2704d69839e2b080d6f2",
+    "77de6d400022675792da014c173096055c184ad8f0021664d5f2030a26bea5dc",
+    "ffdbccd57c720f2b01ed40270a17585a054f559006dfd84cb785e98d1a6007bf",
+    "0ddae3b26e334196140ef1e1e216120bc4d4e64b4a705af52ecccdef1c532918",
+    "f7c511b8afd118aba5b866e5ceb054b12557f4768e264702010c0d73cb61a628"
+  ],
+  "reference_summaries": [
+    [
+      "joint_transfer_2026-12-18",
+      "verify_transfer.py",
+      4,
+      "442fd527e4846e82bf7a032116271becdf0f453f49a10f8299df36c0bfbe4495"
+    ],
+    [
+      "adder_correction_2026-12-17",
+      "verify_correction.py",
+      1,
+      "e631321bf08fa4a0514f0bf5e475277fc5d2e7f4467cfd3ef4259652f0b41508"
+    ]
+  ],
+  "secondary": "Versus archived first-success controls. Include terminal outputs, holds, retries, tile and controller demand. Check exact pre-outcome prefixes and negative H-only control.",
+  "stress": "Each cold port rejects its first completed attempt once. Only at completion restart there immediately. Every later attempt succeeds. Single inventory, independent ports, no foresight. Deterministic stress only.",
+  "validation": "Unit off vs originals first. Replay complete front trials, supply, corrections, event graph, inventory and geometry. Gate a claimed result on valid records. Five feedback lanes only checked for fit, never used for admission. Deterministic contracts, not rates."
+}
