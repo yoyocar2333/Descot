@@ -1,0 +1,1848 @@
+{
+  "clocks": {
+    "dem_hash": null,
+    "h_layers": null,
+    "ideal_hash": null,
+    "ls_tau": null,
+    "nanoseconds": null,
+    "noisy_hash": null,
+    "qec_rounds": null,
+    "stim_ticks": null,
+    "template_blocks_z": null
+  },
+  "feedback": {
+    "boundaries": 33912,
+    "cases": 56,
+    "output_sha256": "d4ca8b284534474d61a7972187549440d5db199bd78f493a24a41414e2e3941d"
+  },
+  "freeze_sha256": "58b92c63110896803c684ad826fefea1e7907c98df65a597f7d5ee79cdec469b",
+  "jobs": [
+    {
+      "checked": 37,
+      "control_steps": 124,
+      "control_supply": {
+        "accepted": 14,
+        "active_ports": 4,
+        "attempts": 14,
+        "held_steps": 0,
+        "ledger_sha256": "e948055cc3acaadbcc6e9f0b45d10ef3d55a74a9c35ebc6ebfe97b4c60bd5218",
+        "peak_preparing": 3,
+        "per_port_attempts": {
+          "1": 2,
+          "27": 2,
+          "53": 8,
+          "71": 2
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "8d0418ae7ab649a4fe462a41899021743d440f188c6e77c0546dc3d7b535685d",
+      "controller_fits": true,
+      "first_result": 16,
+      "geometry": {
+        "cx_bends": 42,
+        "cx_middle": 68,
+        "helper_wait": 0,
+        "idle_active": 864,
+        "joint_bends": 32,
+        "joint_middle": 52,
+        "leases": 490,
+        "live_tile_steps": 3678,
+        "peak_live_tiles": 32
+      },
+      "graph": {
+        "actors": 117,
+        "critical_chain_sha256": "d889b63273ff99deb90bc7aef534bfcf4ecaf5b9fead38de92bccc4516ae6710",
+        "critical_steps": {
+          "barrier": 0,
+          "cx": 22,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 120,
+          "s": 5,
+          "sdg": 3,
+          "t": 5,
+          "tdg": 3,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 359,
+        "graph_sha256": "3e7bb733eb84076312324b7f38a69623a2cd74f1c59f6340fe06e0c28c8de9ba",
+        "makespan": 158
+      },
+      "idle_pad": 878,
+      "job": [
+        "simon_n6",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "launch_fronts": 26,
+      "orders": 46,
+      "peak_feedback": 2,
+      "plan_sha256": "f6e016090b3f1d97e40281e6931e1e683d636c9f284ef597536d99b847747d93",
+      "profile_sha256": "f1afdfcfd5914a5443ddf2b9ec7748f827e0ce6220386426f19744ac8bd4428f",
+      "semantics": {
+        "logical_sha256": "34d2c6c6d3448cb5261fa0fba2355f4ccd99cf42ec51c4105c42e5532bc4a599",
+        "max_effect_error": 1.249000902703301e-16,
+        "measurement_effects": 64,
+        "operator_error": 2.498001805406602e-16,
+        "outputs": 6,
+        "spectators": [
+          5
+        ]
+      },
+      "supply": {
+        "accepted": 14,
+        "active_ports": 5,
+        "attempts": 19,
+        "held_steps": 0,
+        "ledger_sha256": "ed807b6ea83059670092736ba322abd7a8cb849a9c74ff65e3b4cfb0bf0d2f80",
+        "peak_preparing": 3,
+        "per_port_attempts": {
+          "1": 3,
+          "27": 3,
+          "45": 2,
+          "53": 9,
+          "71": 2
+        },
+        "rejected": 5
+      },
+      "time_step": 158,
+      "timeline_sha256": "d266f0fcd529e8de82dd6d8b6470a3b7d729f49570b6b0c83e4a0e2226e380c3",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.01566444200011574,
+        "compile_cpu_s": 0.033568437999999645,
+        "compile_wall_s": 0.03533348099995237,
+        "decode_s": null,
+        "driver_inclusive_s": 0.028542209999955048,
+        "frontend_s": 0.006309038000040346,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.005835190999619044,
+        "routing_excluding_clock_scorer_observer_s": 0.007027115000369122,
+        "scorer_calls": 40,
+        "scorer_inclusive_seconds": 1.5461999851140718e-05,
+        "setup_and_ledger_residual_s": 0.00048223299995697744
+      },
+      "trial_sha256": "3a9fd3d2062d7828d6edb7a4617342ba229e71e51f80710551069c62bc7dc038"
+    },
+    {
+      "checked": 37,
+      "control_steps": 108,
+      "control_supply": {
+        "accepted": 14,
+        "active_ports": 4,
+        "attempts": 14,
+        "held_steps": 0,
+        "ledger_sha256": "a40ec7455ebfd959ea61094ef19abe05578c08955ae4003446a8511d37fafcbd",
+        "peak_preparing": 3,
+        "per_port_attempts": {
+          "1": 2,
+          "27": 2,
+          "53": 8,
+          "71": 2
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "75e45d1132a25a98b0b2ebe40edd7d18e7ca1e6224b84799c3d96be6fd78011a",
+      "controller_fits": true,
+      "first_result": 14,
+      "geometry": {
+        "cx_bends": 42,
+        "cx_middle": 68,
+        "helper_wait": 0,
+        "idle_active": 768,
+        "joint_bends": 32,
+        "joint_middle": 52,
+        "leases": 490,
+        "live_tile_steps": 3326,
+        "peak_live_tiles": 32
+      },
+      "graph": {
+        "actors": 117,
+        "critical_chain_sha256": "5b21231e310c72ed91f9dc34edfe4c7416c337690ebd25c81bf9a83d8264db6e",
+        "critical_steps": {
+          "barrier": 0,
+          "cx": 6,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 120,
+          "s": 5,
+          "sdg": 3,
+          "t": 5,
+          "tdg": 3,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 359,
+        "graph_sha256": "4ee960c5295b1c001ffde2b15edca42c4a76b9fe0908a434e6e2f6870803a5b4",
+        "makespan": 142
+      },
+      "idle_pad": 782,
+      "job": [
+        "simon_n6",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "launch_fronts": 26,
+      "orders": 46,
+      "peak_feedback": 2,
+      "plan_sha256": "f6e016090b3f1d97e40281e6931e1e683d636c9f284ef597536d99b847747d93",
+      "profile_sha256": "44f2897a87a9f3fffe876d15c6a74059bd82913af3c7e1cb16257c0a98d05625",
+      "semantics": {
+        "logical_sha256": "34d2c6c6d3448cb5261fa0fba2355f4ccd99cf42ec51c4105c42e5532bc4a599",
+        "max_effect_error": 1.249000902703301e-16,
+        "measurement_effects": 64,
+        "operator_error": 2.498001805406602e-16,
+        "outputs": 6,
+        "spectators": [
+          5
+        ]
+      },
+      "supply": {
+        "accepted": 14,
+        "active_ports": 5,
+        "attempts": 19,
+        "held_steps": 0,
+        "ledger_sha256": "318a729b74289b679bf3515ee2ed1d327e97889e773e3640ecf6da03f769043a",
+        "peak_preparing": 3,
+        "per_port_attempts": {
+          "1": 3,
+          "27": 3,
+          "45": 2,
+          "53": 9,
+          "71": 2
+        },
+        "rejected": 5
+      },
+      "time_step": 142,
+      "timeline_sha256": "1fca1d1cede5927dfa68697a4eb377efd353c5bb919671a06da23c8561964f47",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.01335952100009763,
+        "compile_cpu_s": 0.030314740999999756,
+        "compile_wall_s": 0.030432094000047982,
+        "decode_s": null,
+        "driver_inclusive_s": 0.024162263999983224,
+        "frontend_s": 0.00584390100004839,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.005111965999617496,
+        "routing_excluding_clock_scorer_observer_s": 0.005677084000240029,
+        "scorer_calls": 40,
+        "scorer_inclusive_seconds": 1.3693000028069946e-05,
+        "setup_and_ledger_residual_s": 0.00042592900001636735
+      },
+      "trial_sha256": "3a9fd3d2062d7828d6edb7a4617342ba229e71e51f80710551069c62bc7dc038"
+    },
+    {
+      "checked": 45,
+      "control_steps": 90,
+      "control_supply": {
+        "accepted": 14,
+        "active_ports": 7,
+        "attempts": 14,
+        "held_steps": 0,
+        "ledger_sha256": "569ea56d300abc5c6073d319fd522652e9d6d02d2eed33e5a8bc25ed53dd61e8",
+        "peak_preparing": 3,
+        "per_port_attempts": {
+          "1": 1,
+          "3": 3,
+          "5": 1,
+          "77": 4,
+          "99": 1,
+          "115": 3,
+          "117": 1
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "01048200b6b9beb197ab768ab4a2bff393bfc09e1345dda110b4f80277d38533",
+      "controller_fits": true,
+      "first_result": 12,
+      "geometry": {
+        "cx_bends": 57,
+        "cx_middle": 115,
+        "helper_wait": 0,
+        "idle_active": 1664,
+        "joint_bends": 30,
+        "joint_middle": 60,
+        "leases": 624,
+        "live_tile_steps": 4264,
+        "peak_live_tiles": 65
+      },
+      "graph": {
+        "actors": 99,
+        "critical_chain_sha256": "931dbd1a576b382bac977a864ad548e9e9c3c3d2de7d82e60c7815cbf9e51c91",
+        "critical_steps": {
+          "cx": 20,
+          "h": 0,
+          "prepare_magic": 80,
+          "s": 4,
+          "sdg": 1,
+          "t": 4,
+          "tdg": 1,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 384,
+        "graph_sha256": "77acc331ccd2f08ea314c58aa12989ab98031bdc18fe854e188f9543fed7f1ff",
+        "makespan": 110
+      },
+      "idle_pad": 1678,
+      "job": [
+        "3_17_13",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "launch_fronts": 24,
+      "orders": 55,
+      "peak_feedback": 3,
+      "plan_sha256": "3cd369053797b4f66042ced083c4a2ca637efbc7bafeb36f09055f4745c4c045",
+      "profile_sha256": "44f2897a87a9f3fffe876d15c6a74059bd82913af3c7e1cb16257c0a98d05625",
+      "semantics": {
+        "logical_sha256": "0f0ab73b7fdec0788d11d03c62734b56ef7ae4180619fc1bf3f6326e577cdecf",
+        "operator_error": 1.7763568394002505e-15,
+        "outputs": 0,
+        "spectators": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "supply": {
+        "accepted": 14,
+        "active_ports": 7,
+        "attempts": 21,
+        "held_steps": 0,
+        "ledger_sha256": "f85ee8fc2b7c43bd02ac4b6d77e53c11df66be2d1e85a85f4b45cae36a5a9f7e",
+        "peak_preparing": 3,
+        "per_port_attempts": {
+          "1": 2,
+          "3": 4,
+          "5": 2,
+          "77": 5,
+          "99": 2,
+          "115": 4,
+          "117": 2
+        },
+        "rejected": 7
+      },
+      "time_step": 110,
+      "timeline_sha256": "e2ca508d94c144035ef257577b1b487fca632c87ad3ec2b073bfa73aa2827368",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.016768187000025137,
+        "compile_cpu_s": 0.0350724790000001,
+        "compile_wall_s": 0.03743752699995184,
+        "decode_s": null,
+        "driver_inclusive_s": 0.03416891699998814,
+        "frontend_s": 0.0027806690000033996,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.006924316000095132,
+        "routing_excluding_clock_scorer_observer_s": 0.0104519689996323,
+        "scorer_calls": 62,
+        "scorer_inclusive_seconds": 2.444500023557339e-05,
+        "setup_and_ledger_residual_s": 0.00048794099996030127
+      },
+      "trial_sha256": "dbdd3edae3630961fa3c86ea6d3b3b11c59ac4e52ac344d6a9d580a7bc0e24be"
+    },
+    {
+      "checked": 38,
+      "control_steps": 102,
+      "control_supply": {
+        "accepted": 14,
+        "active_ports": 6,
+        "attempts": 14,
+        "held_steps": 0,
+        "ledger_sha256": "8b5bfe2325e4b44ad0da19481b198d5b3cfa9211a299c4de265fd7573e80292a",
+        "peak_preparing": 3,
+        "per_port_attempts": {
+          "3": 3,
+          "5": 2,
+          "77": 5,
+          "99": 1,
+          "115": 2,
+          "117": 1
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "8cec3e6254412172af78ed65ae536dd6e6b039b1cca8e30456b1ef6064478692",
+      "controller_fits": true,
+      "first_result": 12,
+      "geometry": {
+        "cx_bends": 55,
+        "cx_middle": 105,
+        "helper_wait": 0,
+        "idle_active": 1856,
+        "joint_bends": 34,
+        "joint_middle": 70,
+        "leases": 604,
+        "live_tile_steps": 4686,
+        "peak_live_tiles": 53
+      },
+      "graph": {
+        "actors": 98,
+        "critical_chain_sha256": "88bbf3b53c63cf5aafcf8f150573bbb2deaaed0971752c9adcb56cf947586adf",
+        "critical_steps": {
+          "cx": 30,
+          "h": 0,
+          "prepare_magic": 80,
+          "s": 2,
+          "sdg": 4,
+          "t": 2,
+          "tdg": 4,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 388,
+        "graph_sha256": "3db9b53c0dd58cc835b66da900d6ec419038c101fae6e461c078907667dccf6c",
+        "makespan": 122
+      },
+      "idle_pad": 1870,
+      "job": [
+        "3_17_13",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "launch_fronts": 26,
+      "orders": 57,
+      "peak_feedback": 2,
+      "plan_sha256": "41c86baadabe43e1d2469b778101adeff7b3957c5d765f29a59f0f3cdedccf68",
+      "profile_sha256": "f1afdfcfd5914a5443ddf2b9ec7748f827e0ce6220386426f19744ac8bd4428f",
+      "semantics": {
+        "logical_sha256": "0f0ab73b7fdec0788d11d03c62734b56ef7ae4180619fc1bf3f6326e577cdecf",
+        "operator_error": 1.7763568394002505e-15,
+        "outputs": 0,
+        "spectators": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "supply": {
+        "accepted": 14,
+        "active_ports": 6,
+        "attempts": 20,
+        "held_steps": 0,
+        "ledger_sha256": "125369f4b0abc8a60032c0883debd75ca9855b9f6de4ccb78c5dc8bb2fbdd861",
+        "peak_preparing": 3,
+        "per_port_attempts": {
+          "3": 4,
+          "5": 3,
+          "77": 5,
+          "99": 2,
+          "115": 4,
+          "117": 2
+        },
+        "rejected": 6
+      },
+      "time_step": 122,
+      "timeline_sha256": "7cdff3372e22ed3d9d1971bf6a6fc94554b0cea1f5e3cceec749d02980f80081",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.017504388000475046,
+        "compile_cpu_s": 0.03589387700000035,
+        "compile_wall_s": 0.0369006220000756,
+        "decode_s": null,
+        "driver_inclusive_s": 0.03358238700002403,
+        "frontend_s": 0.0028109939999012568,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.006978928999956224,
+        "routing_excluding_clock_scorer_observer_s": 0.009076061999166996,
+        "scorer_calls": 62,
+        "scorer_inclusive_seconds": 2.3008000425761566e-05,
+        "setup_and_ledger_residual_s": 0.0005072410001503158
+      },
+      "trial_sha256": "3a77ed9f074a03faee78ac49342960a8c95092cdc156f17807907fbd8eef6d3c"
+    },
+    {
+      "actions_sha256": "7e03f114542a057c8bfed593487819a8a0e5b331b9c367b507817c164e18bbe3",
+      "checked": 11,
+      "control_steps": 32,
+      "control_supply": {
+        "accepted": 1,
+        "active_ports": 1,
+        "attempts": 1,
+        "held_steps": 0,
+        "ledger_sha256": "e947aa100a04c95fe6693eaf6c47352b0f478d2df216e6d83aa953205f55ecb6",
+        "peak_preparing": 1,
+        "per_port_attempts": {
+          "45": 1
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "45a4d40249185fab44e8154d750054ee73de3b4905aaf5bafb9f4c49710c8c48",
+      "controller_fits": true,
+      "first_result": 10,
+      "geometry": {
+        "cx_bends": 28,
+        "cx_middle": 40,
+        "helper_wait": 0,
+        "idle_active": 168,
+        "joint_bends": 2,
+        "joint_middle": 2,
+        "leases": 146,
+        "live_tile_steps": 965,
+        "peak_live_tiles": 26
+      },
+      "graph": {
+        "actors": 35,
+        "critical_chain_sha256": "9cdde3052e101e6546d38eb300696813fd015e94bb2da6dc529328844e71fb5e",
+        "critical_steps": {
+          "cx": 20,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 20,
+          "s": 1,
+          "t": 1,
+          "z": 0
+        },
+        "edges": 88,
+        "graph_sha256": "328e6bc41addef593640c3643bbec65a19edd138c7da09b3dafe48f035ff03f1",
+        "makespan": 42
+      },
+      "idle_pad": 169,
+      "job": [
+        "qec_en_n5",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "launch_fronts": 11,
+      "orders": 11,
+      "peak_feedback": 1,
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "f1afdfcfd5914a5443ddf2b9ec7748f827e0ce6220386426f19744ac8bd4428f",
+      "semantics": {
+        "logical_sha256": "3dffb9dded050a50c041550d0a4af9b850035686ee9812049923fd2639188c1c",
+        "max_effect_error": 6.035515742197141e-17,
+        "measurement_effects": 32,
+        "operator_error": 2.7755575615628914e-17,
+        "outputs": 5,
+        "spectators": []
+      },
+      "supply": {
+        "accepted": 1,
+        "active_ports": 1,
+        "attempts": 2,
+        "held_steps": 0,
+        "ledger_sha256": "c69c1d92813f4a13b1f11fbf3172ff211e7ff5f7fb0a6c648492e8808d219185",
+        "peak_preparing": 1,
+        "per_port_attempts": {
+          "45": 2
+        },
+        "rejected": 1
+      },
+      "time_step": 42,
+      "timeline_sha256": "a645280edf14450b16fc21f773416bf89e4ceae2b7920e8a9379b81b60b125c9",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.0025910969998221844,
+        "compile_cpu_s": 0.008617198000000492,
+        "compile_wall_s": 0.011853815999984363,
+        "decode_s": null,
+        "driver_inclusive_s": 0.006058962999986761,
+        "frontend_s": 0.005508753999947658,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.002105334999441766,
+        "routing_excluding_clock_scorer_observer_s": 0.0013625310007228109,
+        "scorer_calls": 0,
+        "scorer_inclusive_seconds": 0.0,
+        "setup_and_ledger_residual_s": 0.00028609900004994415
+      },
+      "trial_sha256": "460aede3ce19e4194b0f34bbbaf1e3173add13446648b8e7be3c9f531226769c"
+    },
+    {
+      "actions_sha256": "7e03f114542a057c8bfed593487819a8a0e5b331b9c367b507817c164e18bbe3",
+      "checked": 11,
+      "control_steps": 32,
+      "control_supply": {
+        "accepted": 1,
+        "active_ports": 1,
+        "attempts": 1,
+        "held_steps": 0,
+        "ledger_sha256": "e947aa100a04c95fe6693eaf6c47352b0f478d2df216e6d83aa953205f55ecb6",
+        "peak_preparing": 1,
+        "per_port_attempts": {
+          "45": 1
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "873b9399fddc2ad6ff1334e95337c6c1f74167091e06e223ad36789c9924cb9c",
+      "controller_fits": true,
+      "first_result": 10,
+      "geometry": {
+        "cx_bends": 28,
+        "cx_middle": 40,
+        "helper_wait": 0,
+        "idle_active": 168,
+        "joint_bends": 2,
+        "joint_middle": 2,
+        "leases": 146,
+        "live_tile_steps": 965,
+        "peak_live_tiles": 26
+      },
+      "graph": {
+        "actors": 35,
+        "critical_chain_sha256": "9cdde3052e101e6546d38eb300696813fd015e94bb2da6dc529328844e71fb5e",
+        "critical_steps": {
+          "cx": 20,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 20,
+          "s": 1,
+          "t": 1,
+          "z": 0
+        },
+        "edges": 88,
+        "graph_sha256": "328e6bc41addef593640c3643bbec65a19edd138c7da09b3dafe48f035ff03f1",
+        "makespan": 42
+      },
+      "idle_pad": 169,
+      "job": [
+        "qec_en_n5",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "launch_fronts": 11,
+      "orders": 11,
+      "peak_feedback": 1,
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "44f2897a87a9f3fffe876d15c6a74059bd82913af3c7e1cb16257c0a98d05625",
+      "semantics": {
+        "logical_sha256": "3dffb9dded050a50c041550d0a4af9b850035686ee9812049923fd2639188c1c",
+        "max_effect_error": 6.035515742197141e-17,
+        "measurement_effects": 32,
+        "operator_error": 2.7755575615628914e-17,
+        "outputs": 5,
+        "spectators": []
+      },
+      "supply": {
+        "accepted": 1,
+        "active_ports": 1,
+        "attempts": 2,
+        "held_steps": 0,
+        "ledger_sha256": "c69c1d92813f4a13b1f11fbf3172ff211e7ff5f7fb0a6c648492e8808d219185",
+        "peak_preparing": 1,
+        "per_port_attempts": {
+          "45": 2
+        },
+        "rejected": 1
+      },
+      "time_step": 42,
+      "timeline_sha256": "f815e2f38d1e1e03a9df5c09d754d62657eb372665c909bf8147fc2bb592529a",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.002599371999849609,
+        "compile_cpu_s": 0.006697265000000563,
+        "compile_wall_s": 0.009795375000066997,
+        "decode_s": null,
+        "driver_inclusive_s": 0.006536869999990813,
+        "frontend_s": 0.003008150000027854,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.0018951829996467495,
+        "routing_excluding_clock_scorer_observer_s": 0.0020423150004944546,
+        "scorer_calls": 0,
+        "scorer_inclusive_seconds": 0.0,
+        "setup_and_ledger_residual_s": 0.0002503550000483301
+      },
+      "trial_sha256": "460aede3ce19e4194b0f34bbbaf1e3173add13446648b8e7be3c9f531226769c"
+    },
+    {
+      "checked": 660,
+      "control_steps": 906,
+      "control_supply": {
+        "accepted": 168,
+        "active_ports": 20,
+        "attempts": 168,
+        "held_steps": 1,
+        "ledger_sha256": "e80c472cfa901e919c57a029f3bec6cde49a92642b8afd3566b8f3d3ae305b23",
+        "peak_preparing": 6,
+        "per_port_attempts": {
+          "3": 2,
+          "5": 6,
+          "7": 10,
+          "9": 7,
+          "11": 12,
+          "13": 7,
+          "45": 1,
+          "59": 3,
+          "75": 14,
+          "89": 4,
+          "105": 9,
+          "119": 27,
+          "135": 8,
+          "149": 19,
+          "165": 2,
+          "213": 2,
+          "215": 7,
+          "217": 17,
+          "219": 9,
+          "221": 2
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "052d12550a7c7b76f82b130051f9f4213c1a7ca0c471f5d42aab11638cbbb18f",
+      "controller_fits": true,
+      "first_result": 16,
+      "geometry": {
+        "cx_bends": 559,
+        "cx_middle": 1067,
+        "helper_wait": 0,
+        "idle_active": 30468,
+        "joint_bends": 526,
+        "joint_middle": 1212,
+        "leases": 6658,
+        "live_tile_steps": 66682,
+        "peak_live_tiles": 106
+      },
+      "graph": {
+        "actors": 1191,
+        "critical_chain_sha256": "3000147b7b75c17561955918a8b9c0118e68adbe6f0e8882658f211eb242e8ff",
+        "critical_steps": {
+          "barrier": 0,
+          "cx": 234,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 750,
+          "s": 30,
+          "sdg": 42,
+          "t": 30,
+          "tdg": 42,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 5361,
+        "graph_sha256": "7749d1aeb3f3742935af3ca8ae8679f3342508bce7b8dfc26232724ef89b8672",
+        "makespan": 1128
+      },
+      "idle_pad": 30636,
+      "job": [
+        "adder_n28",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "launch_fronts": 254,
+      "orders": 1315,
+      "peak_feedback": 3,
+      "plan_sha256": "fbe2f0ab0b7d54e2f9affa7f37c06a45b3df01ce4b4a8c5b28466260a29c0fb0",
+      "profile_sha256": "8d5561a46d9c9154cfb0af2dd4add82d234089f12f53c3f1928d47a8abe7850c",
+      "semantics": {
+        "macros": 117,
+        "outputs": 28
+      },
+      "supply": {
+        "accepted": 168,
+        "active_ports": 18,
+        "attempts": 186,
+        "held_steps": 0,
+        "ledger_sha256": "8aa08d20796d47760c4568dea0ca734d071e6b35a87d300c8fb442d4531b0f74",
+        "peak_preparing": 6,
+        "per_port_attempts": {
+          "5": 3,
+          "7": 5,
+          "9": 6,
+          "11": 11,
+          "13": 5,
+          "45": 2,
+          "59": 3,
+          "75": 18,
+          "89": 15,
+          "105": 12,
+          "119": 23,
+          "135": 17,
+          "149": 15,
+          "165": 6,
+          "213": 4,
+          "215": 14,
+          "217": 15,
+          "219": 12
+        },
+        "rejected": 18
+      },
+      "time_step": 1128,
+      "timeline_sha256": "dba4adbf46e06efdd55beaf71111624d9e6832c962979b090e27026684ac0073",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.6526639000005616,
+        "compile_cpu_s": 1.5114641869999996,
+        "compile_wall_s": 1.513893787000029,
+        "decode_s": null,
+        "driver_inclusive_s": 1.4617431919999717,
+        "frontend_s": 0.045180404000007,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.218918210998595,
+        "routing_excluding_clock_scorer_observer_s": 0.5888113540009954,
+        "scorer_calls": 3002,
+        "scorer_inclusive_seconds": 0.0013497269998197226,
+        "setup_and_ledger_residual_s": 0.006970191000050363
+      },
+      "trial_sha256": "5d6d0999e3b3e439f929228ca4a86151904611f37e36343220869cc95449c904"
+    },
+    {
+      "checked": 661,
+      "control_steps": 906,
+      "control_supply": {
+        "accepted": 168,
+        "active_ports": 20,
+        "attempts": 168,
+        "held_steps": 0,
+        "ledger_sha256": "99d8b1baeba4b8861329ff634e994e2efd51ffb6dfef04b936af67ecf38ed0bc",
+        "peak_preparing": 6,
+        "per_port_attempts": {
+          "3": 2,
+          "5": 6,
+          "7": 10,
+          "9": 7,
+          "11": 12,
+          "13": 7,
+          "45": 1,
+          "59": 3,
+          "75": 14,
+          "89": 4,
+          "105": 9,
+          "119": 27,
+          "135": 8,
+          "149": 19,
+          "165": 2,
+          "213": 2,
+          "215": 7,
+          "217": 17,
+          "219": 9,
+          "221": 2
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "750788f165c110c8af565d3ef09e370c5413b73ab53c322723054bd214954dba",
+      "controller_fits": true,
+      "first_result": 16,
+      "geometry": {
+        "cx_bends": 556,
+        "cx_middle": 1051,
+        "helper_wait": 0,
+        "idle_active": 30468,
+        "joint_bends": 476,
+        "joint_middle": 1178,
+        "leases": 6592,
+        "live_tile_steps": 66616,
+        "peak_live_tiles": 103
+      },
+      "graph": {
+        "actors": 1191,
+        "critical_chain_sha256": "de716523c8c55b18a7f75bf171f2bb8ac293ef6e5defde921c191465ecbb2260",
+        "critical_steps": {
+          "barrier": 0,
+          "cx": 234,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 750,
+          "s": 30,
+          "sdg": 42,
+          "t": 31,
+          "tdg": 41,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 5313,
+        "graph_sha256": "ce767738c3c2c14e3511bdf076917b3268316d30924a883a5c17de127e477bfa",
+        "makespan": 1128
+      },
+      "idle_pad": 30636,
+      "job": [
+        "adder_n28",
+        "square",
+        "checker",
+        "demand"
+      ],
+      "launch_fronts": 254,
+      "orders": 1315,
+      "peak_feedback": 3,
+      "plan_sha256": "5b8249e95ce2916814eb90cf96910ea47f445a17ab9b7bb11ae65aeea9886b77",
+      "profile_sha256": "e09f48cd735fd35efe870cb63fa10b3f466bf79c39cfbc640f9b47886fe1cdac",
+      "semantics": {
+        "macros": 117,
+        "outputs": 28
+      },
+      "supply": {
+        "accepted": 168,
+        "active_ports": 18,
+        "attempts": 186,
+        "held_steps": 0,
+        "ledger_sha256": "f7b675bd8489dd23ddbf21e916eb5e67501eff2d8186a1f23d42483d8e9ba6f7",
+        "peak_preparing": 6,
+        "per_port_attempts": {
+          "5": 3,
+          "7": 5,
+          "9": 6,
+          "11": 11,
+          "13": 5,
+          "45": 2,
+          "59": 3,
+          "75": 18,
+          "89": 15,
+          "105": 12,
+          "119": 23,
+          "135": 17,
+          "149": 15,
+          "165": 6,
+          "213": 4,
+          "215": 14,
+          "217": 15,
+          "219": 12
+        },
+        "rejected": 18
+      },
+      "time_step": 1128,
+      "timeline_sha256": "7198b917c6f800fb1a804f6a7fb78e2d4ef2182228b6a5bf67eeb499911f8046",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.5808214629994382,
+        "compile_cpu_s": 1.5542468009999997,
+        "compile_wall_s": 1.556086730000061,
+        "decode_s": null,
+        "driver_inclusive_s": 1.509364259999984,
+        "frontend_s": 0.03891630700002224,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.2164778539975032,
+        "routing_excluding_clock_scorer_observer_s": 0.710713189004764,
+        "scorer_calls": 3002,
+        "scorer_inclusive_seconds": 0.001351753998278582,
+        "setup_and_ledger_residual_s": 0.007806163000054767
+      },
+      "trial_sha256": "77c498d078d115dd581defd3e90a1509d0f64f7def8bf821d0092be2f7c318eb"
+    },
+    {
+      "checked": 805,
+      "control_steps": 822,
+      "control_supply": {
+        "accepted": 168,
+        "active_ports": 21,
+        "attempts": 168,
+        "held_steps": 0,
+        "ledger_sha256": "aca5fe1730f90616fb39c1a8adde282cc47d7682ab5fbbdbcb207cf325b75ede",
+        "peak_preparing": 7,
+        "per_port_attempts": {
+          "3": 2,
+          "5": 5,
+          "7": 11,
+          "9": 6,
+          "11": 11,
+          "13": 4,
+          "29": 1,
+          "45": 1,
+          "59": 2,
+          "75": 16,
+          "89": 5,
+          "105": 10,
+          "119": 28,
+          "135": 9,
+          "149": 14,
+          "165": 2,
+          "213": 3,
+          "215": 9,
+          "217": 16,
+          "219": 11,
+          "221": 2
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "a6caef6e5144779df3cc9fd64380d044e9661f483ec563cc25950aaff168ef50",
+      "controller_fits": true,
+      "first_result": 14,
+      "geometry": {
+        "cx_bends": 556,
+        "cx_middle": 1043,
+        "helper_wait": 0,
+        "idle_active": 24364,
+        "joint_bends": 472,
+        "joint_middle": 1164,
+        "leases": 6582,
+        "live_tile_steps": 54378,
+        "peak_live_tiles": 105
+      },
+      "graph": {
+        "actors": 1193,
+        "critical_chain_sha256": "0a9ffb526de787a2e53391b03bb075e0ba8e6ae3729d2e01bc65db5c96b09950",
+        "critical_steps": {
+          "barrier": 0,
+          "cx": 78,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 700,
+          "s": 24,
+          "sdg": 42,
+          "t": 25,
+          "tdg": 41,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 5354,
+        "graph_sha256": "04afc03c4493169e05cfe54266a71f88569736d334a4da89aeda249e71f50481",
+        "makespan": 910
+      },
+      "idle_pad": 24532,
+      "job": [
+        "adder_n28",
+        "square",
+        "checker",
+        "overlap"
+      ],
+      "launch_fronts": 233,
+      "orders": 1542,
+      "peak_feedback": 4,
+      "plan_sha256": "df0e99897f4bbf7cf28fcf03d86185976a6345707e67a9326798ad3c476f06c4",
+      "profile_sha256": "3c84ea232a3bfd488fa2d2d7197ab2f18060af88015222296c33120f556a00dc",
+      "semantics": {
+        "macros": 117,
+        "outputs": 28
+      },
+      "supply": {
+        "accepted": 168,
+        "active_ports": 20,
+        "attempts": 188,
+        "held_steps": 0,
+        "ledger_sha256": "086ac9fea8e284b251875f6321718c861385c520e5bda511f68692c5508e1a01",
+        "peak_preparing": 7,
+        "per_port_attempts": {
+          "7": 6,
+          "9": 5,
+          "11": 11,
+          "13": 2,
+          "29": 2,
+          "45": 5,
+          "59": 4,
+          "75": 17,
+          "89": 8,
+          "105": 13,
+          "119": 25,
+          "135": 12,
+          "149": 13,
+          "165": 5,
+          "179": 2,
+          "213": 4,
+          "215": 12,
+          "217": 17,
+          "219": 18,
+          "221": 7
+        },
+        "rejected": 20
+      },
+      "time_step": 910,
+      "timeline_sha256": "1690897f938f2e4489a4df0a720cbf80cbf24fbaa00ce1ae290b71f6d64be3c9",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.5844299959995851,
+        "compile_cpu_s": 2.025809089000001,
+        "compile_wall_s": 2.0285277410000617,
+        "decode_s": null,
+        "driver_inclusive_s": 1.9393239080000058,
+        "frontend_s": 0.07957617800002481,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.23320767199913917,
+        "routing_excluding_clock_scorer_observer_s": 1.1194060279985933,
+        "scorer_calls": 3938,
+        "scorer_inclusive_seconds": 0.002280212002688131,
+        "setup_and_ledger_residual_s": 0.009627655000031154
+      },
+      "trial_sha256": "c084d70426a4b3275feff3e54e1548714bf5bd6330718c7b545e6d4bc975ef6b"
+    },
+    {
+      "checked": 808,
+      "control_steps": 822,
+      "control_supply": {
+        "accepted": 168,
+        "active_ports": 21,
+        "attempts": 168,
+        "held_steps": 0,
+        "ledger_sha256": "f5b216d35f8ce7d867316929cea585f631ffd77b21b4271ffa8f63c47a69cc6b",
+        "peak_preparing": 7,
+        "per_port_attempts": {
+          "3": 2,
+          "5": 5,
+          "7": 11,
+          "9": 6,
+          "11": 11,
+          "13": 4,
+          "29": 1,
+          "45": 1,
+          "59": 2,
+          "75": 16,
+          "89": 5,
+          "105": 10,
+          "119": 28,
+          "135": 9,
+          "149": 14,
+          "165": 2,
+          "213": 3,
+          "215": 9,
+          "217": 16,
+          "219": 11,
+          "221": 2
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "4b286b4360d3dad2d6b63c90eb293439501e7b5f5967bcd6f820b7e431aac5fb",
+      "controller_fits": true,
+      "first_result": 14,
+      "geometry": {
+        "cx_bends": 557,
+        "cx_middle": 1059,
+        "helper_wait": 0,
+        "idle_active": 24364,
+        "joint_bends": 514,
+        "joint_middle": 1212,
+        "leases": 6662,
+        "live_tile_steps": 54458,
+        "peak_live_tiles": 106
+      },
+      "graph": {
+        "actors": 1193,
+        "critical_chain_sha256": "81f2b596932e225207b21fddfa678fb7ff9293013fa3f41a7076fed94bf2eae7",
+        "critical_steps": {
+          "barrier": 0,
+          "cx": 78,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 700,
+          "s": 24,
+          "sdg": 42,
+          "t": 24,
+          "tdg": 42,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 5414,
+        "graph_sha256": "263cefaaa017965ed852d9bb4b3520cc86441bffc56b590d5c77b50d674371da",
+        "makespan": 910
+      },
+      "idle_pad": 24532,
+      "job": [
+        "adder_n28",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "launch_fronts": 233,
+      "orders": 1546,
+      "peak_feedback": 4,
+      "plan_sha256": "1c42d800e8a0fec3f29f1cb38b8b4219d68980bf572bbf164b3f2d8d9e778bf2",
+      "profile_sha256": "f51f9a1617ec51e4a55bb822cbadd6a28f2e6ff05cfd2704d69839e2b080d6f2",
+      "semantics": {
+        "macros": 117,
+        "outputs": 28
+      },
+      "supply": {
+        "accepted": 168,
+        "active_ports": 20,
+        "attempts": 188,
+        "held_steps": 0,
+        "ledger_sha256": "c6e07b28c2c10054e39ea8c9c01c15afa280147c052a7a05e64141067aff2e18",
+        "peak_preparing": 7,
+        "per_port_attempts": {
+          "7": 6,
+          "9": 5,
+          "11": 11,
+          "13": 2,
+          "29": 2,
+          "45": 5,
+          "59": 4,
+          "75": 17,
+          "89": 8,
+          "105": 13,
+          "119": 25,
+          "135": 12,
+          "149": 13,
+          "165": 5,
+          "179": 2,
+          "213": 4,
+          "215": 12,
+          "217": 17,
+          "219": 18,
+          "221": 7
+        },
+        "rejected": 20
+      },
+      "time_step": 910,
+      "timeline_sha256": "846a7246a6d1680ad68df75bebc510b9944fb74c6623be02702fc67a60fd2b06",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.558043625999403,
+        "compile_cpu_s": 1.6330658789999983,
+        "compile_wall_s": 1.6391580639999574,
+        "decode_s": null,
+        "driver_inclusive_s": 1.5755812879999667,
+        "frontend_s": 0.057373804999997446,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.20285583999714163,
+        "routing_excluding_clock_scorer_observer_s": 0.8129164580001316,
+        "scorer_calls": 3946,
+        "scorer_inclusive_seconds": 0.001765364003290415,
+        "setup_and_ledger_residual_s": 0.00620297099999334
+      },
+      "trial_sha256": "d266f715e31c2f32289066992e057cfa27e3712a77974a993391e0540de5b14f"
+    },
+    {
+      "checked": 740,
+      "control_steps": 822,
+      "control_supply": {
+        "accepted": 168,
+        "active_ports": 8,
+        "attempts": 168,
+        "held_steps": 1,
+        "ledger_sha256": "9c4f6d3ce7d1acc2ef55d2f71c9cfd5d57c6ca5f6933f3209f7137066feb4c7c",
+        "peak_preparing": 7,
+        "per_port_attempts": {
+          "0": 16,
+          "6": 32,
+          "12": 12,
+          "65": 39,
+          "77": 30,
+          "130": 18,
+          "136": 15,
+          "142": 6
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "1873439a4b21949f0abe9bd46dede33ea16f3fcb4d064fc0bcc2566a5d78d21e",
+      "controller_fits": true,
+      "first_result": 14,
+      "geometry": {
+        "cx_bends": 495,
+        "cx_middle": 967,
+        "helper_wait": 0,
+        "idle_active": 23356,
+        "joint_bends": 447,
+        "joint_middle": 1101,
+        "leases": 6247,
+        "live_tile_steps": 34667,
+        "peak_live_tiles": 75
+      },
+      "graph": {
+        "actors": 1181,
+        "critical_chain_sha256": "3f20a39b82ebc5e38a525d11d1bbda8ec8667f2d5481b7a75e7116747ddf3910",
+        "critical_steps": {
+          "barrier": 0,
+          "cx": 82,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 660,
+          "s": 30,
+          "sdg": 36,
+          "t": 30,
+          "tdg": 36,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 5207,
+        "graph_sha256": "b22701a2a3afa415e56b260dfe4ad1c45ba4658ec96ce3668af954215a9a2502",
+        "makespan": 874
+      },
+      "idle_pad": 23524,
+      "job": [
+        "adder_n28",
+        "grid",
+        "uniform",
+        "overlap"
+      ],
+      "launch_fronts": 251,
+      "orders": 1352,
+      "peak_feedback": 3,
+      "plan_sha256": "c064b8f476d61ecceace292a108eeb61899a71852611deed169829c7e89419c5",
+      "profile_sha256": "77de6d400022675792da014c173096055c184ad8f0021664d5f2030a26bea5dc",
+      "semantics": {
+        "macros": 117,
+        "outputs": 28
+      },
+      "supply": {
+        "accepted": 168,
+        "active_ports": 8,
+        "attempts": 176,
+        "held_steps": 0,
+        "ledger_sha256": "8847d74abcf876925b492fbd836e4acd76984b50e4e3af6bf9c3ecf570a4a12c",
+        "peak_preparing": 6,
+        "per_port_attempts": {
+          "0": 13,
+          "6": 32,
+          "12": 7,
+          "65": 43,
+          "77": 28,
+          "130": 23,
+          "136": 22,
+          "142": 8
+        },
+        "rejected": 8
+      },
+      "time_step": 874,
+      "timeline_sha256": "48b23d2189c9f1baf24584ad52f1203139962844b8098720ec1d904e385f1fc8",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.35513576099867805,
+        "compile_cpu_s": 1.082525111999999,
+        "compile_wall_s": 1.0851917400000275,
+        "decode_s": null,
+        "driver_inclusive_s": 0.9530493109999725,
+        "frontend_s": 0.125697215999935,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.18603475599843478,
+        "routing_excluding_clock_scorer_observer_s": 0.41056888700018135,
+        "scorer_calls": 2906,
+        "scorer_inclusive_seconds": 0.001309907002678301,
+        "setup_and_ledger_residual_s": 0.00644521300012002
+      },
+      "trial_sha256": "f7a50733b5cc3c65a84efe6237cbf95269e727cee85d3dabeecf61297e8c2f90"
+    },
+    {
+      "checked": 733,
+      "control_steps": 822,
+      "control_supply": {
+        "accepted": 168,
+        "active_ports": 8,
+        "attempts": 168,
+        "held_steps": 0,
+        "ledger_sha256": "af52072a5349d01d5c3daea8742ee77fba6dfbdc1104140f8209223bc2bfd1c0",
+        "peak_preparing": 7,
+        "per_port_attempts": {
+          "0": 16,
+          "6": 32,
+          "12": 12,
+          "65": 39,
+          "77": 30,
+          "130": 18,
+          "136": 15,
+          "142": 6
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "39c977bccbb30530aa9986c6753d6300eeaf5e074e294464bdecb1d1ade7b158",
+      "controller_fits": true,
+      "first_result": 14,
+      "geometry": {
+        "cx_bends": 494,
+        "cx_middle": 961,
+        "helper_wait": 1,
+        "idle_active": 23356,
+        "joint_bends": 415,
+        "joint_middle": 1089,
+        "leases": 6223,
+        "live_tile_steps": 34643,
+        "peak_live_tiles": 71
+      },
+      "graph": {
+        "actors": 1181,
+        "critical_chain_sha256": "72894eb7f4248b94551acded3f9b9e5cedf810a2f7c27d98c67e38340d741006",
+        "critical_steps": {
+          "barrier": 0,
+          "cx": 82,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 660,
+          "s": 30,
+          "sdg": 36,
+          "t": 30,
+          "tdg": 36,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 5190,
+        "graph_sha256": "6378b619d3c03267d4c3d6d770581c9dbf99dfb1ff54bfedef52b76b4762c05e",
+        "makespan": 874
+      },
+      "idle_pad": 23524,
+      "job": [
+        "adder_n28",
+        "grid",
+        "checker",
+        "overlap"
+      ],
+      "launch_fronts": 251,
+      "orders": 1352,
+      "peak_feedback": 3,
+      "plan_sha256": "0a17ae1b454997f65b7ffc199f609886baf6edaa39b5e4e6bee4205247f044c4",
+      "profile_sha256": "ffdbccd57c720f2b01ed40270a17585a054f559006dfd84cb785e98d1a6007bf",
+      "semantics": {
+        "macros": 117,
+        "outputs": 28
+      },
+      "supply": {
+        "accepted": 168,
+        "active_ports": 8,
+        "attempts": 176,
+        "held_steps": 0,
+        "ledger_sha256": "360ccbaea4dde8331c4196d8d12fa26bddfb19717efc1417e239fd72d7b3b17e",
+        "peak_preparing": 6,
+        "per_port_attempts": {
+          "0": 13,
+          "6": 32,
+          "12": 7,
+          "65": 43,
+          "77": 28,
+          "130": 23,
+          "136": 22,
+          "142": 8
+        },
+        "rejected": 8
+      },
+      "time_step": 874,
+      "timeline_sha256": "ca32395e4450f3da59532b8f03e1ae50eaff546b45f0ce38cc3dc7b0ecd6c5c3",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.3685930020011483,
+        "compile_cpu_s": 1.1208295529999983,
+        "compile_wall_s": 1.1231444999999667,
+        "decode_s": null,
+        "driver_inclusive_s": 1.0747168550000197,
+        "frontend_s": 0.04139911699996901,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.19886427200015078,
+        "routing_excluding_clock_scorer_observer_s": 0.5059743389942923,
+        "scorer_calls": 2906,
+        "scorer_inclusive_seconds": 0.0012852420044282553,
+        "setup_and_ledger_residual_s": 0.007028527999977996
+      },
+      "trial_sha256": "29195f406a94755f7911757ae6d7bc1b7bf83e1d62e3e08eb05bda37038abea0"
+    },
+    {
+      "checked": 757,
+      "control_steps": 886,
+      "control_supply": {
+        "accepted": 168,
+        "active_ports": 8,
+        "attempts": 168,
+        "held_steps": 4,
+        "ledger_sha256": "3f250a63c03fca4965462c7c1b4ad501349b0be861c5bdbc225bad935f3e969b",
+        "peak_preparing": 8,
+        "per_port_attempts": {
+          "0": 18,
+          "6": 25,
+          "12": 8,
+          "65": 36,
+          "77": 23,
+          "130": 25,
+          "136": 24,
+          "142": 9
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "edb75b4487674f6e8051f202e8bed6c9c7ba64d6b511bad9a431134c4db6d017",
+      "controller_fits": true,
+      "first_result": 16,
+      "geometry": {
+        "cx_bends": 494,
+        "cx_middle": 961,
+        "helper_wait": 1,
+        "idle_active": 25764,
+        "joint_bends": 388,
+        "joint_middle": 1064,
+        "leases": 6198,
+        "live_tile_steps": 37714,
+        "peak_live_tiles": 71
+      },
+      "graph": {
+        "actors": 1181,
+        "critical_chain_sha256": "e7c155bef849fc317edcedfab28050e3f27ef51e0a2d7037b551ac9a41a4dff2",
+        "critical_steps": {
+          "barrier": 0,
+          "cx": 202,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 630,
+          "s": 32,
+          "sdg": 32,
+          "t": 32,
+          "tdg": 32,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 5209,
+        "graph_sha256": "cb286e02d9833bec8a620e2c042e5f550c758c119d57039ae92fa2785e61a814",
+        "makespan": 960
+      },
+      "idle_pad": 25932,
+      "job": [
+        "adder_n28",
+        "grid",
+        "checker",
+        "demand"
+      ],
+      "launch_fronts": 256,
+      "orders": 1686,
+      "peak_feedback": 3,
+      "plan_sha256": "7e8fe4dedd7d03c0b3790d5af4210eda391ec310b132f743c7a8832e44022ac1",
+      "profile_sha256": "0ddae3b26e334196140ef1e1e216120bc4d4e64b4a705af52ecccdef1c532918",
+      "semantics": {
+        "macros": 117,
+        "outputs": 28
+      },
+      "supply": {
+        "accepted": 168,
+        "active_ports": 8,
+        "attempts": 176,
+        "held_steps": 4,
+        "ledger_sha256": "706a6b4f9b3c464b66192fc51e53c3c9d627a7d16b6b490c28257cabe2ab0716",
+        "peak_preparing": 6,
+        "per_port_attempts": {
+          "0": 18,
+          "6": 33,
+          "12": 10,
+          "65": 43,
+          "77": 29,
+          "130": 11,
+          "136": 24,
+          "142": 8
+        },
+        "rejected": 8
+      },
+      "time_step": 960,
+      "timeline_sha256": "816982102237190e7f6b254f19557943b6b3efbfeaf449fecfdbcdcd85898a35",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.39289833900284066,
+        "compile_cpu_s": 1.3177140909999991,
+        "compile_wall_s": 1.3200013279999894,
+        "decode_s": null,
+        "driver_inclusive_s": 1.271208596000065,
+        "frontend_s": 0.04109097600007772,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.20850072700011424,
+        "routing_excluding_clock_scorer_observer_s": 0.6680828699957146,
+        "scorer_calls": 4180,
+        "scorer_inclusive_seconds": 0.0017266600013954303,
+        "setup_and_ledger_residual_s": 0.007701755999846682
+      },
+      "trial_sha256": "a0978dcc4d863381c264f3f7889dae944576665c8bcca67829b8f36154feea1c"
+    },
+    {
+      "checked": 712,
+      "control_steps": 886,
+      "control_supply": {
+        "accepted": 168,
+        "active_ports": 8,
+        "attempts": 168,
+        "held_steps": 4,
+        "ledger_sha256": "e9cdb80013f98c6fd363f6c7923bb34404a876cde0b51e54c457020d76edf67c",
+        "peak_preparing": 8,
+        "per_port_attempts": {
+          "0": 18,
+          "6": 25,
+          "12": 8,
+          "65": 36,
+          "77": 23,
+          "130": 25,
+          "136": 24,
+          "142": 9
+        },
+        "rejected": 0
+      },
+      "control_timeline_sha256": "a68a210e8fd4214364486064a317dfe9591c82e6112333a694b1c590521c4fca",
+      "controller_fits": true,
+      "first_result": 16,
+      "geometry": {
+        "cx_bends": 503,
+        "cx_middle": 983,
+        "helper_wait": 0,
+        "idle_active": 28284,
+        "joint_bends": 463,
+        "joint_middle": 1145,
+        "leases": 6323,
+        "live_tile_steps": 41079,
+        "peak_live_tiles": 75
+      },
+      "graph": {
+        "actors": 1181,
+        "critical_chain_sha256": "2886b53687fe3a91639717a9ddc00f4582d17ad1b45db0c8a4dc1e166fd5b986",
+        "critical_steps": {
+          "barrier": 0,
+          "cx": 214,
+          "h": 0,
+          "measure": 0,
+          "prepare_magic": 700,
+          "s": 26,
+          "sdg": 42,
+          "t": 26,
+          "tdg": 42,
+          "x": 0,
+          "z": 0
+        },
+        "edges": 5255,
+        "graph_sha256": "c243cd128e270a9d5d3882ee84aeed1e5fb36871ca5ab71d94da11868cb5ce94",
+        "makespan": 1050
+      },
+      "idle_pad": 28452,
+      "job": [
+        "adder_n28",
+        "grid",
+        "uniform",
+        "demand"
+      ],
+      "launch_fronts": 242,
+      "orders": 1183,
+      "peak_feedback": 4,
+      "plan_sha256": "61c6b3b08a5827cd96ed21ee6c6c79189717093bfe052a63004e8a4a0ebbbf11",
+      "profile_sha256": "f7c511b8afd118aba5b866e5ceb054b12557f4768e264702010c0d73cb61a628",
+      "semantics": {
+        "macros": 117,
+        "outputs": 28
+      },
+      "supply": {
+        "accepted": 168,
+        "active_ports": 8,
+        "attempts": 176,
+        "held_steps": 0,
+        "ledger_sha256": "d46945ad0172923ccb90f21d9d4d2c8f8f70426cde661653d7bcb91bee08c9f0",
+        "peak_preparing": 6,
+        "per_port_attempts": {
+          "0": 19,
+          "6": 25,
+          "12": 12,
+          "65": 36,
+          "77": 29,
+          "130": 20,
+          "136": 23,
+          "142": 12
+        },
+        "rejected": 8
+      },
+      "time_step": 1050,
+      "timeline_sha256": "94b7cd7dc81d40adc5d1de0364bc6ef0e35003299d04d46a091f0d607714ff9c",
+      "timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.3850542000000132,
+        "compile_cpu_s": 1.096752508999998,
+        "compile_wall_s": 1.0989523250000275,
+        "decode_s": null,
+        "driver_inclusive_s": 1.0513292470000124,
+        "frontend_s": 0.04092692899996564,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.18566183000041292,
+        "routing_excluding_clock_scorer_observer_s": 0.4793914199998426,
+        "scorer_calls": 2674,
+        "scorer_inclusive_seconds": 0.001221796999743674,
+        "setup_and_ledger_residual_s": 0.006696149000049445
+      },
+      "trial_sha256": "c26df4ba8a10a01cbe5d90c1ff7c1f50cb2fc094bb179c5d95adfc4a37b9614c"
+    }
+  ],
+  "mu": 0,
+  "new_shots": 0,
+  "pairs": [
+    {
+      "control_steps": [
+        124,
+        108
+      ],
+      "delta": -16,
+      "same_paths": true,
+      "same_trials": true,
+      "setting": [
+        "simon_n6",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        158,
+        142
+      ],
+      "verdict": "win"
+    },
+    {
+      "control_steps": [
+        102,
+        90
+      ],
+      "delta": -12,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        "3_17_13",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        122,
+        110
+      ],
+      "verdict": "win"
+    },
+    {
+      "control_steps": [
+        32,
+        32
+      ],
+      "delta": 0,
+      "same_paths": true,
+      "same_trials": true,
+      "setting": [
+        "qec_en_n5",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        42,
+        42
+      ],
+      "verdict": "tie"
+    },
+    {
+      "control_steps": [
+        906,
+        822
+      ],
+      "delta": -218,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        "adder_n28",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        1128,
+        910
+      ],
+      "verdict": "win"
+    },
+    {
+      "control_steps": [
+        906,
+        822
+      ],
+      "delta": -218,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        "adder_n28",
+        "square",
+        "checker"
+      ],
+      "steps": [
+        1128,
+        910
+      ],
+      "verdict": "win"
+    },
+    {
+      "control_steps": [
+        886,
+        822
+      ],
+      "delta": -86,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        "adder_n28",
+        "grid",
+        "checker"
+      ],
+      "steps": [
+        960,
+        874
+      ],
+      "verdict": "win"
+    },
+    {
+      "control_steps": [
+        886,
+        822
+      ],
+      "delta": -176,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        "adder_n28",
+        "grid",
+        "uniform"
+      ],
+      "steps": [
+        1050,
+        874
+      ],
+      "verdict": "win"
+    }
+  ],
+  "ports": {
+    "boundaries": 15866,
+    "cases": 28,
+    "output_sha256": "362127ab7632db20a067153cf9136565d7c8af50f60f99228b6b931b1dac536d"
+  },
+  "raw_sha256": "e09c485bcd9e92f8ab6e43bf24887dfb0f0da838b9d07249892e046df3ba039c",
+  "replay_wall": {
+    "feedback": {
+      "iverilog_wall_s": 0.01627684599998247,
+      "vvp_wall_s": 0.5107580619999226
+    },
+    "ports": {
+      "iverilog_wall_s": 0.02723356399997101,
+      "vvp_wall_s": 0.4913222440000027
+    }
+  },
+  "unit": {
+    "3_17_13": {
+      "layout_sha256": "521b06532aec74ce16fc87d031d53a7eba8211ef7bd23342293648538e42ead2",
+      "schedule_sha256": "8d023e577722004ad086155730eb437a2e3e48863fd474f2527296a1b899a91e",
+      "scmr_time_steps": 21,
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87"
+    },
+    "grid": {
+      "layout_sha256": "a4115ef48f0c29cc23d1a8eae5961b46f7eae0bdeb8f4d946c89bade2c3cb535",
+      "schedule_sha256": "5c33ccf74300693ba96e97d318d74d4b0cee3ab26563b8e4074cf321f8202bc6",
+      "scmr_time_steps": 161,
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf"
+    },
+    "qec_en_n5": {
+      "layout_sha256": "50d217b945c2198097d1511261dc3cd5339289ed9743a8a2711e4da977d62c8a",
+      "schedule_sha256": "4b84068dda646baf8c19c05a4b652abbb48085d5e5469ac6961034824d94b9d0",
+      "scmr_time_steps": 11,
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58"
+    },
+    "simon_n6": {
+      "layout_sha256": "fb6989284bf1cdb8356c515059d5a5460f9c66a350a713e5432730985ae677b7",
+      "schedule_sha256": "0c6237d12d44a35509fe4fab5c2fca8e0f1e26473c113621650f244dbd69a71f",
+      "scmr_time_steps": 22,
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9"
+    },
+    "square": {
+      "layout_sha256": "0c9104afd06e6d46cc835098ae4f67a5f4429230d62f50b97f6c67e1ddbe8544",
+      "schedule_sha256": "e81d330bf06c7772093c3d90595718b04a23540e20204870aac3b5adb40a2744",
+      "scmr_time_steps": 161,
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf"
+    }
+  }
+}

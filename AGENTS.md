@@ -1,5 +1,9 @@
 # Research continuity
 
+## Cold port retries (2026-12-20)
+
+Read [deterministic first rejection](results/cold_retry_2026-12-20/README_ZH.md). Use readback.py for byte verification, with IVROOT and YSROOT as on 12/19. The frozen no-argument verify_retry.py compares numeric site keys to JSON strings. Preserve dfb96fd and all timings. All 14 native compiles completed, including full public adder. Same per-site first failure rule, variable number of sites used. No calibrated rate, controller frequency or physical factory claim. Next qualify timed production and delivery on the same boards before imposing any limits or changing TA defaults. No tuning on the observed orientation split. No noisy runs, mu=0.
+
 ## Feedback control replay (2026-12-19)
 
 Read [controller results](results/feedback_rtl_2026-12-19/README_ZH.md). Preserve 6af67b7 and both parent panels. All 54 complete schedules replay on one five-lane RTL bank, confirmed at generic gate level. At zero delay, peak demand to overlap is 2 to 3 for 3_17_13 and 5 to 4 for grid adder. This tests delivery of correction commands conditional on timely decoded pairs. No FPGA timing, upstream decoder or factory qualification. Next check per-port supply and result delivery against executable evidence. Do not impose five as a routing cap, retune, or change TA defaults. No noisy runs, mu=0.
