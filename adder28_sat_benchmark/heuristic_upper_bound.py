@@ -132,6 +132,9 @@ def _run_single_schedule(
     init_oris: Dict[int, int],
     priority: Dict[int, float],
     tp_cooldown: int = 1,
+    cold_prep_ticks: int = 0,
+    first_attempt_reject: bool = False,
+    early_prep_on_cx: bool = False,
 ) -> Optional[Tuple[int, AuditReport]]:
     cur_ori = dict(init_oris)
 
@@ -142,13 +145,39 @@ def _run_single_schedule(
     rot_finish_at: Dict[int, List[int]] = defaultdict(list)
     h_finish_at: Dict[int, List[int]] = defaultdict(list)
 
+    # Optional cold-port T-factory model (synced from teammate's results/cold_retry_2026-12-20):
+    # - Each port starts empty, holds/prepares at most 1 magic state at a time (cold_prep_ticks).
+    # - If first_attempt_reject=True, the first prep on each port fails and retries (+cold_prep_ticks).
+    # - If early_prep_on_cx=True, a T/Tdg gate may trigger port prep when its sole direct CX pred starts.
+    port_first_done: Dict[Coord, bool] = {p: False for p in layout.factory_ports}
+    port_reserved_by: Dict[Coord, Optional[int]] = {p: None for p in layout.factory_ports}
+    port_ready_at: Dict[Coord, int] = {p: -1 for p in layout.factory_ports}
+    t_assigned_port: Dict[int, Coord] = {}
+
+    def _trigger_cold_prep(t_gid: int, now_t: int) -> None:
+        if t_gid in t_assigned_port or cold_prep_ticks <= 0:
+            return
+        reachable = {c.port for c in gate_cands[t_gid] if c.port is not None}
+        free_ports = [p for p in layout.factory_ports if port_reserved_by[p] is None and p in reachable]
+        if not free_ports:
+            return
+        p = min(free_ports, key=lambda fp: (port_use_count[fp], fp))
+        dur_p = cold_prep_ticks
+        if first_attempt_reject and not port_first_done[p]:
+            dur_p += cold_prep_ticks
+            port_first_done[p] = True
+        port_reserved_by[p] = t_gid
+        port_ready_at[p] = now_t + dur_p
+        t_assigned_port[t_gid] = p
+
     gate_choice: Dict[int, Tuple[int, GateCandidate]] = {}
     rotations: List[Tuple[int, int, Coord]] = []
     done_at: Dict[int, int] = {}
 
+    t_limit = 500 if cold_prep_ticks == 0 else 2500
     t = 0
     while len(gate_choice) < len(ops):
-        if t > 500:
+        if t > t_limit:
             return None
 
         # Apply orientation flips finishing at tick t
@@ -177,6 +206,13 @@ def _run_single_schedule(
                 h_finish_at[t + cand.duration].append(op.qubits[0])
                 continue
 
+            # Trigger cold-port prep on-demand when a T/Tdg gate becomes ready
+            if cold_prep_ticks > 0 and op.name in ("t", "tdg"):
+                _trigger_cold_prep(op.gid, t)
+                assigned_p = t_assigned_port.get(op.gid)
+                if assigned_p is None or port_ready_at[assigned_p] > t:
+                    continue
+
             # Try legal candidates matching current orientation and free tiles/ports
             cands = gate_cands[op.gid]
             legal_cands: List[GateCandidate] = []
@@ -187,7 +223,10 @@ def _run_single_schedule(
                     continue
                 if any((tl, t + dt) in tile_busy for dt in range(cand.duration) for tl in cand.tiles):
                     continue
-                if cand.port is not None and any((cand.port, t + dt) in port_busy for dt in range(tp_cooldown)):
+                if cold_prep_ticks > 0 and op.name in ("t", "tdg"):
+                    if cand.port != t_assigned_port.get(op.gid):
+                        continue
+                elif cand.port is not None and any((cand.port, t + dt) in port_busy for dt in range(tp_cooldown)):
                     continue
                 legal_cands.append(cand)
                 if cand.port is None:
@@ -202,6 +241,14 @@ def _run_single_schedule(
             if chosen is not None:
                 gate_choice[op.gid] = (t, chosen)
                 done_at[op.gid] = t + chosen.duration
+                if cold_prep_ticks > 0 and op.name in ("t", "tdg") and chosen.port is not None:
+                    port_reserved_by[chosen.port] = None
+                    port_ready_at[chosen.port] = -1
+                if cold_prep_ticks > 0 and early_prep_on_cx and op.name == "cx":
+                    for sgid in op.succs:
+                        sop = ops[sgid]
+                        if sop.name in ("t", "tdg") and len(sop.preds) == 1:
+                            _trigger_cold_prep(sgid, t)
                 for q in op.qubits:
                     q_busy_until[q] = t + chosen.duration
                 for dt in range(chosen.duration):
@@ -263,6 +310,9 @@ def solve_heuristic_upper_bound(
     patience: int = 400,
     render_dir: Optional[Path] = None,
     out_details: Optional[dict] = None,
+    cold_prep_ticks: int = 0,
+    first_attempt_reject: bool = False,
+    early_prep_on_cx: bool = False,
 ) -> Tuple[int, AuditReport]:
     gate_cands: Dict[int, List[GateCandidate]] = {}
     for op in ops:
@@ -294,7 +344,13 @@ def solve_heuristic_upper_bound(
         return (T_h, rep.rot_penalty_decay, -rep.cnot_1tick_count)
 
     smart_oris = _smart_init_oris(ops, layout, gate_cands, prefer_1tick=True)
-    res0 = _run_single_schedule(ops, layout, gate_cands, smart_oris, base_priority, tp_cooldown=tp_cooldown)
+    res0 = _run_single_schedule(
+        ops, layout, gate_cands, smart_oris, base_priority,
+        tp_cooldown=tp_cooldown,
+        cold_prep_ticks=cold_prep_ticks,
+        first_attempt_reject=first_attempt_reject,
+        early_prep_on_cx=early_prep_on_cx,
+    )
     if res0 is None:
         raise RuntimeError(f"Heuristic failed on {layout.name}")
     best_T, best_rep = res0
@@ -328,6 +384,9 @@ def solve_heuristic_upper_bound(
                 cand_oris,
                 cand_prio,
                 tp_cooldown=tp_cooldown,
+                cold_prep_ticks=cold_prep_ticks,
+                first_attempt_reject=first_attempt_reject,
+                early_prep_on_cx=early_prep_on_cx,
             )
             if res is None:
                 no_improve += 1
@@ -343,7 +402,13 @@ def solve_heuristic_upper_bound(
 
     if render_dir is not None or out_details is not None:
         _run_single_schedule._capture = True  # type: ignore[attr-defined]
-        _run_single_schedule(ops, layout, gate_cands, best_oris, best_prio, tp_cooldown=tp_cooldown)
+        _run_single_schedule(
+            ops, layout, gate_cands, best_oris, best_prio,
+            tp_cooldown=tp_cooldown,
+            cold_prep_ticks=cold_prep_ticks,
+            first_attempt_reject=first_attempt_reject,
+            early_prep_on_cx=early_prep_on_cx,
+        )
         _run_single_schedule._capture = False  # type: ignore[attr-defined]
         gc, rots, ioris = _run_single_schedule._last  # type: ignore[attr-defined]
         if out_details is not None:
