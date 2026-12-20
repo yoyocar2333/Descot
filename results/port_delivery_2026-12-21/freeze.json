@@ -1,0 +1,344 @@
+{
+  "base": "bb3861ab29269a0f949c670f67dc1615efe3a18f",
+  "budgets": "One serial warm compile per arm. Seed 1. Same within-pair native parameters and CPU acceptance ceilings (1 s small, 30 s adder), driver 300 s, max 10000 steps. Keep failures, no repeat compiles. No resource or path caps. Not same global pools.",
+  "diagnostics": "Repeat first-success bypass controls vs archive. Compare exact old ordered trials and paths, first invalid same-boundary consumption, critical path breakdown, geometry, compile wall. H-only encoder is a negative control.",
+  "files": {
+    "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9",
+    "results/cold_retry_2026-12-20/freeze.json": "58b92c63110896803c684ad826fefea1e7907c98df65a597f7d5ee79cdec469b",
+    "results/cold_retry_2026-12-20/retry.py": "a8f22e232b9ffefc7c41204fb43e967486ad3e71b6c98f583fdec357f66ab247",
+    "results/cold_retry_2026-12-20/verify_retry.py": "bf8f7315c17695503f09618d0ecff667e2f2c1abbbf7f1efa15c2879fd75e790",
+    "results/native_reward_cpu_2026-12-13/native.diff": "f1f44c0d71ec441e993056004d94e2ba8e41ceb143682b785d91f3e4bc2583fc",
+    "results/port_delivery_2026-12-21/delivery.v": "73c2ae1e88142f493f1803853c7b12e466dd1e6fb5d1cebaaa15d3bc76bf3d8d",
+    "results/port_delivery_2026-12-21/handoff.py": "b8e1cf849ace2b5f4592bc03e4a83c2a7a33995aa5ce7b714d364c62f7aef75d",
+    "results/port_delivery_2026-12-21/verify_delivery.py": "0b9703657893c01b0915aafae18bff63dea50df7c49927d6fad5d8710c4cb0a1"
+  },
+  "held_out": 0,
+  "inherited": {
+    "cpu_limit_seconds": 1.0,
+    "environment": {
+      "packages": {
+        "asttokens": "3.0.2",
+        "comm": "0.2.3",
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "dill": "0.4.1",
+        "executing": "2.3.0",
+        "fonttools": "4.68.0",
+        "iniconfig": "2.3.1",
+        "ipython": "9.18.0",
+        "ipython-pygments-lexers": "1.1.1",
+        "ipywidgets": "8.1.9",
+        "jedi": "0.20.1",
+        "jupyterlab-widgets": "3.0.17",
+        "kiwisolver": "1.5.1",
+        "lark": "1.3.1",
+        "markdown-it-py": "4.2.0",
+        "matplotlib": "3.11.2",
+        "matplotlib-inline": "0.2.2",
+        "mdurl": "0.1.2",
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "packaging": "26.3",
+        "parso": "0.8.7",
+        "pexpect": "4.9.0",
+        "pillow": "13.0.0",
+        "platformdirs": "4.14.0",
+        "pluggy": "1.7.0",
+        "prompt-toolkit": "3.0.53",
+        "psutil": "7.2.2",
+        "ptyprocess": "0.7.0",
+        "pure-eval": "0.2.4",
+        "pycollada": "0.9.3",
+        "pygments": "2.21.0",
+        "pymatching": "2.4.0",
+        "pyparsing": "3.3.3",
+        "pyperclip": "1.11.0",
+        "pytest": "9.2.0",
+        "python-dateutil": "3.0.0",
+        "python-sat": "1.9.dev15",
+        "pyzx": "0.10.7",
+        "qiskit": "2.5.2",
+        "rich": "15.0.0",
+        "rustworkx": "0.18.1",
+        "scipy": "1.18.1",
+        "semver": "3.1.0",
+        "sinter": "1.16.0",
+        "six": "1.17.0",
+        "stack-data": "0.6.3",
+        "stevedore": "5.9.1",
+        "stim": "1.16.0",
+        "svg-py": "1.10.0",
+        "tqdm": "4.70.1",
+        "tqecd": "0.2.1",
+        "traitlets": "5.16.1",
+        "typing-extensions": "4.16.0",
+        "tzdata": "2026.6",
+        "wcwidth": "0.9.4",
+        "widgetsnbextension": "4.0.16"
+      },
+      "python": "3.12.16",
+      "tqec": "50fa2210597632a79bd266b56a5fb8d9b00747bb"
+    },
+    "max_steps": 10000,
+    "native_parameters": {
+      "cooling_rate": 0.1,
+      "initial_order": "random",
+      "order_fraction": 1,
+      "take_first_ms": false,
+      "temperature": 10,
+      "termination_temp": 0.1,
+      "wall_timeout_seconds": 300
+    },
+    "native_revision": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+    "patched_router_sha256": "c2fca255445776c47631cd7edd9ceea3464b4b5c15296c0b61ff4ac802155af1",
+    "seed": 1
+  },
+  "intervention": "First success. From empty at each port, ten steps. Bypass (0) vs registered valid (1) with one enable per Joint boundary. Feedback delay 0.",
+  "jobs": [
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ]
+  ],
+  "mu": 0,
+  "new_shots": 0,
+  "parent_archives": [
+    [
+      "joint_transfer_2026-12-18",
+      "verify_transfer.py",
+      4,
+      "442fd527e4846e82bf7a032116271becdf0f453f49a10f8299df36c0bfbe4495"
+    ],
+    [
+      "adder_correction_2026-12-17",
+      "verify_correction.py",
+      1,
+      "e631321bf08fa4a0514f0bf5e475277fc5d2e7f4467cfd3ef4259652f0b41508"
+    ]
+  ],
+  "primary": "Within each registered board/style: demand vs overlap makespan, W/T/L/incomplete. Keep all three development sources and four settings of one public adder separate.",
+  "profile_sha256": [
+    "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+    "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+    "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+    "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+    "cfcf5ed22814399f1edf329be7cc066cd55ea6ac8e31a0325a7689783313baf5",
+    "84481989ab21d3eb5af2ba11db713b0fc06d720f770fa670e56f9e7c135dd8a6",
+    "cfb019e2c76975de35fa459805c28a9409252a155a5b693eab5d725ad839a361",
+    "4ec71b371d8c6647e7ebbf8384359e8baa19390e16544741f91d224a44337c44",
+    "53fd09a494ce18615242f129ae378a589c509e1719ded5cdb3d48f0d2ff7e2db",
+    "4879d806c01e98f96fcd2772640b372f0f268b284fd0f2f81ff2586594afbea7",
+    "a14b2975b70b0e96640ad70c9d583ce770bc40f27ebde45fa554089a98efb8b0",
+    "49145ff882c4f1e957410975de7a613961fdcbea581f7706e6bffa2b9d8377c9",
+    "0a0c4334a655ce3259903bec784f732032442ac7fb28b1a66410b8b920731bac",
+    "59bf4fdf6c495384ec88e7f83aca986f3419e44b24a868a5f22e21cd973f996e",
+    "8e870fe93730cbd84361e9ab73f894e2fe22fb64ac8247d16bddd32ff9df783b",
+    "ccf9ab1d08283e4136d6e41486bbf951827ab2df125664cdbcbaf5c56146ed31",
+    "694d891f7a10ce71ed8cc5674b4370b6bee1167990adede156917766e87d21ad",
+    "74007f9d2b1d79ceef8e108500e6c1900c793ba70674e4378d7c87bd19897315",
+    "65ee958220b940050fee1b0262325f2047c00fe9c86c2279dd3ed2614a5d7f85",
+    "c68e9007518d54a12078fddd66577c278fe4cc7013ac666a31d4329735bed987",
+    "2fd2b5dc818071ea3d727ee5a47a2d4c999185de10984cd6733cbf6a931fdc81",
+    "2eebbcbd6bec9b2a080770f7f5b0106e80390af6199b14187f51f1f7fb9ff59f",
+    "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+    "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+    "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+    "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+    "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+    "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46"
+  ],
+  "scope": "Model sensitivity. No physical factory, decoder rate, clock or unit conversion.",
+  "validation": "Paired off vs native first. Rebuild geometry, states, all trials, complete DAG, per-site production from orders only, register and take pulses at RTL and synthesized gates. Check feedback fit post hoc. No caps or ranking change."
+}
