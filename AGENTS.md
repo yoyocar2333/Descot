@@ -1,5 +1,9 @@
 # Research continuity
 
+## Timed port delivery (2026-12-21)
+
+Read [registered delivery](results/port_delivery_2026-12-21/README_ZH.md). Replay verify_delivery.py with IVROOT and YSROOT. All 14 bypass controls matched. At one registered Joint boundary the four adder settings saved 61–82 steps. The timer is an executable fixed-success interface, with no physical production or clock calibration. Keep the bypass, retry and TA controls. Next bind actual production/availability and decoded-result timestamps with known units and per-site resource assumptions before changing defaults. Preserve frozen plans and held-out families. No noisy runs, mu=0.
+
 ## Cold port retries (2026-12-20)
 
 Read [deterministic first rejection](results/cold_retry_2026-12-20/README_ZH.md). Use readback.py for byte verification, with IVROOT and YSROOT as on 12/19. The frozen no-argument verify_retry.py compares numeric site keys to JSON strings. Preserve dfb96fd and all timings. All 14 native compiles completed, including full public adder. Same per-site first failure rule, variable number of sites used. No calibrated rate, controller frequency or physical factory claim. Next qualify timed production and delivery on the same boards before imposing any limits or changing TA defaults. No tuning on the observed orientation split. No noisy runs, mu=0.
