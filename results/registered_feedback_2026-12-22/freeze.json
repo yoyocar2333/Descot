@@ -1,0 +1,340 @@
+{
+  "axes": [
+    "feedback_register",
+    "source",
+    "board",
+    "orientation",
+    "supply_policy"
+  ],
+  "base": "62cbc844a8840f44fc5c22e3d4e8c470ddf5520f",
+  "budgets": "One serial warm compile per arm. Seed 1. Same within-pair native parameters and CPU acceptance ceilings (1 s small, 30 s adder), driver 300 s, max 10000 steps. Keep failures, no repeat compiles. No resource or path caps. Not same global pools.",
+  "controls": "Five original vs off pairs first. Recompile registered port + bypass return. Require same timeline, trials, supply and paths as archived. H-parent encoder tie.",
+  "diagnostics": "Four-corner mixed difference in steps by policy, using 12/17-18 bypass archives (delay 0,1, first repeat). Saved plans may change. No CPU pooling.",
+  "files": {
+    "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9",
+    "results/feedback_rtl_2026-12-19/feedback.v": "782eea563b4d1c9abe179b8a132e1397f11b27fedcb81222e495c2ff8548d19f",
+    "results/port_delivery_2026-12-21/freeze.json": "5a45e79a9d490b8498b5f10fb646ab4eb49ef6961f5adce998048841ee6afbb5",
+    "results/port_delivery_2026-12-21/raw.jsonl.xz": "884bebacc96bbdcc35d681f7e83069fa27ab7beb7f950e272d79f3ad41e22df7",
+    "results/port_delivery_2026-12-21/summary.json": "4058c1d46af51abcde69664103ff9ff95460910e79db674818614ef1f261a66d",
+    "results/port_delivery_2026-12-21/verify_delivery.py": "0b9703657893c01b0915aafae18bff63dea50df7c49927d6fad5d8710c4cb0a1",
+    "results/registered_feedback_2026-12-22/bridge.v": "7aba0ac8bb87e303bee1abf58fb03b207fde69bfee1d1e5e652b4cf63ce6ef48",
+    "results/registered_feedback_2026-12-22/paired.py": "28f58e613a644a868af2d12626b6bd38cadbd50c5138a0e385fc00c3ff7ec756",
+    "results/registered_feedback_2026-12-22/test_pair.py": "3e4ab5064311fd13c241431379bfdf28412d197a570c74b1b70ad85c64cf6ff8",
+    "results/registered_feedback_2026-12-22/verify_pair.py": "c2105dae9a850c4be33fb67e7229271aecb13a13e4e6e7314e166aed58ac962c"
+  },
+  "fixed": "Registered output after ten-step first-success at each site. Complete Joint ZZ/X, ideal signs at end, one free Z helper for S/Sdg or padding, conditional Z.",
+  "held_out": 0,
+  "inherited": {
+    "cpu_limit_seconds": 1.0,
+    "environment": {
+      "packages": {
+        "asttokens": "3.0.2",
+        "comm": "0.2.3",
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "dill": "0.4.1",
+        "executing": "2.3.0",
+        "fonttools": "4.68.0",
+        "iniconfig": "2.3.1",
+        "ipython": "9.18.0",
+        "ipython-pygments-lexers": "1.1.1",
+        "ipywidgets": "8.1.9",
+        "jedi": "0.20.1",
+        "jupyterlab-widgets": "3.0.17",
+        "kiwisolver": "1.5.1",
+        "lark": "1.3.1",
+        "markdown-it-py": "4.2.0",
+        "matplotlib": "3.11.2",
+        "matplotlib-inline": "0.2.2",
+        "mdurl": "0.1.2",
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "packaging": "26.3",
+        "parso": "0.8.7",
+        "pexpect": "4.9.0",
+        "pillow": "13.0.0",
+        "platformdirs": "4.14.0",
+        "pluggy": "1.7.0",
+        "prompt-toolkit": "3.0.53",
+        "psutil": "7.2.2",
+        "ptyprocess": "0.7.0",
+        "pure-eval": "0.2.4",
+        "pycollada": "0.9.3",
+        "pygments": "2.21.0",
+        "pymatching": "2.4.0",
+        "pyparsing": "3.3.3",
+        "pyperclip": "1.11.0",
+        "pytest": "9.2.0",
+        "python-dateutil": "3.0.0",
+        "python-sat": "1.9.dev15",
+        "pyzx": "0.10.7",
+        "qiskit": "2.5.2",
+        "rich": "15.0.0",
+        "rustworkx": "0.18.1",
+        "scipy": "1.18.1",
+        "semver": "3.1.0",
+        "sinter": "1.16.0",
+        "six": "1.17.0",
+        "stack-data": "0.6.3",
+        "stevedore": "5.9.1",
+        "stim": "1.16.0",
+        "svg-py": "1.10.0",
+        "tqdm": "4.70.1",
+        "tqecd": "0.2.1",
+        "traitlets": "5.16.1",
+        "typing-extensions": "4.16.0",
+        "tzdata": "2026.6",
+        "wcwidth": "0.9.4",
+        "widgetsnbextension": "4.0.16"
+      },
+      "python": "3.12.16",
+      "tqec": "50fa2210597632a79bd266b56a5fb8d9b00747bb"
+    },
+    "max_steps": 10000,
+    "native_parameters": {
+      "cooling_rate": 0.1,
+      "initial_order": "random",
+      "order_fraction": 1,
+      "take_first_ms": false,
+      "temperature": 10,
+      "termination_temp": 0.1,
+      "wall_timeout_seconds": 300
+    },
+    "native_revision": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+    "patched_router_sha256": "c2fca255445776c47631cd7edd9ceea3464b4b5c15296c0b61ff4ac802155af1",
+    "seed": 1
+  },
+  "jobs": [
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ]
+  ],
+  "mu": 0,
+  "new_shots": 0,
+  "primary": "Demand vs sole-CX-launch overlap with both registers. W/T/L/incomplete by setting. Three small sources separately from four settings of one public adder.",
+  "profile_sha256": [
+    "8e870fe93730cbd84361e9ab73f894e2fe22fb64ac8247d16bddd32ff9df783b",
+    "ccf9ab1d08283e4136d6e41486bbf951827ab2df125664cdbcbaf5c56146ed31",
+    "694d891f7a10ce71ed8cc5674b4370b6bee1167990adede156917766e87d21ad",
+    "74007f9d2b1d79ceef8e108500e6c1900c793ba70674e4378d7c87bd19897315",
+    "65ee958220b940050fee1b0262325f2047c00fe9c86c2279dd3ed2614a5d7f85",
+    "c68e9007518d54a12078fddd66577c278fe4cc7013ac666a31d4329735bed987",
+    "2fd2b5dc818071ea3d727ee5a47a2d4c999185de10984cd6733cbf6a931fdc81",
+    "2eebbcbd6bec9b2a080770f7f5b0106e80390af6199b14187f51f1f7fb9ff59f",
+    "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+    "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+    "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+    "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+    "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+    "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+    "88fa0b1a2c8f8f5a0a0f6ac810d1fe14be36d544398e738273b30f0b65137ea6",
+    "9137d8d410b7b7ee08c401ce9731a5009f5a60cdd9a1903f0cebee6959f9347e",
+    "9137d8d410b7b7ee08c401ce9731a5009f5a60cdd9a1903f0cebee6959f9347e",
+    "88fa0b1a2c8f8f5a0a0f6ac810d1fe14be36d544398e738273b30f0b65137ea6",
+    "88fa0b1a2c8f8f5a0a0f6ac810d1fe14be36d544398e738273b30f0b65137ea6",
+    "9137d8d410b7b7ee08c401ce9731a5009f5a60cdd9a1903f0cebee6959f9347e",
+    "0db8985732f54f79f2efcd6350e514b5d10d3395347d605527766e01df605f89",
+    "aad5d641a84fcd6bfcfc949ad0cc5ccbe632e2ccf317fcccd47a5588166b8385",
+    "1ec19c53f7222c224b6a220120d4efb1f92e8bb1a37309f3c79b3ac7f2953d2f",
+    "43ddea4fe7c95b1007fc7f5d3e41f0871aab5a05a0f39bc03316c6b0cc8687f4",
+    "ee84ada7396a2bd30158c40cdd8440e3134dca9dbf1581eebc813ff78b5bda25",
+    "2d6a110bd2fda3be129d7c136abc5b725afaf8710a1f1c5221b1545d3055b6b1",
+    "afdb664a87ca2d86679238c601fecbb275422850a5cdc5f2114a2b604986490d",
+    "08d5255917241d6f9a2bdf651dba02c8ad4662395a03a3fe23796982e8b1f7b8"
+  ],
+  "scope": "Development, not physical. No decoder, factory throughput, clock conversion or LER.",
+  "verification": "All events, leases, full graphs, trials and signs. RTL and synthesized bridge on 4 sign phases per plan. No trimming if bank insufficient. No tuning."
+}
