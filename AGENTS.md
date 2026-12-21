@@ -1,5 +1,9 @@
 # Research continuity
 
+## Registered feedback and delivery (2026-12-22)
+
+Read [joint interface results](results/registered_feedback_2026-12-22/README_ZH.md) and replay verify_pair.py with IVROOT and YSROOT. With both registers the four adder settings saved 128 Joint steps each. The new RTL binds transfers to tagged signs and grants, conditional on timely external signs. It has no upstream decoder or physical time calibration. Stop stacking hypothetical stages. Next bind per-site production, usable inventory, measurement and tagged return timestamps on a shared timebase before changing defaults. Preserve all prior controls, mu=0, no noisy runs and sealed families.
+
 ## Timed port delivery (2026-12-21)
 
 Read [registered delivery](results/port_delivery_2026-12-21/README_ZH.md). Replay verify_delivery.py with IVROOT and YSROOT. All 14 bypass controls matched. At one registered Joint boundary the four adder settings saved 61–82 steps. The timer is an executable fixed-success interface, with no physical production or clock calibration. Keep the bypass, retry and TA controls. Next bind actual production/availability and decoded-result timestamps with known units and per-site resource assumptions before changing defaults. Preserve frozen plans and held-out families. No noisy runs, mu=0.
