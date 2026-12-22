@@ -1,0 +1,2297 @@
+{
+  "bus_uncompressed_sha256": "152f3a71258f75de3f4426d886c9f03597f25e764287d77cb5fad637038bb2a5",
+  "clocks": {
+    "dem_hash": null,
+    "h_layers": null,
+    "ideal_hash": null,
+    "ls_tau": null,
+    "nanoseconds": null,
+    "noisy_hash": null,
+    "qec_rounds": null,
+    "stim_ticks": null,
+    "template_blocks_z": null
+  },
+  "freeze_sha256": "8736d23e2e4081e0a272755d6d21b6a4ee47eb04aecdc0304ba683dd32db3eea",
+  "held_out": 0,
+  "jobs": [
+    {
+      "constraints_sha256": "e35e558c409f11cf599e6b987bb8d59db76adc12c5aba1397546669da1032ed5",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 167,
+          "4": 1
+        },
+        "maximum": 4,
+        "positive": 1,
+        "zero": 167
+      },
+      "job": [
+        0,
+        "adder_n28",
+        "grid",
+        "uniform",
+        "demand"
+      ],
+      "latest_sha256": "fc775c61d7a32b1bd67995cb1f4a649a558cd49f9f9cf01570095c2103c6abf7",
+      "order_slack": {
+        "histogram": {
+          "0": 142,
+          "1": 12,
+          "2": 6,
+          "5": 6,
+          "8": 1,
+          "9": 1
+        },
+        "maximum": 9,
+        "positive": 26,
+        "zero": 142
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.49875101899976926,
+        "compile_cpu_s": 1.459590189,
+        "compile_wall_s": 1.4648253350000005,
+        "decode_s": null,
+        "driver_inclusive_s": 1.4119198800000277,
+        "frontend_s": 0.04431795300001795,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.2939566189979814,
+        "routing_excluding_clock_scorer_observer_s": 0.6173324490016512,
+        "scorer_calls": 3410,
+        "scorer_inclusive_seconds": 0.0018797930006257957,
+        "setup_and_ledger_residual_s": 0.008587501999954839
+      },
+      "peak_tiles": [
+        83,
+        83
+      ],
+      "plan_sha256": "10933d59ff79e7abc39099ce7cfafe2f3756f4433eeb2ddef9bdbdf58ae327fc",
+      "profile_sha256": "8e870fe93730cbd84361e9ab73f894e2fe22fb64ac8247d16bddd32ff9df783b",
+      "time_step": 943,
+      "timeline_sha256": "5d7f073fddc8a5b59e2b963c5253c7570ae9adea01b274305fbe02699c4888fc",
+      "transfer_slack": {
+        "histogram": {
+          "0": 113,
+          "1": 15,
+          "2": 16,
+          "3": 4,
+          "4": 1,
+          "5": 6,
+          "6": 2,
+          "7": 1,
+          "8": 1,
+          "9": 2,
+          "12": 2,
+          "13": 2,
+          "14": 2,
+          "17": 1
+        },
+        "maximum": 17,
+        "positive": 55,
+        "zero": 113
+      }
+    },
+    {
+      "constraints_sha256": "a26fd493203b46107c82d514e10f9811f8fc0b135cd667ceb62810447a61b0a9",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 167,
+          "4": 1
+        },
+        "maximum": 4,
+        "positive": 1,
+        "zero": 167
+      },
+      "job": [
+        0,
+        "adder_n28",
+        "grid",
+        "checker",
+        "demand"
+      ],
+      "latest_sha256": "12047477aa8603c08c054d0fb118433f8a68a65a6b6f038d3560b0037d045e2b",
+      "order_slack": {
+        "histogram": {
+          "0": 142,
+          "1": 12,
+          "2": 6,
+          "5": 6,
+          "8": 1,
+          "9": 1
+        },
+        "maximum": 9,
+        "positive": 26,
+        "zero": 142
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.6294766530018023,
+        "compile_cpu_s": 1.5720991359999994,
+        "compile_wall_s": 1.576160329000004,
+        "decode_s": null,
+        "driver_inclusive_s": 1.5231885739999598,
+        "frontend_s": 0.04427138300002298,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.22743024100134335,
+        "routing_excluding_clock_scorer_observer_s": 0.6642746689965406,
+        "scorer_calls": 3410,
+        "scorer_inclusive_seconds": 0.002007011000273451,
+        "setup_and_ledger_residual_s": 0.008700372000021162
+      },
+      "peak_tiles": [
+        81,
+        76
+      ],
+      "plan_sha256": "5861806fd50aff455deab5e6eee31fe14045afd67e3b821ea41413ec12fcd4f0",
+      "profile_sha256": "ccf9ab1d08283e4136d6e41486bbf951827ab2df125664cdbcbaf5c56146ed31",
+      "time_step": 943,
+      "timeline_sha256": "184bd8252851edff0f3a7cd00ef01b9d3454d34c9b439be599b0d225230b03df",
+      "transfer_slack": {
+        "histogram": {
+          "0": 109,
+          "1": 15,
+          "2": 18,
+          "3": 6,
+          "4": 1,
+          "5": 6,
+          "6": 2,
+          "7": 1,
+          "8": 1,
+          "9": 2,
+          "11": 1,
+          "12": 1,
+          "13": 2,
+          "14": 2,
+          "17": 1
+        },
+        "maximum": 17,
+        "positive": 59,
+        "zero": 109
+      }
+    },
+    {
+      "constraints_sha256": "8d506d5d805004c62ab1950823383c5c830741e5fbfb4f03f9621f0083c83ea9",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 168
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 168
+      },
+      "job": [
+        0,
+        "adder_n28",
+        "grid",
+        "checker",
+        "overlap"
+      ],
+      "latest_sha256": "fb193d51e381d618fe0549773efecaff64d657afff31287ea02a677e6bc5c024",
+      "order_slack": {
+        "histogram": {
+          "0": 140,
+          "1": 12,
+          "2": 9,
+          "3": 5,
+          "4": 2
+        },
+        "maximum": 4,
+        "positive": 28,
+        "zero": 140
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.6199647770009733,
+        "compile_cpu_s": 1.6742035630000007,
+        "compile_wall_s": 1.681935488000022,
+        "decode_s": null,
+        "driver_inclusive_s": 1.6254166869999835,
+        "frontend_s": 0.04490743899998506,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.26456519999999273,
+        "routing_excluding_clock_scorer_observer_s": 0.738376498002026,
+        "scorer_calls": 3568,
+        "scorer_inclusive_seconds": 0.0025102119969915293,
+        "setup_and_ledger_residual_s": 0.011611362000053305
+      },
+      "peak_tiles": [
+        77,
+        77
+      ],
+      "plan_sha256": "386607abf2795ca83420736b6f65ce72087bb33179b1775cbaa34f23ed011a11",
+      "profile_sha256": "694d891f7a10ce71ed8cc5674b4370b6bee1167990adede156917766e87d21ad",
+      "time_step": 882,
+      "timeline_sha256": "19d6594e5e1893e61ef4719b2d6644ca9b9777c0070c70ce0e07a1ed4a2374bc",
+      "transfer_slack": {
+        "histogram": {
+          "0": 110,
+          "1": 17,
+          "2": 23,
+          "3": 7,
+          "4": 3,
+          "5": 1,
+          "12": 2,
+          "13": 1,
+          "16": 1,
+          "18": 1,
+          "31": 1,
+          "46": 1
+        },
+        "maximum": 46,
+        "positive": 58,
+        "zero": 110
+      }
+    },
+    {
+      "constraints_sha256": "c1bc387ee13ffb8ff6e9d400ed8b089a0b3334444315acb86abdd8609d5243b4",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 167,
+          "1": 1
+        },
+        "maximum": 1,
+        "positive": 1,
+        "zero": 167
+      },
+      "job": [
+        0,
+        "adder_n28",
+        "grid",
+        "uniform",
+        "overlap"
+      ],
+      "latest_sha256": "d1664670ef151ae9e9ad9cac58059c5246d1f29fc4216016314af7333fd44336",
+      "order_slack": {
+        "histogram": {
+          "0": 146,
+          "1": 12,
+          "2": 8,
+          "4": 2
+        },
+        "maximum": 4,
+        "positive": 22,
+        "zero": 146
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.6353766479998058,
+        "compile_cpu_s": 1.599749556999999,
+        "compile_wall_s": 1.6035769180000443,
+        "decode_s": null,
+        "driver_inclusive_s": 1.5362971590000143,
+        "frontend_s": 0.057920943999988594,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.2279769840008612,
+        "routing_excluding_clock_scorer_observer_s": 0.6709053700021741,
+        "scorer_calls": 3568,
+        "scorer_inclusive_seconds": 0.002038156997173246,
+        "setup_and_ledger_residual_s": 0.009358815000041432
+      },
+      "peak_tiles": [
+        77,
+        77
+      ],
+      "plan_sha256": "5294dc232e252e80780a614ef740ba5d4a023798707733ab6e0621f5a3b08e45",
+      "profile_sha256": "74007f9d2b1d79ceef8e108500e6c1900c793ba70674e4378d7c87bd19897315",
+      "time_step": 882,
+      "timeline_sha256": "dcdf4e973565f1c5ff03274d78628fcd63186a67735436a06476f672ee01de84",
+      "transfer_slack": {
+        "histogram": {
+          "0": 120,
+          "1": 16,
+          "2": 19,
+          "3": 3,
+          "4": 2,
+          "12": 2,
+          "13": 1,
+          "15": 1,
+          "16": 1,
+          "26": 1,
+          "31": 1,
+          "46": 1
+        },
+        "maximum": 46,
+        "positive": 48,
+        "zero": 120
+      }
+    },
+    {
+      "constraints_sha256": "253efdf3267a9cf5214a1870ff6c083a69e64fcb64ab2bf0e3f85eaa00ae4e43",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 168
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 168
+      },
+      "job": [
+        0,
+        "adder_n28",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "latest_sha256": "c32f7e6feebc43c022c25e8892c177082c6c3e4fa6831880c6d24122eb9b7fb8",
+      "order_slack": {
+        "histogram": {
+          "0": 143,
+          "1": 10,
+          "2": 12,
+          "3": 1,
+          "4": 2
+        },
+        "maximum": 4,
+        "positive": 25,
+        "zero": 143
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.7529766369992785,
+        "compile_cpu_s": 2.207286128,
+        "compile_wall_s": 2.208685505999938,
+        "decode_s": null,
+        "driver_inclusive_s": 2.142106078999973,
+        "frontend_s": 0.05711983000003329,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.4002797650036882,
+        "routing_excluding_clock_scorer_observer_s": 0.9863132099998211,
+        "scorer_calls": 3564,
+        "scorer_inclusive_seconds": 0.0025364669971850162,
+        "setup_and_ledger_residual_s": 0.009459596999931819
+      },
+      "peak_tiles": [
+        106,
+        102
+      ],
+      "plan_sha256": "33eb5d883cd37b55085cba56f446fdf58608f99bb481d5862d15b5c6d13934cc",
+      "profile_sha256": "65ee958220b940050fee1b0262325f2047c00fe9c86c2279dd3ed2614a5d7f85",
+      "time_step": 882,
+      "timeline_sha256": "8a40f9302974a6a83bddae07e66e73f1e8ca80e7b2aa833fa05401f6714b1fd9",
+      "transfer_slack": {
+        "histogram": {
+          "0": 115,
+          "1": 17,
+          "2": 24,
+          "3": 4,
+          "4": 2,
+          "10": 1,
+          "12": 1,
+          "13": 2,
+          "16": 1,
+          "17": 1
+        },
+        "maximum": 17,
+        "positive": 53,
+        "zero": 115
+      }
+    },
+    {
+      "constraints_sha256": "e44c98e3199b6cb8fb68060d2660d8b59d9c6a00ac4ebe78582f72d8fa0f0181",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 168
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 168
+      },
+      "job": [
+        0,
+        "adder_n28",
+        "square",
+        "checker",
+        "overlap"
+      ],
+      "latest_sha256": "e0f1c95f40dde5f0ad853731efd180f51d24469d1464474ae7bba230c6afa67c",
+      "order_slack": {
+        "histogram": {
+          "0": 146,
+          "1": 8,
+          "2": 12,
+          "4": 2
+        },
+        "maximum": 4,
+        "positive": 22,
+        "zero": 146
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.6466579390000788,
+        "compile_cpu_s": 1.871616901000003,
+        "compile_wall_s": 1.8754550719999088,
+        "decode_s": null,
+        "driver_inclusive_s": 1.8223324159999947,
+        "frontend_s": 0.045578025999930105,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.21570248799730507,
+        "routing_excluding_clock_scorer_observer_s": 0.9581487660000221,
+        "scorer_calls": 3564,
+        "scorer_inclusive_seconds": 0.0018232230025887475,
+        "setup_and_ledger_residual_s": 0.007544629999983954
+      },
+      "peak_tiles": [
+        98,
+        98
+      ],
+      "plan_sha256": "1e6c57fd4941eda3982c204186906876ba10c5dd4deed617f86f759a27f5a8aa",
+      "profile_sha256": "c68e9007518d54a12078fddd66577c278fe4cc7013ac666a31d4329735bed987",
+      "time_step": 882,
+      "timeline_sha256": "07b24df158b1894647f08faa451e5761b5cf552bfd21126c5d504007644974e3",
+      "transfer_slack": {
+        "histogram": {
+          "0": 115,
+          "1": 14,
+          "2": 23,
+          "3": 5,
+          "4": 2,
+          "10": 2,
+          "12": 1,
+          "13": 2,
+          "16": 1,
+          "17": 1,
+          "31": 1,
+          "172": 1
+        },
+        "maximum": 172,
+        "positive": 53,
+        "zero": 115
+      }
+    },
+    {
+      "constraints_sha256": "e67382bf4badbb4c4aa303e5106203ff3242ab0233c30611040266fe9da5904e",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 168
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 168
+      },
+      "job": [
+        0,
+        "adder_n28",
+        "square",
+        "checker",
+        "demand"
+      ],
+      "latest_sha256": "d18b34a7155837274f5aed3176709c56296af89d9a500b19e950e07ba08b491d",
+      "order_slack": {
+        "histogram": {
+          "0": 144,
+          "1": 12,
+          "2": 1,
+          "3": 10,
+          "4": 1
+        },
+        "maximum": 4,
+        "positive": 24,
+        "zero": 144
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.726241498999002,
+        "compile_cpu_s": 2.069035735,
+        "compile_wall_s": 2.072034475999999,
+        "decode_s": null,
+        "driver_inclusive_s": 2.019072078000022,
+        "frontend_s": 0.045472749000055046,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.24251378299823045,
+        "routing_excluding_clock_scorer_observer_s": 1.0482911300043725,
+        "scorer_calls": 3882,
+        "scorer_inclusive_seconds": 0.0020256659984170255,
+        "setup_and_ledger_residual_s": 0.007489648999921883
+      },
+      "peak_tiles": [
+        98,
+        98
+      ],
+      "plan_sha256": "cf875e991a2d92abdedaf7f70ebf46d04e727aaa8597341c7066f40ed1dd2995",
+      "profile_sha256": "2fd2b5dc818071ea3d727ee5a47a2d4c999185de10984cd6733cbf6a931fdc81",
+      "time_step": 964,
+      "timeline_sha256": "cc1529e629d4e88d87c1f99d39039a7dee052dfc52c5c7a0969ac24586f37ac9",
+      "transfer_slack": {
+        "histogram": {
+          "0": 111,
+          "1": 15,
+          "2": 23,
+          "3": 7,
+          "4": 2,
+          "5": 1,
+          "6": 3,
+          "8": 2,
+          "13": 1,
+          "14": 2,
+          "16": 1
+        },
+        "maximum": 16,
+        "positive": 57,
+        "zero": 111
+      }
+    },
+    {
+      "constraints_sha256": "7b4ee6ceb6d02e887c23d9ea50381d71b936b3eba1542299593e14ccbb5622ce",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 167,
+          "1": 1
+        },
+        "maximum": 1,
+        "positive": 1,
+        "zero": 167
+      },
+      "job": [
+        0,
+        "adder_n28",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "latest_sha256": "11d70d98aaf3cb246cf2f533257e465fd53362b1c5b678eb7f9c9d0b4fde91e8",
+      "order_slack": {
+        "histogram": {
+          "0": 139,
+          "1": 16,
+          "2": 1,
+          "3": 10,
+          "4": 2
+        },
+        "maximum": 4,
+        "positive": 29,
+        "zero": 139
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.7426850670009344,
+        "compile_cpu_s": 1.981716456000001,
+        "compile_wall_s": 1.9852436730000136,
+        "decode_s": null,
+        "driver_inclusive_s": 1.934818957999937,
+        "frontend_s": 0.04265023199991447,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.23618555899724925,
+        "routing_excluding_clock_scorer_observer_s": 0.9538297770008057,
+        "scorer_calls": 3882,
+        "scorer_inclusive_seconds": 0.0021185550009477083,
+        "setup_and_ledger_residual_s": 0.007774483000162036
+      },
+      "peak_tiles": [
+        106,
+        100
+      ],
+      "plan_sha256": "dac496f59622878eb3f823a30eed499880bae653d9e321fef70fe981fa60e5bf",
+      "profile_sha256": "2eebbcbd6bec9b2a080770f7f5b0106e80390af6199b14187f51f1f7fb9ff59f",
+      "time_step": 964,
+      "timeline_sha256": "ee8c38e2e9e7873797f78fa6473797962e13391b471b4de38a4f71418a65ae57",
+      "transfer_slack": {
+        "histogram": {
+          "0": 109,
+          "1": 18,
+          "2": 19,
+          "3": 8,
+          "4": 3,
+          "5": 2,
+          "6": 2,
+          "7": 1,
+          "8": 2,
+          "9": 1,
+          "14": 2,
+          "16": 1
+        },
+        "maximum": 16,
+        "positive": 59,
+        "zero": 109
+      }
+    },
+    {
+      "constraints_sha256": "17751dd9230507a5630b4d43f0a8bb304cd771d17f111ba019598a21015c5424",
+      "injections": 1,
+      "inventory_wait": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      },
+      "job": [
+        0,
+        "qec_en_n5",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "latest_sha256": "ab8e456f03e33080964a9bcdd05df7357949e371013158806904f7ff66989c3e",
+      "order_slack": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.0026369860000841072,
+        "compile_cpu_s": 0.006628805999998377,
+        "compile_wall_s": 0.010031807000018489,
+        "decode_s": null,
+        "driver_inclusive_s": 0.005913562999921851,
+        "frontend_s": 0.0038394839999682517,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.0022697539998262073,
+        "routing_excluding_clock_scorer_observer_s": 0.0010068230000115364,
+        "scorer_calls": 0,
+        "scorer_inclusive_seconds": 0.0,
+        "setup_and_ledger_residual_s": 0.0002787600001283863
+      },
+      "peak_tiles": [
+        26,
+        26
+      ],
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+      "time_step": 33,
+      "timeline_sha256": "626493b825aaafafda35c190136bfb1e6555cf95c9eb0566fd21009911e1c980",
+      "transfer_slack": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      }
+    },
+    {
+      "constraints_sha256": "17751dd9230507a5630b4d43f0a8bb304cd771d17f111ba019598a21015c5424",
+      "injections": 1,
+      "inventory_wait": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      },
+      "job": [
+        0,
+        "qec_en_n5",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "latest_sha256": "f300d7bfbc70b6f1a649fc16ba1b0e7da5d3bb43eae3422d2c9e3550dae29924",
+      "order_slack": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.00259095500030071,
+        "compile_cpu_s": 0.008427176999997954,
+        "compile_wall_s": 0.011082347000069603,
+        "decode_s": null,
+        "driver_inclusive_s": 0.00783876799994232,
+        "frontend_s": 0.0029940919999944526,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.004264248999788833,
+        "routing_excluding_clock_scorer_observer_s": 0.0009835639998527768,
+        "scorer_calls": 0,
+        "scorer_inclusive_seconds": 0.0,
+        "setup_and_ledger_residual_s": 0.00024948700013283087
+      },
+      "peak_tiles": [
+        26,
+        26
+      ],
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+      "time_step": 33,
+      "timeline_sha256": "fbfab52d927862c9c8859f95d9b2b5e4a105ed7f3f824c27fcd60d5a45546779",
+      "transfer_slack": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      }
+    },
+    {
+      "constraints_sha256": "50ce5bb412fa06cbb8ab97c548dafb1493f0294fb32f1ff85e5c92ee69d5966b",
+      "injections": 14,
+      "inventory_wait": {
+        "histogram": {
+          "0": 14
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 14
+      },
+      "job": [
+        0,
+        "3_17_13",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "latest_sha256": "752d5982d77691fa71faecbafc1f7799cd86875d4436f93c69a109118b9c5d51",
+      "order_slack": {
+        "histogram": {
+          "0": 11,
+          "1": 1,
+          "9": 2
+        },
+        "maximum": 9,
+        "positive": 3,
+        "zero": 11
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.09472503400047572,
+        "compile_cpu_s": 0.1152771709999989,
+        "compile_wall_s": 0.11551592099999652,
+        "decode_s": null,
+        "driver_inclusive_s": 0.11136457800000699,
+        "frontend_s": 0.0034880059999977675,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.00699121999991803,
+        "routing_excluding_clock_scorer_observer_s": 0.009623498999644653,
+        "scorer_calls": 52,
+        "scorer_inclusive_seconds": 2.482499996858678e-05,
+        "setup_and_ledger_residual_s": 0.0006633369999917704
+      },
+      "peak_tiles": [
+        53,
+        48
+      ],
+      "plan_sha256": "fa18a0f85e8720b287e00fd2d72749d59cbb221f6f5d6a79bb85ed4947a0c8bf",
+      "profile_sha256": "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+      "time_step": 108,
+      "timeline_sha256": "d873a7942686d39823443951e8de9054a4adf48f3b2873cb05c52ef54c464ee5",
+      "transfer_slack": {
+        "histogram": {
+          "0": 7,
+          "1": 2,
+          "2": 3,
+          "12": 1,
+          "13": 1
+        },
+        "maximum": 13,
+        "positive": 7,
+        "zero": 7
+      }
+    },
+    {
+      "constraints_sha256": "61848b841d9229b58d0372d3b6d6a92f1dc47b818a480852ed4ece0b1f71821b",
+      "injections": 14,
+      "inventory_wait": {
+        "histogram": {
+          "0": 14
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 14
+      },
+      "job": [
+        0,
+        "3_17_13",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "latest_sha256": "8392740cddc30c876a3d906a5e62c8a3cb95a73575dbd71775b885ef23ccfd66",
+      "order_slack": {
+        "histogram": {
+          "0": 11,
+          "2": 1,
+          "9": 2
+        },
+        "maximum": 9,
+        "positive": 3,
+        "zero": 11
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.014728336999496605,
+        "compile_cpu_s": 0.02880454599999993,
+        "compile_wall_s": 0.032312744000023486,
+        "decode_s": null,
+        "driver_inclusive_s": 0.0287426059999234,
+        "frontend_s": 0.0030571070000178224,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.006083364999767582,
+        "routing_excluding_clock_scorer_observer_s": 0.007911610000405744,
+        "scorer_calls": 46,
+        "scorer_inclusive_seconds": 1.9294000253466947e-05,
+        "setup_and_ledger_residual_s": 0.0005130310000822647
+      },
+      "peak_tiles": [
+        65,
+        65
+      ],
+      "plan_sha256": "3d0e5b78763e0a5b09be5b607b15bf4471fd99e6f520694dde1c69554aef42aa",
+      "profile_sha256": "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+      "time_step": 96,
+      "timeline_sha256": "6253221224c293469bd7bc3b3aa7a4a243cde4745afb630cbdba842c9aab8171",
+      "transfer_slack": {
+        "histogram": {
+          "0": 9,
+          "2": 3,
+          "10": 1,
+          "11": 1
+        },
+        "maximum": 11,
+        "positive": 5,
+        "zero": 9
+      }
+    },
+    {
+      "constraints_sha256": "5b4923ce67c129a0535189d82a30c3360f76ea8167277071b47f7c505c6cfeb4",
+      "injections": 14,
+      "inventory_wait": {
+        "histogram": {
+          "0": 14
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 14
+      },
+      "job": [
+        0,
+        "simon_n6",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "latest_sha256": "c89790aff3b0ee3825e200939066e08b186b1dab135a5f35f060c4f71233b014",
+      "order_slack": {
+        "histogram": {
+          "0": 13,
+          "2": 1
+        },
+        "maximum": 2,
+        "positive": 1,
+        "zero": 13
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.01250851299982969,
+        "compile_cpu_s": 0.027448821000000123,
+        "compile_wall_s": 0.031381242999941605,
+        "decode_s": null,
+        "driver_inclusive_s": 0.02465703100006067,
+        "frontend_s": 0.006355718000008892,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.005997792000925983,
+        "routing_excluding_clock_scorer_observer_s": 0.006135735999464487,
+        "scorer_calls": 40,
+        "scorer_inclusive_seconds": 1.4989999840508972e-05,
+        "setup_and_ledger_residual_s": 0.0003684939998720438
+      },
+      "peak_tiles": [
+        30,
+        32
+      ],
+      "plan_sha256": "f401d9b99efec61c72aa8a1e6b0502148d4d7816d635c8467ad96c645b8e7e81",
+      "profile_sha256": "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+      "time_step": 116,
+      "timeline_sha256": "5e2c6db45ae496c4ebeef6523637fed21a923cc6d3ddffd8bc25d57148bd5dc8",
+      "transfer_slack": {
+        "histogram": {
+          "0": 9,
+          "2": 5
+        },
+        "maximum": 2,
+        "positive": 5,
+        "zero": 9
+      }
+    },
+    {
+      "constraints_sha256": "0c697302fd3a7f1cbf4b2e31c4dd1f1bab6242e32f933ce623b7f1968269a671",
+      "injections": 14,
+      "inventory_wait": {
+        "histogram": {
+          "0": 14
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 14
+      },
+      "job": [
+        0,
+        "simon_n6",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "latest_sha256": "dff30c85b47e2aba3daec0aaba4cb4e2f4c6ea877e1d8b5d5cc30c6727b4f39b",
+      "order_slack": {
+        "histogram": {
+          "0": 13,
+          "2": 1
+        },
+        "maximum": 2,
+        "positive": 1,
+        "zero": 13
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.014351079999755711,
+        "compile_cpu_s": 0.03039437600000028,
+        "compile_wall_s": 0.032883191999985684,
+        "decode_s": null,
+        "driver_inclusive_s": 0.026133540999921934,
+        "frontend_s": 0.006097179999983382,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.005466771000214976,
+        "routing_excluding_clock_scorer_observer_s": 0.006300167000063084,
+        "scorer_calls": 40,
+        "scorer_inclusive_seconds": 1.5522999888162303e-05,
+        "setup_and_ledger_residual_s": 0.000652471000080368
+      },
+      "peak_tiles": [
+        30,
+        32
+      ],
+      "plan_sha256": "f401d9b99efec61c72aa8a1e6b0502148d4d7816d635c8467ad96c645b8e7e81",
+      "profile_sha256": "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+      "time_step": 132,
+      "timeline_sha256": "5044199fa4b52a0e005bdddd19c8d7fd075d5ff967993bd856833ee23dc9ac8e",
+      "transfer_slack": {
+        "histogram": {
+          "0": 9,
+          "2": 5
+        },
+        "maximum": 2,
+        "positive": 5,
+        "zero": 9
+      }
+    },
+    {
+      "constraints_sha256": "9a4768360db50b7d61cb520286ab7134174b0fee7f3a601099f08a1e9bdd0212",
+      "injections": 14,
+      "inventory_wait": {
+        "histogram": {
+          "0": 14
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 14
+      },
+      "job": [
+        1,
+        "simon_n6",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "latest_sha256": "6d4dd080f32137684c4c68787663e801088de2518d96dec4de44e9fe38ef1047",
+      "order_slack": {
+        "histogram": {
+          "0": 12,
+          "1": 1,
+          "2": 1
+        },
+        "maximum": 2,
+        "positive": 2,
+        "zero": 12
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.01491382099970906,
+        "compile_cpu_s": 0.029820544999999754,
+        "compile_wall_s": 0.032651093999902514,
+        "decode_s": null,
+        "driver_inclusive_s": 0.026201693999951203,
+        "frontend_s": 0.005991270999970766,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.0051418479994254085,
+        "routing_excluding_clock_scorer_observer_s": 0.006131581000886399,
+        "scorer_calls": 40,
+        "scorer_inclusive_seconds": 1.4443999930335849e-05,
+        "setup_and_ledger_residual_s": 0.0004581289999805449
+      },
+      "peak_tiles": [
+        31,
+        32
+      ],
+      "plan_sha256": "93e62dcdd5eb09ccaeaf40e6fd0268a5847e9ecd82281b6a76c1c2b3cf065476",
+      "profile_sha256": "88fa0b1a2c8f8f5a0a0f6ac810d1fe14be36d544398e738273b30f0b65137ea6",
+      "time_step": 140,
+      "timeline_sha256": "402f236f9b89f9fe9dd98fd0e1ee2c4ab37cc99782e55193f2ab6fa094298813",
+      "transfer_slack": {
+        "histogram": {
+          "0": 8,
+          "1": 1,
+          "2": 5
+        },
+        "maximum": 2,
+        "positive": 6,
+        "zero": 8
+      }
+    },
+    {
+      "constraints_sha256": "13bfa90ac9b0d98f05fb3995f03a2198619d9583e50d9c78d76b8db355cd54b5",
+      "injections": 14,
+      "inventory_wait": {
+        "histogram": {
+          "0": 14
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 14
+      },
+      "job": [
+        1,
+        "simon_n6",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "latest_sha256": "08c33cfb1618e6000c2570bf2853aa0346b998f71599075c796c8040dfaf50d4",
+      "order_slack": {
+        "histogram": {
+          "0": 12,
+          "1": 1,
+          "2": 1
+        },
+        "maximum": 2,
+        "positive": 2,
+        "zero": 12
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.013120529999923747,
+        "compile_cpu_s": 0.028806047999999862,
+        "compile_wall_s": 0.03140227500000492,
+        "decode_s": null,
+        "driver_inclusive_s": 0.024512894000054075,
+        "frontend_s": 0.006496029000004455,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.005047321999768428,
+        "routing_excluding_clock_scorer_observer_s": 0.006331291000265082,
+        "scorer_calls": 40,
+        "scorer_inclusive_seconds": 1.3751000096817734e-05,
+        "setup_and_ledger_residual_s": 0.0003933519999463897
+      },
+      "peak_tiles": [
+        31,
+        32
+      ],
+      "plan_sha256": "93e62dcdd5eb09ccaeaf40e6fd0268a5847e9ecd82281b6a76c1c2b3cf065476",
+      "profile_sha256": "9137d8d410b7b7ee08c401ce9731a5009f5a60cdd9a1903f0cebee6959f9347e",
+      "time_step": 124,
+      "timeline_sha256": "ee45a0f02da57e372bf1d56fc8700256210c3964d5e5ab134c99e83b14b5244e",
+      "transfer_slack": {
+        "histogram": {
+          "0": 8,
+          "1": 1,
+          "2": 5
+        },
+        "maximum": 2,
+        "positive": 6,
+        "zero": 8
+      }
+    },
+    {
+      "constraints_sha256": "4f2a8e184ccf3781e35295a6ac253ee0f18f21104c6f1b467f2ad7bf05923058",
+      "injections": 14,
+      "inventory_wait": {
+        "histogram": {
+          "0": 14
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 14
+      },
+      "job": [
+        1,
+        "3_17_13",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "latest_sha256": "d0309757ae127fd378216ef0462165f22bebb1215cde7fd9d28fce99fa10562b",
+      "order_slack": {
+        "histogram": {
+          "0": 12,
+          "2": 1,
+          "9": 1
+        },
+        "maximum": 9,
+        "positive": 2,
+        "zero": 12
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.01571025600003395,
+        "compile_cpu_s": 0.033764562999998304,
+        "compile_wall_s": 0.03475596800001313,
+        "decode_s": null,
+        "driver_inclusive_s": 0.03057309799999075,
+        "frontend_s": 0.0036351170000443744,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.0068776859997115025,
+        "routing_excluding_clock_scorer_observer_s": 0.007968924000238076,
+        "scorer_calls": 40,
+        "scorer_inclusive_seconds": 1.623200000722136e-05,
+        "setup_and_ledger_residual_s": 0.0005477529999780018
+      },
+      "peak_tiles": [
+        50,
+        50
+      ],
+      "plan_sha256": "09cf3aeac99598c1f8c01929c5de6eb760d5840e036ca8152f9364c78d2ebffb",
+      "profile_sha256": "9137d8d410b7b7ee08c401ce9731a5009f5a60cdd9a1903f0cebee6959f9347e",
+      "time_step": 102,
+      "timeline_sha256": "6a4e1bc6bd4f2406a2ea1597f6056131dae8b0c39c7385bc03d7e7fe3e90f27f",
+      "transfer_slack": {
+        "histogram": {
+          "0": 10,
+          "2": 3,
+          "12": 1
+        },
+        "maximum": 12,
+        "positive": 4,
+        "zero": 10
+      }
+    },
+    {
+      "constraints_sha256": "d1cac4aaf71d1aaf3c5a02c5d7490f59607a58c2b85d495e070a77a52f684060",
+      "injections": 14,
+      "inventory_wait": {
+        "histogram": {
+          "0": 14
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 14
+      },
+      "job": [
+        1,
+        "3_17_13",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "latest_sha256": "e58b5bf76737f1dfb71ef00b9b299d375491265aca704aa9be568b5e5f17ed88",
+      "order_slack": {
+        "histogram": {
+          "0": 11,
+          "1": 2,
+          "9": 1
+        },
+        "maximum": 9,
+        "positive": 3,
+        "zero": 11
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.018308249000483556,
+        "compile_cpu_s": 0.03876664399999896,
+        "compile_wall_s": 0.03961134100006802,
+        "decode_s": null,
+        "driver_inclusive_s": 0.03556265199995323,
+        "frontend_s": 0.003445091000003231,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.008443532999763192,
+        "routing_excluding_clock_scorer_observer_s": 0.008789892999061522,
+        "scorer_calls": 48,
+        "scorer_inclusive_seconds": 2.0977000644961663e-05,
+        "setup_and_ledger_residual_s": 0.0006035980001115604
+      },
+      "peak_tiles": [
+        49,
+        47
+      ],
+      "plan_sha256": "1db3e589a9af8eb033ac4b0357d4c104db3f0ca0ebfa670b6721f4fe120e6887",
+      "profile_sha256": "88fa0b1a2c8f8f5a0a0f6ac810d1fe14be36d544398e738273b30f0b65137ea6",
+      "time_step": 114,
+      "timeline_sha256": "b22a4c8738e22ffd823d388a849e034192b12cf182cf7995d1b7eec153375355",
+      "transfer_slack": {
+        "histogram": {
+          "0": 7,
+          "1": 2,
+          "2": 4,
+          "14": 1
+        },
+        "maximum": 14,
+        "positive": 7,
+        "zero": 7
+      }
+    },
+    {
+      "constraints_sha256": "6c8653cbeb08c74d6afefb67f2c6436e9a40e433e7470169fa8bd3b3bd45eb92",
+      "injections": 1,
+      "inventory_wait": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      },
+      "job": [
+        1,
+        "qec_en_n5",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "latest_sha256": "1e087db7a7a6bcaf2a592eaf1474d24ef7be5358c9e7ecc5c2aa86840a67b138",
+      "order_slack": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.003365073999816559,
+        "compile_cpu_s": 0.02657931599999941,
+        "compile_wall_s": 0.028997274000062134,
+        "decode_s": null,
+        "driver_inclusive_s": 0.006907949000037661,
+        "frontend_s": 0.021803494999971917,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.0025030549999200957,
+        "routing_excluding_clock_scorer_observer_s": 0.001039820000301006,
+        "scorer_calls": 0,
+        "scorer_inclusive_seconds": 0.0,
+        "setup_and_ledger_residual_s": 0.000285830000052556
+      },
+      "peak_tiles": [
+        26,
+        26
+      ],
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "88fa0b1a2c8f8f5a0a0f6ac810d1fe14be36d544398e738273b30f0b65137ea6",
+      "time_step": 34,
+      "timeline_sha256": "113654e91cd6570585c9fccf9da7a229a5173212a74dcca1422d02766672a548",
+      "transfer_slack": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      }
+    },
+    {
+      "constraints_sha256": "6c8653cbeb08c74d6afefb67f2c6436e9a40e433e7470169fa8bd3b3bd45eb92",
+      "injections": 1,
+      "inventory_wait": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      },
+      "job": [
+        1,
+        "qec_en_n5",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "latest_sha256": "9901f0e8238e65db14662c2e4b9b523f122c5c89085cf2a82bc0db2c90b8d858",
+      "order_slack": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.005371821000153432,
+        "compile_cpu_s": 0.015926387000000375,
+        "compile_wall_s": 0.017299466000054053,
+        "decode_s": null,
+        "driver_inclusive_s": 0.011588666999955421,
+        "frontend_s": 0.005235513999991781,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.0042922379998344695,
+        "routing_excluding_clock_scorer_observer_s": 0.0019246079999675203,
+        "scorer_calls": 0,
+        "scorer_inclusive_seconds": 0.0,
+        "setup_and_ledger_residual_s": 0.00047528500010685093
+      },
+      "peak_tiles": [
+        26,
+        26
+      ],
+      "plan_sha256": "920b50c079e3d9e54860d23e9c578031742ffd3617883d9f001360d58615f205",
+      "profile_sha256": "9137d8d410b7b7ee08c401ce9731a5009f5a60cdd9a1903f0cebee6959f9347e",
+      "time_step": 34,
+      "timeline_sha256": "2d764048c2c495ddcbdf4729e8005ae3e06fb3d2ffe6d74bc238bcbe7f8146df",
+      "transfer_slack": {
+        "histogram": {
+          "0": 1
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 1
+      }
+    },
+    {
+      "constraints_sha256": "81a413ecacbe0633b7c8e0a7ceee5301c61c2d2bf462b793a98a0f95ee8a41bf",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 167,
+          "1": 1
+        },
+        "maximum": 1,
+        "positive": 1,
+        "zero": 167
+      },
+      "job": [
+        1,
+        "adder_n28",
+        "square",
+        "uniform",
+        "demand"
+      ],
+      "latest_sha256": "a8fe51a1704d3be62e5d6847789076db2e114beb6c8210bb735625005969337a",
+      "order_slack": {
+        "histogram": {
+          "0": 148,
+          "1": 16,
+          "2": 1,
+          "3": 1,
+          "7": 2
+        },
+        "maximum": 7,
+        "positive": 20,
+        "zero": 148
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.7385640710014059,
+        "compile_cpu_s": 1.8809281040000023,
+        "compile_wall_s": 1.88392705199999,
+        "decode_s": null,
+        "driver_inclusive_s": 1.8342628829999512,
+        "frontend_s": 0.0420457320000196,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.23559649100218394,
+        "routing_excluding_clock_scorer_observer_s": 0.8584919369970976,
+        "scorer_calls": 3312,
+        "scorer_inclusive_seconds": 0.0016103839992638314,
+        "setup_and_ledger_residual_s": 0.007618437000019185
+      },
+      "peak_tiles": [
+        106,
+        86
+      ],
+      "plan_sha256": "0cdaa7076878cbf7319fba5286798335c3a66caa1601f9a9bf331a98bd23dc4b",
+      "profile_sha256": "0db8985732f54f79f2efcd6350e514b5d10d3395347d605527766e01df605f89",
+      "time_step": 1133,
+      "timeline_sha256": "49775df7c5c48b9189e4132d1b23dd0e061d00ada0ddcb7eaa6d895a51606807",
+      "transfer_slack": {
+        "histogram": {
+          "0": 127,
+          "1": 17,
+          "2": 20,
+          "3": 1,
+          "15": 1,
+          "16": 1,
+          "50": 1
+        },
+        "maximum": 50,
+        "positive": 41,
+        "zero": 127
+      }
+    },
+    {
+      "constraints_sha256": "cb5a6aa9851bd82f077431d3043be11aa974380e626109ca1d674ee5ffbd25fc",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 167,
+          "1": 1
+        },
+        "maximum": 1,
+        "positive": 1,
+        "zero": 167
+      },
+      "job": [
+        1,
+        "adder_n28",
+        "square",
+        "checker",
+        "demand"
+      ],
+      "latest_sha256": "7e55be36e4914c4bb19eea94a6b3acc95dc34a1e4d0959169e6f5ace7ca3b4ff",
+      "order_slack": {
+        "histogram": {
+          "0": 145,
+          "1": 16,
+          "2": 3,
+          "3": 2,
+          "6": 2
+        },
+        "maximum": 6,
+        "positive": 23,
+        "zero": 145
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.7656674590006105,
+        "compile_cpu_s": 1.7987337199999978,
+        "compile_wall_s": 1.802433284000017,
+        "decode_s": null,
+        "driver_inclusive_s": 1.7552344030000313,
+        "frontend_s": 0.03935754899998756,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.22514355299961153,
+        "routing_excluding_clock_scorer_observer_s": 0.7627261209985363,
+        "scorer_calls": 3292,
+        "scorer_inclusive_seconds": 0.0016972700012729547,
+        "setup_and_ledger_residual_s": 0.007841331999998147
+      },
+      "peak_tiles": [
+        98,
+        98
+      ],
+      "plan_sha256": "c6b564ef2f1389f57616d60b037bc3171633801b9f3593919fdd0621b82617e1",
+      "profile_sha256": "aad5d641a84fcd6bfcfc949ad0cc5ccbe632e2ccf317fcccd47a5588166b8385",
+      "time_step": 1133,
+      "timeline_sha256": "8948dbd3e666e6fda5142cf8c02862083e74b613f49255a9b76246fdd1613c7f",
+      "transfer_slack": {
+        "histogram": {
+          "0": 118,
+          "1": 18,
+          "2": 25,
+          "3": 4,
+          "15": 2,
+          "18": 1
+        },
+        "maximum": 18,
+        "positive": 50,
+        "zero": 118
+      }
+    },
+    {
+      "constraints_sha256": "318e1a1cef801e81586d788750bdb9f082c28ea35da8a6aaea8e1ef156d6f4ef",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 167,
+          "1": 1
+        },
+        "maximum": 1,
+        "positive": 1,
+        "zero": 167
+      },
+      "job": [
+        1,
+        "adder_n28",
+        "square",
+        "checker",
+        "overlap"
+      ],
+      "latest_sha256": "261d2a9bdf4ed61636cfabf903cbd8c2095064408a103f2ac83685086f0c7186",
+      "order_slack": {
+        "histogram": {
+          "0": 135,
+          "1": 20,
+          "2": 2,
+          "3": 10,
+          "9": 1
+        },
+        "maximum": 9,
+        "positive": 33,
+        "zero": 135
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.6706435239977964,
+        "compile_cpu_s": 1.8648253940000004,
+        "compile_wall_s": 1.8662643940000407,
+        "decode_s": null,
+        "driver_inclusive_s": 1.8109133450000172,
+        "frontend_s": 0.04740249799999674,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.24655550699924333,
+        "routing_excluding_clock_scorer_observer_s": 0.8921640380010558,
+        "scorer_calls": 3304,
+        "scorer_inclusive_seconds": 0.0015502760019217021,
+        "setup_and_ledger_residual_s": 0.007948551000026782
+      },
+      "peak_tiles": [
+        96,
+        86
+      ],
+      "plan_sha256": "9d01cd5cc2d3d5182cdcfecb371fec737c72a2c3626980a4a75024f4426b8d30",
+      "profile_sha256": "1ec19c53f7222c224b6a220120d4efb1f92e8bb1a37309f3c79b3ac7f2953d2f",
+      "time_step": 1005,
+      "timeline_sha256": "a25de1ba6d266290a28ffeb4b7a31447e04e3188e34dce816acbf0a41ad9320b",
+      "transfer_slack": {
+        "histogram": {
+          "0": 109,
+          "1": 21,
+          "2": 24,
+          "3": 9,
+          "5": 3,
+          "13": 1,
+          "14": 1
+        },
+        "maximum": 14,
+        "positive": 59,
+        "zero": 109
+      }
+    },
+    {
+      "constraints_sha256": "5e49d2cc5ebbb2f5394954937e274ab82f4a6a80c1f4ba375c414a7d8fdc9fd2",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 167,
+          "1": 1
+        },
+        "maximum": 1,
+        "positive": 1,
+        "zero": 167
+      },
+      "job": [
+        1,
+        "adder_n28",
+        "square",
+        "uniform",
+        "overlap"
+      ],
+      "latest_sha256": "8fb8a08469f109ccff2c70ea7f60f89b35302ed4c6c0328f4dec0dd33c605cdf",
+      "order_slack": {
+        "histogram": {
+          "0": 127,
+          "1": 21,
+          "2": 10,
+          "4": 1,
+          "7": 8,
+          "9": 1
+        },
+        "maximum": 9,
+        "positive": 41,
+        "zero": 127
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.6855481199999076,
+        "compile_cpu_s": 1.745438587999999,
+        "compile_wall_s": 1.7489262070000677,
+        "decode_s": null,
+        "driver_inclusive_s": 1.6984394869999733,
+        "frontend_s": 0.042759692999993604,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.24648561199717278,
+        "routing_excluding_clock_scorer_observer_s": 0.7648702580072495,
+        "scorer_calls": 3312,
+        "scorer_inclusive_seconds": 0.0015354969956433706,
+        "setup_and_ledger_residual_s": 0.007727027000100861
+      },
+      "peak_tiles": [
+        106,
+        86
+      ],
+      "plan_sha256": "ad82cbbb67c8b40c95d2f8a7cd428f6192aaf76ebcb357c211dea9541e6d4e0a",
+      "profile_sha256": "43ddea4fe7c95b1007fc7f5d3e41f0871aab5a05a0f39bc03316c6b0cc8687f4",
+      "time_step": 1005,
+      "timeline_sha256": "8f3b0891d13b8e6f43a4103ad587d4153702d2826d929e2d87e77d272e7556c7",
+      "transfer_slack": {
+        "histogram": {
+          "0": 106,
+          "1": 23,
+          "2": 24,
+          "4": 5,
+          "7": 5,
+          "9": 2,
+          "14": 1,
+          "15": 1,
+          "44": 1
+        },
+        "maximum": 44,
+        "positive": 62,
+        "zero": 106
+      }
+    },
+    {
+      "constraints_sha256": "f0b23f80facb552fd8545d58cf74a2a9c9e349b92fffaa541a0dcca516e9f42e",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 168
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 168
+      },
+      "job": [
+        1,
+        "adder_n28",
+        "grid",
+        "uniform",
+        "overlap"
+      ],
+      "latest_sha256": "8fe68f4cafb07b555440fe1b5b4a2835247f578abe730668f0577af7fd7c8f24",
+      "order_slack": {
+        "histogram": {
+          "0": 130,
+          "1": 15,
+          "2": 3,
+          "3": 1,
+          "4": 1,
+          "5": 6,
+          "6": 8,
+          "7": 2,
+          "8": 1,
+          "9": 1
+        },
+        "maximum": 9,
+        "positive": 38,
+        "zero": 130
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.42573387000106777,
+        "compile_cpu_s": 1.2720232530000004,
+        "compile_wall_s": 1.2757424409999203,
+        "decode_s": null,
+        "driver_inclusive_s": 1.125618357999997,
+        "frontend_s": 0.14123615700009395,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.2079789390024871,
+        "routing_excluding_clock_scorer_observer_s": 0.4905293829973516,
+        "scorer_calls": 3292,
+        "scorer_inclusive_seconds": 0.0013761659990905173,
+        "setup_and_ledger_residual_s": 0.00888792599982935
+      },
+      "peak_tiles": [
+        75,
+        61
+      ],
+      "plan_sha256": "a7dc463937cbed774751dea55888eaffdb1d68eca654aad4765f04973b028fc8",
+      "profile_sha256": "ee84ada7396a2bd30158c40cdd8440e3134dca9dbf1581eebc813ff78b5bda25",
+      "time_step": 1004,
+      "timeline_sha256": "9a4cb477aee8887b17aab2c3e6fda67292f3ed56b9800ded212c4e45fefa081a",
+      "transfer_slack": {
+        "histogram": {
+          "0": 110,
+          "1": 15,
+          "2": 20,
+          "3": 1,
+          "4": 1,
+          "5": 4,
+          "6": 5,
+          "7": 4,
+          "8": 2,
+          "13": 2,
+          "14": 2,
+          "30": 1,
+          "41": 1
+        },
+        "maximum": 41,
+        "positive": 58,
+        "zero": 110
+      }
+    },
+    {
+      "constraints_sha256": "7d04cef997abe1c6bbd25b12ef5f57f6d311bc6a6dfbd41b304b13d4378800fc",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 167,
+          "1": 1
+        },
+        "maximum": 1,
+        "positive": 1,
+        "zero": 167
+      },
+      "job": [
+        1,
+        "adder_n28",
+        "grid",
+        "checker",
+        "overlap"
+      ],
+      "latest_sha256": "537081c3e49ae6bbc6f49ad7fbfc7fcfba93c9d78d63fb323f2eb3a8fbc39f8c",
+      "order_slack": {
+        "histogram": {
+          "0": 139,
+          "1": 16,
+          "2": 3,
+          "4": 1,
+          "5": 6,
+          "7": 2,
+          "9": 1
+        },
+        "maximum": 9,
+        "positive": 29,
+        "zero": 139
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.48345368900027097,
+        "compile_cpu_s": 1.4014810769999997,
+        "compile_wall_s": 1.405489487000068,
+        "decode_s": null,
+        "driver_inclusive_s": 1.3546095970000351,
+        "frontend_s": 0.042870723000078215,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.23123938999913207,
+        "routing_excluding_clock_scorer_observer_s": 0.6383086420016753,
+        "scorer_calls": 3292,
+        "scorer_inclusive_seconds": 0.0016078759989568425,
+        "setup_and_ledger_residual_s": 0.008009166999954687
+      },
+      "peak_tiles": [
+        71,
+        67
+      ],
+      "plan_sha256": "12e6337e6acef100b9d0e76555eeac2653aa266726d022a1dc8419363226c5d5",
+      "profile_sha256": "2d6a110bd2fda3be129d7c136abc5b725afaf8710a1f1c5221b1545d3055b6b1",
+      "time_step": 1004,
+      "timeline_sha256": "a9c8161da35c2e9eb511b345cb26f0482e2b8695fa31c5255dee951c39f5f4c3",
+      "transfer_slack": {
+        "histogram": {
+          "0": 112,
+          "1": 15,
+          "2": 28,
+          "4": 1,
+          "5": 5,
+          "6": 1,
+          "7": 3,
+          "13": 1,
+          "14": 1,
+          "30": 1
+        },
+        "maximum": 30,
+        "positive": 56,
+        "zero": 112
+      }
+    },
+    {
+      "constraints_sha256": "b24d771fafc5649903254ef064256cc60e7c24aab9c72efb21ad1e942f844064",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 167,
+          "1": 1
+        },
+        "maximum": 1,
+        "positive": 1,
+        "zero": 167
+      },
+      "job": [
+        1,
+        "adder_n28",
+        "grid",
+        "checker",
+        "demand"
+      ],
+      "latest_sha256": "75b1a5ab7d0d812b3b275de670fbd130872b197846fc99b09fbfcf42551318c0",
+      "order_slack": {
+        "histogram": {
+          "0": 147,
+          "1": 17,
+          "2": 2,
+          "3": 1,
+          "8": 1
+        },
+        "maximum": 8,
+        "positive": 21,
+        "zero": 147
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.5176189440013559,
+        "compile_cpu_s": 1.46937097,
+        "compile_wall_s": 1.472452254000018,
+        "decode_s": null,
+        "driver_inclusive_s": 1.4099995330000183,
+        "frontend_s": 0.05315438100001302,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.2384094799989498,
+        "routing_excluding_clock_scorer_observer_s": 0.6520676109994383,
+        "scorer_calls": 3292,
+        "scorer_inclusive_seconds": 0.0019034980002743396,
+        "setup_and_ledger_residual_s": 0.009298339999986638
+      },
+      "peak_tiles": [
+        71,
+        67
+      ],
+      "plan_sha256": "24d18a33e1025bd220124b40263319a7beb95c6394d7b199dd0c75dd7d190197",
+      "profile_sha256": "afdb664a87ca2d86679238c601fecbb275422850a5cdc5f2114a2b604986490d",
+      "time_step": 1132,
+      "timeline_sha256": "8b4cd999c35878bae1195441d603a7d3330eef9f21cbb5bb0b64a3ef3aa4e828",
+      "transfer_slack": {
+        "histogram": {
+          "0": 118,
+          "1": 18,
+          "2": 28,
+          "3": 1,
+          "7": 1,
+          "15": 1,
+          "16": 1
+        },
+        "maximum": 16,
+        "positive": 50,
+        "zero": 118
+      }
+    },
+    {
+      "constraints_sha256": "1220b42d63fabf558dce2aa491f2ad892545265abf07e40a6c57c94083ac330f",
+      "injections": 168,
+      "inventory_wait": {
+        "histogram": {
+          "0": 168
+        },
+        "maximum": 0,
+        "positive": 0,
+        "zero": 168
+      },
+      "job": [
+        1,
+        "adder_n28",
+        "grid",
+        "uniform",
+        "demand"
+      ],
+      "latest_sha256": "58c163456063b47a0570cf569915d1bd0ed7ec25ab193c59871901bd76c1f33c",
+      "order_slack": {
+        "histogram": {
+          "0": 146,
+          "1": 18,
+          "2": 2,
+          "3": 1,
+          "8": 1
+        },
+        "maximum": 8,
+        "positive": 22,
+        "zero": 146
+      },
+      "parent_timing": {
+        "calibration_s": null,
+        "clock_lowering_including_probes_s": 0.5149174109988053,
+        "compile_cpu_s": 1.4391335060000046,
+        "compile_wall_s": 1.4406374250000908,
+        "decode_s": null,
+        "driver_inclusive_s": 1.3859817579999572,
+        "frontend_s": 0.045504708000066785,
+        "monte_carlo_s": null,
+        "physical_compile_s": null,
+        "pool_observer_seconds": 0.3266318829980719,
+        "routing_excluding_clock_scorer_observer_s": 0.5428271530025768,
+        "scorer_calls": 3292,
+        "scorer_inclusive_seconds": 0.0016053110005032067,
+        "setup_and_ledger_residual_s": 0.009150959000066905
+      },
+      "peak_tiles": [
+        75,
+        61
+      ],
+      "plan_sha256": "9f167ca1d6e9c435da75354afd42527c8a7f35f89a585aa266537d7746fa3be6",
+      "profile_sha256": "08d5255917241d6f9a2bdf651dba02c8ad4662395a03a3fe23796982e8b1f7b8",
+      "time_step": 1132,
+      "timeline_sha256": "fdff7beacfe97cef0ba87bbcc11c0b48f04bba9692f579dc8558c8aa233da738",
+      "transfer_slack": {
+        "histogram": {
+          "0": 122,
+          "1": 18,
+          "2": 24,
+          "3": 1,
+          "15": 1,
+          "16": 1,
+          "47": 1
+        },
+        "maximum": 47,
+        "positive": 46,
+        "zero": 122
+      }
+    }
+  ],
+  "latest_bridge": {
+    "boundaries": 68048,
+    "cases": 112,
+    "cells": {
+      "$_AND_": 846,
+      "$_DFF_P_": 5,
+      "$_MUX_": 1152,
+      "$_NOT_": 284,
+      "$_OR_": 1185,
+      "$_SDFFE_PP0P_": 85,
+      "$_SDFF_PN0_": 75,
+      "$_SDFF_PP0_": 317,
+      "$_XOR_": 384
+    },
+    "netlist_sha256": "b0595aa3d7b53d44592711a9404ed8e70563b8a6c9ec41d195947990e0bb9e61",
+    "output_sha256": "aaa2000d76cf7b1ac268fbecd024a91ea368158471a811f476eb38b3305f5ed6",
+    "tape_sha256": "7cb5b30deba5fdaf26fd4b0f09ee60b9f8b42c921b917ef465710a9319b24087"
+  },
+  "ledger_uncompressed_sha256": "93e8c9dc997400bbf89aa359474d3aea2b3fe110688cd8aaeb204a2c7b489b7e",
+  "mu": 0,
+  "native_bridge": {
+    "boundaries": 68048,
+    "cases": 112,
+    "cells": {
+      "$_AND_": 846,
+      "$_DFF_P_": 5,
+      "$_MUX_": 1152,
+      "$_NOT_": 284,
+      "$_OR_": 1185,
+      "$_SDFFE_PP0P_": 85,
+      "$_SDFF_PN0_": 75,
+      "$_SDFF_PP0_": 317,
+      "$_XOR_": 384
+    },
+    "netlist_sha256": "b0595aa3d7b53d44592711a9404ed8e70563b8a6c9ec41d195947990e0bb9e61",
+    "output_sha256": "cb73029abc5d012533c7b0b1463e52c985609cfdb71c4ccd9fc60fb471e967d4",
+    "tape_sha256": "06747ce6545e3682e75bc5fb06f4c6a36cf0df9efe2cca69967dc3adbfb6b5f3"
+  },
+  "new_native_compiles": 0,
+  "new_shots": 0,
+  "parent_pairs": [
+    {
+      "delta": -61,
+      "fits": true,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        0,
+        "adder_n28",
+        "grid",
+        "uniform"
+      ],
+      "steps": [
+        943,
+        882
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": -61,
+      "fits": true,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        0,
+        "adder_n28",
+        "grid",
+        "checker"
+      ],
+      "steps": [
+        943,
+        882
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": -82,
+      "fits": true,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        0,
+        "adder_n28",
+        "square",
+        "checker"
+      ],
+      "steps": [
+        964,
+        882
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": -82,
+      "fits": true,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        0,
+        "adder_n28",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        964,
+        882
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": 0,
+      "fits": true,
+      "same_paths": true,
+      "same_trials": true,
+      "setting": [
+        0,
+        "qec_en_n5",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        33,
+        33
+      ],
+      "verdict": "tie"
+    },
+    {
+      "delta": -12,
+      "fits": true,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        0,
+        "3_17_13",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        108,
+        96
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": -16,
+      "fits": true,
+      "same_paths": true,
+      "same_trials": true,
+      "setting": [
+        0,
+        "simon_n6",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        132,
+        116
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": -16,
+      "fits": true,
+      "same_paths": true,
+      "same_trials": true,
+      "setting": [
+        1,
+        "simon_n6",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        140,
+        124
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": -12,
+      "fits": true,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        1,
+        "3_17_13",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        114,
+        102
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": 0,
+      "fits": true,
+      "same_paths": true,
+      "same_trials": true,
+      "setting": [
+        1,
+        "qec_en_n5",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        34,
+        34
+      ],
+      "verdict": "tie"
+    },
+    {
+      "delta": -128,
+      "fits": true,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        1,
+        "adder_n28",
+        "square",
+        "uniform"
+      ],
+      "steps": [
+        1133,
+        1005
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": -128,
+      "fits": true,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        1,
+        "adder_n28",
+        "square",
+        "checker"
+      ],
+      "steps": [
+        1133,
+        1005
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": -128,
+      "fits": true,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        1,
+        "adder_n28",
+        "grid",
+        "checker"
+      ],
+      "steps": [
+        1132,
+        1004
+      ],
+      "verdict": "win"
+    },
+    {
+      "delta": -128,
+      "fits": true,
+      "same_paths": false,
+      "same_trials": false,
+      "setting": [
+        1,
+        "adder_n28",
+        "grid",
+        "uniform"
+      ],
+      "steps": [
+        1132,
+        1004
+      ],
+      "verdict": "win"
+    }
+  ],
+  "physical_captures": 0,
+  "replay_wall": {
+    "analysis_and_validation_s": 8.527625743999977,
+    "instrumented_iverilog_build_and_capture_s": 10.340159561000064,
+    "latest_bridge": {
+      "net_build_s": 0.30964439399997445,
+      "net_simulation_s": 86.63114496700007,
+      "rtl_build_s": 0.028101703999936944,
+      "rtl_simulation_s": 6.000345932000073,
+      "synthesis_s": 1.0159651050000775
+    },
+    "timestamp_binding_s": 1.2419552280000516
+  },
+  "source_and_layout": {
+    "3_17_13": {
+      "layout_sha256": "521b06532aec74ce16fc87d031d53a7eba8211ef7bd23342293648538e42ead2",
+      "schedule_sha256": "8d023e577722004ad086155730eb437a2e3e48863fd474f2527296a1b899a91e",
+      "scmr_time_steps": 21,
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87"
+    },
+    "grid": {
+      "layout_sha256": "a4115ef48f0c29cc23d1a8eae5961b46f7eae0bdeb8f4d946c89bade2c3cb535",
+      "schedule_sha256": "5c33ccf74300693ba96e97d318d74d4b0cee3ab26563b8e4074cf321f8202bc6",
+      "scmr_time_steps": 161,
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf"
+    },
+    "qec_en_n5": {
+      "layout_sha256": "50d217b945c2198097d1511261dc3cd5339289ed9743a8a2711e4da977d62c8a",
+      "schedule_sha256": "4b84068dda646baf8c19c05a4b652abbb48085d5e5469ac6961034824d94b9d0",
+      "scmr_time_steps": 11,
+      "source_sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58"
+    },
+    "simon_n6": {
+      "layout_sha256": "fb6989284bf1cdb8356c515059d5a5460f9c66a350a713e5432730985ae677b7",
+      "schedule_sha256": "0c6237d12d44a35509fe4fab5c2fca8e0f1e26473c113621650f244dbd69a71f",
+      "scmr_time_steps": 22,
+      "source_sha256": "756eee6bf939d1b5879da3ff1bae66cfd2599b9b96515f336ecde6f9ca512fc9"
+    },
+    "square": {
+      "layout_sha256": "0c9104afd06e6d46cc835098ae4f67a5f4429230d62f50b97f6c67e1ddbe8544",
+      "schedule_sha256": "e81d330bf06c7772093c3d90595718b04a23540e20204870aac3b5adb40a2744",
+      "scmr_time_steps": 161,
+      "source_sha256": "18ffaae6478e1b9ab873e12035cb3071d826e27d4f51d1c77ec6685206b3a3cf"
+    }
+  },
+  "stamp_columns": [
+    "order",
+    "produced",
+    "valid",
+    "transfer",
+    "measured",
+    "external",
+    "arrival",
+    "command",
+    "frame"
+  ],
+  "unit": "Joint boundary"
+}

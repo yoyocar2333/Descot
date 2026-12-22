@@ -1,5 +1,9 @@
 # Research continuity
 
+## Joint delivery deadlines (2026-12-23)
+
+Read [fixed-path timestamps](results/interface_deadlines_2026-12-23/README_ZH.md). Use verify.py for readback (the frozen capture.py sorts histogram keys numerically on write). On the dual-registered uniform SquareSparse public adder with overlap, 62 of 168 T transfers can move later together at 1005 steps, but only 41 orders can. Latest replay increases valid inventory waiting from 1 to 108 tile-steps. Keep this offline certificate separate from a new search or a decoder delay budget. Next require independent, clock-aligned per-site production and tagged sign traces before changing defaults. No extra speculative stages, caps, noisy runs or held-out access. Keep mu=0.
+
 ## Registered feedback and delivery (2026-12-22)
 
 Read [joint interface results](results/registered_feedback_2026-12-22/README_ZH.md) and replay verify_pair.py with IVROOT and YSROOT. With both registers the four adder settings saved 128 Joint steps each. The new RTL binds transfers to tagged signs and grants, conditional on timely external signs. It has no upstream decoder or physical time calibration. Stop stacking hypothetical stages. Next bind per-site production, usable inventory, measurement and tagged return timestamps on a shared timebase before changing defaults. Preserve all prior controls, mu=0, no noisy runs and sealed families.
