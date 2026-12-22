@@ -1,0 +1,219 @@
+{
+  "base": "5ddec28dabb071c3e2ee4b156c61ab16de02f7ed",
+  "held_out": 0,
+  "jobs": [
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ]
+  ],
+  "limit": "Static nonnegative shifts, same finish, paths, tile and feedback lane orders, request batches and release constraints. Rigid injection and producer offsets.",
+  "measure": "For each tagged injection compare first usable versus transfer, then latest order and latest transfer with all shifts applied jointly. Report zero margin counts and maxima per plan. Retain all controls and parent costs.",
+  "mu": 0,
+  "new_shots": 0,
+  "scope": "Offline development replay of every existing assignment and both interfaces. No fresh search, no arm tuning, no caps. No hardware latency calibration.",
+  "sha256": {
+    "capture.py": "4a39407cb268d9666f40f1f834362f17a014716566651eeb00dadb98514774e1",
+    "deadlines.py": "b89f9feed1ef23785384092ea0ebf16df497ef1a7f7a98b5dd65f346cdb7b41e",
+    "freeze.json": "338b07e83a3136451dc173d24b0981326a2d23710556eb75e400274f8442547f",
+    "raw.jsonl.xz": "204172965f8f2da01ca19cd37384f34d4f84a9688f6a88942dbe4bfc47ca07bb",
+    "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9",
+    "summary.json": "f63d693d293dcefa289c0d57b8b129c07e10e3ce7342f536d0494d92d35b7466",
+    "test_deadlines.py": "e2aca4a4be87ebdcbfc98adbe1ef07b5e7e186753ba71d222c61b0abc18c7ae7"
+  },
+  "start": "Recheck 12/22 original and off, native panel and bridge before analysis.",
+  "unit": "Joint boundary",
+  "validate": "Require full source, resources, tight paths, four sign phases per schedule, observed bridge taps and synthesized responses. Stop on any mismatch."
+}
