@@ -1,0 +1,64 @@
+<mxfile host="65bd71144e">
+    <diagram id="card3-domain-ops" name="Domain Ops Minimal">
+        <mxGraphModel dx="179" dy="182" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="520" pageHeight="260" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="badbox" parent="1" style="rounded=1;fillColor=#FEF2F2;strokeColor=#DC2626;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="30" width="131.5" x="66" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="badt" parent="1" style="text;html=0;align=center;fontSize=14;fontStyle=1;fontColor=#DC2626;" value=":( Random Swap" vertex="1">
+                    <mxGeometry height="24" width="119" x="72.25" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_i1" parent="1" style="rounded=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontSize=10;verticalAlign=top;fontStyle=1;html=0;" value="Island 1" vertex="1">
+                    <mxGeometry height="100" width="54" x="66" y="69" as="geometry"/>
+                </mxCell>
+                <mxCell id="r_i2" parent="1" style="rounded=1;fillColor=#DCFCE7;strokeColor=#16A34A;fontSize=10;verticalAlign=top;fontStyle=1;html=0;" value="Island 2" vertex="1">
+                    <mxGeometry height="100" width="54" x="141" y="69" as="geometry"/>
+                </mxCell>
+                <mxCell id="rq1" parent="1" style="ellipse;fillColor=#2563EB;fontColor=#FFFFFF;fontStyle=1;fontSize=11;html=0;" value="qA" vertex="1">
+                    <mxGeometry height="38" width="38" x="74" y="111" as="geometry"/>
+                </mxCell>
+                <mxCell id="rq2" parent="1" style="ellipse;fillColor=#16A34A;fontColor=#FFFFFF;fontStyle=1;fontSize=11;html=0;" value="qB" vertex="1">
+                    <mxGeometry height="38" width="38" x="149" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="erand" edge="1" parent="1" style="endArrow=block;startArrow=block;strokeColor=#DC2626;strokeWidth=2.5;entryX=-0.003;entryY=0.535;entryDx=0;entryDy=0;entryPerimeter=0;" target="rq2">
+                    <mxGeometry relative="1" x="0.0204" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="118.02" y="130"/>
+                        </Array>
+                        <mxPoint x="112.00481821571402" y="130.2406072713714" as="sourcePoint"/>
+                        <mxPoint x="157.02" y="130" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="badcap" parent="1" style="text;html=0;align=center;fontSize=14;fontColor=#991B1B;fontStyle=1;" value="T: 48  |  Rot: 54" vertex="1">
+                    <mxGeometry height="24" width="95" x="78" y="177" as="geometry"/>
+                </mxCell>
+                <mxCell id="okbox" parent="1" style="rounded=1;fillColor=#F0FDF4;strokeColor=#15803D;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="30" width="110" x="229" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="okt" parent="1" style="text;html=0;align=center;fontSize=14;fontStyle=1;fontColor=#15803D;" value=":) Domain Ops" vertex="1">
+                    <mxGeometry height="24" width="110" x="229" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="g_i1" parent="1" style="rounded=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontSize=10;verticalAlign=top;fontStyle=1;html=0;" value="Island 1" vertex="1">
+                    <mxGeometry height="100" width="110" x="229" y="69" as="geometry"/>
+                </mxCell>
+                <mxCell id="gq1" parent="1" style="ellipse;fillColor=#2563EB;fontColor=#FFFFFF;fontStyle=1;fontSize=11;html=0;" value="qA" vertex="1">
+                    <mxGeometry height="38" width="38" x="229.5" y="109" as="geometry"/>
+                </mxCell>
+                <mxCell id="gq2" parent="1" style="ellipse;fillColor=#0E7490;fontColor=#FFFFFF;fontStyle=1;fontSize=11;html=0;" value="qB" vertex="1">
+                    <mxGeometry height="38" width="38" x="301.5" y="109" as="geometry"/>
+                </mxCell>
+                <mxCell id="egood" edge="1" parent="1" source="gq1" style="endArrow=block;startArrow=block;strokeColor=#15803D;strokeWidth=2.5;" target="gq2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ORkYvi-zTxuTuYls_7ok-2" parent="1" style="rounded=1;fillColor=#FEF2F2;strokeColor=#DC2626;strokeWidth=2;" value="" vertex="1">
+                    <mxGeometry height="174" width="5" x="211" y="27" as="geometry"/>
+                </mxCell>
+                <mxCell id="ORkYvi-zTxuTuYls_7ok-3" parent="1" style="text;html=0;align=center;fontSize=14;fontColor=#991B1B;fontStyle=1;" value="T: 46  |  Rot: 43" vertex="1">
+                    <mxGeometry height="24" width="110" x="229.5" y="177" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

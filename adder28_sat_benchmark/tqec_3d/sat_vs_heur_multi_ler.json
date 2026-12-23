@@ -6,7 +6,7 @@
       "shots": 200000,
       "errors": 158,
       "p_tile_raw": 0.00079,
-      "time_s": 0.08,
+      "time_s": 0.04,
       "p_tile": 0.00079,
       "source": "stim_mc"
     },
@@ -16,7 +16,7 @@
       "shots": 200000,
       "errors": 25,
       "p_tile_raw": 0.000125,
-      "time_s": 0.59,
+      "time_s": 0.35,
       "p_tile": 0.000125,
       "source": "stim_mc"
     },
@@ -26,7 +26,7 @@
       "shots": 200000,
       "errors": 3,
       "p_tile_raw": 1.5e-05,
-      "time_s": 1.59,
+      "time_s": 1.27,
       "p_tile": 1.5e-05,
       "source": "stim_mc"
     },
@@ -36,7 +36,7 @@
       "shots": 1000000,
       "errors": 1,
       "p_tile_raw": 1e-06,
-      "time_s": 18.06,
+      "time_s": 14.21,
       "p_tile": 1e-06,
       "source": "stim_mc"
     }
@@ -117,74 +117,74 @@
     {
       "label": "Heur_cross_island_8_25_T46",
       "tiles": 100,
-      "T": 48,
-      "STV": 4800,
-      "1t_CX": 61,
-      "2t_CX": 51,
-      "Rot": 49,
-      "avg_ancilla_path_len": 7.0048,
-      "total_ppm_tile_ticks": 1730,
-      "total_pr_tile_ticks": 196,
-      "total_idle_tile_ticks": 789,
+      "T": 46,
+      "STV": 4600,
+      "1t_CX": 54,
+      "2t_CX": 58,
+      "Rot": 43,
+      "avg_ancilla_path_len": 6.6667,
+      "total_ppm_tile_ticks": 1673,
+      "total_pr_tile_ticks": 172,
+      "total_idle_tile_ticks": 731,
       "o3ls_ler": {
         "d3": {
-          "p_total": 2.09795092,
-          "p_ppm_sum": 1.34726614,
-          "p_pr_sum": 0.15452964,
-          "p_idle_sum": 0.61946384
+          "p_total": 1.99076114,
+          "p_ppm_sum": 1.30254972,
+          "p_pr_sum": 0.13565184,
+          "p_idle_sum": 0.57398523
         },
         "d5": {
-          "p_total": 0.33818629,
-          "p_ppm_sum": 0.21575951,
-          "p_pr_sum": 0.02449222,
-          "p_idle_sum": 0.09852839
+          "p_total": 0.32087772,
+          "p_ppm_sum": 0.20864236,
+          "p_pr_sum": 0.02149428,
+          "p_idle_sum": 0.09128696
         },
         "d7": {
-          "p_total": 0.04070785,
-          "p_ppm_sum": 0.02594293,
-          "p_pr_sum": 0.00293989,
-          "p_idle_sum": 0.01183361
+          "p_total": 0.03862381,
+          "p_ppm_sum": 0.02508804,
+          "p_pr_sum": 0.00257992,
+          "p_idle_sum": 0.01096373
         },
         "d9": {
-          "p_total": 0.00271492,
-          "p_ppm_sum": 0.00172997,
-          "p_pr_sum": 0.000196,
-          "p_idle_sum": 0.00078899
+          "p_total": 0.00257593,
+          "p_ppm_sum": 0.00167297,
+          "p_pr_sum": 0.000172,
+          "p_idle_sum": 0.00073099
         }
       },
       "stim_28q_d3": {
-        "T_beats": 48,
-        "qec_rounds": 144,
-        "ler_1q": 0.033333,
-        "ler_28q_joint": 0.612966
+        "T_beats": 46,
+        "qec_rounds": 138,
+        "ler_1q": 0.034333,
+        "ler_28q_joint": 0.624022
       },
       "stim_28q_d5": {
-        "T_beats": 48,
-        "qec_rounds": 240,
-        "ler_1q": 0.006333,
-        "ler_28q_joint": 0.162972
+        "T_beats": 46,
+        "qec_rounds": 230,
+        "ler_1q": 0.005,
+        "ler_28q_joint": 0.130947
       },
       "rushhour_flasq": {
         "d9": {
-          "V_exposed": 2715,
-          "eps": 0.00771956,
-          "P_succ": 0.99231016,
-          "ler_flasq": 0.00768984
+          "V_exposed": 2576,
+          "eps": 0.00734426,
+          "P_succ": 0.99268264,
+          "ler_flasq": 0.00731736
         },
         "d13": {
-          "V_exposed": 2715,
-          "eps": 0.00020388,
-          "P_succ": 0.99979614,
-          "ler_flasq": 0.00020386
+          "V_exposed": 2576,
+          "eps": 0.00019846,
+          "P_succ": 0.99980156,
+          "ler_flasq": 0.00019844
         },
         "d15": {
-          "V_exposed": 2715,
-          "eps": 0.00010757,
-          "P_succ": 0.99989243,
-          "ler_flasq": 0.00010757
+          "V_exposed": 2576,
+          "eps": 0.00010695,
+          "P_succ": 0.99989306,
+          "ler_flasq": 0.00010694
         }
       },
-      "o3ls_vs_wisq_d9": 0.7755
+      "o3ls_vs_wisq_d9": 0.7358
     },
     {
       "label": "SAT_corridor_10x10_T46",

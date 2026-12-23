@@ -1,0 +1,32 @@
+<mxfile host="app.diagrams.net" modified="2026-12-22T10:30:00.000Z" agent="Antigravity" version="24.0.0">
+  <diagram id="card2-tabu-sa" name="Card 2 - Surrogate Tabu-SA">
+    <mxGraphModel dx="800" dy="500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="520" pageHeight="320" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Surrogate Tabu-SA Pipeline (O(deg) Eval)" style="text;html=1;align=center;verticalAlign=middle;fontSize=14;fontStyle=1;fontColor=#1B365D;" vertex="1" parent="1">
+          <mxGeometry x="40" y="10" width="440" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" value="&lt;b&gt;Init Placement&lt;/b&gt;&lt;br&gt;(from AutoBraid)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0E7490;strokeWidth=2;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="20" y="55" width="125" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="&lt;b&gt;Fast Surrogate Cost&lt;/b&gt;&lt;br&gt;1.0·dist + 2.5·rot + 0.35·bell&lt;br&gt;+ 0.4·cong + 0.6·T" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#1B365D;strokeWidth=2;fontSize=10;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="175" y="50" width="170" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" value="&lt;b&gt;Tabu List&lt;/b&gt;&lt;br&gt;Block recent (q, slot)&lt;br&gt;swaps (avoid cycle)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;strokeWidth=2;fontSize=10;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="190" y="145" width="140" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" value="&lt;b&gt;Top-K Elite Pool&lt;/b&gt;&lt;br&gt;Diverse candidates" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#334155;strokeWidth=2;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="375" y="55" width="125" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="b5" value="&lt;b&gt;Exact Rollout&lt;/b&gt;&lt;br&gt;2-Step Lookahead&lt;br&gt;Idl/Par = 0.1201, T=46" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCFCE7;strokeColor=#15803D;strokeWidth=2;fontSize=10;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="365" y="145" width="140" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#1B365D;strokeWidth=2;" edge="1" source="b1" target="b2" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#B45309;strokeWidth=1.5;dashed=1;" edge="1" source="b2" target="b3" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#1B365D;strokeWidth=2;" edge="1" source="b2" target="b4" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;strokeColor=#15803D;strokeWidth=2;" edge="1" source="b4" target="b5" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

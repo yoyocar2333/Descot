@@ -92,9 +92,22 @@ def main() -> None:
     nq, ops = parse_qasm_dag(BENCH / "adder_n28_clifford_t.qasm", h_duration=1)
     v3_dir = BENCH / "adder28_sat_tight_v3"
 
+    from optimize_routed_placement import (
+        analyze_circuit,
+        apply_mapping_to_layout,
+        precompute_topology,
+        spectral_cluster_and_assign,
+    )
+    opt_raw = json.loads((BENCH / "optimized_cross_island_mapping.json").read_text(encoding="utf-8"))
+    opt_src = opt_raw.get("mapping", opt_raw)
+    base_8_25 = build_cross_island_8_25(nq, 4, True, True)
+    pi_order = list(spectral_cluster_and_assign(nq, precompute_topology(base_8_25), analyze_circuit(ops, nq, decay=0.94)).keys())
+    opt_map = {q: tuple(opt_src[str(q)]) for q in pi_order}
+    heur_8_25_opt = apply_mapping_to_layout(base_8_25, opt_map)
+
     entries = [
         ("SAT_cross_island_8_25_T40", "sat", build_cross_island_8_25(nq, 4, True, True), v3_dir / "cross_island_8_25_T40_phaseB_ports_fc4_tp1_schedule.json"),
-        ("Heur_cross_island_8_25_T46", "heur", build_cross_island_8_25(nq, 4, True, True), ("decay_c", 200, 80)),
+        ("Heur_cross_island_8_25_T46", "heur", heur_8_25_opt, ("decay_c", 120, 50)),
         ("SAT_corridor_10x10_T46", "sat", build_corridor_10x10_8668(nq, 4, True), v3_dir / "corridor_10x10_8668_T46_phaseB_ports_fc4_tp1_schedule.json"),
         ("Heur_corridor_10x10_T58", "heur", build_corridor_10x10_8668(nq, 4, True), ("decay_c", 200, 80)),
         ("Base_wisq_squaresparse_15x15", "heur", build_wisq_squaresparse_layout(nq), ("t_heur", 1, 1)),

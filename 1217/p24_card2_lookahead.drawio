@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" modified="2026-12-22T11:12:00.000Z" agent="Antigravity" version="24.0.0">
+  <diagram id="card2-lookahead" name="1-Step vs 2-Step Lookahead">
+    <mxGraphModel dx="760" dy="380" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="520" pageHeight="240" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="badbox" value="" style="rounded=1;fillColor=#FEF2F2;strokeColor=#DC2626;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="220" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="badt" value=":(  1-Step Greedy" style="text;html=0;align=center;fontSize=14;fontStyle=1;fontColor=#DC2626;" vertex="1" parent="1">
+          <mxGeometry x="30" y="30" width="200" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" value="t: Rot Now&#xa;(blocks tile)" style="rounded=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#991B1B;html=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="68" width="150" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="t+1: 2x2 CX&#xa;STALLED" style="rounded=1;fillColor=#FFFFFF;strokeColor=#DC2626;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#DC2626;html=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="138" width="150" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="eb" style="endArrow=block;strokeColor=#DC2626;strokeWidth=2.5;" edge="1" source="b1" target="b2" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="okbox" value="" style="rounded=1;fillColor=#F0FDF4;strokeColor=#15803D;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="280" y="20" width="220" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="okt" value=":)  2-Step Lookahead" style="text;html=0;align=center;fontSize=14;fontStyle=1;fontColor=#15803D;" vertex="1" parent="1">
+          <mxGeometry x="290" y="30" width="200" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="g1" value="t: Run 2x2 CX&#xa;(defer Rot)" style="rounded=1;fillColor=#DCFCE7;strokeColor=#15803D;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#166534;html=0;" vertex="1" parent="1">
+          <mxGeometry x="315" y="68" width="150" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" value="t+1: Rot in Free Slot&#xa;Lower Idl/Par" style="rounded=1;fillColor=#FFFFFF;strokeColor=#15803D;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#15803D;html=0;" vertex="1" parent="1">
+          <mxGeometry x="315" y="138" width="150" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="eg" style="endArrow=block;strokeColor=#15803D;strokeWidth=2.5;" edge="1" source="g1" target="g2" parent="1"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
