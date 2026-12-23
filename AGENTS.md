@@ -1,5 +1,9 @@
 # Research continuity
 
+## Fixed-path supply release (2026-12-24)
+
+Read [the paired release analysis](results/joint_trace_2026-12-24/README_ZH.md). Replay check24.py and experiment24.py --saved-bus. Both dual-registered uniform SquareSparse assignments give 1133 to 1005, with 64 critical CX releases on the demand assignment. The bypass-feedback 6x5 demand assignment can reach 831 offline vs the live overlap result 882, but four orders lead the last parent finish by one step. Check start-or-finish feasibility before a separately frozen online comparison. Keep per-site production, tagged decoder traces and hardware timing as open gates. No assumption of calibrated latency, extra registers, caps, held-out access, noisy runs or default changes. Keep mu=0.
+
 ## Joint delivery deadlines (2026-12-23)
 
 Read [fixed-path timestamps](results/interface_deadlines_2026-12-23/README_ZH.md). Use verify.py for readback (the frozen capture.py sorts histogram keys numerically on write). On the dual-registered uniform SquareSparse public adder with overlap, 62 of 168 T transfers can move later together at 1005 steps, but only 41 orders can. Latest replay increases valid inventory waiting from 1 to 108 tile-steps. Keep this offline certificate separate from a new search or a decoder delay budget. Next require independent, clock-aligned per-site production and tagged sign traces before changing defaults. No extra speculative stages, caps, noisy runs or held-out access. Keep mu=0.
