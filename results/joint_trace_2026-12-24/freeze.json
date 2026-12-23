@@ -1,0 +1,290 @@
+{
+  "analysis": "Offline on each of the 28 development schedules. One sweep per rule, alternate rule order by job. No rerouting or physical clock interpretation.",
+  "base": "85cfda5c7cc882195e05219d87d13c2b2a0bc933",
+  "compare": "Finish vs launch of sole CX parent for every listed request. H after completion. Static earliest eligibility, not an online callback. All demand and overlap assignments included. Retain ready set membership, batch equality, port-consumer pairing, tile and lane order, feedback offsets. No artificial start anchors.",
+  "controls": "Reference constraints must reproduce all original starts. The H-only encoder must tie. Check cumulative released demand, all gates, geometry, actors, RTL and generic netlist for four sign vectors. No external production/decoder log.",
+  "held_out": 0,
+  "jobs": [
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ]
+  ],
+  "limits": "CPU seconds per projection including graph, solve and materialization. One pass per arm. Keep timeout/positive cycle, stop on any integrity error.",
+  "max_steps": 10000,
+  "metrics": "Per-plan W/T/L and steps, wait, live tiles, idle; group by assignment and interface. Infeasibility retained. Launch only relaxes constraints; no claim of finding a better route. No family pooling, no retuning or caps.",
+  "mu": 0,
+  "native_budget": "One serial warm compile per arm. Seed 1. Same within-pair native parameters and CPU acceptance ceilings (1 s small, 30 s adder), driver 300 s, max 10000 steps. Keep failures, no repeat compiles. No resource or path caps. Not same global pools.",
+  "native_seed": 1,
+  "new_shots": 0,
+  "original": {
+    "packages": {
+      "asttokens": "3.0.2",
+      "comm": "0.2.3",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "dill": "0.4.1",
+      "executing": "2.3.0",
+      "fonttools": "4.68.0",
+      "iniconfig": "2.3.1",
+      "ipython": "9.18.0",
+      "ipython-pygments-lexers": "1.1.1",
+      "ipywidgets": "8.1.9",
+      "jedi": "0.20.1",
+      "jupyterlab-widgets": "3.0.17",
+      "kiwisolver": "1.5.1",
+      "lark": "1.3.1",
+      "markdown-it-py": "4.2.0",
+      "matplotlib": "3.11.2",
+      "matplotlib-inline": "0.2.2",
+      "mdurl": "0.1.2",
+      "networkx": "3.7",
+      "numpy": "2.5.4",
+      "packaging": "26.3",
+      "parso": "0.8.7",
+      "pexpect": "4.9.0",
+      "pillow": "13.0.0",
+      "platformdirs": "4.14.0",
+      "pluggy": "1.7.0",
+      "prompt-toolkit": "3.0.53",
+      "psutil": "7.2.2",
+      "ptyprocess": "0.7.0",
+      "pure-eval": "0.2.4",
+      "pycollada": "0.9.3",
+      "pygments": "2.21.0",
+      "pymatching": "2.4.0",
+      "pyparsing": "3.3.3",
+      "pyperclip": "1.11.0",
+      "pytest": "9.2.0",
+      "python-dateutil": "3.0.0",
+      "python-sat": "1.9.dev15",
+      "pyzx": "0.10.7",
+      "qiskit": "2.5.2",
+      "rich": "15.0.0",
+      "rustworkx": "0.18.1",
+      "scipy": "1.18.1",
+      "semver": "3.1.0",
+      "sinter": "1.16.0",
+      "six": "1.17.0",
+      "stack-data": "0.6.3",
+      "stevedore": "5.9.1",
+      "stim": "1.16.0",
+      "svg-py": "1.10.0",
+      "tqdm": "4.70.1",
+      "tqecd": "0.2.1",
+      "traitlets": "5.16.1",
+      "typing-extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "wcwidth": "0.9.4",
+      "widgetsnbextension": "4.0.16"
+    },
+    "python": "3.12.16",
+    "tqec": "50fa2210597632a79bd266b56a5fb8d9b00747bb"
+  },
+  "projection_cpu_s": 1.0,
+  "sha256": {
+    "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9",
+    "results/interface_deadlines_2026-12-23/capture.py": "4a39407cb268d9666f40f1f834362f17a014716566651eeb00dadb98514774e1",
+    "results/interface_deadlines_2026-12-23/deadlines.py": "b89f9feed1ef23785384092ea0ebf16df497ef1a7f7a98b5dd65f346cdb7b41e",
+    "results/interface_deadlines_2026-12-23/freeze.json": "8736d23e2e4081e0a272755d6d21b6a4ee47eb04aecdc0304ba683dd32db3eea",
+    "results/interface_deadlines_2026-12-23/summary.json": "5e7c45cf039a316b8bbc99d6513e838e7b1acec4649efd623cd9e5bc8f1b7517",
+    "results/joint_trace_2026-12-24/experiment24.py": "2417489eeee0857c8dbab21949facb1e7269cd5e68cfc2976ca3a3e7e24d60ab",
+    "results/joint_trace_2026-12-24/retime.py": "617a84bc03fd34044904f7606d85781b65192a0bec9847ba4456d719101d1bef",
+    "results/joint_trace_2026-12-24/test_retime.py": "00d6cf76749571ca19beff1180c08cea6c7840e982dfb424ffc6f8c74e574332",
+    "results/registered_feedback_2026-12-22/freeze.json": "338b07e83a3136451dc173d24b0981326a2d23710556eb75e400274f8442547f",
+    "results/registered_feedback_2026-12-22/raw.jsonl.xz": "204172965f8f2da01ca19cd37384f34d4f84a9688f6a88942dbe4bfc47ca07bb",
+    "results/registered_feedback_2026-12-22/summary.json": "f63d693d293dcefa289c0d57b8b129c07e10e3ce7342f536d0494d92d35b7466"
+  }
+}
