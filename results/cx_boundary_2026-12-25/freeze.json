@@ -1,0 +1,226 @@
+{
+  "base": "6a81140fc8aa919289c11b49f83271f0c93feef2",
+  "compare": "Replay 12/24 launch and finish. From the same launch graph, defer always waits out the earliest mid-CX conflict. Boundary also explores moving CX to synchronize. Depth first, sync first, first optimum retained, alternating arm order per job.",
+  "cpu_per_arm_s": 1.0,
+  "held_out": 0,
+  "jobs": [
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ]
+  ],
+  "limits": "One pass per arm. CPU includes graph, solution and materialization, excludes validation and controller replay. Retain budget misses. No rerun to rescue.",
+  "max_nodes": 10000,
+  "max_steps": 10000,
+  "metrics": "Full makespan, W/T/L vs launch, finish and defer per fixed assignment, inventory, idle, peak, timing and tree proof. No inference across families.",
+  "mu": 0,
+  "native_budget": "One serial warm compile per arm. Seed 1. Same within-pair native parameters and CPU acceptance ceilings (1 s small, 30 s adder), driver 300 s, max 10000 steps. Keep failures, no repeat compiles. No resource or path caps. Not same global pools.",
+  "native_compiles": 0,
+  "native_seed": 1,
+  "new_shots": 0,
+  "parent": "12/24 freeze checked recursively with all pinned plans, code and dependencies",
+  "rule": "For every listed direct CX parent, issue exactly at its start or at/after its end. H complete. All existing data dependencies retained. No restriction after completion.",
+  "scope": "All 28 existing development assignments, offline only. Preserve trial, position, tile order, requests, inventory, feedback lane and protocol offsets. No reward change, new search, cap, added resource, extra register or physical calibration.",
+  "sha256": {
+    "results/cx_boundary_2026-12-25/boundary.py": "f09546f13a6b4e136bfa8657dfa103d126eaadf323bf6e086b0a398e803f0a2a",
+    "results/cx_boundary_2026-12-25/experiment25.py": "f844f55225ca696f4febdf681064d81a6fdb72f8e1f9b54a5fd799aebfd8df87",
+    "results/cx_boundary_2026-12-25/test_boundary.py": "fcf4c2982320a379b1dbea6de9b3d76a03d9116e93157f176cc0a34ba04f824f",
+    "results/joint_trace_2026-12-24/check24.py": "6dcd3e8a41ec6d4e4b25978b50eb7a8f556457c8d7dcf7fc337f85233b0b45f6",
+    "results/joint_trace_2026-12-24/freeze.json": "f5ebd9c74cd80fb0dd9c7ff2930ac069ad56d202a13e98643ebaf87d106aa8ba",
+    "results/joint_trace_2026-12-24/raw.jsonl.xz": "64324bb8b7a258534770e2078489ab6864a72ddd1638c0c89230ce29f3afff70",
+    "results/joint_trace_2026-12-24/summary.json": "d7e0c45c2c0003ca36e2be82cfc3076a8b1de953e3434b8e391d3b90c5496914"
+  },
+  "validation": "Full parent checks, four deterministic signs per schedule, instrumented RTL and generic netlist. Share replay only for identical vectors and bindings within a job. Keep both complete timelines. Stop on integrity mismatch."
+}
