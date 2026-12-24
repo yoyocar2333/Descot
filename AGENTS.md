@@ -1,5 +1,9 @@
 # Research continuity
 
+## Per-parent issue boundaries (2026-12-25)
+
+Read [the discrete replay](results/cx_boundary_2026-12-25/README_ZH.md). Run check25.py and experiment25.py --saved-bus. Strict per-CX issue still permits 831 offline on the bypass 6x5 demand assignment (837 with deferral alone). Check every batch member. On dual-registered uniform SquareSparse, demand reaches 1008 and overlap 1005. Keep both cases. Next freeze a causal online comparison with the original driver, complete CPU accounting and no access to future paths. Preserve uncapped controls and the separate external per-site production and tagged decoder timing gates. Development only, no physical speed claim, no default change, no new shots, mu=0.
+
 ## Fixed-path supply release (2026-12-24)
 
 Read [the paired release analysis](results/joint_trace_2026-12-24/README_ZH.md). Replay check24.py and experiment24.py --saved-bus. Both dual-registered uniform SquareSparse assignments give 1133 to 1005, with 64 critical CX releases on the demand assignment. The bypass-feedback 6x5 demand assignment can reach 831 offline vs the live overlap result 882, but four orders lead the last parent finish by one step. Check start-or-finish feasibility before a separately frozen online comparison. Keep per-site production, tagged decoder traces and hardware timing as open gates. No assumption of calibrated latency, extra registers, caps, held-out access, noisy runs or default changes. Keep mu=0.
