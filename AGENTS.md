@@ -1,5 +1,9 @@
 # Research continuity
 
+## Online issue at CX boundaries (2026-12-26)
+
+Read [the online comparison](results/online_issue_2026-12-26/README_ZH.md). Use check.py and explain.py for replay, start.py for the corrected frontend binding. The strict fresh vs batch comparison gave 3 wins, 8 ties and 3 losses. Bypass uniform adder results split by layout (882 to 869 on the grid, 882 to 913 on SquareSparse). Keep the 831 offline case separate. Next freeze identical batch eligibility and order counts per state and isolate port targeting. Preserve both layouts, both feedback interfaces, uncapped controls and full compile budgets. Actual production and tagged return timings remain open. Development only, no new shots or default change, mu=0.
+
 ## Per-parent issue boundaries (2026-12-25)
 
 Read [the discrete replay](results/cx_boundary_2026-12-25/README_ZH.md). Run check25.py and experiment25.py --saved-bus. Strict per-CX issue still permits 831 offline on the bypass 6x5 demand assignment (837 with deferral alone). Check every batch member. On dual-registered uniform SquareSparse, demand reaches 1008 and overlap 1005. Keep both cases. Next freeze a causal online comparison with the original driver, complete CPU accounting and no access to future paths. Preserve uncapped controls and the separate external per-site production and tagged decoder timing gates. Development only, no physical speed claim, no default change, no new shots, mu=0.
