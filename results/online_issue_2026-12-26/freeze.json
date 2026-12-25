@@ -1,0 +1,571 @@
+{
+  "axes": [
+    "feedback_register",
+    "source",
+    "board",
+    "orientation",
+    "supply_policy"
+  ],
+  "base": "826fc33b9292363d15faf82aa25ae035c38c6c91",
+  "budgets": "One serial warm compile per arm. Seed 1. Same within-pair native parameters and CPU acceptance ceilings (1 s small, 30 s adder), driver 300 s, max 10000 steps. Keep failures, no repeat compiles. No resource or path caps. Not same global pools.",
+  "controls": "Original and off must reproduce 5 references before timed search. Require the 28 unmodified demand and overlap runs to match archived paths, trials, supply and timelines. Count mid-CX orders, do not filter.",
+  "files": {
+    "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9",
+    "results/joint_transfer_2026-12-18/verify_transfer.py": "52f9d095a7e26acf676fca46733d83d95a793e49803a212e359e562fc3b7b05d",
+    "results/native_reward_cpu_2026-12-13/native.diff": "f1f44c0d71ec441e993056004d94e2ba8e41ceb143682b785d91f3e4bc2583fc",
+    "results/online_issue_2026-12-26/check.py": "3353d506d921f8c9b69cf2eb80ee2bc2768e33e2ca4eb76c67e7ccaa24b1ece9",
+    "results/online_issue_2026-12-26/online.py": "e8a52a2a29a515e200c5f299f9719c05958cce4c6b6714444456cc0094a26c0e",
+    "results/online_issue_2026-12-26/test_online.py": "aed6113cb89f09c5e58078938b836a38faf59450f13aa99d62d87e7791936cab",
+    "results/registered_feedback_2026-12-22/freeze.json": "338b07e83a3136451dc173d24b0981326a2d23710556eb75e400274f8442547f",
+    "results/registered_feedback_2026-12-22/raw.jsonl.xz": "204172965f8f2da01ca19cd37384f34d4f84a9688f6a88942dbe4bfc47ca07bb",
+    "results/registered_feedback_2026-12-22/summary.json": "f63d693d293dcefa289c0d57b8b129c07e10e3ce7342f536d0494d92d35b7466",
+    "reviews/peer_supply_2026-12-15/joint.py": "b1542b2423dba23fc6c594d95c1efedeff0ff9d39f4933b1f943c53a7afc5c45",
+    "ta_cost/model.py": "1ef703c41aafeb69051ffe074228ca27ea6f8c4dd9fba1f3f7fef270fc1c02df"
+  },
+  "fixed": "Registered output after ten-step first-success at each site. Complete Joint ZZ/X, ideal signs at end, one free Z helper for S/Sdg or padding, conditional Z.",
+  "held_out": 0,
+  "information": "No lookups of archived steps, future paths, signs, or offline schedules in the policy. No change to native winner, seed, paths, or concurrency. No scoring ablation. Replay all trials and issue boundaries per member.",
+  "inherited": {
+    "cpu_limit_seconds": 1.0,
+    "environment": {
+      "packages": {
+        "asttokens": "3.0.2",
+        "comm": "0.2.3",
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "dill": "0.4.1",
+        "executing": "2.3.0",
+        "fonttools": "4.68.0",
+        "iniconfig": "2.3.1",
+        "ipython": "9.18.0",
+        "ipython-pygments-lexers": "1.1.1",
+        "ipywidgets": "8.1.9",
+        "jedi": "0.20.1",
+        "jupyterlab-widgets": "3.0.17",
+        "kiwisolver": "1.5.1",
+        "lark": "1.3.1",
+        "markdown-it-py": "4.2.0",
+        "matplotlib": "3.11.2",
+        "matplotlib-inline": "0.2.2",
+        "mdurl": "0.1.2",
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "packaging": "26.3",
+        "parso": "0.8.7",
+        "pexpect": "4.9.0",
+        "pillow": "13.0.0",
+        "platformdirs": "4.14.0",
+        "pluggy": "1.7.0",
+        "prompt-toolkit": "3.0.53",
+        "psutil": "7.2.2",
+        "ptyprocess": "0.7.0",
+        "pure-eval": "0.2.4",
+        "pycollada": "0.9.3",
+        "pygments": "2.21.0",
+        "pymatching": "2.4.0",
+        "pyparsing": "3.3.3",
+        "pyperclip": "1.11.0",
+        "pytest": "9.2.0",
+        "python-dateutil": "3.0.0",
+        "python-sat": "1.9.dev15",
+        "pyzx": "0.10.7",
+        "qiskit": "2.5.2",
+        "rich": "15.0.0",
+        "rustworkx": "0.18.1",
+        "scipy": "1.18.1",
+        "semver": "3.1.0",
+        "sinter": "1.16.0",
+        "six": "1.17.0",
+        "stack-data": "0.6.3",
+        "stevedore": "5.9.1",
+        "stim": "1.16.0",
+        "svg-py": "1.10.0",
+        "tqdm": "4.70.1",
+        "tqecd": "0.2.1",
+        "traitlets": "5.16.1",
+        "typing-extensions": "4.16.0",
+        "tzdata": "2026.6",
+        "wcwidth": "0.9.4",
+        "widgetsnbextension": "4.0.16"
+      },
+      "python": "3.12.16",
+      "tqec": "50fa2210597632a79bd266b56a5fb8d9b00747bb"
+    },
+    "max_steps": 10000,
+    "native_parameters": {
+      "cooling_rate": 0.1,
+      "initial_order": "random",
+      "order_fraction": 1,
+      "take_first_ms": false,
+      "temperature": 10,
+      "termination_temp": 0.1,
+      "wall_timeout_seconds": 300
+    },
+    "native_revision": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+    "patched_router_sha256": "c2fca255445776c47631cd7edd9ceea3464b4b5c15296c0b61ff4ac802155af1",
+    "seed": 1
+  },
+  "jobs": [
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "batch"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "fresh"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "batch"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "fresh"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "batch"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "fresh"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "fresh"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "fresh"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "fresh"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "fresh"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "fresh"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "fresh"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "fresh"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "fresh"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "fresh"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "batch"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "demand"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "batch"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "fresh"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "overlap"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "batch"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "fresh"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "demand"
+    ]
+  ],
+  "mu": 0,
+  "new_shots": 0,
+  "policies": {
+    "batch": "Suppress a launch batch if any represented parent is mid-CX. Keep all ready checks.",
+    "demand": "Unmodified demand at parent completion.",
+    "fresh": "At launch, cover only new CX children up to the total inventory shortfall. Choose nearest free port per new child in native source order. Stock is fungible.",
+    "overlap": "Unmodified open batch at CX launch, including already running parents."
+  },
+  "primary": "Strict fresh vs strict batch by feedback register. Four adder settings are one development family. W/T/L/incomplete. Fewer Joint steps wins.",
+  "profile_sha256": [
+    "8e870fe93730cbd84361e9ab73f894e2fe22fb64ac8247d16bddd32ff9df783b",
+    "74007f9d2b1d79ceef8e108500e6c1900c793ba70674e4378d7c87bd19897315",
+    "a6fd28e5834360e82c5d70327e27688be500e6736e802b4856bb74c40a4336af",
+    "c99e48a38838292dc53ad77c28b0efbabcb51dc5798e7e3eaa3c181fa1f2f036",
+    "694d891f7a10ce71ed8cc5674b4370b6bee1167990adede156917766e87d21ad",
+    "b5763dea886b70310883bed9055114e0c533d1e463daf30743cb4e0d4f792e51",
+    "53e87f0d5ce2817f7418b7f15c2046cfaf993ee46cc8834b09292b9c7e8c8375",
+    "ccf9ab1d08283e4136d6e41486bbf951827ab2df125664cdbcbaf5c56146ed31",
+    "d84dcf1cb62c9fdcf457872e4ce8c993d1483888b57cebd8d740fe373abca795",
+    "9b8988a28e8369bc5752893208522a11a7c8e5c8103c57bf6978535e90676c4e",
+    "2fd2b5dc818071ea3d727ee5a47a2d4c999185de10984cd6733cbf6a931fdc81",
+    "c68e9007518d54a12078fddd66577c278fe4cc7013ac666a31d4329735bed987",
+    "c28586ea7f465b89a9407f76dc8c311d94d096ee310afaf75b435c2cb55a7851",
+    "2eebbcbd6bec9b2a080770f7f5b0106e80390af6199b14187f51f1f7fb9ff59f",
+    "65ee958220b940050fee1b0262325f2047c00fe9c86c2279dd3ed2614a5d7f85",
+    "38837ed8900ab78770cc3ab5dc7380b55d2733d153a8a8dcbecfb308be273cbe",
+    "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+    "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+    "84737917b341a965092664f05b1eaf035c03c32c48355f443f9f5699118b753e",
+    "2e29fe22857ff8452a15acd47c0375ed255d162464798721212389f2645484bd",
+    "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+    "84737917b341a965092664f05b1eaf035c03c32c48355f443f9f5699118b753e",
+    "2e29fe22857ff8452a15acd47c0375ed255d162464798721212389f2645484bd",
+    "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+    "84737917b341a965092664f05b1eaf035c03c32c48355f443f9f5699118b753e",
+    "2e29fe22857ff8452a15acd47c0375ed255d162464798721212389f2645484bd",
+    "8df39140ff7f58c4eb793658f1a4c2264957f077b2ebbc4b303651a2d4a14f46",
+    "14ad9a837d1746d65f865e4514a4b44fb4edd528131ef0dcce70c2b101f300e8",
+    "801a16e31a2409418f4908ad0347c778e78c2325ec80a499285ff866fc15bcd7",
+    "88fa0b1a2c8f8f5a0a0f6ac810d1fe14be36d544398e738273b30f0b65137ea6",
+    "9137d8d410b7b7ee08c401ce9731a5009f5a60cdd9a1903f0cebee6959f9347e",
+    "1419224a9ac75a3196bb68870b20dc16d58d23c39fb044f5740e860ce40560da",
+    "88fa0b1a2c8f8f5a0a0f6ac810d1fe14be36d544398e738273b30f0b65137ea6",
+    "9137d8d410b7b7ee08c401ce9731a5009f5a60cdd9a1903f0cebee6959f9347e",
+    "1419224a9ac75a3196bb68870b20dc16d58d23c39fb044f5740e860ce40560da",
+    "801a16e31a2409418f4908ad0347c778e78c2325ec80a499285ff866fc15bcd7",
+    "9137d8d410b7b7ee08c401ce9731a5009f5a60cdd9a1903f0cebee6959f9347e",
+    "1419224a9ac75a3196bb68870b20dc16d58d23c39fb044f5740e860ce40560da",
+    "801a16e31a2409418f4908ad0347c778e78c2325ec80a499285ff866fc15bcd7",
+    "88fa0b1a2c8f8f5a0a0f6ac810d1fe14be36d544398e738273b30f0b65137ea6",
+    "99e0519d545828fb2085729ab94ad4aa7add6bba58609f0ccb8fe81b6949d87b",
+    "c85f73615f82c8c7191d5f18717156f13983c346c4f803bb47259bd6c71e6cae",
+    "0db8985732f54f79f2efcd6350e514b5d10d3395347d605527766e01df605f89",
+    "43ddea4fe7c95b1007fc7f5d3e41f0871aab5a05a0f39bc03316c6b0cc8687f4",
+    "9d932dde7d8e36701681debc7e13cfb1cf6132ac5b1cd88b042af208bcca9849",
+    "aad5d641a84fcd6bfcfc949ad0cc5ccbe632e2ccf317fcccd47a5588166b8385",
+    "1ec19c53f7222c224b6a220120d4efb1f92e8bb1a37309f3c79b3ac7f2953d2f",
+    "3dd884bca8b958e2fc879c55962f1cc53a573d8da0c74a45e3b51f77569e57b0",
+    "afdb664a87ca2d86679238c601fecbb275422850a5cdc5f2114a2b604986490d",
+    "2d6a110bd2fda3be129d7c136abc5b725afaf8710a1f1c5221b1545d3055b6b1",
+    "f37ea44502ffb246567e01a348e217b477aa15b76e7a015c4fbfe16f34958b3a",
+    "8ea68c374196150fd155d5bfa02f992f94809987912b90aecaa56e8565f229e4",
+    "ee84ada7396a2bd30158c40cdd8440e3134dca9dbf1581eebc813ff78b5bda25",
+    "e372557feca72961ae8dc94a762887905364e178360c1d34aad31b0319f0aaee",
+    "50b9c6b56beac512fe16256563043a0f32f2f29029db24d53a4d72f2ee374dd5",
+    "08d5255917241d6f9a2bdf651dba02c8ad4662395a03a3fe23796982e8b1f7b8"
+  ],
+  "scope": "Development, not physical. No decoder, factory throughput, clock conversion or LER.",
+  "stop": "Once per job. Keep failed rows, no rescue, no tuning. Compare complete pairs only. Postcheck five-lane fit, never enforce a cap. Test four sign phases."
+}
