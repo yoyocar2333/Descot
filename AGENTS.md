@@ -1,5 +1,9 @@
 # Research continuity
 
+## Isolated port targeting (2026-12-27)
+
+Read [the strict batch comparison](results/port_target_2026-12-27/README_ZH.md). Run verify_target.py and compare_fresh.py. Giving new children priority under the same issue and quantity rules produced 2 wins, 8 ties, 4 losses. Do not promote or retune. The archived Fresh trajectories first diverge in three bypass adder cases when another CX is in progress. In all three the first new order supplies a different gate. Next check the consumer and delivery slack of these cross-consumed states on the existing complete graphs. Keep both signs of the effect, fixed resources, uncapped controls, separate CPU accounting and the external timestamp gates. Development only, no physical inference, no new shots, mu=0.
+
 ## Online issue at CX boundaries (2026-12-26)
 
 Read [the online comparison](results/online_issue_2026-12-26/README_ZH.md). Use check.py and explain.py for replay, start.py for the corrected frontend binding. The strict fresh vs batch comparison gave 3 wins, 8 ties and 3 losses. Bypass uniform adder results split by layout (882 to 869 on the grid, 882 to 913 on SquareSparse). Keep the 831 offline case separate. Next freeze identical batch eligibility and order counts per state and isolate port targeting. Preserve both layouts, both feedback interfaces, uncapped controls and full compile budgets. Actual production and tagged return timings remain open. Development only, no new shots or default change, mu=0.
