@@ -1,0 +1,345 @@
+{
+  "adoption": "Do not promote with any regression, only shorter routes, or no reduction in makespan. Development only even with uniform gains.",
+  "axes": [
+    "feedback_register",
+    "source",
+    "board",
+    "orientation",
+    "supply_policy"
+  ],
+  "base": "a37a108412874016179fdf773bc56673184a059c",
+  "budgets": "One serial warm compile per arm. Seed 1. Same within-pair native parameters and CPU acceptance ceilings (1 s small, 30 s adder), driver 300 s, max 10000 steps. Keep failures, no repeat compiles. No resource or path caps. Not same global pools.",
+  "controls": "Original/off vs five unit references. Require all completed batch trials, paths and actions identical to 12/26. Keep archived uncapped demand, overlap and fresh. Compare new_first to fresh by complete physical-site order trace, operations and trials, excluding policy annotations.",
+  "files": {
+    "results/online_issue_2026-12-26/explain.py": "398bd4575fa932cc50991e5cfa8cf21a1ed135e85bc48e0580973ab12c51ee8a",
+    "results/online_issue_2026-12-26/freeze.json": "2b01e182626da9e0f9016a09fd8993977eb3af1c0659293f82298c6f389634af",
+    "results/online_issue_2026-12-26/raw.jsonl.xz": "9ca79d96c75e6f04eb4eba0039a27d5954538e58f7d818ce4188ad74beb370f8",
+    "results/online_issue_2026-12-26/start.json": "5f716066f50e256775f1876b9cb146692c951d55028d086535e7214704528235",
+    "results/online_issue_2026-12-26/start.py": "f0f99fafc2d14a625aca8c78459e46f8e18141be045c9584005718ad5aa7ec2d",
+    "results/online_issue_2026-12-26/summary.json": "9e142eb0b15af5ffaff24cb6b2e7b88e98549e4a39939f80545424687ca97718",
+    "results/port_target_2026-12-27/target.py": "bc9d074c6583d8de79ed18766b471063d2e9f73b8879f22300236accc3cf6eec",
+    "results/port_target_2026-12-27/test_target.py": "84319c43d6fe353817e37e2b5bf15f87502d539feb3f749d64c2960391025924",
+    "results/port_target_2026-12-27/verify_target.py": "a0628f2506d5dc1fab263e3cb16f0161a8ca6226c394742d26dd31fe0da5cca6"
+  },
+  "fixed": "Registered output after ten-step first-success at each site. Complete Joint ZZ/X, ideal signs at end, one free Z helper for S/Sdg or padding, conditional Z.",
+  "held_out": 0,
+  "information": "No lookups of archived steps, future paths, signs, or offline schedules in the policy. No change to native winner, seed, paths, or concurrency. No scoring ablation. Replay all trials and issue boundaries per member.",
+  "inherited": {
+    "cpu_limit_seconds": 1.0,
+    "environment": {
+      "packages": {
+        "asttokens": "3.0.2",
+        "comm": "0.2.3",
+        "contourpy": "1.4.0",
+        "cycler": "0.12.1",
+        "dill": "0.4.1",
+        "executing": "2.3.0",
+        "fonttools": "4.68.0",
+        "iniconfig": "2.3.1",
+        "ipython": "9.18.0",
+        "ipython-pygments-lexers": "1.1.1",
+        "ipywidgets": "8.1.9",
+        "jedi": "0.20.1",
+        "jupyterlab-widgets": "3.0.17",
+        "kiwisolver": "1.5.1",
+        "lark": "1.3.1",
+        "markdown-it-py": "4.2.0",
+        "matplotlib": "3.11.2",
+        "matplotlib-inline": "0.2.2",
+        "mdurl": "0.1.2",
+        "networkx": "3.7",
+        "numpy": "2.5.4",
+        "packaging": "26.3",
+        "parso": "0.8.7",
+        "pexpect": "4.9.0",
+        "pillow": "13.0.0",
+        "platformdirs": "4.14.0",
+        "pluggy": "1.7.0",
+        "prompt-toolkit": "3.0.53",
+        "psutil": "7.2.2",
+        "ptyprocess": "0.7.0",
+        "pure-eval": "0.2.4",
+        "pycollada": "0.9.3",
+        "pygments": "2.21.0",
+        "pymatching": "2.4.0",
+        "pyparsing": "3.3.3",
+        "pyperclip": "1.11.0",
+        "pytest": "9.2.0",
+        "python-dateutil": "3.0.0",
+        "python-sat": "1.9.dev15",
+        "pyzx": "0.10.7",
+        "qiskit": "2.5.2",
+        "rich": "15.0.0",
+        "rustworkx": "0.18.1",
+        "scipy": "1.18.1",
+        "semver": "3.1.0",
+        "sinter": "1.16.0",
+        "six": "1.17.0",
+        "stack-data": "0.6.3",
+        "stevedore": "5.9.1",
+        "stim": "1.16.0",
+        "svg-py": "1.10.0",
+        "tqdm": "4.70.1",
+        "tqecd": "0.2.1",
+        "traitlets": "5.16.1",
+        "typing-extensions": "4.16.0",
+        "tzdata": "2026.6",
+        "wcwidth": "0.9.4",
+        "widgetsnbextension": "4.0.16"
+      },
+      "python": "3.12.16",
+      "tqec": "50fa2210597632a79bd266b56a5fb8d9b00747bb"
+    },
+    "max_steps": 10000,
+    "native_parameters": {
+      "cooling_rate": 0.1,
+      "initial_order": "random",
+      "order_fraction": 1,
+      "take_first_ms": false,
+      "temperature": 10,
+      "termination_temp": 0.1,
+      "wall_timeout_seconds": 300
+    },
+    "native_revision": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+    "patched_router_sha256": "c2fca255445776c47631cd7edd9ceea3464b4b5c15296c0b61ff4ac802155af1",
+    "seed": 1
+  },
+  "jobs": [
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "batch"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "new_first"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "new_first"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker",
+      "batch"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "batch"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker",
+      "new_first"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "new_first"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "new_first"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "new_first"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform",
+      "new_first"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "new_first"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform",
+      "new_first"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "new_first"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "batch"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform",
+      "new_first"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "new_first"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker",
+      "batch"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "batch"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker",
+      "new_first"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "new_first"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform",
+      "batch"
+    ]
+  ],
+  "mu": 0,
+  "new_shots": 0,
+  "policies": {
+    "batch": "Suppress a launch batch if any represented parent is mid-CX. Keep all ready checks.",
+    "new_first": "Strict batch trigger, membership, shortfall and nearest-port rule unchanged. Target children of just-started CX first, then all others, stable within groups."
+  },
+  "primary": "Joint makespan new_first vs batch per setting, by feedback. W/T/L or incomplete. Three small sources and one adder family. No pooled gains.",
+  "profile_sha256": [
+    "a6fd28e5834360e82c5d70327e27688be500e6736e802b4856bb74c40a4336af",
+    "cb634fe184e70fcce3328737715a2135776fff1824d1f40d240339a4af069649",
+    "67bfeb112ffb67197e5bf36d6f2d56283f1a208bf0183962eac5aea5fba5db43",
+    "b5763dea886b70310883bed9055114e0c533d1e463daf30743cb4e0d4f792e51",
+    "d84dcf1cb62c9fdcf457872e4ce8c993d1483888b57cebd8d740fe373abca795",
+    "399ecd96070d6d7ea1bb8ac6ec34700071366279991b13313e9b201b33b9e067",
+    "186f3fa689bc8eb9da34350ac7ceff525dd1f738800ff501532a1970210cb4bb",
+    "38837ed8900ab78770cc3ab5dc7380b55d2733d153a8a8dcbecfb308be273cbe",
+    "84737917b341a965092664f05b1eaf035c03c32c48355f443f9f5699118b753e",
+    "d9cdda2e5f24dab513f48feb24b7a48d25cdc309ae45bd3490e05db4624715d9",
+    "d9cdda2e5f24dab513f48feb24b7a48d25cdc309ae45bd3490e05db4624715d9",
+    "84737917b341a965092664f05b1eaf035c03c32c48355f443f9f5699118b753e",
+    "84737917b341a965092664f05b1eaf035c03c32c48355f443f9f5699118b753e",
+    "d9cdda2e5f24dab513f48feb24b7a48d25cdc309ae45bd3490e05db4624715d9",
+    "7d21c1a1b267f5b849517bd1ee2a3cf074ecbda66f34d254e5260849ffdc498c",
+    "1419224a9ac75a3196bb68870b20dc16d58d23c39fb044f5740e860ce40560da",
+    "1419224a9ac75a3196bb68870b20dc16d58d23c39fb044f5740e860ce40560da",
+    "7d21c1a1b267f5b849517bd1ee2a3cf074ecbda66f34d254e5260849ffdc498c",
+    "7d21c1a1b267f5b849517bd1ee2a3cf074ecbda66f34d254e5260849ffdc498c",
+    "1419224a9ac75a3196bb68870b20dc16d58d23c39fb044f5740e860ce40560da",
+    "99e0519d545828fb2085729ab94ad4aa7add6bba58609f0ccb8fe81b6949d87b",
+    "7f7fc10f2dde4d0d49b25e8be03a7df0135275ea7a41634ef6d9f1b56583fcc3",
+    "cae8734bbfa8fe79836526a39fa1fb9109cf9059d916c84d1bf9cb9f8cf2fc8b",
+    "3dd884bca8b958e2fc879c55962f1cc53a573d8da0c74a45e3b51f77569e57b0",
+    "f37ea44502ffb246567e01a348e217b477aa15b76e7a015c4fbfe16f34958b3a",
+    "a6c98ab63042de4de08fbb4008f4f8e24886e0363d93da683eb067da50f75540",
+    "bef2df04d458fde852f098cb3ab2e3cbd2dee25132909921a9c5e1ec7485e75b",
+    "e372557feca72961ae8dc94a762887905364e178360c1d34aad31b0319f0aaee"
+  ],
+  "scope": "Development, not physical. No decoder, factory throughput, clock conversion or LER.",
+  "stop": "Once per job. Keep failed rows, no rescue, no tuning. Compare complete pairs only. Postcheck five-lane fit, never enforce a cap. Test four sign phases.",
+  "validation": "Independently reconstruct BOTH choices at EVERY observed CX-parent launch including zero orders. Same eligibility, count and ports available per state, downstream states may diverge. No score change."
+}
