@@ -1,5 +1,9 @@
 # Research continuity
 
+## Actual consumer deadlines (2026-12-28)
+
+Read [the frozen Fresh delivery witnesses](results/consumer_slack_2026-12-28/README_ZH.md). Replay slack.py --saved-bus. All three first cross-consumers are two steps earlier but only two plans finish earlier. The bypass uniform SquareSparse adder finishes 913 vs 879. Its #154 cannot wait, while #161 can wait four steps before CX #165 pushes #367 on tiles 110/111. Next trace the first lost progress downstream of #154 on both complete assignments and retain the opposite grid cases. Offline slack is not a prospective score. Keep actual site production and tagged decoder times as open requirements. No tuning, new caps, held-out access, noisy runs or default changes. Keep mu=0.
+
 ## Isolated port targeting (2026-12-27)
 
 Read [the strict batch comparison](results/port_target_2026-12-27/README_ZH.md). Run verify_target.py and compare_fresh.py. Giving new children priority under the same issue and quantity rules produced 2 wins, 8 ties, 4 losses. Do not promote or retune. The archived Fresh trajectories first diverge in three bypass adder cases when another CX is in progress. In all three the first new order supplies a different gate. Next check the consumer and delivery slack of these cross-consumed states on the existing complete graphs. Keep both signs of the effect, fixed resources, uncapped controls, separate CPU accounting and the external timestamp gates. Development only, no physical inference, no new shots, mu=0.
