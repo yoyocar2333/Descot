@@ -1,0 +1,111 @@
+{
+  "base": "f9c1eb097b119450c282e8ad24e10e34c39a07fb",
+  "budgets": "One serial warm compile per arm. Seed 1. Same within-pair native parameters and CPU acceptance ceilings (1 s small, 30 s adder), driver 300 s, max 10000 steps. Keep failures, no repeat compiles. No resource or path caps. Not same global pools.",
+  "check": "Certify all latest shifts. For every focal state, keep its order fixed and delay its actual take to deadline, then deadline+1. Minimize propagation by forward closure. Validate every full witness and four sign phases on RTL and synthesized bridge. Stop on any mismatch. No stochastic inputs.",
+  "files": {
+    "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9",
+    "results/consumer_slack_2026-12-28/slack.py": "32e16123d649641df97087f2ed542458da65af166d4401c619d8d50d6f5b5aad",
+    "results/consumer_slack_2026-12-28/test_slack.py": "88b100f1fa8f52c4c8b4797b6ae03af5d467aa2b35f8ea17a8568f38a9facfb7",
+    "results/interface_deadlines_2026-12-23/capture.py": "4a39407cb268d9666f40f1f834362f17a014716566651eeb00dadb98514774e1",
+    "results/interface_deadlines_2026-12-23/deadlines.py": "b89f9feed1ef23785384092ea0ebf16df497ef1a7f7a98b5dd65f346cdb7b41e",
+    "results/joint_trace_2026-12-24/check24.py": "6dcd3e8a41ec6d4e4b25978b50eb7a8f556457c8d7dcf7fc337f85233b0b45f6",
+    "results/joint_trace_2026-12-24/retime.py": "617a84bc03fd34044904f7606d85781b65192a0bec9847ba4456d719101d1bef",
+    "results/port_target_2026-12-27/compare_fresh.py": "cf4d4cb2d5f4f80c0d258fc7c77d83270a9943f14454178c72b355a0696a103a",
+    "results/port_target_2026-12-27/freeze.json": "5cadcd8197c54ba2bd511e92b25b5fcf1927fb89956d871ccd8f2280273ce404",
+    "results/port_target_2026-12-27/raw.jsonl.xz": "d965b9519feabf51aa79c0a05e6d5a8357ff658c327dfe5df474e933484ce36d",
+    "results/port_target_2026-12-27/summary.json": "d491443cba2b25cd26cd0ec036f390bc1007ef9788fc91eed7dd26e282baf00b"
+  },
+  "fixed": "Registered output after ten-step first-success at each site. Complete Joint ZZ/X, ideal signs at end, one free Z helper for S/Sdg or padding, conditional Z.",
+  "focus": "Every Fresh cx_launch order while another outstanding CX is mid-flight. Flag first divergence from new_first separately. Keep both signs and ties.",
+  "held_out": 0,
+  "method": "Nonnegative shifts only. Fixed bindings and lane/tile order, rigid offsets. Fresh orders synchronized with all listed CX starts. Ready waits for finish. Preserve batches and outstanding membership. This is static, not online.",
+  "mu": 0,
+  "new_shots": 0,
+  "scope": "Development. 14 archived Fresh jobs. New-first is a path and time reference. No new compiles, scoring, resource limits, arm selection or trial changes.",
+  "settings": [
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "uniform"
+    ],
+    [
+      0,
+      "adder_n28",
+      "grid",
+      "checker"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "checker"
+    ],
+    [
+      0,
+      "adder_n28",
+      "square",
+      "uniform"
+    ],
+    [
+      0,
+      "qec_en_n5",
+      "square",
+      "uniform"
+    ],
+    [
+      0,
+      "3_17_13",
+      "square",
+      "uniform"
+    ],
+    [
+      0,
+      "simon_n6",
+      "square",
+      "uniform"
+    ],
+    [
+      1,
+      "simon_n6",
+      "square",
+      "uniform"
+    ],
+    [
+      1,
+      "3_17_13",
+      "square",
+      "uniform"
+    ],
+    [
+      1,
+      "qec_en_n5",
+      "square",
+      "uniform"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "uniform"
+    ],
+    [
+      1,
+      "adder_n28",
+      "square",
+      "checker"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "checker"
+    ],
+    [
+      1,
+      "adder_n28",
+      "grid",
+      "uniform"
+    ]
+  ]
+}
