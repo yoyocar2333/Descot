@@ -1,0 +1,42 @@
+{
+  "base": "906b9acd6a9c6fcda9052f13d576d8435d86f360",
+  "wisq": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+  "scope": "Development only. Reproduce previously inspected 240 correction schedules, then certify exact fixed-placement depth with H flips, no relocations or explicit Rotate. No training/tuning or physical interpretation.",
+  "prior_table_sha256": "487a6d7187d7a801f5781fab01c5d0ffd08debec4cf1974a2a6dc5e3558fc447",
+  "source": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+  "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+  "profile_sha256": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+  "protocols": {
+    "compact": "268b9ea1b66f550645e2e3255805bd8d104bd77ede9f6fd74e5962566a801ef4",
+    "square_sparse": "100160c26ca8b202fe93bb230b125910f8fe15169dba63e801e4b09e0778c42b"
+  },
+  "assignments": "For each layout, all 120 lexicographic permutations of its five occupied sites. Reserve all original factory sites and preserve all 119 instructions. Native placements separate. No extra cap.",
+  "control": "For every assignment, unmodified unit and TA patches off, compare full schedules, counts, RNG. Check archived hashes on both original assignments before timing.",
+  "arms": [
+    "native",
+    "native_plus_certificate"
+  ],
+  "seed": 1,
+  "repeats": 1,
+  "order": "Alternate arm order per assignment, serial. Cold process imports excluded, warm frontend through complete schedule. For each arm pay full native compile. Independent verification and SAT untimed in comparison, account separately.",
+  "search": {
+    "temperature": 10,
+    "cooling": 0.1,
+    "termination": 0.1,
+    "order_fraction": 1,
+    "initial": "random",
+    "reward": "criticality",
+    "take_first_ms": false,
+    "timeout_s": 300,
+    "model_steps": 10000
+  },
+  "acceptance": {
+    "cpu_seconds_per_arm": 1,
+    "wall_seconds_per_arm": 5,
+    "rule": "Post-return admission, not preemption or equal consumption. No retries. Stop on hash, logic, feasibility or control mismatch. Report every rejection and no partial comparison."
+  },
+  "certificate": "No learned score. Deduce incomparable windows for off-chain positive-cost actions. For every partner check full disjoint paths under source H parity, including all free Z helpers. Try native paths then exact residual search. Independently verify via two-commodity Boolean flows. Add duration only when no compatible partner exists. Emit earliest compatible witness if strictly shorter, keep untouched native ledger on ties.",
+  "endpoints": "WTL per layout vs native on same placement, full TA makespan, native and augmented wall and CPU, path/clock hashes. Report all assignments, no inferential treatment as independent samples. Stop at proof or refutation; no selector, sweep extension or default change.",
+  "shots": 0,
+  "mu": 0
+}
