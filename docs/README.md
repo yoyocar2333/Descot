@@ -1,5 +1,7 @@
 # 程式導覽與原碼差異
 
+[固定位置的並行條件與最短時間](../results/placement_windows_2026-12-29/README_ZH.md) · [原生路由後的檢查程式](../results/placement_windows_2026-12-29/windows.py) · [獨立驗證](../results/placement_windows_2026-12-29/flow.py)
+
 [T 聯合量測與工廠重試](../reviews/peer_supply_2026-12-15/README_ZH.md) · [Joint 程式](../reviews/peer_supply_2026-12-15/joint.py)。隔離檢驗同步走廊與機率供應，保留逐格版本。
 
 [回首頁](../README.md) · [結果總覽](../results/README.md)

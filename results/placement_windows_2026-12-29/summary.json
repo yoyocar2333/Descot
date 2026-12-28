@@ -1,0 +1,201 @@
+{
+  "accepted": 240,
+  "rejected": 0,
+  "rows_sha256": "78a82ba18595e5cb6872cf6c03fe61c105ce7f805e2bcb1c946730c224202e04",
+  "results": {
+    "compact": {
+      "blocked_patterns": {
+        "[]": 80,
+        "[94]": 40
+      },
+      "by_unit_and_model": {
+        "48:96->96": 50,
+        "48:97->96": 6,
+        "49:96->96": 21,
+        "49:97->96": 3,
+        "49:98->98": 37,
+        "49:99->98": 3
+      },
+      "median_cpu_ms": [
+        24.72849850000003,
+        26.90216649999977
+      ],
+      "wtl": [
+        12,
+        108,
+        0
+      ],
+      "transitions": {
+        "96->96": 71,
+        "97->96": 9,
+        "98->98": 37,
+        "99->98": 3
+      },
+      "median_compile_ms": [
+        24.726286000031905,
+        26.898864000003186
+      ],
+      "mean_steps": [
+        96.76666666666667,
+        96.66666666666667
+      ],
+      "original": {
+        "sites": [
+          8,
+          22,
+          26,
+          10,
+          12
+        ],
+        "original": true,
+        "scmr_slots": 48,
+        "unit_sha256": "83258390710bed4720554eda3b46875975121d78a04cd530667f4abf9cbcebba",
+        "logical_hashes": [
+          "323da2312c707cb1c3d98324bd62be308caf5327fc4f0021427e12e54318ecf7",
+          "323da2312c707cb1c3d98324bd62be308caf5327fc4f0021427e12e54318ecf7"
+        ],
+        "blocked": [],
+        "baseline": {
+          "time_step": 96,
+          "event_sha256": "1742c4259efc89e6408d47128974e33d8c09d02e3d51caa89aaf9326c4084b7c",
+          "bends": 24,
+          "vertices": 169,
+          "protected_idle": 282
+        },
+        "certified": {
+          "time_step": 96,
+          "event_sha256": "1742c4259efc89e6408d47128974e33d8c09d02e3d51caa89aaf9326c4084b7c",
+          "bends": 24,
+          "vertices": 169,
+          "protected_idle": 282
+        },
+        "timing": {
+          "native": {
+            "compile_wall_s": 0.02464185799999541,
+            "compile_cpu_s": 0.024642897999999747,
+            "driver_inclusive_s": 0.012282064000032733,
+            "native_routing_exclusive_s": 0.005014780000237806,
+            "scorer_s": 2.049999977771222e-06,
+            "native_clock_s": 0.0072652339998171556,
+            "pair_analysis_s": 0.0,
+            "witness_lowering_s": 0.0,
+            "lowering_s": 0.0072652339998171556,
+            "other_s": 0.012359793999962676
+          },
+          "native_plus_certificate": {
+            "compile_wall_s": 0.025266475000023547,
+            "compile_cpu_s": 0.02526977600000002,
+            "driver_inclusive_s": 0.010655842000005578,
+            "native_routing_exclusive_s": 0.004139031000022442,
+            "scorer_s": 1.8950000821860158e-06,
+            "native_clock_s": 0.00651491599990095,
+            "pair_analysis_s": 0.001257474999988517,
+            "witness_lowering_s": 0.0,
+            "lowering_s": 0.00651491599990095,
+            "other_s": 0.013353158000029453
+          }
+        }
+      }
+    },
+    "square_sparse": {
+      "blocked_patterns": {
+        "[]": 120
+      },
+      "by_unit_and_model": {
+        "48:96->96": 120
+      },
+      "median_cpu_ms": [
+        30.845558499997594,
+        33.043701500000466
+      ],
+      "wtl": [
+        0,
+        120,
+        0
+      ],
+      "transitions": {
+        "96->96": 120
+      },
+      "median_compile_ms": [
+        30.853438500002994,
+        33.04544800002418
+      ],
+      "mean_steps": [
+        96.0,
+        96.0
+      ],
+      "original": {
+        "sites": [
+          20,
+          38,
+          56,
+          60,
+          40
+        ],
+        "original": true,
+        "scmr_slots": 48,
+        "unit_sha256": "d0d4beb136a7accd3cdb91f581828fa2238c45ec9ae6ef6350353f97b25b3142",
+        "logical_hashes": [
+          "323da2312c707cb1c3d98324bd62be308caf5327fc4f0021427e12e54318ecf7",
+          "323da2312c707cb1c3d98324bd62be308caf5327fc4f0021427e12e54318ecf7"
+        ],
+        "blocked": [],
+        "baseline": {
+          "time_step": 96,
+          "event_sha256": "b00833e100e69fb764cf28797e0b1c4905fbe7e1087d1680c393d2207733e61f",
+          "bends": 21,
+          "vertices": 169,
+          "protected_idle": 282
+        },
+        "certified": {
+          "time_step": 96,
+          "event_sha256": "b00833e100e69fb764cf28797e0b1c4905fbe7e1087d1680c393d2207733e61f",
+          "bends": 21,
+          "vertices": 169,
+          "protected_idle": 282
+        },
+        "timing": {
+          "native_plus_certificate": {
+            "compile_wall_s": 0.03576110599999538,
+            "compile_cpu_s": 0.035575779000000196,
+            "driver_inclusive_s": 0.022043225999993865,
+            "native_routing_exclusive_s": 0.01108613300016259,
+            "scorer_s": 2.1299999843904516e-06,
+            "native_clock_s": 0.010954962999846884,
+            "pair_analysis_s": 0.001510036000013315,
+            "witness_lowering_s": 0.0,
+            "lowering_s": 0.010954962999846884,
+            "other_s": 0.0122078439999882
+          },
+          "native": {
+            "compile_wall_s": 0.024630444000024454,
+            "compile_cpu_s": 0.024623694999998946,
+            "driver_inclusive_s": 0.013052964999985761,
+            "native_routing_exclusive_s": 0.004890914000327484,
+            "scorer_s": 1.7819999698076572e-06,
+            "native_clock_s": 0.00816026899968847,
+            "pair_analysis_s": 0.0,
+            "witness_lowering_s": 0.0,
+            "lowering_s": 0.00816026899968847,
+            "other_s": 0.011577479000038693
+          }
+        }
+      }
+    }
+  },
+  "controls_wall_s": 2.2275553650000006,
+  "independent_audit_s": 8.602837085999397,
+  "uncalibrated": {
+    "ls_tau": null,
+    "h_layers": null,
+    "template_blocks_z": null,
+    "qec_rounds": null,
+    "stim_ticks": null,
+    "nanoseconds": null,
+    "physical_makespan": null
+  },
+  "new_shots": 0,
+  "mu": 0,
+  "manifest_sha256": "f258a90a357d176cdc6e37564762f9b03658bddaff73612636b871460ab430f8",
+  "raw_sha256": "2aab35d3d2a00f38bfac78fc4a76cf665778c0318ef194b5404635b2bc830f68"
+}

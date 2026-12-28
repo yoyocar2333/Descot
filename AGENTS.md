@@ -1,5 +1,9 @@
 # Research continuity
 
+## Fixed placement and routing (2026-12-29)
+
+Prioritize basic placement and routing per the latest feedback. Read [the complete correction experiment](results/placement_windows_2026-12-29/README_ZH.md) and replay experiment.py and isolate.py there. Both native assignments already take 96 TA steps. With the same five occupied sites per board, 12 of 120 Compact assignments save one step and all SquareSparse assignments tie. Retain the default. The 96/98 bounds assume static data sites, H flips and no explicit movement or rotation. Next freeze a causal S-dagger helper decision using only the current CX frontier and free Z neighbors. Preserve existing concurrency, full costs and unbounded controls. Keep archived supply investigations secondary. Development only, no hard-coded IDs, no held-out access or physical claims, mu=0.
+
 ## Actual consumer deadlines (2026-12-28)
 
 Read [the frozen Fresh delivery witnesses](results/consumer_slack_2026-12-28/README_ZH.md). Replay slack.py --saved-bus. All three first cross-consumers are two steps earlier but only two plans finish earlier. The bypass uniform SquareSparse adder finishes 913 vs 879. Its #154 cannot wait, while #161 can wait four steps before CX #165 pushes #367 on tiles 110/111. Next trace the first lost progress downstream of #154 on both complete assignments and retain the opposite grid cases. Offline slack is not a prospective score. Keep actual site production and tagged decoder times as open requirements. No tuning, new caps, held-out access, noisy runs or default changes. Keep mu=0.
