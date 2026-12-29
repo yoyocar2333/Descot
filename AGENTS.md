@@ -1,5 +1,9 @@
 # Research continuity
 
+## Causal phase helper (2026-12-30)
+
+Read [the online helper ablation](results/causal_helper_2026-12-30/README_ZH.md). Replay run_helper.py. On the same complete development source, an alternate free Z neighbor recovers 8 of 12 avoidable steps. Yielding once when only the independent CX can proceed recovers the other 4. Both original placements remain 96. Keep the default and all controls. Next freeze a mapping tie-break over the native swap neighborhood without offline labels. Retain no-swap and equal-budget native controls across both full 120-assignment sets, measure placement costs, account for regressions, and separate the 40 constrained Compact assignments after scheduling only. No held-out reuse, physical inference, supply tuning or shots. Keep mu=0.
+
 ## Fixed placement and routing (2026-12-29)
 
 Prioritize basic placement and routing per the latest feedback. Read [the complete correction experiment](results/placement_windows_2026-12-29/README_ZH.md) and replay experiment.py and isolate.py there. Both native assignments already take 96 TA steps. With the same five occupied sites per board, 12 of 120 Compact assignments save one step and all SquareSparse assignments tie. Retain the default. The 96/98 bounds assume static data sites, H flips and no explicit movement or rotation. Next freeze a causal S-dagger helper decision using only the current CX frontier and free Z neighbors. Preserve existing concurrency, full costs and unbounded controls. Keep archived supply investigations secondary. Development only, no hard-coded IDs, no held-out access or physical claims, mu=0.

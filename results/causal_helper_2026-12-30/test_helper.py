@@ -7,7 +7,7 @@ import pytest
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path[:0] = [str(ROOT), str(HERE)]
-from audit import audit, distance
+from phase_audit import audit, distance
 from helper import LivePhase, isolated_clock
 from native_trace import load_router
 from ta_cost.model import TileClock

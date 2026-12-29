@@ -1,5 +1,7 @@
 # 程式導覽與原碼差異
 
+[S† 和 CX 如何共用空格](../results/causal_helper_2026-12-30/README_ZH.md) · [兩行時鐘改動](../results/causal_helper_2026-12-30/local.patch) · [即時選擇](../results/causal_helper_2026-12-30/helper.py) · [獨立查核](../results/causal_helper_2026-12-30/phase_audit.py)
+
 [固定位置的並行條件與最短時間](../results/placement_windows_2026-12-29/README_ZH.md) · [原生路由後的檢查程式](../results/placement_windows_2026-12-29/windows.py) · [獨立驗證](../results/placement_windows_2026-12-29/flow.py)
 
 [T 聯合量測與工廠重試](../reviews/peer_supply_2026-12-15/README_ZH.md) · [Joint 程式](../reviews/peer_supply_2026-12-15/joint.py)。隔離檢驗同步走廊與機率供應，保留逐格版本。

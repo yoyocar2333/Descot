@@ -15,7 +15,7 @@ HERE = Path(__file__).resolve().parent
 OLD = HERE.parent/"placement_windows_2026-12-29"
 ex = SimpleNamespace(**runpy.run_path(str(OLD/"experiment.py")))
 sys.path.insert(0, str(HERE))
-from audit import audit, require
+from phase_audit import audit, require
 from helper import LivePhase, isolated_clock
 
 PIN = HERE/"design.json"
@@ -36,7 +36,7 @@ def inputs():
         require(program == json.loads((ex.BASE/k/"program.json").read_text())
                 and program["operations"] == c["program"]["operations"], "complete DAG")
         c["full"] = program
-    files = ["design.json","helper.py","local.patch","audit.py","run_helper.py","test_helper.py"]
+    files = ["design.json","helper.py","local.patch","phase_audit.py","run_helper.py","test_helper.py"]
     return cases, dict(base=base, files={f:ex.sha((HERE/f).read_bytes()) for f in files},
                        inherited=ex.ta.code_hashes(), trace=ex.sha((ex.ROOT/"patches/wisq-native-trace-v1.patch").read_bytes()))
 
@@ -106,7 +106,7 @@ def verify_row(case, sites, unit, runs, previous):
     require(runs["native"]["clock"] == previous["baseline"] and
             runs["native"]["search"] == previous["native_search"], "old native schedule")
     bound = previous["proof"]["bound"]
-    row = dict(sites=sites, original=tuple(dict(case["mapping"])[q] for q in range(len(sites)))==sites,
+    row = dict(sites=list(sites), original=tuple(dict(case["mapping"])[q] for q in range(len(sites)))==sites,
                scmr_slots=len(unit["steps"]), unit_sha256=unit["schedule_sha256"], certified=bound)
     for arm in ARMS:
         data = runs[arm]
@@ -163,7 +163,12 @@ def summarize(rows):
 
 
 def verify(target, cases, manifest):
-    require(json.loads((target/"manifest.json").read_text()) == manifest, "code manifest")
+    recorded = json.loads((target/"manifest.json").read_text())
+    if recorded != manifest:
+        # Only the archived run predates the namespace and JSON reader fixes.
+        versions = json.loads((HERE/"readback.json").read_text())
+        require(ex.digest(recorded) == versions["as_run"] and ex.digest(manifest) == versions["reader"],
+                "code manifest")
     rows = {k:[] for k in cases}
     raw = target/"raw.jsonl.xz"
     with lzma.open(raw,"rt") as new, lzma.open(OLD/"raw.jsonl.xz","rt") as old:
@@ -174,7 +179,7 @@ def verify(target, cases, manifest):
             rows[k].append(verify_row(cases[k],sites,unit,runs,previous))
     require(all(len(group)==120 for group in rows.values()), "incomplete")
     return dict(accepted=sum(map(len,rows.values())), rejected=0, rows_sha256=ex.digest(rows),
-                raw_sha256=ex.sha(raw.read_bytes()), manifest_sha256=ex.digest(manifest),
+                raw_sha256=ex.sha(raw.read_bytes()), manifest_sha256=ex.digest(recorded),
                 results={k:summarize(v) for k,v in rows.items()}, mu=0, new_shots=0,
                 uncalibrated=dict(ls_tau=None,h_layers=None,template_blocks_z=None,qec_rounds=None,
                                   stim_ticks=None,nanoseconds=None,physical_makespan=None))
@@ -193,6 +198,9 @@ if __name__ == "__main__":
     args = parser.parse_args()
     cases, manifest = inputs()
     target = args.run[0] if args.run else args.replay
+    if not args.run and target.resolve() == HERE:
+        require(ex.sha((target/"summary.json").read_bytes()) ==
+                json.loads((HERE/"readback.json").read_text())["summary_sha256"], "archive digest")
     if args.run:
         elapsed = execute(*args.run,cases,manifest)
     start = perf_counter()
