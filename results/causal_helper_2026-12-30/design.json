@@ -1,0 +1,49 @@
+{
+  "base": "d8b07e1f46cfc3d61dc673847476527a0e5b63c5",
+  "scope": "Development only. One already seen complete QASMBench source, two native boards. Static sites with H flips, no explicit rotations/moves, no supply optimization, no caps on routing resources.",
+  "wisq": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+  "source": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+  "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+  "profile_sha256": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+  "protocols": {
+    "compact": "268b9ea1b66f550645e2e3255805bd8d104bd77ede9f6fd74e5962566a801ef4",
+    "square_sparse": "100160c26ca8b202fe93bb230b125910f8fe15169dba63e801e4b09e0778c42b"
+  },
+  "assignments": "For each layout, all 120 lexicographic permutations of its five occupied sites. Reserve all original factory sites and preserve all 119 instructions. Native placements separate. No extra cap.",
+  "control": "For every assignment, unmodified unit and TA patches off, compare full schedules, counts, RNG. Check archived hashes on both original assignments before timing.",
+  "seed": 1,
+  "search": {
+    "temperature": 10,
+    "cooling": 0.1,
+    "termination": 0.1,
+    "order_fraction": 1,
+    "initial": "random",
+    "reward": "criticality",
+    "take_first_ms": false,
+    "timeout_s": 300,
+    "model_steps": 10000
+  },
+  "acceptance": {
+    "cpu_seconds_per_arm": 1,
+    "wall_seconds_per_arm": 5,
+    "rule": "Post-return admission, not preemption or equal consumption. No retries. Stop on hash, logic, feasibility or control mismatch. Report every rejection and no partial comparison."
+  },
+  "prior_table_sha256": "487a6d7187d7a801f5781fab01c5d0ffd08debec4cf1974a2a6dc5e3558fc447",
+  "shots": 0,
+  "mu": 0,
+  "prior_files": {
+    "design.json": "ada460862afe64b37fe61feb9a697dbb55e9afc62417853d5d5b02fe368d3d60",
+    "manifest.json": "13218e7ddfa326ce50bec2be9175843f7db7c9e09f35036c5939cacc6292fc3e",
+    "summary.json": "edf33ad0a4bf08d35c1373d5eabe910da8514692e236783a367aea0f084af9c8",
+    "raw.jsonl.xz": "2aab35d3d2a00f38bfac78fc4a76cf665778c0318ef194b5404635b2bc830f68"
+  },
+  "arms": [
+    "native",
+    "alternate",
+    "yield_once"
+  ],
+  "hypothesis": "Only consider S-dagger, in source ASAP order. For exactly one currently dependency-ready independent CX, test end-to-end connectivity using live ports, active locks and free Z helpers in original order. If native first helper works, keep it. Else use the first compatible free helper. No CX ready, multiple ready or no free helper: retain native behavior.",
+  "ablation": "alternate never defers. yield_once additionally lets CX go first only if no free helper is compatible but CX alone can route. Defer that phase at most once, then take first free helper. Do not consult later operations, offline bounds or particular gate/site IDs. Keep original enumeration/SA, mapping, order reward, all complete native baselines; no best-of selection.",
+  "timing": "One warm compile per arm, rotating arm order by permutation index modulo three, serial. Same driver knobs, unit checks before any timed arm. Measure wall and CPU from complete frontend to complete event record, including probes. Exclude imports/worktrees, initial fixed mappings, I/O and independent verification. No restart, tuning or seed change.",
+  "endpoints": "WTL on complete TA makespan vs native and vs alternate per board. Report original placements separately, remaining gap to frozen minimum for every assignment only after scheduling, changes in routes and compile medians. Replay all logical, occupancy and timing checks; stop on a mismatch or rejection. No promotion based on this one source."
+}
