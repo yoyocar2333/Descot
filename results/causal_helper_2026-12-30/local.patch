@@ -1,0 +1,9 @@
+--- a/model.py
++++ b/model.py
+@@ -168,4 +168,6 @@
+                 if name in {'s', 'sdg'}:
+                     helper = next((p for p in self.ports(qs[0], 'Z') if self.free(p, self.now, self.now + 1, owner)), None)
++                    if helper is not None and name == 'sdg':
++                        helper = self.choose_sdg(op, helper)
+                     if helper is None:
+                         continue

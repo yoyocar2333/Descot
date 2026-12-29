@@ -1,0 +1,439 @@
+{
+  "results_and_hashes": {
+    "accepted": 240,
+    "rejected": 0,
+    "rows_sha256": "85e509e888691fd515eba8e12d1ad11d879a345d342c03df812aef7047a34bff",
+    "raw_sha256": "f4cdac0775593e1379c81c22b9cb6530379eca2c9ad3c7037b3d75ffcfc8c99e",
+    "manifest_sha256": "afc2ce87a7d6bd626330b8d2e59a2793f6d73e588dc40a0479fee115047931d1",
+    "results": {
+      "compact": {
+        "original": {
+          "sites": [
+            8,
+            22,
+            26,
+            10,
+            12
+          ],
+          "original": true,
+          "scmr_slots": 48,
+          "unit_sha256": "83258390710bed4720554eda3b46875975121d78a04cd530667f4abf9cbcebba",
+          "certified": 96,
+          "native": {
+            "time_step": 96,
+            "event_sha256": "1742c4259efc89e6408d47128974e33d8c09d02e3d51caa89aaf9326c4084b7c",
+            "bends": 24,
+            "vertices": 169,
+            "protected_idle": 282,
+            "timing": {
+              "compile_wall_s": 0.0455987710000727,
+              "compile_cpu_s": 0.04547325799999946,
+              "driver_inclusive_s": 0.013879483999971853,
+              "native_routing_exclusive_s": 0.004178384000056212,
+              "scorer_s": 2.362000032007927e-06,
+              "native_clock_s": 0.009698737999883633,
+              "pair_analysis_s": 0.0,
+              "witness_lowering_s": 0.0,
+              "lowering_s": 0.009698737999883633,
+              "other_s": 0.03171928700010085,
+              "helper_s": 0.0
+            },
+            "logical": "323da2312c707cb1c3d98324bd62be308caf5327fc4f0021427e12e54318ecf7",
+            "search_sha256": "6edf980c4d041ebb5252b06ba1b6c0ccb50570b90c0086b0ac16e4cc9bbf6bf4",
+            "routes": "a6094e77def9aaf4a60ab2f15eb234d51ebc4f7c4f98682fd7f98df4260af671",
+            "orders": 50,
+            "gate_calls": 102,
+            "probes": 0,
+            "choices": 0,
+            "swaps": 0,
+            "yields": 0
+          },
+          "alternate": {
+            "time_step": 96,
+            "event_sha256": "1742c4259efc89e6408d47128974e33d8c09d02e3d51caa89aaf9326c4084b7c",
+            "bends": 24,
+            "vertices": 169,
+            "protected_idle": 282,
+            "timing": {
+              "compile_wall_s": 0.04747725000004266,
+              "compile_cpu_s": 0.04747666199999934,
+              "driver_inclusive_s": 0.026881870000011077,
+              "native_routing_exclusive_s": 0.011537073000113196,
+              "scorer_s": 2.97400004001247e-06,
+              "native_clock_s": 0.015341822999857868,
+              "pair_analysis_s": 0.0,
+              "witness_lowering_s": 0.0,
+              "lowering_s": 0.015260322999893106,
+              "other_s": 0.020595380000031582,
+              "helper_s": 8.149999996476254e-05
+            },
+            "logical": "323da2312c707cb1c3d98324bd62be308caf5327fc4f0021427e12e54318ecf7",
+            "search_sha256": "e78c14118dcd123c1e49bd07cbe5913b0ba3bdd2e7a1dfb06fa1308921d0f17f",
+            "routes": "a6094e77def9aaf4a60ab2f15eb234d51ebc4f7c4f98682fd7f98df4260af671",
+            "orders": 50,
+            "gate_calls": 104,
+            "probes": 2,
+            "choices": 2,
+            "swaps": 0,
+            "yields": 0
+          },
+          "yield_once": {
+            "time_step": 96,
+            "event_sha256": "1742c4259efc89e6408d47128974e33d8c09d02e3d51caa89aaf9326c4084b7c",
+            "bends": 24,
+            "vertices": 169,
+            "protected_idle": 282,
+            "timing": {
+              "compile_wall_s": 0.08136473499996555,
+              "compile_cpu_s": 0.08136594400000163,
+              "driver_inclusive_s": 0.02913993099991785,
+              "native_routing_exclusive_s": 0.009751886999993076,
+              "scorer_s": 3.1559999342789524e-06,
+              "native_clock_s": 0.019384887999990497,
+              "pair_analysis_s": 0.0,
+              "witness_lowering_s": 0.0,
+              "lowering_s": 0.018386241000030168,
+              "other_s": 0.0522248040000477,
+              "helper_s": 0.0009986469999603287
+            },
+            "logical": "323da2312c707cb1c3d98324bd62be308caf5327fc4f0021427e12e54318ecf7",
+            "search_sha256": "e78c14118dcd123c1e49bd07cbe5913b0ba3bdd2e7a1dfb06fa1308921d0f17f",
+            "routes": "a6094e77def9aaf4a60ab2f15eb234d51ebc4f7c4f98682fd7f98df4260af671",
+            "orders": 50,
+            "gate_calls": 104,
+            "probes": 2,
+            "choices": 2,
+            "swaps": 0,
+            "yields": 0
+          }
+        },
+        "n": 120,
+        "native": {
+          "mean_steps": 96.76666666666667,
+          "gap_hist": {
+            "0": 108,
+            "1": 12
+          },
+          "path_changed": 0,
+          "totals": {
+            "orders": 6208,
+            "gate_calls": 12960,
+            "probes": 0,
+            "choices": 0,
+            "swaps": 0,
+            "yields": 0
+          },
+          "median_ms": {
+            "compile_wall_s": 35.104346999958125,
+            "compile_cpu_s": 35.090531499999855,
+            "native_routing_exclusive_s": 5.665811000596932,
+            "scorer_s": 0.0024085001086859847,
+            "helper_s": 0.0,
+            "lowering_s": 9.932963999517597
+          }
+        },
+        "alternate": {
+          "mean_steps": 96.7,
+          "gap_hist": {
+            "0": 116,
+            "1": 4
+          },
+          "path_changed": 0,
+          "totals": {
+            "orders": 6208,
+            "gate_calls": 13204,
+            "probes": 252,
+            "choices": 240,
+            "swaps": 8,
+            "yields": 0
+          },
+          "median_ms": {
+            "compile_wall_s": 35.976532500058056,
+            "compile_cpu_s": 35.97987150000037,
+            "native_routing_exclusive_s": 5.98571999989872,
+            "scorer_s": 0.0023930001589178573,
+            "helper_s": 0.07682400001840506,
+            "lowering_s": 9.54449949966829
+          }
+        },
+        "yield_once": {
+          "mean_steps": 96.66666666666667,
+          "gap_hist": {
+            "0": 120
+          },
+          "path_changed": 0,
+          "totals": {
+            "orders": 6208,
+            "gate_calls": 13204,
+            "probes": 256,
+            "choices": 240,
+            "swaps": 8,
+            "yields": 4
+          },
+          "median_ms": {
+            "compile_wall_s": 36.66224199997714,
+            "compile_cpu_s": 36.57171299999895,
+            "native_routing_exclusive_s": 6.201124500307742,
+            "scorer_s": 0.002324000092812639,
+            "helper_s": 0.07408499999428386,
+            "lowering_s": 9.590103000391537
+          }
+        },
+        "native_to_alternate": {
+          "wtl": [
+            8,
+            112,
+            0
+          ],
+          "transitions": {
+            "96->96": 71,
+            "97->96": 5,
+            "97->97": 4,
+            "98->98": 37,
+            "99->98": 3
+          }
+        },
+        "native_to_yield_once": {
+          "wtl": [
+            12,
+            108,
+            0
+          ],
+          "transitions": {
+            "96->96": 71,
+            "97->96": 9,
+            "98->98": 37,
+            "99->98": 3
+          }
+        },
+        "alternate_to_yield_once": {
+          "wtl": [
+            4,
+            116,
+            0
+          ],
+          "transitions": {
+            "96->96": 76,
+            "97->96": 4,
+            "98->98": 40
+          }
+        }
+      },
+      "square_sparse": {
+        "original": {
+          "sites": [
+            20,
+            38,
+            56,
+            60,
+            40
+          ],
+          "original": true,
+          "scmr_slots": 48,
+          "unit_sha256": "d0d4beb136a7accd3cdb91f581828fa2238c45ec9ae6ef6350353f97b25b3142",
+          "certified": 96,
+          "native": {
+            "time_step": 96,
+            "event_sha256": "b00833e100e69fb764cf28797e0b1c4905fbe7e1087d1680c393d2207733e61f",
+            "bends": 21,
+            "vertices": 169,
+            "protected_idle": 282,
+            "timing": {
+              "compile_wall_s": 0.06703315799995835,
+              "compile_cpu_s": 0.06703146099999913,
+              "driver_inclusive_s": 0.025388199000076384,
+              "native_routing_exclusive_s": 0.010109141999805615,
+              "scorer_s": 1.963000045179797e-06,
+              "native_clock_s": 0.015277094000225588,
+              "pair_analysis_s": 0.0,
+              "witness_lowering_s": 0.0,
+              "lowering_s": 0.015277094000225588,
+              "other_s": 0.041644958999881965,
+              "helper_s": 0.0
+            },
+            "logical": "323da2312c707cb1c3d98324bd62be308caf5327fc4f0021427e12e54318ecf7",
+            "search_sha256": "c0c6f173d5c89f3505280519c8c6db0e3222d02b5cfb087253b73c7b02d1e4a2",
+            "routes": "6df8b028a2bc6e1df63cd1aee38cca89bf707ed1248333d461534bbc6032a4fd",
+            "orders": 50,
+            "gate_calls": 102,
+            "probes": 0,
+            "choices": 0,
+            "swaps": 0,
+            "yields": 0
+          },
+          "alternate": {
+            "time_step": 96,
+            "event_sha256": "b00833e100e69fb764cf28797e0b1c4905fbe7e1087d1680c393d2207733e61f",
+            "bends": 21,
+            "vertices": 169,
+            "protected_idle": 282,
+            "timing": {
+              "compile_wall_s": 0.048956026000041675,
+              "compile_cpu_s": 0.04896066400000265,
+              "driver_inclusive_s": 0.02232345599998098,
+              "native_routing_exclusive_s": 0.007635161000507651,
+              "scorer_s": 1.9729999394257902e-06,
+              "native_clock_s": 0.014686321999533902,
+              "pair_analysis_s": 0.0,
+              "witness_lowering_s": 0.0,
+              "lowering_s": 0.014557781999542385,
+              "other_s": 0.026632570000060696,
+              "helper_s": 0.0001285399999915171
+            },
+            "logical": "323da2312c707cb1c3d98324bd62be308caf5327fc4f0021427e12e54318ecf7",
+            "search_sha256": "1d709bf393f76aeee6a50bca574b2f32981efe7d04af0f0d78947d94c79e9b5d",
+            "routes": "6df8b028a2bc6e1df63cd1aee38cca89bf707ed1248333d461534bbc6032a4fd",
+            "orders": 50,
+            "gate_calls": 104,
+            "probes": 2,
+            "choices": 2,
+            "swaps": 0,
+            "yields": 0
+          },
+          "yield_once": {
+            "time_step": 96,
+            "event_sha256": "b00833e100e69fb764cf28797e0b1c4905fbe7e1087d1680c393d2207733e61f",
+            "bends": 21,
+            "vertices": 169,
+            "protected_idle": 282,
+            "timing": {
+              "compile_wall_s": 0.05207200400002421,
+              "compile_cpu_s": 0.05206289299999867,
+              "driver_inclusive_s": 0.02539699700002984,
+              "native_routing_exclusive_s": 0.011333463000596566,
+              "scorer_s": 1.991999965866853e-06,
+              "native_clock_s": 0.014061541999467408,
+              "pair_analysis_s": 0.0,
+              "witness_lowering_s": 0.0,
+              "lowering_s": 0.013965569999413674,
+              "other_s": 0.026675006999994366,
+              "helper_s": 9.597200005373452e-05
+            },
+            "logical": "323da2312c707cb1c3d98324bd62be308caf5327fc4f0021427e12e54318ecf7",
+            "search_sha256": "1d709bf393f76aeee6a50bca574b2f32981efe7d04af0f0d78947d94c79e9b5d",
+            "routes": "6df8b028a2bc6e1df63cd1aee38cca89bf707ed1248333d461534bbc6032a4fd",
+            "orders": 50,
+            "gate_calls": 104,
+            "probes": 2,
+            "choices": 2,
+            "swaps": 0,
+            "yields": 0
+          }
+        },
+        "n": 120,
+        "native": {
+          "mean_steps": 96.0,
+          "gap_hist": {
+            "0": 120
+          },
+          "path_changed": 0,
+          "totals": {
+            "orders": 6000,
+            "gate_calls": 12240,
+            "probes": 0,
+            "choices": 0,
+            "swaps": 0,
+            "yields": 0
+          },
+          "median_ms": {
+            "compile_wall_s": 50.82201000004716,
+            "compile_cpu_s": 50.60844700000189,
+            "native_routing_exclusive_s": 10.065264499417026,
+            "scorer_s": 0.00219850005578337,
+            "helper_s": 0.0,
+            "lowering_s": 15.118970499770512
+          }
+        },
+        "alternate": {
+          "mean_steps": 96.0,
+          "gap_hist": {
+            "0": 120
+          },
+          "path_changed": 0,
+          "totals": {
+            "orders": 6000,
+            "gate_calls": 12480,
+            "probes": 240,
+            "choices": 240,
+            "swaps": 0,
+            "yields": 0
+          },
+          "median_ms": {
+            "compile_wall_s": 51.888124999948104,
+            "compile_cpu_s": 51.88815299999838,
+            "native_routing_exclusive_s": 9.785197500207232,
+            "scorer_s": 0.002168499975141458,
+            "helper_s": 0.1319804999866392,
+            "lowering_s": 14.941279999789003
+          }
+        },
+        "yield_once": {
+          "mean_steps": 96.0,
+          "gap_hist": {
+            "0": 120
+          },
+          "path_changed": 0,
+          "totals": {
+            "orders": 6000,
+            "gate_calls": 12480,
+            "probes": 240,
+            "choices": 240,
+            "swaps": 0,
+            "yields": 0
+          },
+          "median_ms": {
+            "compile_wall_s": 48.07965000003378,
+            "compile_cpu_s": 47.57951999999932,
+            "native_routing_exclusive_s": 9.670230499750687,
+            "scorer_s": 0.002172999984395574,
+            "helper_s": 0.13429400001996328,
+            "lowering_s": 14.288688000192451
+          }
+        },
+        "native_to_alternate": {
+          "wtl": [
+            0,
+            120,
+            0
+          ],
+          "transitions": {
+            "96->96": 120
+          }
+        },
+        "native_to_yield_once": {
+          "wtl": [
+            0,
+            120,
+            0
+          ],
+          "transitions": {
+            "96->96": 120
+          }
+        },
+        "alternate_to_yield_once": {
+          "wtl": [
+            0,
+            120,
+            0
+          ],
+          "transitions": {
+            "96->96": 120
+          }
+        }
+      }
+    },
+    "mu": 0,
+    "new_shots": 0,
+    "uncalibrated": {
+      "ls_tau": null,
+      "h_layers": null,
+      "template_blocks_z": null,
+      "qec_rounds": null,
+      "stim_ticks": null,
+      "nanoseconds": null,
+      "physical_makespan": null
+    }
+  },
+  "unit_wall_s": 5.052007312000001,
+  "independent_audit_wall_s": 17.594588930999976
+}
