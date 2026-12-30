@@ -1,5 +1,9 @@
 # Research continuity
 
+## Native placement ties (2026-12-31)
+
+Read [the full placement comparison](results/placement_ties_2026-12-31/README_ZH.md) and replay run_ties.py. Both original placements remain 96 TA steps. On the complete development circuit with yield_once, probing independent CX pairs resolves all 40 constrained Compact starts from 98 to 96. Using H parity changes 40 placements instead of 64 with fixed axes, with no extra makespan win. SquareSparse ties throughout. Keep defaults. Next freeze the transfer test on already seen complete sources, especially where the native overlap objective is active. Preserve equal budget controls, score ablations, regressions, null conversions and the support denominator. No held-out reuse, supply tuning, shots or physical claims. Keep mu=0.
+
 ## Causal phase helper (2026-12-30)
 
 Read [the online helper ablation](results/causal_helper_2026-12-30/README_ZH.md). Replay run_helper.py. On the same complete development source, an alternate free Z neighbor recovers 8 of 12 avoidable steps. Yielding once when only the independent CX can proceed recovers the other 4. Both original placements remain 96. Keep the default and all controls. Next freeze a mapping tie-break over the native swap neighborhood without offline labels. Retain no-swap and equal-budget native controls across both full 120-assignment sets, measure placement costs, account for regressions, and separate the 40 constrained Compact assignments after scheduling only. No held-out reuse, physical inference, supply tuning or shots. Keep mu=0.

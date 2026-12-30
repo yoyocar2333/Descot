@@ -1,0 +1,12 @@
+--- a/src/wisq/phased_graph.py
++++ b/src/wisq/phased_graph.py
+@@ -223,3 +223,3 @@
+
+-def sim_anneal(mapping, phased_graphs_fast, arch, retain_history, temperature=100, cooling_rate=0.1, termination_temp=0.1, timeout=3600):
++def sim_anneal(mapping, phased_graphs_fast, arch, retain_history, temperature=100, cooling_rate=0.1, termination_temp=0.1, timeout=3600, resolve=None):
+     current_mapping = mapping.copy()
+@@ -258,2 +258,4 @@
+     else:
++        if resolve is not None:
++            return resolve(best_mapping, phased_graphs_fast, arch)
+         return best_mapping, best_overlaps

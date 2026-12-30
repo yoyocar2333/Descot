@@ -1,5 +1,7 @@
 # 程式導覽與原碼差異
 
+[原生擺放平手時怎麼選](../results/placement_ties_2026-12-31/README_ZH.md) · [原生 mapper 差異](../results/placement_ties_2026-12-31/mapper.patch) · [兩條 CX 試走](../results/placement_ties_2026-12-31/placement.py) · [獨立讀回](../results/placement_ties_2026-12-31/check_ties.py)
+
 [S† 和 CX 如何共用空格](../results/causal_helper_2026-12-30/README_ZH.md) · [兩行時鐘改動](../results/causal_helper_2026-12-30/local.patch) · [即時選擇](../results/causal_helper_2026-12-30/helper.py) · [獨立查核](../results/causal_helper_2026-12-30/phase_audit.py)
 
 [固定位置的並行條件與最短時間](../results/placement_windows_2026-12-29/README_ZH.md) · [原生路由後的檢查程式](../results/placement_windows_2026-12-29/windows.py) · [獨立驗證](../results/placement_windows_2026-12-29/flow.py)
