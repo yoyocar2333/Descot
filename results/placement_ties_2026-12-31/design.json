@@ -1,0 +1,72 @@
+{
+  "base": "0c29d53bd397201a70a4aeeb8aff7c0a9f180ae1",
+  "scope": "One previously inspected complete development source only. Five fixed data locations per architecture. No change to default, no outcome-based selection. The complete program is parsed independently in each timed arm.",
+  "source": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+  "source_sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+  "profile_sha256": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+  "wisq": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+  "protocols": {
+    "compact": "268b9ea1b66f550645e2e3255805bd8d104bd77ede9f6fd74e5962566a801ef4",
+    "square_sparse": "100160c26ca8b202fe93bb230b125910f8fe15169dba63e801e4b09e0778c42b"
+  },
+  "assignments": "For each layout, all 120 lexicographic permutations of its five occupied sites. Reserve all original factory sites and preserve all 119 instructions. Native placements separate. No extra cap.",
+  "control": "For every assignment, unmodified unit and TA patches off, compare full schedules, counts, RNG. Check archived hashes on both original assignments before timing.",
+  "seed": 1,
+  "search": {
+    "temperature": 10,
+    "cooling": 0.1,
+    "termination": 0.1,
+    "order_fraction": 1,
+    "initial": "random",
+    "reward": "criticality",
+    "take_first_ms": false,
+    "timeout_s": 300,
+    "model_steps": 10000
+  },
+  "shots": 0,
+  "mu": 0,
+  "prior": {
+    "design.json": "df51206c4757c69a6dd57beade257f0c1b9a448d8fa1c2e1c551a9c1638d85ca",
+    "readback.json": "ba7bc89ee6dfe37276dbf07e36d9c8f44eda6160667d8f5515ae880aa259fe46",
+    "summary.json": "706445d151d53d48088a915007e81b8596120ba3a284dfe0c3f1745a1d9d505e",
+    "raw.jsonl.xz": "f4cdac0775593e1379c81c22b9cb6530379eca2c9ad3c7037b3d75ffcfc8c99e"
+  },
+  "original_files": {
+    "phased_graph.py": "2ae2f5c746cf7fa44d8790cdcb14b83c4d450ce542a8c7fa71aef379e7e60d96",
+    "architecture.py": "b9644f9743802b3004d949d408eabc88513381d0177f394a77094f4dd7a9262b",
+    "sarouting.py": "0217c7b3c19b4f7f36e4832bf2291797fe21c7d905d7085d3ad4de9528d1a762"
+  },
+  "original_control": "Seed 1001. Rebuild both original build_phased_map assignments from full QASM in untouched and patched-off environments. Reproduce all 240 unit controls before timing. Both algorithms receive each of the 240 initial maps in turn without resampling.",
+  "mapper": {
+    "seed": 1001,
+    "temperature": 100,
+    "cooling": "0.1 / CX depth",
+    "termination": "1 / CX depth",
+    "timeout_s": 300,
+    "arms": [
+      "stay",
+      "sa",
+      "box",
+      "fixed",
+      "xz"
+    ],
+    "policies": "stay leaves the given mapping alone. sa runs pinned sim_anneal from it, original stopping intact. box/fixed/xz run the same anneal and examine its output then every single logical swap in lexicographic wire-pair order. Use native full count_overlapping_fast B on every map. box minimizes B. fixed and xz break equal B by maximum number of disjoint gate pairs (maximum cardinality matching in the successful probe graph). Exact ties keep first. No learned weight.",
+    "probe": "Every incomparable CX pair from the complete dependency DAG, both orders through native try_order with no other active operations on that map, reserve all data and factory tiles. Edge iff both CX route together in at least one order. fixed probes initial orientation. xz probes each endpoint at its own pre-gate H parity. Both clocks always use true H flips in final schedules. Never consult time, feasibility labels, known special IDs, or an offline schedule in selection."
+  },
+  "clocks": [
+    "native",
+    "yield_once"
+  ],
+  "arms": "Full 5 x 2 cross. Independent serial, one run each. Rotate list (outer mapper, inner clock) left by assignment index modulo 10. Compare xz vs sa inside each clock. Retain stay and separately compare identical pools box/fixed/xz. Primary comparison with yield_once. Also report the two original assignments separately.",
+  "limits": {
+    "cpu_s": 2,
+    "wall_s": 6,
+    "inner": {
+      "cpu_seconds_per_arm": 1,
+      "wall_seconds_per_arm": 5,
+      "rule": "Post-return admission, not preemption or equal consumption. No retries. Stop on hash, logic, feasibility or control mismatch. Report every rejection and no partial comparison."
+    },
+    "rule": "Same ceilings from mapping frontend to complete TA result, checked on return, not preemption or equal CPU consumption. Include all placement work. Exclude imports, controls, worktree setup, independent checks, serialization, I/O for archives. Timed selector never loads history. No repeated seeds or post-selection. Stop on rejection, divergence or failed verification, save exact index. Do not claim a partial win."
+  },
+  "analysis": "Record every input, pick, B and probe paths, control and complete schedule, hashes, CPU and wall components. After all decisions, verify per-output schedule identity against frozen clocks. Separate originally 96/98 lower-bound strata, unique outputs, wins/ties/losses, true improvement vs damage, medians. No further tuning on this experiment."
+}
