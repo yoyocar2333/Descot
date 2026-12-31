@@ -1,5 +1,9 @@
 # Research continuity
 
+## Native placement transfer (2027-01-01)
+
+Read [the nine-source comparison](results/placement_transfer_2027-01-01/README_ZH.md) and replay run_transfer.py. Keep native defaults. The X/Z tie-break saves one TA step on one of 18 original starts, with 17 ties and about triple the median compile wall time. All six starts with nonzero initial overlap tie after native annealing. Report the 80 shifted assignments separately. Next freeze an exact early stopping test against the full scan. Compare decisions, RNG, paths and event graphs before claiming any compile savings. Include the cost of computing the matching bound. Keep all controls, the 17-source denominator, null conversions and mu=0. No new shots or held-out reuse.
+
 ## Native placement ties (2026-12-31)
 
 Read [the full placement comparison](results/placement_ties_2026-12-31/README_ZH.md) and replay run_ties.py. Both original placements remain 96 TA steps. On the complete development circuit with yield_once, probing independent CX pairs resolves all 40 constrained Compact starts from 98 to 96. Using H parity changes 40 placements instead of 64 with fixed axes, with no extra makespan win. SquareSparse ties throughout. Keep defaults. Next freeze the transfer test on already seen complete sources, especially where the native overlap objective is active. Preserve equal budget controls, score ablations, regressions, null conversions and the support denominator. No held-out reuse, supply tuning, shots or physical claims. Keep mu=0.

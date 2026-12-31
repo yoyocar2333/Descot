@@ -1,0 +1,7 @@
+--- a/placement.py
++++ b/placement.py
+@@ -17,3 +17,3 @@
+         gate = inst.operation.name
+-        if gate not in {"h","sdg","id","measure","cx"} or inst.operation.params:
++        if gate not in {"h","sdg","s","x","id","measure","cx"} or inst.operation.params:
+             raise ValueError("Outside the static placement experiment")
