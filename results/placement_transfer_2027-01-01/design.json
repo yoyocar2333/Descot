@@ -1,0 +1,152 @@
+{
+  "base": "30f111cc388cf824ecfa7f43b6118589974ec172",
+  "purpose": "Transfer the fixed Dec 31 maximum-matching swap pass to all nine previously inspected Clifford sources. Development only. Do not change defaults.",
+  "sources": [
+    {
+      "path": "benchmarks/public_2026-11-02/qasmbench/cat_state_n4.qasm",
+      "sha256": "caa882935bb73087db2edbee2aa77133965bdda3aec9687166f9e96b9a2ef8ff",
+      "expected": "eligible"
+    },
+    {
+      "path": "benchmarks/public_2026-11-02/qasmbench/hs4_n4.qasm",
+      "sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+      "expected": "eligible"
+    },
+    {
+      "path": "benchmarks/public_2026-11-02/qasmbench/error_correctiond3_n5.qasm",
+      "sha256": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+      "expected": "eligible"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/clifford/random-clifford-4q-cx25.qasm",
+      "sha256": "3731b12bf45a02aa9f5951d9f633c82877c9f66a209b514d8502660519ca5fbd",
+      "expected": "eligible"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/clifford/random-clifford-4q-cx50.qasm",
+      "sha256": "1f924e9812acd260ba32dc6f603724108bc7da03b8b9a6288e36faba9e92f51b",
+      "expected": "eligible"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/clifford/random-clifford-4q-cx75.qasm",
+      "sha256": "650271ee8de52497aa8b2b92d939d7052da4090e0df89ded0b563b5953c43d0f",
+      "expected": "eligible"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/clifford/random-clifford-8q-cx25.qasm",
+      "sha256": "180387224b4ca4ddb316ef3f18a5eee1b3b5d14b0e03d9596f544aa3a013e23c",
+      "expected": "eligible"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/clifford/random-clifford-8q-cx50.qasm",
+      "sha256": "0f2a0ed1f52ed57b96b92d3e14b7a287745e9118013cd4a798f65335cc66e836",
+      "expected": "eligible"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/clifford/random-clifford-8q-cx75.qasm",
+      "sha256": "4664a0687d6782642731c985b8d1765113b82c4504fb207c81684678d714f9a7",
+      "expected": "eligible"
+    },
+    {
+      "path": "benchmarks/original_route_2026-11-30/3_17_13.qasm",
+      "sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "expected": "out_of_domain"
+    },
+    {
+      "path": "benchmarks/public_2026-11-02/qasmbench/qec_en_n5.qasm",
+      "sha256": "d7b95967326b65050c5e645c180f2361f8cb3513dae7936de0e0cf53a63fec58",
+      "expected": "out_of_domain"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/toffoli/barenco-tof-3.qasm",
+      "sha256": "6913a18024094864139fc782419ebfa498b54486adedaf2451af4eccadaecaa5",
+      "expected": "out_of_domain"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/toffoli/barenco-tof-4.qasm",
+      "sha256": "9af0895aa14872eeafae773852ac8359bfa830d675b873bf152bcd89dae387e1",
+      "expected": "out_of_domain"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/toffoli/barenco-tof-5.qasm",
+      "sha256": "440b1858934ced233dc990e1507ddb4cdf1ed899a85dc674ddf4bfdc7411b43e",
+      "expected": "out_of_domain"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/toffoli/tof-3.qasm",
+      "sha256": "68903280e338ac920da6177eef589267c416e23c63babd33442724e3dc2b21f1",
+      "expected": "out_of_domain"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/toffoli/tof-4.qasm",
+      "sha256": "41bf670cc96f749419ab8fa29753c4dbf1cbc5803cbdcd73f633989a0118fe3f",
+      "expected": "out_of_domain"
+    },
+    {
+      "path": "1217/pdfs/MiniFlash-main/benchmarks/toffoli/tof-5.qasm",
+      "sha256": "97307839a9b339737cb082cbd6de2e82306b63d6cf438d6165a33fb1d11ef57f",
+      "expected": "out_of_domain"
+    }
+  ],
+  "admission": "Parse all 17 original files before scoring. All wires, no macro substitutions. Require CX and subset of h x s sdg cx id measure with no parameters, terminal output or no measurements. Report excluded source gate counts before routing. No invented readout. All six CCX sources and two explicit T sources stay in the denominator.",
+  "inherited": {
+    "wisq": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+    "profile_sha256": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+    "seed": 1,
+    "search": {
+      "temperature": 10,
+      "cooling": 0.1,
+      "termination": 0.1,
+      "order_fraction": 1,
+      "initial": "random",
+      "reward": "criticality",
+      "take_first_ms": false,
+      "timeout_s": 300,
+      "model_steps": 10000
+    },
+    "mapper": {
+      "seed": 1001,
+      "temperature": 100,
+      "cooling": "0.1 / CX depth",
+      "termination": "1 / CX depth",
+      "timeout_s": 300,
+      "arms": [
+        "stay",
+        "sa",
+        "box",
+        "fixed",
+        "xz"
+      ],
+      "policies": "stay leaves the given mapping alone. sa runs pinned sim_anneal from it, original stopping intact. box/fixed/xz run the same anneal and examine its output then every single logical swap in lexicographic wire-pair order. Use native full count_overlapping_fast B on every map. box minimizes B. fixed and xz break equal B by maximum number of disjoint gate pairs (maximum cardinality matching in the successful probe graph). Exact ties keep first. No learned weight.",
+      "probe": "Every incomparable CX pair from the complete dependency DAG, both orders through native try_order with no other active operations on that map, reserve all data and factory tiles. Edge iff both CX route together in at least one order. fixed probes initial orientation. xz probes each endpoint at its own pre-gate H parity. Both clocks always use true H flips in final schedules. Never consult time, feasibility labels, known special IDs, or an offline schedule in selection."
+    },
+    "original_files": {
+      "phased_graph.py": "2ae2f5c746cf7fa44d8790cdcb14b83c4d450ce542a8c7fa71aef379e7e60d96",
+      "architecture.py": "b9644f9743802b3004d949d408eabc88513381d0177f394a77094f4dd7a9262b",
+      "sarouting.py": "0217c7b3c19b4f7f36e4832bf2291797fe21c7d905d7085d3ad4de9528d1a762"
+    }
+  },
+  "prior_manifest": "ec6786f726ecf0f95639365a15ad8cf496cfe4f0e94ac2fdae54e136076413c1",
+  "prior_summary": "36abfaf25b0eec4083a8e310ea6631e9865db6e8c011a72b049d404ecac79c29",
+  "boards": [
+    "compact",
+    "square_sparse"
+  ],
+  "sites": "Pinned all_sides, size by declared qubits. Sample every declared wire using build_random_map seeded 1001. Keep identical data set and all factory tiles, no extra cap, original full-source native clock only. S and Sdag cost 1. No helper policy or supply changes.",
+  "order": "Source list then boards then cyclic left shifts of the starting mapping by k=0..n-1. Primary k=0 only (18), sensitivity k>0 only (80), not additional circuits. Cycle the five-arm running order left by overall case index modulo five, serial once. No repeat or best-of. Same rotation group is used whether or not B>0.",
+  "controls": "Before timed runs verify native build_phased_map vs hook-off at every original seed, unmodified vs patch-off unit hashes/counts/RNG for every start and annealed map plus frozen correction hashes. Recheck each distinct chosen placement under both unit drivers outside timing. Accept only full verified event graphs with signed Clifford tableau equality; preserve all paths, failures and costs.",
+  "methods": "stay, sa, box, fixed, xz per prior design. Full CX DAG all incomparable pairs. Both orders per pair, maximum matching tie-break. S and X added only to allowed gate list. Ranking by actual B, then descending matching size then original enumeration order. Log returned native cost separately without correcting SA. Input start is shared, preparation of architecture and starting assignment outside timing. Parsing, anneal, probes and full TA compilation inside timing. No access to completion times in selector.",
+  "budgets": {
+    "cpu_s": 10,
+    "wall_s": 30,
+    "inner": {
+      "cpu_seconds_per_arm": 1,
+      "wall_seconds_per_arm": 5,
+      "rule": "Post-return admission, not preemption or equal consumption. No retries. Stop on hash, logic, feasibility or control mismatch. Report every rejection and no partial comparison."
+    },
+    "rule": "Identical post-return ceilings per timed arm. Cost allowance covers up to 29 maps x 32 pairs x 2 orders. Same 300 s native timeout and 10000-step safeguard; no early CPU censoring, no claim of equal CPU consumption. Budget excess or compile refusal recorded as rejection. Finish remaining arms. Fatal on control/hash/validation failure. Do not score incomplete pairs."
+  },
+  "analysis": "Within layout and stratum, compare sa vs xz on TA steps including all ties and losses. Separate B(initial)>0 from B(initial)=0. Within identical pool report box vs fixed, box vs xz and fixed vs xz. Distinguish B improvements from ties. Report medians of wall and CPU, per-source measurements. No tuning or unseen claim.",
+  "shots": 0,
+  "mu": 0
+}
