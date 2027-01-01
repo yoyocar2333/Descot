@@ -1,0 +1,95 @@
+{
+  "base": "4b7e9b5bfbb559948847fb4c303c55041157d713",
+  "question": "Does provably exact early exit reduce end-to-end CPU and elapsed compilation without changing the full X/Z scan output? All data are development only.",
+  "prior_sha256": {
+    "design.json": "860cdfd8dc5ca8b53f0ac6ef1017d690536235fe99c845b26cb93d2cdf246c04",
+    "summary.json": "cbda8281bae17fc4f76bfc2d1c8f8d350a558d9e9c9b61943d31cd1944b6246e",
+    "manifest.json": "eabca3f3502fed7a376c433767a0d43eaf9551a5c878048562ad5c2b45a9dee8"
+  },
+  "inherit": "All 17 complete source hashes, admission, gates, resource and board declarations, mapper/router settings and uncapped TA time model of placement_transfer_2027-01-01/design.json. 9 eligible sources, 2 explicit T/TDG and 6 CCX sources remain excluded, no filtering within programs.",
+  "fixed": {
+    "wisq": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+    "profile_sha256": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+    "seed": 1,
+    "search": {
+      "temperature": 10,
+      "cooling": 0.1,
+      "termination": 0.1,
+      "order_fraction": 1,
+      "initial": "random",
+      "reward": "criticality",
+      "take_first_ms": false,
+      "timeout_s": 300,
+      "model_steps": 10000
+    },
+    "mapper": {
+      "seed": 1001,
+      "temperature": 100,
+      "cooling": "0.1 / CX depth",
+      "termination": "1 / CX depth",
+      "timeout_s": 300,
+      "arms": [
+        "stay",
+        "sa",
+        "box",
+        "fixed",
+        "xz"
+      ],
+      "policies": "stay leaves the given mapping alone. sa runs pinned sim_anneal from it, original stopping intact. box/fixed/xz run the same anneal and examine its output then every single logical swap in lexicographic wire-pair order. Use native full count_overlapping_fast B on every map. box minimizes B. fixed and xz break equal B by maximum number of disjoint gate pairs (maximum cardinality matching in the successful probe graph). Exact ties keep first. No learned weight.",
+      "probe": "Every incomparable CX pair from the complete dependency DAG, both orders through native try_order with no other active operations on that map, reserve all data and factory tiles. Edge iff both CX route together in at least one order. fixed probes initial orientation. xz probes each endpoint at its own pre-gate H parity. Both clocks always use true H flips in final schedules. Never consult time, feasibility labels, known special IDs, or an offline schedule in selection."
+    },
+    "original_files": {
+      "phased_graph.py": "2ae2f5c746cf7fa44d8790cdcb14b83c4d450ce542a8c7fa71aef379e7e60d96",
+      "architecture.py": "b9644f9743802b3004d949d408eabc88513381d0177f394a77094f4dd7a9262b",
+      "sarouting.py": "0217c7b3c19b4f7f36e4832bf2291797fe21c7d905d7085d3ad4de9528d1a762"
+    }
+  },
+  "budgets": {
+    "cpu_s": 10,
+    "wall_s": 30,
+    "inner": {
+      "cpu_seconds_per_arm": 1,
+      "wall_seconds_per_arm": 5,
+      "rule": "Post-return admission, not preemption or equal consumption. No retries. Stop on hash, logic, feasibility or control mismatch. Report every rejection and no partial comparison."
+    },
+    "rule": "Identical post-return ceilings per timed arm. Cost allowance covers up to 29 maps x 32 pairs x 2 orders. Same 300 s native timeout and 10000-step safeguard; no early CPU censoring, no claim of equal CPU consumption. Budget excess or compile refusal recorded as rejection. Finish remaining arms. Fatal on control/hash/validation failure. Do not score incomplete pairs."
+  },
+  "arms": {
+    "sa": "Unchanged native anneal from every fixed start, no post-pass.",
+    "full": "Frozen X/Z maximum matching pass, no early exit.",
+    "bound": "Same order, B and probes as full. Compute U as maximum cardinality matching on all incomparable CX pairs ignoring routes. End immediately on first B=0 and matches=U, else scan all.",
+    "prune": "Same as bound. Also omit only the two-order probes of candidates strictly worse in B than the running minimum. Record the visited B and explicit omission. Never skip equal B except for the certified suffix."
+  },
+  "order": [
+    [
+      "sa",
+      "full",
+      "prune",
+      "bound"
+    ],
+    [
+      "full",
+      "bound",
+      "sa",
+      "prune"
+    ],
+    [
+      "bound",
+      "prune",
+      "full",
+      "sa"
+    ],
+    [
+      "prune",
+      "sa",
+      "bound",
+      "full"
+    ]
+  ],
+  "execution": "Serial in prior task order. For each task index i, run the 4 rows starting with row i mod 4, wrapping around. Fixed four complete repetitions per arm for balanced positions and adjacent pairs, no best-of, no extra seeds, no adaptive reruns. No warmup compile. Prior 490 rows including stay/box/fixed revalidated as separate frozen controls, not used as new timings.",
+  "admission": "Reconstruct original and shifted starts with hook-off tests. Before timing replay all archived unit controls including hashes, order counts and RNG using both drivers. For each success match the previous sa or xz for chosen index/sites, anneal output, every evaluated path and score, all native search fronts, entire TA event graph and logical output. Verify exact skips and first certifying prefix independently. Compare Python/NumPy RNG after placement and routing across equivalent arms. Abort equivalence claim on mismatch. Log budget rejections, never drop a slow run from a completed pair.",
+  "timing": "Charge parsing, anneal, placement probes, matching bound, native routing and lowering. Same post-return ceilings per run. Include placement RNG snapshot equally. Exclude setup, initial site generation, controls, digests, validation and archiving. Source, placement pool and event graphs referenced by immutable hashes or exact slices of prior raw traces.",
+  "analysis": "Primary full to bound, secondary full to prune and bound to prune. Also sa to full, sa to bound and sa to prune. Median of four CPU seconds per task per arm (primary), also wall, placement, scoring, routing, lowering. Within original k=0 (18) and separately shifted k>0 (80), report totals of task medians, medians across tasks, strict less/equal/greater wins/ties/losses on CPU, wall and TA steps, including by board. Any missing/rejected repetition excludes that task-arm from paired comparisons, list every failure. Count actual order probes once per task-arm. No generalization, physical, or new default claims.",
+  "mu": 0,
+  "new_shots": 0
+}
