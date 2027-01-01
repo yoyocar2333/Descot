@@ -1,5 +1,9 @@
 # Research continuity
 
+## Exact placement stopping (2027-01-02)
+
+Read [the paired compilation results](results/placement_stop_2027-01-02/README_ZH.md) and replay run_stop.py. On the 18 original starts the matching bound saves 31.19% of aggregate compile CPU relative to a full X/Z scan. Also skipping strictly worse overlap scores saves 52.25% in total. Selections, routes and clocks are identical across the three X/Z arms. Keep native annealing as default. Next freeze an exhaustive check on complete QASMBench hs4_n4 with the same Compact data and factory sites. Distinguish feasibility under actual H parity and disjoint paths from order and mapping losses. Preserve native uncapped controls, source denominator, budget and unknown conversions. No held-out reuse, supply tuning, noisy runs or physical claims. Keep mu=0.
+
 ## Native placement transfer (2027-01-01)
 
 Read [the nine-source comparison](results/placement_transfer_2027-01-01/README_ZH.md) and replay run_transfer.py. Keep native defaults. The X/Z tie-break saves one TA step on one of 18 original starts, with 17 ties and about triple the median compile wall time. All six starts with nonzero initial overlap tie after native annealing. Report the 80 shifted assignments separately. Next freeze an exact early stopping test against the full scan. Compare decisions, RNG, paths and event graphs before claiming any compile savings. Include the cost of computing the matching bound. Keep all controls, the 17-source denominator, null conversions and mu=0. No new shots or held-out reuse.

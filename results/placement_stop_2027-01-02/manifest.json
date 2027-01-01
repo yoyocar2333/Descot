@@ -1,0 +1,3668 @@
+{
+  "inputs": {
+    "inherited": {
+      "base": {
+        "inherited": {
+          "base": {
+            "environment": {
+              "python": "3.12.16",
+              "packages": {
+                "asttokens": "3.0.2",
+                "comm": "0.2.3",
+                "contourpy": "1.4.0",
+                "cycler": "0.12.1",
+                "dill": "0.4.1",
+                "executing": "2.3.0",
+                "fonttools": "4.68.0",
+                "iniconfig": "2.3.1",
+                "ipython": "9.18.0",
+                "ipython-pygments-lexers": "1.1.1",
+                "ipywidgets": "8.1.9",
+                "jedi": "0.20.1",
+                "jupyterlab-widgets": "3.0.17",
+                "kiwisolver": "1.5.1",
+                "lark": "1.3.1",
+                "markdown-it-py": "4.2.0",
+                "matplotlib": "3.11.2",
+                "matplotlib-inline": "0.2.2",
+                "mdurl": "0.1.2",
+                "networkx": "3.7",
+                "numpy": "2.5.4",
+                "packaging": "26.3",
+                "parso": "0.8.7",
+                "pexpect": "4.9.0",
+                "pillow": "13.0.0",
+                "platformdirs": "4.14.0",
+                "pluggy": "1.7.0",
+                "prompt-toolkit": "3.0.53",
+                "psutil": "7.2.2",
+                "ptyprocess": "0.7.0",
+                "pure-eval": "0.2.4",
+                "pycollada": "0.9.3",
+                "pygments": "2.21.0",
+                "pymatching": "2.4.0",
+                "pyparsing": "3.3.3",
+                "pyperclip": "1.11.0",
+                "pytest": "9.2.0",
+                "python-dateutil": "3.0.0",
+                "python-sat": "1.9.dev15",
+                "pyzx": "0.10.7",
+                "qiskit": "2.5.2",
+                "rich": "15.0.0",
+                "rustworkx": "0.18.1",
+                "scipy": "1.18.1",
+                "semver": "3.1.0",
+                "sinter": "1.16.0",
+                "six": "1.17.0",
+                "stack-data": "0.6.3",
+                "stevedore": "5.9.1",
+                "stim": "1.16.0",
+                "svg-py": "1.10.0",
+                "tqdm": "4.70.1",
+                "tqecd": "0.2.1",
+                "traitlets": "5.16.1",
+                "typing-extensions": "4.16.0",
+                "tzdata": "2026.6",
+                "wcwidth": "0.9.4",
+                "widgetsnbextension": "4.0.16"
+              },
+              "tqec": "50fa2210597632a79bd266b56a5fb8d9b00747bb"
+            },
+            "files": {
+              "results/placement_windows_2026-12-29/design.json": "ada460862afe64b37fe61feb9a697dbb55e9afc62417853d5d5b02fe368d3d60",
+              "results/placement_windows_2026-12-29/experiment.py": "3fc74c376a325273d25337109354cc9b45fd744fba2083da8b5efe15d31adc4c",
+              "results/placement_windows_2026-12-29/flow.py": "78bb53941bd91bf39c7df61e8498ce5e2366a5eb35d72bdacc010be47d7357a8",
+              "results/placement_windows_2026-12-29/windows.py": "20cb6d2958edfe5d22e8d77b9a6e91ce47bd54e77ec3f65165b663d958c1a365",
+              "results/placement_windows_2026-12-29/test_windows.py": "563bb1510a0029c7c6c6a9329f7141a74618a72a304c5f4657c8dfbcde866a17",
+              "validation.py": "ffdfb4a56aa55d014c8a4afb8cd79d9e0308557787b25928dce00fe64e8cddd3",
+              "core.py": "774c55c9cd3884e992fb72fe880be33c72117fbd178129fee913f23ab1c6920f",
+              "run_original_objective.py": "947c38ee1a4293ba389c0282bc470cfdd86af9e2e6837c62da862529fb46b317"
+            },
+            "profile": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+            "source": "c33b5a03491bceb26ca6d494632936614df035a352d437369eca28087ae72ff5",
+            "upstream": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+            "patched": "c2fca255445776c47631cd7edd9ceea3464b4b5c15296c0b61ff4ac802155af1"
+          },
+          "files": {
+            "design.json": "df51206c4757c69a6dd57beade257f0c1b9a448d8fa1c2e1c551a9c1638d85ca",
+            "helper.py": "6ff9edda9c68c0c9edd413d8ad8d8a61ad1920915673da0642dd6a654a05b4ce",
+            "local.patch": "71a905278041e435bf79d4921f35df97565fd7589a84c455ba38d53c9b130e1c",
+            "phase_audit.py": "60db89e0151ba7954737e657902323ab06dc652e36497dbc8a9666b13795e1c7",
+            "run_helper.py": "62f95a93bd6318c6ba930830fd942a1aa7e577eb591ed08c496010a015255cf3",
+            "test_helper.py": "09fc32af2e54a5f509a22529a0c1d8333035393fb9e871a9c8a3d5e86d3471be"
+          },
+          "inherited": {
+            "ta_cost/__init__.py": "41e4e0df0930abef6ff280e62986ca6c082dd800be2402ec4cde808f8eb4cc84",
+            "ta_cost/model.py": "1ef703c41aafeb69051ffe074228ca27ea6f8c4dd9fba1f3f7fef270fc1c02df",
+            "ta_cost/run.py": "9fb09e813c75dcbca41ad8e332a36d63f913e38b12f4bb624a1d2a45026e9b98",
+            "ta_cost/verify.py": "42c8cfb84c5938a694aad3009b5b7f90d09e8298fe11001d2fefe17273b5697f",
+            "ta_cost/profile.json": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b",
+            "patches/wisq-native-ta-cost-v1.patch": "381e529843bd307c17a87abec8f083786d075dfc343f71c9730bf4b43c9422d7",
+            "native_trace.py": "076f866aa3c8762ead0ac84768968d526c31543a24ce3abbb89519adde2cc54a",
+            "run_native_trace.py": "3f59c144cd424a3687874629c4c20d7567be02928eb8589497e55d99e4736a66",
+            "run_public_audit.py": "98a866e7ce1403b93715756d3af369e66728e97f7f6ad225923b156c62d1ad0a",
+            "saturation.py": "6ab5c2e9d520d2d1fb8d9d0cd2b1ea3250cba8c2cad743fec54b147adab10341",
+            "requirements-lock.txt": "140e7ad5273ee3ac59347cd775c49bdcd2b1e978936e56bc7e1ab205eccaebf9"
+          },
+          "trace": "4d3b1b87781a92ca57a11ea3d843fecaccba637627651b40aae9ba00e306cb82"
+        },
+        "files": {
+          "mapper.patch": "71f55c095416d209795fb617a7d21ddeb2d7cbc7feb9f70ab13070a5e098ddb7",
+          "placement.py": "1aec873f7d5863dcb5b6744191d2a648ba67d0486abaca65e2827764e4460b3b",
+          "run_ties.py": "0f19f5c42026428cf8a747114614440e5db24e8232fd8f41f33cb91dee9ef209",
+          "check_ties.py": "5337bc51f6ddf1169ead524b9f05dec57e0471d5a767c0bf2979a065728ec5fd",
+          "test_ties.py": "54dde0d60efb512063f6c5085871e323c43494bdf2b93ff85c68c45315dc8bae",
+          "design.json": "2129affcc4c4c3d9ddb9686020d016f4a4522b9e7c44306f5bc354a8d3138949"
+        }
+      },
+      "selector": "b1024354d815f5f4645f64c3ccf944bbd1f0ac8d7e1a194989221daff92835db",
+      "files": {
+        "design.json": "860cdfd8dc5ca8b53f0ac6ef1017d690536235fe99c845b26cb93d2cdf246c04",
+        "allow.patch": "719262591fe5714cb3b5e33576a670bacf364296b30085238a8aca6b7fe70594",
+        "run_transfer.py": "f949feeb6191063ca18d498544fcf85b01f45394b37764600f5026faba5f495b",
+        "audit_transfer.py": "bb7c1cb4026d31531313b6bd71547c7add873ffe7c588e46c3da2cda2d430c33",
+        "test_portability.py": "3ac8eea8d94159f11e710c713b277eea0a17acc5463b4965e5389049bc574608"
+      }
+    },
+    "prior_raw": {
+      "manifest.json": "eabca3f3502fed7a376c433767a0d43eaf9551a5c878048562ad5c2b45a9dee8",
+      "starts.json": "84a6de2beb60af839351bca9e94b3a2530c6b03d5a058a6d4dcf5bc5dc984da2",
+      "sources.json": "477cd3cdfa0970895f63113b5e3d0960f03f0b38e2a4634248e3a2409d16b4de",
+      "trials.jsonl.xz": "6ff48143fc69e2219fdcc58cca060083bc61ccf92cb7071bba7e7c00cf20d0b8",
+      "units.json.xz": "7ed42a72d339c62c372a44daca71b297bd23646bb3a7e7214d4bfd9f99704737"
+    },
+    "patched": "2c83c6e2382510b2cbd01265817d629c181b252e04436d3c9ccc45ce359a5f9c",
+    "files": {
+      "design.json": "e355f991ac6b8250bc48b055f6bee8ec03a972df9e551ac88b18912a252d44a8",
+      "run_stop.py": "6f4e6057cbe35bee3907fea7a93879d8c45f4822c2e8012e90736005de618189",
+      "stop.patch": "4c80311345671f3ee54d7b8ecfdcd51165e7e54cae69a51b8f0bc3f6c8d5a492",
+      "audit_stop.py": "3c4dadbfc2d34bd08ba000c0086842893fc541aa5a9d0d244f0c4f5c021ee6f0",
+      "test_stop.py": "0d53086a27bee29605fcdf32cb231bc16a0ae37367649f5d503b7f60278130b6"
+    }
+  },
+  "preflight": {
+    "elapsed_s": 7.950692822000008,
+    "controls": {
+      "map_and_unit_wall_s": 3.0684110949999877,
+      "unit_wall_s": 3.060972339999978,
+      "layers": {
+        "0": 29,
+        "1": 49
+      },
+      "original": {
+        "compact": [
+          [
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                22
+              ],
+              [
+                2,
+                26
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                4,
+                12
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                8
+              ],
+              [
+                1,
+                22
+              ],
+              [
+                2,
+                26
+              ],
+              [
+                3,
+                10
+              ],
+              [
+                4,
+                12
+              ]
+            ],
+            0
+          ]
+        ],
+        "square_sparse": [
+          [
+            [
+              [
+                0,
+                20
+              ],
+              [
+                1,
+                38
+              ],
+              [
+                2,
+                56
+              ],
+              [
+                3,
+                60
+              ],
+              [
+                4,
+                40
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                20
+              ],
+              [
+                1,
+                38
+              ],
+              [
+                2,
+                56
+              ],
+              [
+                3,
+                60
+              ],
+              [
+                4,
+                40
+              ]
+            ],
+            0
+          ]
+        ]
+      },
+      "depth": 48,
+      "patched_mapper": "ac55ce7bb1488a3a7eb80843415d377f6cb8125f957555958c505eb122209095"
+    },
+    "units": {
+      "cat_state_n4/compact/6,18,8,16": [
+        "930dd509744d401b67efb5e9091233d8fc78426d8161d6f547dd144f37610bb8",
+        [
+          {
+            "routing_wall_seconds": 0.0005643339999892305,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0005643339999892305,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00014842499996348124,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00014842499996348124,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "cat_state_n4/compact/18,8,16,6": [
+        "c54d0a97442a4abeb580485c3f1018d588b77c8b60fbe262e38c3d7e1292d65e",
+        [
+          {
+            "routing_wall_seconds": 0.0006095929999787586,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0006095929999787586,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00011350100004392516,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00011350100004392516,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "cat_state_n4/compact/8,16,6,18": [
+        "54683800ac940ad95ced707f23b716f5350b0c35d26296ddcb86c396cc6a043e",
+        [
+          {
+            "routing_wall_seconds": 9.685600002740102e-05,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 9.685600002740102e-05,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00012952600002336112,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00012952600002336112,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "cat_state_n4/compact/16,6,18,8": [
+        "d14de80279cd99d8350e2dd8d9173ede4989cbbdb1df47b2e69515698756be8f",
+        [
+          {
+            "routing_wall_seconds": 8.710200000905388e-05,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 8.710200000905388e-05,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00017350199999555116,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00017350199999555116,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "cat_state_n4/square_sparse/16,32,30,18": [
+        "9289c21ab84cbb9bd45f2279db9c45afab91031e7245d177838b7c24adbd4c32",
+        [
+          {
+            "routing_wall_seconds": 0.00014191500002880275,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00014191500002880275,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0001200920000314909,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0001200920000314909,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "cat_state_n4/square_sparse/32,30,18,16": [
+        "15e6b38978be338578bb1850104fc8e77d2653037b4bfd61a93cbd4d8f622339",
+        [
+          {
+            "routing_wall_seconds": 0.00038333999998485524,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00038333999998485524,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00012332699998296448,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00012332699998296448,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "cat_state_n4/square_sparse/30,18,16,32": [
+        "3833fb0bd87a9fb6176319ce6ed51fe3799b5b6c588fdc8c381e8920113798dd",
+        [
+          {
+            "routing_wall_seconds": 0.0005520450000062738,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0005520450000062738,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00012855400001399175,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00012855400001399175,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "cat_state_n4/square_sparse/18,16,32,30": [
+        "c4ec67672a29d032fcf641457eae8b9a2cebb5c918a6e98cd63e282960f9797a",
+        [
+          {
+            "routing_wall_seconds": 0.00018052400002943614,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00018052400002943614,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00018219599996882607,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00018219599996882607,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/compact/6,18,8,16": [
+        "e2e10814ea69acc2933fe6970cc6c1b5faf96f9591ba24c70fae41e5637c8169",
+        [
+          {
+            "routing_wall_seconds": 0.0004482780000216735,
+            "scorer_inclusive_seconds": 3.2550000810260826e-06,
+            "search_other_seconds": 0.0004450229999406474,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0009648500000025706,
+            "scorer_inclusive_seconds": 3.354999932980718e-06,
+            "search_other_seconds": 0.0009614950000695899,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/compact/8,18,6,16": [
+        "3e78e4bfea4da40b567e9c68a9669a457338bae5e98289b5c1b3c7010ad55ab0",
+        [
+          {
+            "routing_wall_seconds": 0.0004709329999741385,
+            "scorer_inclusive_seconds": 3.004000120654382e-06,
+            "search_other_seconds": 0.00046792899985348413,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0002326019999827622,
+            "scorer_inclusive_seconds": 2.7650000333778735e-06,
+            "search_other_seconds": 0.00022983699994938434,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/compact/18,8,16,6": [
+        "f4b3e8826bfd104abd65f0d35f5d09b16d58c796cc7697d27d5ae89bbfb8f94b",
+        [
+          {
+            "routing_wall_seconds": 0.0002837600000020757,
+            "scorer_inclusive_seconds": 2.2220001483219676e-06,
+            "search_other_seconds": 0.0002815379998537537,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0011699010000256749,
+            "scorer_inclusive_seconds": 3.214000059870159e-06,
+            "search_other_seconds": 0.0011666869999658047,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/compact/8,16,6,18": [
+        "3e78e4bfea4da40b567e9c68a9669a457338bae5e98289b5c1b3c7010ad55ab0",
+        [
+          {
+            "routing_wall_seconds": 0.0003053319999821724,
+            "scorer_inclusive_seconds": 2.8660001021307835e-06,
+            "search_other_seconds": 0.00030246599988004164,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0002874250000104439,
+            "scorer_inclusive_seconds": 2.4499999540239514e-06,
+            "search_other_seconds": 0.00028497500005641996,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/compact/6,16,8,18": [
+        "e2e10814ea69acc2933fe6970cc6c1b5faf96f9591ba24c70fae41e5637c8169",
+        [
+          {
+            "routing_wall_seconds": 0.00025400399999853107,
+            "scorer_inclusive_seconds": 2.36299985090227e-06,
+            "search_other_seconds": 0.0002516410001476288,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0009812839999767675,
+            "scorer_inclusive_seconds": 3.273999936936889e-06,
+            "search_other_seconds": 0.0009780100000398306,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/compact/16,6,18,8": [
+        "98fd248bdcd78284a49a7510c20692cc01e79fa638f4a6f4ab8fe4578e73bc56",
+        [
+          {
+            "routing_wall_seconds": 0.0008616430000074615,
+            "scorer_inclusive_seconds": 4.1249999753745215e-06,
+            "search_other_seconds": 0.000857518000032087,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0003080759999534166,
+            "scorer_inclusive_seconds": 2.8950001365046774e-06,
+            "search_other_seconds": 0.00030518099981691194,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/square_sparse/16,32,30,18": [
+        "d4d1837868484aacdbe3f5b79cf410b0b673f854e7966d9844861ef667aedd8f",
+        [
+          {
+            "routing_wall_seconds": 0.0004780329999789501,
+            "scorer_inclusive_seconds": 2.34400016552172e-06,
+            "search_other_seconds": 0.0004756889998134284,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00032788599997957135,
+            "scorer_inclusive_seconds": 2.1429999605970806e-06,
+            "search_other_seconds": 0.00032574300001897427,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/square_sparse/30,32,16,18": [
+        "926bae9a995698e2aaf86f2944b4ca24021bbb3042e6485a81e13dae2e907e40",
+        [
+          {
+            "routing_wall_seconds": 0.0008353340000439857,
+            "scorer_inclusive_seconds": 2.423000012186094e-06,
+            "search_other_seconds": 0.0008329110000317996,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0008974579999971866,
+            "scorer_inclusive_seconds": 2.7620000082606566e-06,
+            "search_other_seconds": 0.0008946959999889259,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/square_sparse/32,30,18,16": [
+        "3d5a2ea27eeecd9d4008d04118ef9e8416a59dcca0c638c0b88df9fd366f0b4e",
+        [
+          {
+            "routing_wall_seconds": 0.0021927390000087144,
+            "scorer_inclusive_seconds": 3.2340000188924023e-06,
+            "search_other_seconds": 0.002189504999989822,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0014230140000108804,
+            "scorer_inclusive_seconds": 3.0830000241621747e-06,
+            "search_other_seconds": 0.0014199309999867182,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/square_sparse/30,18,16,32": [
+        "fe7a6dd33da23831fe1f8e420e08c8edbae706628b41f4d41bfff4fd164982c0",
+        [
+          {
+            "routing_wall_seconds": 0.00036569399998143126,
+            "scorer_inclusive_seconds": 2.804999894578941e-06,
+            "search_other_seconds": 0.0003628890000868523,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0003344059999790261,
+            "scorer_inclusive_seconds": 2.1339999989322678e-06,
+            "search_other_seconds": 0.0003322719999800938,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/square_sparse/16,18,30,32": [
+        "9b6ad359a8c8b3b0224f7268250ae01e74dd1de9ee5a61f3cad81ad01204a498",
+        [
+          {
+            "routing_wall_seconds": 0.0009648400000514812,
+            "scorer_inclusive_seconds": 3.0570000149054977e-06,
+            "search_other_seconds": 0.0009617830000365757,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0003817080000203532,
+            "scorer_inclusive_seconds": 2.474999973856029e-06,
+            "search_other_seconds": 0.0003792330000464972,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "hs4_n4/square_sparse/18,16,32,30": [
+        "e78676fc6e68220e456fb1563cfceaf666b4ffe37cdcd360d0a8c14bfc249582",
+        [
+          {
+            "routing_wall_seconds": 0.000855183999988185,
+            "scorer_inclusive_seconds": 2.8850000717284274e-06,
+            "search_other_seconds": 0.0008522989999164565,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0002773589999947035,
+            "scorer_inclusive_seconds": 1.9839999367832206e-06,
+            "search_other_seconds": 0.00027537500005792026,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/compact/8,22,26,10,12": [
+        "c4e20aebc6b9b5b096aa33916cfc2694f46710b20d7bf7d59846057f2795c1d6",
+        [
+          {
+            "routing_wall_seconds": 0.0031138720000285502,
+            "scorer_inclusive_seconds": 2.233000088835979e-06,
+            "search_other_seconds": 0.0031116389999397143,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00317803900003355,
+            "scorer_inclusive_seconds": 1.814000029298768e-06,
+            "search_other_seconds": 0.0031762250000042513,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/compact/22,26,10,12,8": [
+        "654a6e219f97765a6c8c2ca91bd398134d93ea3b5adbdc90396716ff3d74eb63",
+        [
+          {
+            "routing_wall_seconds": 0.003013751000025877,
+            "scorer_inclusive_seconds": 3.777000017635146e-06,
+            "search_other_seconds": 0.003009974000008242,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004373057000009339,
+            "scorer_inclusive_seconds": 4.887999978109292e-06,
+            "search_other_seconds": 0.00436816900003123,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/compact/26,10,12,8,22": [
+        "79e980c91809448561ace90fab28fc371d633f897df9bbc0747815caf460a3c4",
+        [
+          {
+            "routing_wall_seconds": 0.004239014999996016,
+            "scorer_inclusive_seconds": 4.5369999952527e-06,
+            "search_other_seconds": 0.004234478000000763,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.016082743000026767,
+            "scorer_inclusive_seconds": 4.005999983291986e-06,
+            "search_other_seconds": 0.016078737000043475,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/compact/10,12,8,22,26": [
+        "1f39be1609ea53ec4b2860df639d2f702c9b1adc91792c13389a07e432db4935",
+        [
+          {
+            "routing_wall_seconds": 0.006848366000042461,
+            "scorer_inclusive_seconds": 6.129999974291422e-06,
+            "search_other_seconds": 0.006842236000068169,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.006316268000034597,
+            "scorer_inclusive_seconds": 3.976999948918092e-06,
+            "search_other_seconds": 0.006312291000085679,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/compact/12,8,22,26,10": [
+        "e056587ce6293e88a732113e8385aaf25255c2ff49b7e69749a6ec51ed3b69b8",
+        [
+          {
+            "routing_wall_seconds": 0.0075208599999996295,
+            "scorer_inclusive_seconds": 5.376999979489483e-06,
+            "search_other_seconds": 0.00751548300002014,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.006533956999987822,
+            "scorer_inclusive_seconds": 4.543999921224895e-06,
+            "search_other_seconds": 0.006529413000066597,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/square_sparse/20,38,56,60,40": [
+        "b9310264522822bbeed9d40bc3d53472c5c2cf2925386810ae1525b82fd19c1b",
+        [
+          {
+            "routing_wall_seconds": 0.01645698300001186,
+            "scorer_inclusive_seconds": 3.3050000070034002e-06,
+            "search_other_seconds": 0.016453678000004857,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.010608486999956313,
+            "scorer_inclusive_seconds": 2.321999943433184e-06,
+            "search_other_seconds": 0.01060616500001288,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/square_sparse/38,56,60,40,20": [
+        "e09fc9cb421e0a9aabac94147e81948169aa4efc12c9077b4f5e9b12e230918d",
+        [
+          {
+            "routing_wall_seconds": 0.007205844999987221,
+            "scorer_inclusive_seconds": 2.4829999460962426e-06,
+            "search_other_seconds": 0.007203362000041125,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0059461880000526435,
+            "scorer_inclusive_seconds": 2.55300000162606e-06,
+            "search_other_seconds": 0.005943635000051017,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/square_sparse/56,60,40,20,38": [
+        "30d66279f00abae830d9e806ee815841612f0cb7a36dac0d88f5949032dff2f0",
+        [
+          {
+            "routing_wall_seconds": 0.006799539000041932,
+            "scorer_inclusive_seconds": 2.3540000597677135e-06,
+            "search_other_seconds": 0.006797184999982164,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0049622789999830275,
+            "scorer_inclusive_seconds": 2.9559999461525877e-06,
+            "search_other_seconds": 0.004959323000036875,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/square_sparse/60,40,20,38,56": [
+        "34959165b765809b361f28632b49514e85dea19845b12e2dad087014867d8294",
+        [
+          {
+            "routing_wall_seconds": 0.0067810909999934665,
+            "scorer_inclusive_seconds": 2.302999916992121e-06,
+            "search_other_seconds": 0.006778788000076474,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.006127918000004229,
+            "scorer_inclusive_seconds": 2.272999950037047e-06,
+            "search_other_seconds": 0.006125645000054192,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/square_sparse/40,20,38,56,60": [
+        "864219908a498ad72d3e6bad9cb0b4894e2d09595900d023179903979608bad1",
+        [
+          {
+            "routing_wall_seconds": 0.010681848999979593,
+            "scorer_inclusive_seconds": 4.4950000415155955e-06,
+            "search_other_seconds": 0.010677353999938077,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.006465171999991526,
+            "scorer_inclusive_seconds": 3.437000032135984e-06,
+            "search_other_seconds": 0.00646173499995939,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx25/compact/6,18,8,16": [
+        "7960efa09ed18572513f23b02cb04c574e5223da1216106f8980771762af4078",
+        [
+          {
+            "routing_wall_seconds": 0.0002554970000119283,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0002554970000119283,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00023430400000279406,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00023430400000279406,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx25/compact/18,8,16,6": [
+        "d5fd68256b015522732b6bd4f41e41f68ef84a617fd62838de448345d4e8fc02",
+        [
+          {
+            "routing_wall_seconds": 0.00035880299998325427,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00035880299998325427,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00019431399999803034,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00019431399999803034,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx25/compact/8,16,6,18": [
+        "5e98c6a21a1f95455e40d180c6c936ae9ce7938027bf7728c4059a9dbf0cc201",
+        [
+          {
+            "routing_wall_seconds": 0.0001798829999870577,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0001798829999870577,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00014031299997441238,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00014031299997441238,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx25/compact/16,6,18,8": [
+        "42d5312894249d1292cc5986243a0ecd1cf9f15d35385ce31cd02d29be9fb016",
+        [
+          {
+            "routing_wall_seconds": 0.00017789899999343106,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00017789899999343106,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00013235099999064914,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00013235099999064914,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx25/square_sparse/16,32,30,18": [
+        "9241f8fd48932260ffd95cde92a4809644b87bdd7facfb2d893e9d7f8fea63b7",
+        [
+          {
+            "routing_wall_seconds": 0.00028564199999436823,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00028564199999436823,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0001968379999652825,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0001968379999652825,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx25/square_sparse/32,30,18,16": [
+        "7349601465b2ac3a8bef50fff8af0b57f122fdd3861921101305ed6fd142cb4d",
+        [
+          {
+            "routing_wall_seconds": 0.00023399399998424997,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00023399399998424997,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00018759399995360582,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00018759399995360582,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx25/square_sparse/30,18,16,32": [
+        "05741addc448a17a7501b2117792012a863998a1bc4a2e7ac86b8cd2fbc48265",
+        [
+          {
+            "routing_wall_seconds": 0.00025641799999220893,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00025641799999220893,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0001940939999940383,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0001940939999940383,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx25/square_sparse/18,16,32,30": [
+        "de3912e0b8004496df00564afd9183c9a40be04b60f6acd94332eec1f54b7c4e",
+        [
+          {
+            "routing_wall_seconds": 0.0010367289999635432,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0010367289999635432,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0002009440000279028,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0002009440000279028,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx50/compact/6,18,8,16": [
+        "a4dbc70ec9bfe4bcd5491acfce2dd72d0f83bbe714e68724c07be1928211e166",
+        [
+          {
+            "routing_wall_seconds": 0.0002622169999995094,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0002622169999995094,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0002752570000552623,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0002752570000552623,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx50/compact/18,8,16,6": [
+        "7c3d1a887a033ea706b2db401f61383be0d8de053d7a756239b6ce3908700aa8",
+        [
+          {
+            "routing_wall_seconds": 0.00027836100002787134,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00027836100002787134,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0002319299999840041,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0002319299999840041,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx50/compact/8,16,6,18": [
+        "cd7224452eef35ae2c7ed55d97e50deccaa1e171c8860457c88cfff907ad600b",
+        [
+          {
+            "routing_wall_seconds": 0.0002595319999727508,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0002595319999727508,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00020578200002319136,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00020578200002319136,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx50/compact/16,6,18,8": [
+        "f37015567c43110e21b194c3ce9f456428980df4123efa31a923575fb426664d",
+        [
+          {
+            "routing_wall_seconds": 0.00038527300000623654,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00038527300000623654,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0002345649999710986,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0002345649999710986,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx50/square_sparse/16,32,30,18": [
+        "4b25acd929a32b43a413fce1f144dc7fc2e8deb8c78d969029c266adc39f4bb5",
+        [
+          {
+            "routing_wall_seconds": 0.00044143799999574185,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00044143799999574185,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0022300040000118315,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0022300040000118315,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx50/square_sparse/32,30,18,16": [
+        "4ec05d9216b538239c2a9f0c369c8cd8ef23be9e1291cff8986706fbde1f0693",
+        [
+          {
+            "routing_wall_seconds": 0.00037429600001814833,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00037429600001814833,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0007859400000143069,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0007859400000143069,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx50/square_sparse/30,18,16,32": [
+        "ca8a0920cd971020d2a94be69c47941530206f5df8375d54ade113defe6deb95",
+        [
+          {
+            "routing_wall_seconds": 0.0007118070000160515,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0007118070000160515,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0008967460000235405,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0008967460000235405,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx50/square_sparse/18,16,32,30": [
+        "cb961ef1d289a59ad6b7ab34667b0daf017521fa16fd64c8dc1b5688d72c888f",
+        [
+          {
+            "routing_wall_seconds": 0.0004320339999708267,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0004320339999708267,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0010281559999612,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0010281559999612,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx75/compact/6,18,8,16": [
+        "38baa8104bbef022cf46df091e706941ea881aa853a687aadb174096b08f9b5b",
+        [
+          {
+            "routing_wall_seconds": 0.00042163800003436336,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00042163800003436336,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00029710999996268583,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00029710999996268583,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx75/compact/18,8,16,6": [
+        "90b650d5ec8cb5534ea13870442067f805cb3fa32e557efdd00736f274ec1cd8",
+        [
+          {
+            "routing_wall_seconds": 0.0009693169999991369,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0009693169999991369,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0003681580000147733,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0003681580000147733,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx75/compact/8,16,6,18": [
+        "90037fcfc029c29cb05ffd86a1878db8dbcab001671e912732523e293dd888c5",
+        [
+          {
+            "routing_wall_seconds": 0.001281097999992653,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.001281097999992653,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.001562304000003678,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.001562304000003678,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx75/compact/16,6,18,8": [
+        "a6c7e67c2627b9b39885c96e691bd08d365499825599e6211eefbc039418ec4e",
+        [
+          {
+            "routing_wall_seconds": 0.001074501000005057,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.001074501000005057,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0009867829999734568,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0009867829999734568,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx75/square_sparse/16,32,30,18": [
+        "e197e4659c59049cbbc6118e74417cff2fca9d115339ab31dfc8529ebd8d8e31",
+        [
+          {
+            "routing_wall_seconds": 0.0013853560000143261,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0013853560000143261,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0007006000000160384,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0007006000000160384,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx75/square_sparse/32,30,18,16": [
+        "0af5ca69a832c0307797644cacb6059c9f1218cf4902103da75e10d3846e7697",
+        [
+          {
+            "routing_wall_seconds": 0.001371464999976979,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.001371464999976979,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00039801299999453477,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00039801299999453477,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx75/square_sparse/30,18,16,32": [
+        "c17635f69714979db261c9b48f0046f4a0c058dc88ca0634234d786199ba49a8",
+        [
+          {
+            "routing_wall_seconds": 0.0021987769999896045,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0021987769999896045,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0009453499999949599,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0009453499999949599,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-4q-cx75/square_sparse/18,16,32,30": [
+        "783bc21a90a1af4cf44a2bb9c0e2b19f46f7df2f38c6f8252a3def44b97f5e67",
+        [
+          {
+            "routing_wall_seconds": 0.00043749200000320343,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.00043749200000320343,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0007564949999618875,
+            "scorer_inclusive_seconds": 0.0,
+            "search_other_seconds": 0.0007564949999618875,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/10,16,28,34,30,14,32,12": [
+        "f3a3c785ddd7db8614c18133c6f41e37d027f13abe40cf2588236948c11b4ef0",
+        [
+          {
+            "routing_wall_seconds": 0.0006527180000261978,
+            "scorer_inclusive_seconds": 5.66699992532449e-06,
+            "search_other_seconds": 0.0006470510001008734,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0005321850000541417,
+            "scorer_inclusive_seconds": 4.565999915939756e-06,
+            "search_other_seconds": 0.000527619000138202,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/16,28,34,30,14,32,12,10": [
+        "f7e7d1d9329560eb7168677a8757a3c7eabdf84c7362f039c40aadf706239046",
+        [
+          {
+            "routing_wall_seconds": 0.0006513259999678667,
+            "scorer_inclusive_seconds": 3.343000003042107e-06,
+            "search_other_seconds": 0.0006479829999648246,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00034505200000012337,
+            "scorer_inclusive_seconds": 2.693000112685695e-06,
+            "search_other_seconds": 0.0003423589998874377,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/28,34,30,14,32,12,10,16": [
+        "d307eef63223da2065e2f26f3a639c5a12297a2386f88b4a388c1f6c1644f975",
+        [
+          {
+            "routing_wall_seconds": 0.0005919550000044183,
+            "scorer_inclusive_seconds": 3.1649998959437653e-06,
+            "search_other_seconds": 0.0005887900001084745,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0004301099999679536,
+            "scorer_inclusive_seconds": 3.3049998933165625e-06,
+            "search_other_seconds": 0.00042680500007463706,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/34,30,14,32,12,10,16,28": [
+        "1a2448e8ba54411c90952e8a1fa359b554faf102cce1ff3fcf4a4a1a8d4dfff9",
+        [
+          {
+            "routing_wall_seconds": 0.0018655129999842757,
+            "scorer_inclusive_seconds": 6.210999856648414e-06,
+            "search_other_seconds": 0.0018593020001276273,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0017310590000079173,
+            "scorer_inclusive_seconds": 1.0426999892843014e-05,
+            "search_other_seconds": 0.0017206320001150743,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/30,14,32,12,10,16,28,34": [
+        "3c54d17900fd31227b67d4318bd2eb8ac338932dacfa7bfa630fe6ccb0eb9643",
+        [
+          {
+            "routing_wall_seconds": 0.0023044079999863243,
+            "scorer_inclusive_seconds": 7.841999945412681e-06,
+            "search_other_seconds": 0.0022965660000409116,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0010498290000100496,
+            "scorer_inclusive_seconds": 6.358999939948262e-06,
+            "search_other_seconds": 0.0010434700000701014,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/14,32,12,10,16,28,34,30": [
+        "74f9c5a9116e7f390eed049fd79603012a1e473d7b7c86df862125e3d9a283c8",
+        [
+          {
+            "routing_wall_seconds": 0.0007967160000248441,
+            "scorer_inclusive_seconds": 4.066999906626734e-06,
+            "search_other_seconds": 0.0007926490001182174,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00046450299998923583,
+            "scorer_inclusive_seconds": 3.3949997373383667e-06,
+            "search_other_seconds": 0.00046110800025189747,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/32,12,10,16,28,34,30,14": [
+        "e343185209b6e297f729c6e8719372c2efbdc50cbfec99f9b7cb3704791db37f",
+        [
+          {
+            "routing_wall_seconds": 0.0007721189999756461,
+            "scorer_inclusive_seconds": 5.2779999464291905e-06,
+            "search_other_seconds": 0.000766841000029217,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0006534290000104193,
+            "scorer_inclusive_seconds": 4.98000002835397e-06,
+            "search_other_seconds": 0.0006484489999820653,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/12,10,16,28,34,30,14,32": [
+        "28562ffe5feafcbbd29edc9c3f22374216d1060e874c56ec2bb8bf1b43c75fdd",
+        [
+          {
+            "routing_wall_seconds": 0.001348150000012538,
+            "scorer_inclusive_seconds": 5.498000064108055e-06,
+            "search_other_seconds": 0.0013426519999484299,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0009292859999732173,
+            "scorer_inclusive_seconds": 5.978999922717776e-06,
+            "search_other_seconds": 0.0009233070000504995,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/square_sparse/20,38,56,60,40,58,42,22": [
+        "11e64f621ac8b4b407832f51d4e9df77515bea2d135e50249969421d3e822bc7",
+        [
+          {
+            "routing_wall_seconds": 0.0008720490000087011,
+            "scorer_inclusive_seconds": 4.1740000256140775e-06,
+            "search_other_seconds": 0.000867874999983087,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.001063128999987839,
+            "scorer_inclusive_seconds": 4.496999963521375e-06,
+            "search_other_seconds": 0.0010586320000243177,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/square_sparse/38,56,60,40,58,42,22,20": [
+        "d2bb35c27f5cf6352d511e9c52481d4492471f735cb2dc50000eec55ec3c7169",
+        [
+          {
+            "routing_wall_seconds": 0.003290673999970295,
+            "scorer_inclusive_seconds": 5.006999970191828e-06,
+            "search_other_seconds": 0.003285667000000103,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.003939010000010512,
+            "scorer_inclusive_seconds": 1.6520999963631766e-05,
+            "search_other_seconds": 0.00392248900004688,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/square_sparse/56,60,40,58,42,22,20,38": [
+        "696cc36d3348f9f90265bf16a8a44d983198eaece8db2dfe43353f29b970ec87",
+        [
+          {
+            "routing_wall_seconds": 0.002645993999976781,
+            "scorer_inclusive_seconds": 4.7469999344684766e-06,
+            "search_other_seconds": 0.0026412470000423127,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.007372105999991163,
+            "scorer_inclusive_seconds": 1.1598000071444403e-05,
+            "search_other_seconds": 0.007360507999919719,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/square_sparse/60,40,58,42,22,20,38,56": [
+        "2886a5140fdf627a2f8769fa0abd11ae69deab5949b8940b902920339489ebcf",
+        [
+          {
+            "routing_wall_seconds": 0.000985231000015574,
+            "scorer_inclusive_seconds": 3.778000063903164e-06,
+            "search_other_seconds": 0.0009814529999516708,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0024992720000227564,
+            "scorer_inclusive_seconds": 5.298999894876033e-06,
+            "search_other_seconds": 0.0024939730001278804,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/square_sparse/40,58,42,22,20,38,56,60": [
+        "3952d9ed08051f75bee6173408e92fd7688793d12e7c9bea261f4028383a0c9f",
+        [
+          {
+            "routing_wall_seconds": 0.0010861739999654674,
+            "scorer_inclusive_seconds": 4.726999975446233e-06,
+            "search_other_seconds": 0.0010814469999900211,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.001265659000011965,
+            "scorer_inclusive_seconds": 3.623999930368882e-06,
+            "search_other_seconds": 0.001262035000081596,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/square_sparse/58,42,22,20,38,56,60,40": [
+        "e30812d7ba929566dde4c7ead06101d1498e418589542a770288058faef15e93",
+        [
+          {
+            "routing_wall_seconds": 0.01092125700000679,
+            "scorer_inclusive_seconds": 5.987999884382589e-06,
+            "search_other_seconds": 0.010915269000122407,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.007216559000028155,
+            "scorer_inclusive_seconds": 8.05999997055551e-06,
+            "search_other_seconds": 0.0072084990000576,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/square_sparse/42,22,20,38,56,60,40,58": [
+        "6b060e864b14b268244d667b1294c499afbc4a3820c9a380ef69084865ab2891",
+        [
+          {
+            "routing_wall_seconds": 0.008621685999969486,
+            "scorer_inclusive_seconds": 5.2879999543620215e-06,
+            "search_other_seconds": 0.008616398000015124,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0061674589999825,
+            "scorer_inclusive_seconds": 8.05400020453817e-06,
+            "search_other_seconds": 0.006159404999777962,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/square_sparse/22,20,38,56,60,40,58,42": [
+        "60586544541cce64f89b5c1cdb4c442e15872f77ea87e5e441a970d8cf646379",
+        [
+          {
+            "routing_wall_seconds": 0.0019700809999676494,
+            "scorer_inclusive_seconds": 6.309999946552125e-06,
+            "search_other_seconds": 0.0019637710000210973,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0008099350000065897,
+            "scorer_inclusive_seconds": 3.1486999944263516e-05,
+            "search_other_seconds": 0.0007784480000623262,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/10,16,28,34,30,14,32,12": [
+        "512e9a01679863e291d3b5ed439a1425737405d83bee64c403c79951c07e78aa",
+        [
+          {
+            "routing_wall_seconds": 0.004286775999958081,
+            "scorer_inclusive_seconds": 3.073800007769023e-05,
+            "search_other_seconds": 0.004256037999880391,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0062360410000223965,
+            "scorer_inclusive_seconds": 1.6186999800993362e-05,
+            "search_other_seconds": 0.006219854000221403,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/10,30,14,28,16,32,34,12": [
+        "55d86170f77b9a08533f4c4eeafdd56dfb89f54f1fcc6d3517303900a3e0f6ac",
+        [
+          {
+            "routing_wall_seconds": 0.0050447240000153215,
+            "scorer_inclusive_seconds": 1.4231000136533112e-05,
+            "search_other_seconds": 0.005030492999878788,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.006481898000004094,
+            "scorer_inclusive_seconds": 1.7316000196387904e-05,
+            "search_other_seconds": 0.006464581999807706,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/16,28,34,30,14,32,12,10": [
+        "4eb55f78d4cee8bad44f0f77a7dbdb8bb629137e2c9a402074e59ffe52b0c20c",
+        [
+          {
+            "routing_wall_seconds": 0.004285173999960534,
+            "scorer_inclusive_seconds": 1.1278999807018408e-05,
+            "search_other_seconds": 0.004273895000153516,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0045496150000303714,
+            "scorer_inclusive_seconds": 1.246800007947968e-05,
+            "search_other_seconds": 0.004537146999950892,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/28,34,30,14,32,12,10,16": [
+        "6b8ac753b4a3094b2bc289b662e66d8d2084f82d06eed49a37894b320cdefd99",
+        [
+          {
+            "routing_wall_seconds": 0.004486950000000434,
+            "scorer_inclusive_seconds": 1.371299993024877e-05,
+            "search_other_seconds": 0.004473237000070185,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004373156999974981,
+            "scorer_inclusive_seconds": 1.4652000061232684e-05,
+            "search_other_seconds": 0.004358504999913748,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/10,34,30,28,14,32,16,12": [
+        "6dcd611a03e0596c71cfa6dd0e1a38a1974e971de85bee525007e62753c56625",
+        [
+          {
+            "routing_wall_seconds": 0.0017724530000009509,
+            "scorer_inclusive_seconds": 1.1123999911433202e-05,
+            "search_other_seconds": 0.0017613290000895176,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0031515689999537244,
+            "scorer_inclusive_seconds": 9.78099990334158e-06,
+            "search_other_seconds": 0.003141788000050383,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/34,30,14,32,12,10,16,28": [
+        "79c0b2b59ba836b03de24ec3a1dd12602b672cac1b341a5619934542ed3167a2",
+        [
+          {
+            "routing_wall_seconds": 0.002150313000015558,
+            "scorer_inclusive_seconds": 1.416899993955667e-05,
+            "search_other_seconds": 0.0021361440000760012,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0034130700000218894,
+            "scorer_inclusive_seconds": 1.4859999964755843e-05,
+            "search_other_seconds": 0.0033982100000571336,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/16,28,30,34,14,32,12,10": [
+        "5829e69a26b406337a434736453b2a578f675bc2da3166576ba7f421bd6461dc",
+        [
+          {
+            "routing_wall_seconds": 0.0012226399999804016,
+            "scorer_inclusive_seconds": 1.026500018497245e-05,
+            "search_other_seconds": 0.0012123749997954292,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0031665719999978137,
+            "scorer_inclusive_seconds": 1.2621999928796868e-05,
+            "search_other_seconds": 0.003153950000069017,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/30,14,32,12,10,16,28,34": [
+        "8e4acb0b90f5b346659f14b4e66d5a3b0a8eb947b658ec533f3cf7dfc7929670",
+        [
+          {
+            "routing_wall_seconds": 0.0011038700000085555,
+            "scorer_inclusive_seconds": 9.47199998790893e-06,
+            "search_other_seconds": 0.0010943980000206466,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0031011519999992743,
+            "scorer_inclusive_seconds": 2.155400005676711e-05,
+            "search_other_seconds": 0.003079597999942507,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/10,28,32,30,16,14,34,12": [
+        "2cb4d35e6d747fbe16aad054ec0b56b40db866f13c0ad56f464f1697a4316658",
+        [
+          {
+            "routing_wall_seconds": 0.003027341000006345,
+            "scorer_inclusive_seconds": 0.000961753999888515,
+            "search_other_seconds": 0.00206558700011783,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.005372739999984333,
+            "scorer_inclusive_seconds": 1.019400031054829e-05,
+            "search_other_seconds": 0.0053625459996737845,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/14,32,12,10,16,28,34,30": [
+        "cc9dec01d237d8d0aebabf6073ffa2fd58f9805e369e439cd355ee42897f4ff1",
+        [
+          {
+            "routing_wall_seconds": 0.0027923450000457706,
+            "scorer_inclusive_seconds": 1.1197000162610493e-05,
+            "search_other_seconds": 0.00278114799988316,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002038964999997006,
+            "scorer_inclusive_seconds": 8.725000100184843e-06,
+            "search_other_seconds": 0.0020302399998968212,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/10,32,14,16,28,34,12,30": [
+        "9b9fd73570ddc05c639feb04440dbb5830bc2ca43a9789d2d8766efbe6fbed05",
+        [
+          {
+            "routing_wall_seconds": 0.002088049000008141,
+            "scorer_inclusive_seconds": 7.572999948024517e-06,
+            "search_other_seconds": 0.0020804760000601163,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0011794950000307836,
+            "scorer_inclusive_seconds": 7.264000032591866e-06,
+            "search_other_seconds": 0.0011722309999981917,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/32,12,10,16,28,34,30,14": [
+        "916b27ae78140bd75c7fcdd4d0b859456b5e8586e5e0e9663efc9ed56fda4bd9",
+        [
+          {
+            "routing_wall_seconds": 0.005371246999970936,
+            "scorer_inclusive_seconds": 1.1649000157376577e-05,
+            "search_other_seconds": 0.005359597999813559,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0014174449999586614,
+            "scorer_inclusive_seconds": 1.0657000188984966e-05,
+            "search_other_seconds": 0.0014067879997696764,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/28,14,10,16,30,12,32,34": [
+        "400aa4f149e87ea36d99af31d1a49f7f5d53a344dc90b327b19c495e3cc9b110",
+        [
+          {
+            "routing_wall_seconds": 0.0015704069999742387,
+            "scorer_inclusive_seconds": 9.55399985969052e-06,
+            "search_other_seconds": 0.0015608530001145482,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002346211000030962,
+            "scorer_inclusive_seconds": 8.258000320893188e-06,
+            "search_other_seconds": 0.002337952999710069,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/12,10,16,28,34,30,14,32": [
+        "e6a310818923059cc1901fd44af8f44c09b9412d0ed018be50d3205cc4ba0c1b",
+        [
+          {
+            "routing_wall_seconds": 0.002229604000035579,
+            "scorer_inclusive_seconds": 1.3070000250081648e-05,
+            "search_other_seconds": 0.002216533999785497,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002896994000025188,
+            "scorer_inclusive_seconds": 1.2883000181318494e-05,
+            "search_other_seconds": 0.0028841109998438696,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/10,32,28,34,12,30,16,14": [
+        "8e77884180044eda0fd369db8fab4abd3b8b13ecf952ae8dd7a3b1c1dcb9c720",
+        [
+          {
+            "routing_wall_seconds": 0.0023911679999741864,
+            "scorer_inclusive_seconds": 9.756999872934102e-06,
+            "search_other_seconds": 0.0023814110001012523,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0019910229999595686,
+            "scorer_inclusive_seconds": 9.098999782963801e-06,
+            "search_other_seconds": 0.0019819240001766047,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/20,38,56,60,40,58,42,22": [
+        "b3e7a50ddc0dea13acc1f2525a41a20376791254994c66097b9ab8957e1d85f1",
+        [
+          {
+            "routing_wall_seconds": 0.002928902000007838,
+            "scorer_inclusive_seconds": 9.393000084401137e-06,
+            "search_other_seconds": 0.002919508999923437,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.001190621999967334,
+            "scorer_inclusive_seconds": 6.521000159409596e-06,
+            "search_other_seconds": 0.0011841009998079244,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/20,60,42,40,38,58,56,22": [
+        "69cdba58fcc354e662b76864a3bf7d4c090a5cbdb2693a5117c9a8cd1a1f4a48",
+        [
+          {
+            "routing_wall_seconds": 0.001888618000009501,
+            "scorer_inclusive_seconds": 8.891999982552079e-06,
+            "search_other_seconds": 0.001879726000026949,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.005020956999999271,
+            "scorer_inclusive_seconds": 1.0808000013184937e-05,
+            "search_other_seconds": 0.005010148999986086,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/38,56,60,40,58,42,22,20": [
+        "162b13e8fe8930fefc5d33c606d0038c93feb5ee9197867b39bc5d13749b25b7",
+        [
+          {
+            "routing_wall_seconds": 0.0016918499999860614,
+            "scorer_inclusive_seconds": 7.224999819754885e-06,
+            "search_other_seconds": 0.0016846250001663066,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0017647899999815309,
+            "scorer_inclusive_seconds": 9.926000132054469e-06,
+            "search_other_seconds": 0.0017548639998494764,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/38,40,22,58,56,42,60,20": [
+        "4e2af4f129190b2b4cb46fb109a65c271bfdab9a49f98336a6b33c3fea13e791",
+        [
+          {
+            "routing_wall_seconds": 0.0021546699999817065,
+            "scorer_inclusive_seconds": 7.661000154257636e-06,
+            "search_other_seconds": 0.002147008999827449,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0023378380000167454,
+            "scorer_inclusive_seconds": 9.05500030512485e-06,
+            "search_other_seconds": 0.0023287829997116205,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/56,60,40,58,42,22,20,38": [
+        "5f222fd9aa17210cab5e151cfd5ee5f7c2f5ac19f51b10b53dd2fb46a18ceb27",
+        [
+          {
+            "routing_wall_seconds": 0.0016781289999698856,
+            "scorer_inclusive_seconds": 7.29499998897154e-06,
+            "search_other_seconds": 0.001670833999980914,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.003523542000039015,
+            "scorer_inclusive_seconds": 1.0678000194275228e-05,
+            "search_other_seconds": 0.0035128639998447397,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/22,42,58,40,20,60,56,38": [
+        "c10ff4e87e184def708da2e9674f58551c17ccc115477520844cf659928df53b",
+        [
+          {
+            "routing_wall_seconds": 0.0026706610000246656,
+            "scorer_inclusive_seconds": 9.503999933713203e-06,
+            "search_other_seconds": 0.0026611570000909524,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004078863000017918,
+            "scorer_inclusive_seconds": 1.0325999880933523e-05,
+            "search_other_seconds": 0.004068537000136985,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/60,40,58,42,22,20,38,56": [
+        "69a5cccc5c74e5ce5a00f04398ccbb8d449647bc3d7798d02392f9440c326b7e",
+        [
+          {
+            "routing_wall_seconds": 0.003206782999995994,
+            "scorer_inclusive_seconds": 9.262999867587496e-06,
+            "search_other_seconds": 0.0031975200001284065,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0061071810000044024,
+            "scorer_inclusive_seconds": 1.2310000158777257e-05,
+            "search_other_seconds": 0.006094870999845625,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/22,60,56,20,40,58,42,38": [
+        "abaf3aa06bcc87881b41414bb0c9e87a6423f438a1e8abbf33acf934c7cd4f7b",
+        [
+          {
+            "routing_wall_seconds": 0.00277980599997818,
+            "scorer_inclusive_seconds": 9.348000105546816e-06,
+            "search_other_seconds": 0.002770457999872633,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004254717999970126,
+            "scorer_inclusive_seconds": 1.0573000054137083e-05,
+            "search_other_seconds": 0.004244144999915989,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/40,58,42,22,20,38,56,60": [
+        "2eb4895ed29be3fdae58f612dd7738dbfffa0c2640aa1452de4284239e5bb9df",
+        [
+          {
+            "routing_wall_seconds": 0.0026340960000084124,
+            "scorer_inclusive_seconds": 1.0879999933877116e-05,
+            "search_other_seconds": 0.0026232160000745353,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0026109809999752542,
+            "scorer_inclusive_seconds": 9.504000217930297e-06,
+            "search_other_seconds": 0.002601476999757324,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/56,22,40,20,60,38,42,58": [
+        "79c5af5dc5d821cfd7388b6a0d724a3f1f6564d538bc57ecbe92a2571226989b",
+        [
+          {
+            "routing_wall_seconds": 0.004815205999989303,
+            "scorer_inclusive_seconds": 1.3268000088828558e-05,
+            "search_other_seconds": 0.004801937999900474,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002760516999956053,
+            "scorer_inclusive_seconds": 1.0294000276189763e-05,
+            "search_other_seconds": 0.0027502229996798633,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/58,42,22,20,38,56,60,40": [
+        "7dfcab0a8a2a5abe34284e030cbd59526fa975aac006c2c206ac1bc8ebe1ac42",
+        [
+          {
+            "routing_wall_seconds": 0.0022830350000049293,
+            "scorer_inclusive_seconds": 8.883999839781609e-06,
+            "search_other_seconds": 0.0022741510001651477,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002942642999983036,
+            "scorer_inclusive_seconds": 8.875999924384814e-06,
+            "search_other_seconds": 0.0029337670000586513,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/22,38,40,60,58,42,56,20": [
+        "91dbf53ef4761c9e5193dc738d24c064e0beebcaaaef2ffc46d8e6bbb259b901",
+        [
+          {
+            "routing_wall_seconds": 0.002833928000029573,
+            "scorer_inclusive_seconds": 9.166000040750077e-06,
+            "search_other_seconds": 0.002824761999988823,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00178370899999436,
+            "scorer_inclusive_seconds": 8.301999969262397e-06,
+            "search_other_seconds": 0.0017754070000250977,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/42,22,20,38,56,60,40,58": [
+        "04b66221fa91f7f19e330f894aea8729b594a5df53dc7b6394aa8d6853696d60",
+        [
+          {
+            "routing_wall_seconds": 0.00218903299997919,
+            "scorer_inclusive_seconds": 8.282000010240154e-06,
+            "search_other_seconds": 0.00218075099996895,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0062025160000303,
+            "scorer_inclusive_seconds": 1.0927000289484567e-05,
+            "search_other_seconds": 0.006191588999740816,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/60,22,40,20,56,58,38,42": [
+        "ce956c495d3ac938a672325a0d66cc0952806d8e45ab8507c18b9a5415f55f8e",
+        [
+          {
+            "routing_wall_seconds": 0.003405303000022286,
+            "scorer_inclusive_seconds": 1.1555999890333624e-05,
+            "search_other_seconds": 0.0033937470001319525,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002918166000029032,
+            "scorer_inclusive_seconds": 8.271000240256399e-06,
+            "search_other_seconds": 0.0029098949997887757,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/22,20,38,56,60,40,58,42": [
+        "caea852f1b02fea4e26eb60d7c59cdff5b6b05dc8ab92b3d10e1f847621270b7",
+        [
+          {
+            "routing_wall_seconds": 0.003062664999958997,
+            "scorer_inclusive_seconds": 9.144000046035217e-06,
+            "search_other_seconds": 0.003053520999912962,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.003290679999963686,
+            "scorer_inclusive_seconds": 9.14699973009192e-06,
+            "search_other_seconds": 0.003281533000233594,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/square_sparse/20,42,60,38,56,40,58,22": [
+        "bfa071632e9b763178f1ac013499a42af777c88fff4dd3e14b5b05411e09f192",
+        [
+          {
+            "routing_wall_seconds": 0.004188307999982044,
+            "scorer_inclusive_seconds": 8.5900002204653e-06,
+            "search_other_seconds": 0.0041797179997615785,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004328644999986864,
+            "scorer_inclusive_seconds": 9.321999982603302e-06,
+            "search_other_seconds": 0.00431932300000426,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/10,16,28,34,30,14,32,12": [
+        "0e96a2e2cabb164f9211518884e91c3bc7d6ec3bfa6e5807326c2b0379b30ca6",
+        [
+          {
+            "routing_wall_seconds": 0.0068981979999875875,
+            "scorer_inclusive_seconds": 1.4172000078360725e-05,
+            "search_other_seconds": 0.006884025999909227,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0035474480000061703,
+            "scorer_inclusive_seconds": 1.1645999791198847e-05,
+            "search_other_seconds": 0.0035358020002149715,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/28,16,14,34,10,32,12,30": [
+        "c23f6b48df3accd0afd85d687532fd323442af9d77eed87a4d36d8a89112f5a0",
+        [
+          {
+            "routing_wall_seconds": 0.005238257000030444,
+            "scorer_inclusive_seconds": 1.4579000264802744e-05,
+            "search_other_seconds": 0.005223677999765641,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004119583999965926,
+            "scorer_inclusive_seconds": 1.144599991675932e-05,
+            "search_other_seconds": 0.004108138000049166,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/16,28,34,30,14,32,12,10": [
+        "b41b16057d3f7b41c615f3b6734c58a0f53bce15a609c74078d0f89a6bfbd526",
+        [
+          {
+            "routing_wall_seconds": 0.00414739500001815,
+            "scorer_inclusive_seconds": 1.537300005338693e-05,
+            "search_other_seconds": 0.004132021999964763,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004858111999965331,
+            "scorer_inclusive_seconds": 1.2634999905003497e-05,
+            "search_other_seconds": 0.0048454770000603276,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/28,14,16,32,10,30,12,34": [
+        "329542f89a3d4844aabdee4d0b1faa7de923685107ee23963eba4194ed7a7797",
+        [
+          {
+            "routing_wall_seconds": 0.007598616999985097,
+            "scorer_inclusive_seconds": 0.0005345419997979661,
+            "search_other_seconds": 0.007064075000187131,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004415861999973458,
+            "scorer_inclusive_seconds": 1.3039000180015137e-05,
+            "search_other_seconds": 0.004402822999793443,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/28,34,30,14,32,12,10,16": [
+        "0aed08ddbd575835477ee465e53268dfc43e19eefe9e4f4bc1dfbb8fe8a4982b",
+        [
+          {
+            "routing_wall_seconds": 0.006564463000017895,
+            "scorer_inclusive_seconds": 1.9177999604380602e-05,
+            "search_other_seconds": 0.006545285000413514,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0030246669999769438,
+            "scorer_inclusive_seconds": 1.1311000207570032e-05,
+            "search_other_seconds": 0.0030133559997693737,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/34,30,14,32,12,10,16,28": [
+        "945321e8165209a270902826f12db0755848975f46e913d62d13884f320cd3ab",
+        [
+          {
+            "routing_wall_seconds": 0.001735545999963506,
+            "scorer_inclusive_seconds": 1.1373999939223722e-05,
+            "search_other_seconds": 0.0017241720000242822,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0017658120000305644,
+            "scorer_inclusive_seconds": 1.0966999866468541e-05,
+            "search_other_seconds": 0.0017548450001640958,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/34,12,30,10,32,28,14,16": [
+        "54bb3c2cf0fd2a54d594006489cbd02a611df828797169ca4a1e95fb7038b7e6",
+        [
+          {
+            "routing_wall_seconds": 0.002687807000029352,
+            "scorer_inclusive_seconds": 1.1269000026459253e-05,
+            "search_other_seconds": 0.0026765380000028927,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0013770539999882203,
+            "scorer_inclusive_seconds": 9.33500001565335e-06,
+            "search_other_seconds": 0.001367718999972567,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/30,14,32,12,10,16,28,34": [
+        "c196c62442cea0db92b7bacfb809bd564340a9b10ce69b14bd63ac1b959ff26d",
+        [
+          {
+            "routing_wall_seconds": 0.0026214959999606435,
+            "scorer_inclusive_seconds": 1.013599990073999e-05,
+            "search_other_seconds": 0.0026113600000599035,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002414453000028516,
+            "scorer_inclusive_seconds": 1.0889000236602442e-05,
+            "search_other_seconds": 0.0024035639997919134,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/14,32,12,10,16,28,34,30": [
+        "ae0f11d49c023a847cf900fa7277f22d30d0368b9d8a25192f89a15834cee8ca",
+        [
+          {
+            "routing_wall_seconds": 0.001952590999962922,
+            "scorer_inclusive_seconds": 1.0057000224605872e-05,
+            "search_other_seconds": 0.0019425339997383162,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002239834000022256,
+            "scorer_inclusive_seconds": 1.556099982735759e-05,
+            "search_other_seconds": 0.0022242730001948985,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/10,32,14,34,12,16,30,28": [
+        "8251139876d7182c630ea4f2c8f9d720cdd297a27f65c8d8fc3809279e50e1a9",
+        [
+          {
+            "routing_wall_seconds": 0.0017753060000131882,
+            "scorer_inclusive_seconds": 1.0128999861080956e-05,
+            "search_other_seconds": 0.0017651770001521072,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0025842809999971905,
+            "scorer_inclusive_seconds": 1.0359000270909746e-05,
+            "search_other_seconds": 0.0025739219997262808,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/32,12,10,16,28,34,30,14": [
+        "7f599d3a6d5325e7b7b62b01ea759938191a45fa02faad8aa936b623d1498636",
+        [
+          {
+            "routing_wall_seconds": 0.0027699710000206323,
+            "scorer_inclusive_seconds": 1.2795999850823137e-05,
+            "search_other_seconds": 0.002757175000169809,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0027449529999898914,
+            "scorer_inclusive_seconds": 1.1039000014534395e-05,
+            "search_other_seconds": 0.002733913999975357,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/16,30,12,28,14,10,32,34": [
+        "c92fed3125af364b5f639a4de190292e22d93384f3747ed5c1b11aec15d87096",
+        [
+          {
+            "routing_wall_seconds": 0.0028957810000065365,
+            "scorer_inclusive_seconds": 1.1146999952416081e-05,
+            "search_other_seconds": 0.0028846340000541204,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002118226000050072,
+            "scorer_inclusive_seconds": 1.0248000251067424e-05,
+            "search_other_seconds": 0.0021079779997990045,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/compact/12,10,16,28,34,30,14,32": [
+        "09afea0e86826d8d343876d379e26f0c1bf6593ccef56d167fee4e63f9d6f114",
+        [
+          {
+            "routing_wall_seconds": 0.0034370310000326754,
+            "scorer_inclusive_seconds": 1.2160000324001885e-05,
+            "search_other_seconds": 0.0034248709997086735,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0023800420000270606,
+            "scorer_inclusive_seconds": 1.1189999952421203e-05,
+            "search_other_seconds": 0.0023688520000746394,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/20,38,56,60,40,58,42,22": [
+        "8bd1ea89febfc0dcec836a3d01e4996d53700e717729f71cfa39926f39c17571",
+        [
+          {
+            "routing_wall_seconds": 0.0030871519999777775,
+            "scorer_inclusive_seconds": 1.2051999931372848e-05,
+            "search_other_seconds": 0.0030751000000464046,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.04846211000000267,
+            "scorer_inclusive_seconds": 1.5843000142012897e-05,
+            "search_other_seconds": 0.048446266999860654,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/20,58,56,60,22,42,40,38": [
+        "360ac455193ab8c01f8afa8b584117537e923ba142c2b8fb874d3da1d06a9809",
+        [
+          {
+            "routing_wall_seconds": 0.006108022999967488,
+            "scorer_inclusive_seconds": 1.403100003471991e-05,
+            "search_other_seconds": 0.0060939919999327685,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.009917876999963937,
+            "scorer_inclusive_seconds": 1.77090001329816e-05,
+            "search_other_seconds": 0.009900167999830956,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/38,56,60,40,58,42,22,20": [
+        "fe366eab938038319641347bdcde2e3eaf7cc8e2302603584730e933e8d0b6ca",
+        [
+          {
+            "routing_wall_seconds": 0.007396522000021832,
+            "scorer_inclusive_seconds": 1.5834999999242427e-05,
+            "search_other_seconds": 0.00738068700002259,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.005787808000036421,
+            "scorer_inclusive_seconds": 1.533399984054995e-05,
+            "search_other_seconds": 0.005772474000195871,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/60,20,22,42,56,40,38,58": [
+        "87b071d63a874042064f5bbfe16500fd6a7a7d2d09276b1d38d0a5afc2e2d646",
+        [
+          {
+            "routing_wall_seconds": 0.0029745409999577532,
+            "scorer_inclusive_seconds": 1.2718999926164543e-05,
+            "search_other_seconds": 0.0029618220000315887,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002413993000004666,
+            "scorer_inclusive_seconds": 9.777000173016859e-06,
+            "search_other_seconds": 0.0024042159998316492,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/56,60,40,58,42,22,20,38": [
+        "7f85ac7ce97316c1ae3d3e98ea13532baa8becdd878bff6dbd60e7098333e91a",
+        [
+          {
+            "routing_wall_seconds": 0.002919277999978931,
+            "scorer_inclusive_seconds": 1.0748000136118208e-05,
+            "search_other_seconds": 0.0029085299998428127,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.008333309000022382,
+            "scorer_inclusive_seconds": 1.8819000104031147e-05,
+            "search_other_seconds": 0.00831448999991835,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/60,38,56,22,58,20,40,42": [
+        "3c9f2b9aeab4fccc2cb4ca12e8711af51d46f5c38be7bffdb1ebccb598f5ab3f",
+        [
+          {
+            "routing_wall_seconds": 0.005628236999996261,
+            "scorer_inclusive_seconds": 4.9063000005844515e-05,
+            "search_other_seconds": 0.005579173999990417,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.003967352999950435,
+            "scorer_inclusive_seconds": 1.3842999806001899e-05,
+            "search_other_seconds": 0.0039535100001444334,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/60,40,58,42,22,20,38,56": [
+        "524a3b4b25a85d2869f9f473ad4857ac4fbb663d9425ed91caeb2976ec2b37c5",
+        [
+          {
+            "routing_wall_seconds": 0.005733068999973057,
+            "scorer_inclusive_seconds": 1.3307000131135283e-05,
+            "search_other_seconds": 0.005719761999841921,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.011380792000011297,
+            "scorer_inclusive_seconds": 2.0870999776434473e-05,
+            "search_other_seconds": 0.011359921000234863,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/40,58,38,22,56,20,60,42": [
+        "5000c161e1055c82b585c5fd8b279987773eb9b4b38e81fc5e86c8c8f2fcf633",
+        [
+          {
+            "routing_wall_seconds": 0.004675784999960797,
+            "scorer_inclusive_seconds": 1.3280000018767169e-05,
+            "search_other_seconds": 0.00466250499994203,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0034604770000328244,
+            "scorer_inclusive_seconds": 1.3090000209103891e-05,
+            "search_other_seconds": 0.0034473869998237205,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/40,58,42,22,20,38,56,60": [
+        "6592458845223115d10401b9b7d8870473c3dda1cfccaa8cb364330e1aae9306",
+        [
+          {
+            "routing_wall_seconds": 0.003994736000038301,
+            "scorer_inclusive_seconds": 1.205099988510483e-05,
+            "search_other_seconds": 0.003982685000153197,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00329047000002447,
+            "scorer_inclusive_seconds": 1.1865999738347455e-05,
+            "search_other_seconds": 0.0032786040002861228,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/42,56,20,38,60,40,58,22": [
+        "dc4a4ee944246915b94c4d2d8b5f564f95c419d22ea46e733c359ae6c5c36780",
+        [
+          {
+            "routing_wall_seconds": 0.004778490000035163,
+            "scorer_inclusive_seconds": 1.2419000086083543e-05,
+            "search_other_seconds": 0.004766070999949079,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004705891000014617,
+            "scorer_inclusive_seconds": 1.4290000081018661e-05,
+            "search_other_seconds": 0.004691600999933598,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/58,42,22,20,38,56,60,40": [
+        "5333dded538dd1233c435d89d0774e09241e4a74e5d0dadc2f1626ddf44b5cff",
+        [
+          {
+            "routing_wall_seconds": 0.005073903999971208,
+            "scorer_inclusive_seconds": 1.2491000404679653e-05,
+            "search_other_seconds": 0.005061412999566528,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.005154599999968923,
+            "scorer_inclusive_seconds": 1.3344000024062552e-05,
+            "search_other_seconds": 0.00514125599994486,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/20,60,22,58,38,40,56,42": [
+        "8bb8107fb889b4579b2b4f49fca3a9ad4c1c50e8b1eea3c612fd3ed0fe68c71a",
+        [
+          {
+            "routing_wall_seconds": 0.011649978999969335,
+            "scorer_inclusive_seconds": 1.6267999740193773e-05,
+            "search_other_seconds": 0.011633711000229141,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.005829521000009663,
+            "scorer_inclusive_seconds": 1.286600013372663e-05,
+            "search_other_seconds": 0.0058166549998759365,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/42,22,20,38,56,60,40,58": [
+        "bd7d854aab359623985c6352229dc494789daf96f8903acaaa44b1b78cdfa8b2",
+        [
+          {
+            "routing_wall_seconds": 0.006649101999983031,
+            "scorer_inclusive_seconds": 1.2927000170748215e-05,
+            "search_other_seconds": 0.006636174999812283,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.005654004999996687,
+            "scorer_inclusive_seconds": 1.3535999812575028e-05,
+            "search_other_seconds": 0.005640469000184112,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/60,38,56,20,42,22,40,58": [
+        "4b9c890715365889b736860ca3f8e6dc4ed5ae44f36b1436d43ed9738617f85e",
+        [
+          {
+            "routing_wall_seconds": 0.0026211470000134796,
+            "scorer_inclusive_seconds": 1.0166999800276244e-05,
+            "search_other_seconds": 0.0026109800002132033,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004289051000000654,
+            "scorer_inclusive_seconds": 1.2219000041113759e-05,
+            "search_other_seconds": 0.0042768319999595406,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/22,20,38,56,60,40,58,42": [
+        "f256cc59809cea54bf0cda21a90bae6bf92ccec5277a4e1b232eb9e85d497b99",
+        [
+          {
+            "routing_wall_seconds": 0.0035420489999751226,
+            "scorer_inclusive_seconds": 1.1578000055578741e-05,
+            "search_other_seconds": 0.003530470999919544,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002012846000013724,
+            "scorer_inclusive_seconds": 9.323999904609082e-06,
+            "search_other_seconds": 0.0020035220001091147,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/22,56,58,60,20,40,38,42": [
+        "f2ce770d5c4c96f68e8d808a4b839f26240c1f8a545d495143b1588b747f7fb7",
+        [
+          {
+            "routing_wall_seconds": 0.003950518999999986,
+            "scorer_inclusive_seconds": 1.2886999968486634e-05,
+            "search_other_seconds": 0.003937632000031499,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.006071408000025258,
+            "scorer_inclusive_seconds": 1.4432000000397238e-05,
+            "search_other_seconds": 0.006056976000024861,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/compact/26,22,10,12,8": [
+        "6a2fec691d84978e55754b68e7b25a8dc6be07e4afef6b38e7875092a03af7c8",
+        [
+          {
+            "routing_wall_seconds": 0.004671909000023788,
+            "scorer_inclusive_seconds": 3.7050000969429675e-06,
+            "search_other_seconds": 0.004668203999926845,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0043813199999931385,
+            "scorer_inclusive_seconds": 2.122000012150238e-06,
+            "search_other_seconds": 0.004379197999980988,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/compact/12,10,26,8,22": [
+        "f9d64896f626c30fbe6e0e50996376ee3147becfb642944af91c4fd5c1d04890",
+        [
+          {
+            "routing_wall_seconds": 0.0023184880000144403,
+            "scorer_inclusive_seconds": 1.962999988336378e-06,
+            "search_other_seconds": 0.002316525000026104,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.004686562000017602,
+            "scorer_inclusive_seconds": 2.0520000134638394e-06,
+            "search_other_seconds": 0.004684510000004138,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/compact/26,12,8,22,10": [
+        "257578fa6b6f14b56c2d65c5a461644388266b109c6ff14e017a7922c45d19a2",
+        [
+          {
+            "routing_wall_seconds": 0.00440009800001917,
+            "scorer_inclusive_seconds": 2.15400001479793e-06,
+            "search_other_seconds": 0.004397944000004372,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.006987172999970426,
+            "scorer_inclusive_seconds": 2.292999965902709e-06,
+            "search_other_seconds": 0.006984880000004523,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "error_correctiond3_n5/compact/22,8,12,26,10": [
+        "ae56a66063fa2050134451baf52534644a6250849fadc81754b2463fa8d8c222",
+        [
+          {
+            "routing_wall_seconds": 0.0034365010000101393,
+            "scorer_inclusive_seconds": 2.3540000597677135e-06,
+            "search_other_seconds": 0.0034341469999503715,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.002984126000001197,
+            "scorer_inclusive_seconds": 1.8120000504495692e-06,
+            "search_other_seconds": 0.0029823139999507475,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/10,16,34,28,30,14,32,12": [
+        "6068e5f66612f89e8cea09380ec315f75a2bfa5c76b25cbbf093e61e8e8dab54",
+        [
+          {
+            "routing_wall_seconds": 0.0010556770000107463,
+            "scorer_inclusive_seconds": 5.779999867172592e-06,
+            "search_other_seconds": 0.0010498970001435737,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.001220686999999998,
+            "scorer_inclusive_seconds": 5.2779999464291905e-06,
+            "search_other_seconds": 0.0012154090000535689,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/10,16,28,34,30,12,32,14": [
+        "212ec0c520562f81a6b77aaefd666bb55a1b45a371faca50dfc94cd811412b49",
+        [
+          {
+            "routing_wall_seconds": 0.0005018489999883968,
+            "scorer_inclusive_seconds": 3.2940000664893887e-06,
+            "search_other_seconds": 0.0004985549999219074,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0003889889999868501,
+            "scorer_inclusive_seconds": 2.865000112706184e-06,
+            "search_other_seconds": 0.0003861239998741439,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/34,28,30,14,32,12,10,16": [
+        "01e98f63fd078d967b036ef208fd7b10bc8c65ea6777dcb40d9465f6606a47dd",
+        [
+          {
+            "routing_wall_seconds": 0.001803509000012582,
+            "scorer_inclusive_seconds": 5.940000164628145e-06,
+            "search_other_seconds": 0.0017975689998479538,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0006618809999849873,
+            "scorer_inclusive_seconds": 4.8190000256909116e-06,
+            "search_other_seconds": 0.0006570619999592964,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/30,34,14,32,12,10,16,28": [
+        "e9b46ba714ef5ef233a02973abe9bb5d75efe1a24d63bef8f60e6eccba831730",
+        [
+          {
+            "routing_wall_seconds": 0.0005273879999663222,
+            "scorer_inclusive_seconds": 4.915000090477406e-06,
+            "search_other_seconds": 0.0005224729998758448,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0011183319999759078,
+            "scorer_inclusive_seconds": 6.020000114403956e-06,
+            "search_other_seconds": 0.0011123119998615039,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/34,32,12,10,16,28,14,30": [
+        "adf87be130c77def542f894037ec2170bb54f64f5445ad291a69c36af63d58dd",
+        [
+          {
+            "routing_wall_seconds": 0.0004265860000032262,
+            "scorer_inclusive_seconds": 3.4449999475327786e-06,
+            "search_other_seconds": 0.00042314100005569344,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00030723499997975523,
+            "scorer_inclusive_seconds": 2.8730000849463977e-06,
+            "search_other_seconds": 0.00030436199989480883,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/10,12,32,16,28,34,30,14": [
+        "57ad9e07c018e5dd4ba3e66f15a7cae50e23125f4154b3733e67f2343ce95ed2",
+        [
+          {
+            "routing_wall_seconds": 0.00031761099995719633,
+            "scorer_inclusive_seconds": 2.6650000108929817e-06,
+            "search_other_seconds": 0.00031494599994630335,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.001183470999990277,
+            "scorer_inclusive_seconds": 3.654000011010794e-06,
+            "search_other_seconds": 0.0011798169999792663,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx25/compact/16,10,12,28,34,30,14,32": [
+        "382fb80f9cb17c2f59351d5b6fb384b2d83a51ce6b5f01e3514a19350526b414",
+        [
+          {
+            "routing_wall_seconds": 0.0006544299999973191,
+            "scorer_inclusive_seconds": 4.466999882879463e-06,
+            "search_other_seconds": 0.0006499630001144396,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.00047759199998154145,
+            "scorer_inclusive_seconds": 4.2400001802889165e-06,
+            "search_other_seconds": 0.00047335199980125253,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/10,32,34,16,28,14,12,30": [
+        "98671a46a7d0198526907f598575f2e10d188f6976ea1f7bcd8e9a73a298d117",
+        [
+          {
+            "routing_wall_seconds": 0.0010520620000420422,
+            "scorer_inclusive_seconds": 6.799999823670078e-06,
+            "search_other_seconds": 0.0010452620002183721,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0012964210000063758,
+            "scorer_inclusive_seconds": 8.605000289207965e-06,
+            "search_other_seconds": 0.0012878159997171679,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/28,14,16,10,30,12,32,34": [
+        "fb4de304fcf1c346e4d4a7747fa9965014f9977fd8ebd08d2497771a17410ab1",
+        [
+          {
+            "routing_wall_seconds": 0.0026194439999471797,
+            "scorer_inclusive_seconds": 1.0948999886295496e-05,
+            "search_other_seconds": 0.002608495000060884,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.005019405000041388,
+            "scorer_inclusive_seconds": 1.2937000349211303e-05,
+            "search_other_seconds": 0.005006467999692177,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx50/compact/10,32,28,34,12,30,14,16": [
+        "a7c63c3ef629956df5462847b1e33d089dc1c5f5f2e40dce5ab718931da13bbf",
+        [
+          {
+            "routing_wall_seconds": 0.0042808680000234745,
+            "scorer_inclusive_seconds": 1.5494999956899846e-05,
+            "search_other_seconds": 0.004265373000066575,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0035986160000334166,
+            "scorer_inclusive_seconds": 1.1390999873128749e-05,
+            "search_other_seconds": 0.003587225000160288,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/60,20,22,56,42,40,38,58": [
+        "0747fe996e1336f51f4b16e596ac8305395ab4c0abdf395e580f335421460697",
+        [
+          {
+            "routing_wall_seconds": 0.002445531000034862,
+            "scorer_inclusive_seconds": 1.0661999908734288e-05,
+            "search_other_seconds": 0.0024348690001261275,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.008379690999959166,
+            "scorer_inclusive_seconds": 1.5069999790284783e-05,
+            "search_other_seconds": 0.008364621000168881,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/60,38,56,20,58,22,40,42": [
+        "ae6bc3a1c3151dbd46d63c541df99be225f1fa2d6493032cb24dd0e49cd3bbb7",
+        [
+          {
+            "routing_wall_seconds": 0.0024471830000152295,
+            "scorer_inclusive_seconds": 1.0184999894136126e-05,
+            "search_other_seconds": 0.0024369980001210934,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.01471093100002463,
+            "scorer_inclusive_seconds": 1.4331999864225509e-05,
+            "search_other_seconds": 0.014696599000160404,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/40,20,38,22,56,58,60,42": [
+        "0fdad352191674cfb9120526a6f2cc5e2f632ab5b6639a18a0eab0278cba2f55",
+        [
+          {
+            "routing_wall_seconds": 0.017581684999981917,
+            "scorer_inclusive_seconds": 1.5595000206758414e-05,
+            "search_other_seconds": 0.01756608999977516,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.016793912000025557,
+            "scorer_inclusive_seconds": 1.6761000154019712e-05,
+            "search_other_seconds": 0.016777150999871537,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ],
+      "random-clifford-8q-cx75/square_sparse/20,60,42,58,38,40,56,22": [
+        "4a3ec49d4aa77b180416334dd4a7ac0f3c9b799a8a0a0ab5820635e30c711117",
+        [
+          {
+            "routing_wall_seconds": 0.005549828000027901,
+            "scorer_inclusive_seconds": 1.4050999880055315e-05,
+            "search_other_seconds": 0.005535777000147846,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          },
+          {
+            "routing_wall_seconds": 0.0038767059999713638,
+            "scorer_inclusive_seconds": 1.159700025255006e-05,
+            "search_other_seconds": 0.0038651089997188137,
+            "calibration_seconds": 0,
+            "physical_compile_seconds": 0,
+            "monte_carlo_seconds": 0,
+            "decode_seconds": 0
+          }
+        ]
+      ]
+    }
+  }
+}

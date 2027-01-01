@@ -1,0 +1,32 @@
+--- a/placement.py
++++ b/placement.py
+@@ -96,10 +96,27 @@
+             from run_public_audit import inspect_qasm
+             program = inspect_qasm(source)
++        policy = spec.get("stop")
++        if strategy != "xz" or policy not in ("bound", "prune"):
++            raise ValueError("Expected X/Z exact stopping pass")
++        began = perf_counter()
++        potential = nx.Graph()
++        potential.add_edges_from(pairs)
++        upper = len(nx.max_weight_matching(potential, maxcardinality=True))
++        trace["upper_s"] = perf_counter() - began
++        trace["upper"] = upper
++        best_boxes = float("inf")
+         for candidate in neighbors(seed):
+             boxes = mapper.count_overlapping_fast(coordinates(candidate,width),graph,board)
+-            score, paths = (0,[]) if strategy=="box" else probe(
++            if policy == "prune" and boxes > best_boxes:
++                trace["pool"].append(dict(sites=list(candidate), boxes=boxes, matches=None, paths=None))
++                continue
++            best_boxes = min(best_boxes, boxes)
++            score, paths = probe(
+                 program,board,candidate,router,pairs,cx,strategy=="xz")
+             trace["pool"].append(dict(sites=list(candidate), boxes=boxes, matches=score, paths=paths))
+-        trace["index"] = min(range(len(trace["pool"])),
++            if boxes == 0 and score == upper:
++                break
++        eligible = (i for i,c in enumerate(trace["pool"]) if c["matches"] is not None)
++        trace["index"] = min(eligible,
+                              key=lambda k:(trace["pool"][k]["boxes"],-trace["pool"][k]["matches"]))
+         chosen = trace["pool"][trace["index"]]

@@ -1,5 +1,7 @@
 # 程式導覽與原碼差異
 
+[哪些擺放不必繼續試走](../results/placement_stop_2027-01-02/README_ZH.md) · [提前停止與略過條件](../results/placement_stop_2027-01-02/stop.patch) · [重播及編譯](../results/placement_stop_2027-01-02/run_stop.py)
+
 [九份完整電路的擺放實測](../results/placement_transfer_2027-01-01/README_ZH.md) · [實驗與重播](../results/placement_transfer_2027-01-01/run_transfer.py) · [路徑、匹配和完整邏輯驗證](../results/placement_transfer_2027-01-01/audit_transfer.py)
 
 [原生擺放平手時怎麼選](../results/placement_ties_2026-12-31/README_ZH.md) · [原生 mapper 差異](../results/placement_ties_2026-12-31/mapper.patch) · [兩條 CX 試走](../results/placement_ties_2026-12-31/placement.py) · [獨立讀回](../results/placement_ties_2026-12-31/check_ties.py)
