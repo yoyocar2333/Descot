@@ -1,0 +1,92 @@
+{
+  "base_commit": "7b71f9c995015de2ff978fe7d59ecc4643efca88",
+  "purpose": "Course closeout. Is 4 TA steps attainable for hs4_n4 on the original compact board? No tuning or new policy.",
+  "source": {
+    "path": "benchmarks/public_2026-11-02/qasmbench/hs4_n4.qasm",
+    "sha256": "f362ca9ffd7f045f517dfe4d67350794ac998f4eb427586a804eed9379340f63",
+    "expected": "eligible"
+  },
+  "coverage": "One previously seen case. Keep prior 17-source accounting (9 in domain, 8 excluded). No held-out inference.",
+  "pins": {
+    "results/placement_transfer_2027-01-01/design.json": "860cdfd8dc5ca8b53f0ac6ef1017d690536235fe99c845b26cb93d2cdf246c04",
+    "results/placement_transfer_2027-01-01/manifest.json": "eabca3f3502fed7a376c433767a0d43eaf9551a5c878048562ad5c2b45a9dee8",
+    "results/placement_transfer_2027-01-01/starts.json": "84a6de2beb60af839351bca9e94b3a2530c6b03d5a058a6d4dcf5bc5dc984da2",
+    "results/placement_transfer_2027-01-01/units.json.xz": "7ed42a72d339c62c372a44daca71b297bd23646bb3a7e7214d4bfd9f99704737",
+    "results/placement_transfer_2027-01-01/trials.jsonl.xz": "6ff48143fc69e2219fdcc58cca060083bc61ccf92cb7071bba7e7c00cf20d0b8",
+    "results/placement_transfer_2027-01-01/summary.json": "cbda8281bae17fc4f76bfc2d1c8f8d350a558d9e9c9b61943d31cd1944b6246e",
+    "results/placement_stop_2027-01-02/summary.json": "068acdf2d88e5d6a83d90c54bc6a1fd6e55a4bc0c6b5de527ef89c511921cd2a",
+    "ta_cost/profile.json": "d1371499668bdca9eabc9882452a47974164e458a491b1009bb64e88a405f71b"
+  },
+  "anchor_index": 8,
+  "anchor": {
+    "name": "hs4_n4",
+    "board": "compact",
+    "shift": 0,
+    "arch": {
+      "height": 5,
+      "width": 5,
+      "alg_qubits": [
+        6,
+        16,
+        8,
+        18
+      ],
+      "magic_states": [
+        1,
+        3,
+        9,
+        19,
+        23,
+        21,
+        5,
+        15
+      ]
+    },
+    "start": [
+      6,
+      18,
+      8,
+      16
+    ],
+    "sa": {
+      "sites": [
+        8,
+        18,
+        6,
+        16
+      ],
+      "returned": 0,
+      "initial_B": 2,
+      "final_B": 0
+    }
+  },
+  "mapper_seed": 1001,
+  "routing_seed": 1,
+  "wisq": "97c12a5e22cf16e37288c60a0a5735c58c6fe8ca",
+  "population": "All 24 lexicographic permutations of the four original data sites. No relocation or data moves. Keep reserved factories and the complete circuit. One compile per assignment.",
+  "control": "Replay original native annealing. Before TA trials require pristine and hook-off unit schedule and RNG equality on all maps and validate prior hashes where present. Anchor must reproduce archived clock and search. Native stay at fixed sites, unchanged criticality, enumeration/SA, no cap or bend cost. Retain recovery and count any rotations.",
+  "budgets": {
+    "cpu_s": 10,
+    "wall_s": 30,
+    "inner": {
+      "cpu_seconds_per_arm": 1,
+      "wall_seconds_per_arm": 5,
+      "rule": "Post-return admission, not preemption or equal consumption. No retries. Stop on hash, logic, feasibility or control mismatch. Report every rejection and no partial comparison."
+    },
+    "rule": "Identical post-return ceilings per timed arm. Cost allowance covers up to 29 maps x 32 pairs x 2 orders. Same 300 s native timeout and 10000-step safeguard; no early CPU censoring, no claim of equal CPU consumption. Budget excess or compile refusal recorded as rejection. Finish remaining arms. Fatal on control/hash/validation failure. Do not score incomplete pairs."
+  },
+  "diagnostics": "Outside compiler timing. Check all four incomparable CX pairs in both native orders with actual H parity and independently enumerate simple free paths (nonempty, Z to X, disjoint). Minimize makespan across every dependency-respecting grouping of the four duration-2 CX operations. Retain witnesses. Report exact static limit without rotations, address any rotation separately. Count strict gaps for placement, path/order and full compiler. No retries. Record per-map TA, SCMR and timings. No CPU equivalence claim.",
+  "unknown": [
+    "ls_tau",
+    "h_layers",
+    "template_blocks_z",
+    "qec_rounds",
+    "stim_ticks",
+    "nanoseconds",
+    "physical_makespan",
+    "monte_carlo_s",
+    "decode_s"
+  ],
+  "mu": 0,
+  "shots": 0
+}
