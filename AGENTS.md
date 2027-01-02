@@ -1,5 +1,9 @@
 # Research continuity
 
+## Course closed (2027-01-02)
+
+The [final hs4_n4 check](results/hs4_closeout_2027-01-02/README_ZH.md) resolves the open Compact question. With static sites the minimum is six TA steps. Native routing attains each of the 24 placement optima. Retain native defaults and all frozen records. The course is over. Earlier next steps are historical. No further scheduled experiments or outreach.
+
 ## Exact placement stopping (2027-01-02)
 
 Read [the paired compilation results](results/placement_stop_2027-01-02/README_ZH.md) and replay run_stop.py. On the 18 original starts the matching bound saves 31.19% of aggregate compile CPU relative to a full X/Z scan. Also skipping strictly worse overlap scores saves 52.25% in total. Selections, routes and clocks are identical across the three X/Z arms. Keep native annealing as default. Next freeze an exhaustive check on complete QASMBench hs4_n4 with the same Compact data and factory sites. Distinguish feasibility under actual H parity and disjoint paths from order and mapping losses. Preserve native uncapped controls, source denominator, budget and unknown conversions. No held-out reuse, supply tuning, noisy runs or physical claims. Keep mu=0.

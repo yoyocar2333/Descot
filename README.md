@@ -1,5 +1,7 @@
 # DASCOT 研究與原生擴充
 
+**課程實驗已結案。** [最後的完整電路驗證](results/hs4_closeout_2027-01-02/README_ZH.md)顯示，固定 Compact 資源和資料位置時，hs4_n4 最少需要 6 個助教模型步，原生退火已達到這個下限。保留原生預設。
+
 **[12/14 現場展示｜原碼改動、完整 Simon 排程與互動重播](docs/demo-1214/README.md)**
 
 以原作者 DASCOT 為基底，研究在固定 layout／資源與編譯預算下，納入 X／Z 邊界狀態及有 backend 依據的操作時間，能否改善完整電路的容錯執行 makespan。
@@ -10,7 +12,7 @@
 |---|---|
 | 看懂原作者做了什麼、我們改了哪裡、找實作 | [程式導覽與原碼差異](docs/README.md) |
 | 找目前成果、原始數據、圖、還原與重播指令 | [結果總覽](results/README.md) |
-| 決定下一個研究增量 | [目前研究方向](docs/POST_REPORT_DIRECTION_2026-11-30_ZH.md) |
+| 查閱研究沿革 | [報告後研究方向](docs/POST_REPORT_DIRECTION_2026-11-30_ZH.md) |
 
 ## 目前做到哪裡
 
